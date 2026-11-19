@@ -1,0 +1,219 @@
+{
+  "repo": "ggml-org/llama.cpp",
+  "category": "models",
+  "parts": [
+    "src / include / ggml",
+    "tools",
+    "README › Quick start",
+    "convert_hf_to_gguf.py / gguf-py",
+    "grammars",
+    "ui",
+    "skills"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Büyük dil modellerini C/C++ ile, az kurulumla ve güçlü ekran kartı olmadan da yerelde çalıştıran motor",
+      "when": "Açık bir modeli kendi bilgisayarında hızlı ve az bellekle çalıştırmak istediğinde",
+      "contents": [
+        {
+          "purpose": "Model çalıştırma motoru ve üzerine kurulduğu ggml tensör kütüphanesi",
+          "example": "Mac'te Metal hızlandırmasıyla model çalıştırmak"
+        },
+        {
+          "purpose": "llama-cli, llama-server gibi hazır programlar",
+          "example": "llama-server ile yerel, OpenAI uyumlu bir API açmak"
+        },
+        {
+          "purpose": "Kurulum ve Hugging Face'ten doğrudan model çalıştırma",
+          "example": "llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF"
+        },
+        {
+          "purpose": "Hugging Face modellerini GGUF biçimine çeviren betik ve kütüphane",
+          "example": "İndirdiğin bir modeli GGUF'a dönüştürmek"
+        },
+        {
+          "purpose": "Model çıktısını belirli bir biçime zorlayan GBNF kuralları",
+          "example": "Modelin her zaman geçerli JSON döndürmesini sağlamak"
+        },
+        {
+          "purpose": "Yerleşik sohbet uygulaması (Llama Chat)",
+          "example": "Tarayıcıdan yerel modelle sohbet etmek"
+        },
+        {
+          "purpose": "Projeye katkı verenler için ajan skill'leri: yeni model ekleme, kod incelemesi",
+          "example": "add-new-model skill'iyle yeni bir model mimarisi eklemek"
+        }
+      ]
+    },
+    "en": {
+      "what": "An engine that runs large language models locally in C/C++, with little setup and without a powerful graphics card",
+      "when": "You want to run an open model on your own computer quickly and with little memory",
+      "contents": [
+        {
+          "purpose": "The model-running engine and the ggml tensor library it is built on",
+          "example": "Running a model on a Mac with Metal acceleration"
+        },
+        {
+          "purpose": "Ready-made programs such as llama-cli and llama-server",
+          "example": "Opening a local, OpenAI-compatible API with llama-server"
+        },
+        {
+          "purpose": "Installing and running a model straight from Hugging Face",
+          "example": "llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF"
+        },
+        {
+          "purpose": "A script and library that convert Hugging Face models to the GGUF format",
+          "example": "Converting a model you downloaded to GGUF"
+        },
+        {
+          "purpose": "GBNF grammars that force the model's output into a specific format",
+          "example": "Making the model always return valid JSON"
+        },
+        {
+          "purpose": "The built-in chat app (Llama Chat)",
+          "example": "Chatting with a local model from the browser"
+        },
+        {
+          "purpose": "Agent skills for project contributors: adding a new model, code review",
+          "example": "Adding a new model architecture with the add-new-model skill"
+        }
+      ]
+    },
+    "de": {
+      "what": "Engine, die große Sprachmodelle in C/C++ mit wenig Einrichtung lokal ausführt, auch ohne starke Grafikkarte",
+      "when": "Wenn du ein offenes Modell schnell und mit wenig Speicher auf dem eigenen Rechner ausführen willst",
+      "contents": [
+        {
+          "purpose": "Engine zum Ausführen von Modellen und die Tensor-Bibliothek ggml, auf der sie aufbaut",
+          "example": "Auf dem Mac ein Modell mit Metal-Beschleunigung ausführen"
+        },
+        {
+          "purpose": "Fertige Programme wie llama-cli und llama-server",
+          "example": "Mit llama-server eine lokale, OpenAI-kompatible API öffnen"
+        },
+        {
+          "purpose": "Installation und direktes Ausführen von Modellen von Hugging Face",
+          "example": "llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF"
+        },
+        {
+          "purpose": "Skript und Bibliothek, die Hugging-Face-Modelle ins GGUF-Format umwandeln",
+          "example": "Ein heruntergeladenes Modell in GGUF umwandeln"
+        },
+        {
+          "purpose": "GBNF-Regeln, die die Modellausgabe in ein bestimmtes Format zwingen",
+          "example": "Dafür sorgen, dass das Modell immer gültiges JSON zurückgibt"
+        },
+        {
+          "purpose": "Eingebaute Chat-Anwendung (Llama Chat)",
+          "example": "Im Browser mit einem lokalen Modell chatten"
+        },
+        {
+          "purpose": "Agenten-Skills für Mitwirkende am Projekt: neues Modell hinzufügen, Code-Review",
+          "example": "Mit dem Skill add-new-model eine neue Modellarchitektur hinzufügen"
+        }
+      ]
+    },
+    "es": {
+      "what": "Motor en C/C++ que ejecuta grandes modelos de lenguaje en local, con poca configuración y sin necesidad de una tarjeta gráfica potente",
+      "when": "Cuando quieres ejecutar un modelo abierto en tu propio ordenador de forma rápida y con poca memoria",
+      "contents": [
+        {
+          "purpose": "Motor de ejecución de modelos y la biblioteca de tensores ggml sobre la que se construye",
+          "example": "Ejecutar un modelo en un Mac con aceleración Metal"
+        },
+        {
+          "purpose": "Programas ya hechos como llama-cli y llama-server",
+          "example": "Abrir con llama-server una API local compatible con OpenAI"
+        },
+        {
+          "purpose": "Instalación y ejecución de modelos directamente desde Hugging Face",
+          "example": "llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF"
+        },
+        {
+          "purpose": "Script y biblioteca que convierten modelos de Hugging Face al formato GGUF",
+          "example": "Convertir a GGUF un modelo que descargaste"
+        },
+        {
+          "purpose": "Reglas GBNF que fuerzan la salida del modelo a un formato concreto",
+          "example": "Conseguir que el modelo devuelva siempre un JSON válido"
+        },
+        {
+          "purpose": "Aplicación de chat integrada (Llama Chat)",
+          "example": "Chatear con el modelo local desde el navegador"
+        },
+        {
+          "purpose": "Skills de agentes para quienes contribuyen al proyecto: añadir un modelo nuevo, revisión de código",
+          "example": "Añadir una nueva arquitectura de modelo con el skill add-new-model"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Moteur qui exécute en local de grands modèles de langage en C/C++, avec peu d'installation et même sans carte graphique puissante",
+      "when": "Quand tu veux faire tourner un modèle ouvert sur ton ordinateur, vite et avec peu de mémoire",
+      "contents": [
+        {
+          "purpose": "Moteur d'exécution des modèles et bibliothèque de tenseurs ggml sur laquelle il repose",
+          "example": "Exécuter un modèle sur Mac avec l'accélération Metal"
+        },
+        {
+          "purpose": "Programmes prêts à l'emploi comme llama-cli et llama-server",
+          "example": "Ouvrir une API locale compatible OpenAI avec llama-server"
+        },
+        {
+          "purpose": "Installation et exécution d'un modèle directement depuis Hugging Face",
+          "example": "llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF"
+        },
+        {
+          "purpose": "Script et bibliothèque qui convertissent les modèles Hugging Face au format GGUF",
+          "example": "Convertir en GGUF un modèle que tu as téléchargé"
+        },
+        {
+          "purpose": "Règles GBNF qui forcent la sortie du modèle dans un format précis",
+          "example": "Faire en sorte que le modèle renvoie toujours du JSON valide"
+        },
+        {
+          "purpose": "Application de chat intégrée (Llama Chat)",
+          "example": "Discuter avec un modèle local depuis le navigateur"
+        },
+        {
+          "purpose": "Skills d'agents pour les contributeurs du projet : ajouter un modèle, revue de code",
+          "example": "Ajouter une nouvelle architecture de modèle avec le skill add-new-model"
+        }
+      ]
+    },
+    "ar": {
+      "what": "محرك يشغّل النماذج اللغوية الكبيرة بـ C/C++ بإعداد قليل وحتى دون بطاقة رسوميات قوية",
+      "when": "عندما تريد تشغيل نموذج مفتوح على حاسوبك بسرعة وذاكرة قليلة",
+      "contents": [
+        {
+          "purpose": "محرك تشغيل النماذج ومكتبة التنسورات ggml التي يقوم عليها",
+          "example": "تشغيل نموذج على Mac بتسريع Metal"
+        },
+        {
+          "purpose": "برامج جاهزة مثل llama-cli وllama-server",
+          "example": "فتح API محلي متوافق مع OpenAI بـ llama-server"
+        },
+        {
+          "purpose": "التثبيت وتشغيل نموذج مباشرة من Hugging Face",
+          "example": "llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF"
+        },
+        {
+          "purpose": "سكربت ومكتبة يحوّلان نماذج Hugging Face إلى صيغة GGUF",
+          "example": "تحويل نموذج نزّلته إلى GGUF"
+        },
+        {
+          "purpose": "قواعد GBNF التي تجبر مخرجات النموذج على صيغة محددة",
+          "example": "جعل النموذج يعيد JSON صالحًا دائمًا"
+        },
+        {
+          "purpose": "تطبيق المحادثة المدمج (Llama Chat)",
+          "example": "محادثة نموذج محلي من المتصفح"
+        },
+        {
+          "purpose": "skills للوكلاء لمن يساهمون في المشروع: إضافة نموذج جديد ومراجعة الشيفرة",
+          "example": "إضافة بنية نموذج جديدة بـ skill ‏add-new-model"
+        }
+      ]
+    }
+  }
+}

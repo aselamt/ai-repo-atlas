@@ -1,0 +1,269 @@
+{
+  "repo": "career-ops-hq/career-ops",
+  "category": "agents",
+  "parts": [
+    "README › Quick Start",
+    "README › What career-ops does for you",
+    "README › What career-ops will not do",
+    "career-ops",
+    "modes",
+    "README › Pre-configured Portals",
+    "dashboard",
+    "interview-prep",
+    "HIRED.md"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "İş ilanlarını tarayan, özgeçmişine göre puanlayan, başvuru belgeleri ve mülakat hazırlığı çıkaran yerel çalışan iş arama ajanı",
+      "when": "İş ararken hangi ilana başvurmaya değeceğini anlamak ve her ilana özel özgeçmiş hazırlamak istediğinde",
+      "contents": [
+        {
+          "purpose": "Tek komutla kurulum ve Claude Code, Codex gibi bir yapay zekâ CLI'sinde açma",
+          "example": "npx @santifer/career-ops init, ardından klasörde claude komutunu çalıştırırsın"
+        },
+        {
+          "purpose": "İlanın hâlâ açık olduğunu kontrol eder, özgeçmişine göre 1-5 arası puanlar, özgeçmiş ve ön yazı taslağı hazırlar",
+          "example": "Bir ilan bağlantısını yapıştırıp başvurmaya değip değmeyeceğini sorarsın"
+        },
+        {
+          "purpose": "Sınırlar: başvuruyu kendisi göndermez, e-posta atmaz, verini kendi sunucusuna yüklemez",
+          "example": "Taslakları okuyup Gönder düğmesine yalnızca sen basarsın"
+        },
+        {
+          "purpose": "Farklı yapay zekâ CLI'leri için aynı iş arama skill'i",
+          "example": "Claude Code'da /career-ops cover ile ön yazı istersin"
+        },
+        {
+          "purpose": "Ayrı görev modları: derin şirket araştırması, e-posta, mülakat, teklif hazırlığı",
+          "example": "Mülakattan önce interview modunu açıp prova yaparsın"
+        },
+        {
+          "purpose": "Taranmak üzere önceden ayarlanmış iş siteleri",
+          "example": "Hangi iş sitelerinin hazır tarandığını görüp eksik olanı eklersin"
+        },
+        {
+          "purpose": "Başvurularını terminalde listeleyen, süzen ve sıralayan pano",
+          "example": "Hangi başvuruların yanıt beklediğini panodan görürsün"
+        },
+        {
+          "purpose": "Mülakat hazırlık dosyaları",
+          "example": "Bir şirkete özel çalışma planı hazırlatırsın"
+        },
+        {
+          "purpose": "Aracı kullanıp iş bulanların herkese açık kayıtları",
+          "example": "İşe girdiğinde kendi hikâyeni ekleyebilirsin"
+        }
+      ]
+    },
+    "en": {
+      "what": "Job search agent that runs locally, scans job postings, scores them against your resume, and produces application documents and interview prep",
+      "when": "When you are job hunting and want to know which postings are worth applying to and to prepare a tailored resume for each",
+      "contents": [
+        {
+          "purpose": "Install with one command and open it in an AI CLI such as Claude Code or Codex",
+          "example": "You run npx @santifer/career-ops init, then run the claude command in the folder"
+        },
+        {
+          "purpose": "Checks that the posting is still open, scores it from 1 to 5 against your resume, and drafts a resume and cover letter",
+          "example": "You paste a posting link and ask whether it is worth applying"
+        },
+        {
+          "purpose": "Limits: it does not submit applications itself, send emails, or upload your data to its own servers",
+          "example": "You read the drafts, and only you press the Submit button"
+        },
+        {
+          "purpose": "The same job search skill for different AI CLIs",
+          "example": "In Claude Code you ask for a cover letter with /career-ops cover"
+        },
+        {
+          "purpose": "Separate task modes: deep company research, email, interview, offer prep",
+          "example": "Before an interview you switch on interview mode and rehearse"
+        },
+        {
+          "purpose": "Job sites preconfigured for scanning",
+          "example": "You see which job sites are scanned out of the box and add one that is missing"
+        },
+        {
+          "purpose": "A terminal dashboard that lists, filters and sorts your applications",
+          "example": "You see from the dashboard which applications are waiting for a reply"
+        },
+        {
+          "purpose": "Interview preparation files",
+          "example": "You have a study plan prepared for a specific company"
+        },
+        {
+          "purpose": "Public records from people who found jobs with the tool",
+          "example": "When you get hired, you can add your own story"
+        }
+      ]
+    },
+    "de": {
+      "what": "Lokal laufender Jobsuche-Agent, der Stellenanzeigen durchsucht, nach deinem Lebenslauf bewertet und Bewerbungsunterlagen sowie Interviewvorbereitung erstellt",
+      "when": "Wenn du bei der Jobsuche herausfinden willst, auf welche Anzeigen sich eine Bewerbung lohnt, und für jede Anzeige einen passenden Lebenslauf brauchst",
+      "contents": [
+        {
+          "purpose": "Installation mit einem Befehl und Start in einer KI-CLI wie Claude Code oder Codex",
+          "example": "Du führst npx @santifer/career-ops init aus und startest danach im Ordner den Befehl claude"
+        },
+        {
+          "purpose": "Prüft, ob die Anzeige noch offen ist, bewertet sie von 1 bis 5 nach deinem Lebenslauf und entwirft Lebenslauf und Anschreiben",
+          "example": "Du fügst den Link zu einer Anzeige ein und fragst, ob sich die Bewerbung lohnt"
+        },
+        {
+          "purpose": "Grenzen: Der Agent sendet keine Bewerbung selbst, verschickt keine E-Mails und lädt deine Daten nicht auf eigene Server",
+          "example": "Du liest die Entwürfe, und nur du drückst auf „Senden“"
+        },
+        {
+          "purpose": "Derselbe Jobsuche-Skill für verschiedene KI-CLIs",
+          "example": "In Claude Code bittest du mit /career-ops cover um ein Anschreiben"
+        },
+        {
+          "purpose": "Eigene Aufgabenmodi: tiefe Firmenrecherche, E-Mail, Interview, Angebotsvorbereitung",
+          "example": "Vor dem Gespräch schaltest du den Modus interview ein und übst"
+        },
+        {
+          "purpose": "Vorkonfigurierte Jobseiten, die durchsucht werden",
+          "example": "Du siehst, welche Jobseiten schon eingerichtet sind, und ergänzt fehlende"
+        },
+        {
+          "purpose": "Dashboard im Terminal, das deine Bewerbungen auflistet, filtert und sortiert",
+          "example": "Im Dashboard siehst du, bei welchen Bewerbungen du auf eine Antwort wartest"
+        },
+        {
+          "purpose": "Dateien zur Interviewvorbereitung",
+          "example": "Du lässt einen Lernplan für eine bestimmte Firma erstellen"
+        },
+        {
+          "purpose": "Öffentliche Berichte von Leuten, die mit dem Tool einen Job gefunden haben",
+          "example": "Wenn du eingestellt wirst, kannst du deine eigene Geschichte ergänzen"
+        }
+      ]
+    },
+    "es": {
+      "what": "Agente de búsqueda de empleo que se ejecuta en local: revisa ofertas, las puntúa según tu currículum y prepara documentos de candidatura y la preparación de entrevistas",
+      "when": "Cuando buscas trabajo y quieres saber a qué oferta vale la pena postularte y preparar un currículum adaptado a cada una.",
+      "contents": [
+        {
+          "purpose": "Instalación con un comando y uso desde una CLI de IA como Claude Code o Codex",
+          "example": "Con npx @santifer/career-ops init y luego ejecutas el comando claude en la carpeta"
+        },
+        {
+          "purpose": "Comprueba que la oferta sigue abierta, la puntúa de 1 a 5 según tu currículum y prepara un borrador de currículum y de carta de presentación",
+          "example": "Pegas el enlace de una oferta y preguntas si vale la pena postularte"
+        },
+        {
+          "purpose": "Límites: no envía la candidatura por sí mismo, no manda correos y no sube tus datos a su propio servidor",
+          "example": "Lees los borradores y solo tú pulsas el botón de enviar"
+        },
+        {
+          "purpose": "La misma skill de búsqueda de empleo para distintas CLI de IA",
+          "example": "En Claude Code pides una carta de presentación con /career-ops cover"
+        },
+        {
+          "purpose": "Modos de tarea separados: investigación a fondo de la empresa, correo, entrevista, preparación de la oferta",
+          "example": "Antes de una entrevista abres el modo interview y ensayas"
+        },
+        {
+          "purpose": "Sitios de empleo ya configurados para rastrearse",
+          "example": "Ves qué sitios de empleo se rastrean ya y añades el que falte"
+        },
+        {
+          "purpose": "Panel en la terminal que lista, filtra y ordena tus candidaturas",
+          "example": "En el panel ves qué candidaturas esperan respuesta"
+        },
+        {
+          "purpose": "Archivos de preparación de entrevistas",
+          "example": "Haces preparar un plan de estudio específico para una empresa"
+        },
+        {
+          "purpose": "Casos públicos de personas que encontraron trabajo con la herramienta",
+          "example": "Cuando consigas empleo, puedes añadir tu propia historia"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Agent de recherche d'emploi qui tourne en local : il parcourt les offres, les note selon ton CV et prépare les documents de candidature et la préparation d'entretien",
+      "when": "Quand tu cherches du travail et veux savoir quelles offres valent la peine, et préparer un CV adapté à chacune",
+      "contents": [
+        {
+          "purpose": "Installation en une commande et ouverture dans une CLI d'IA comme Claude Code ou Codex",
+          "example": "npx @santifer/career-ops init, puis tu lances la commande claude dans le dossier"
+        },
+        {
+          "purpose": "Vérifie que l'offre est toujours ouverte, la note de 1 à 5 selon ton CV, prépare un brouillon de CV et de lettre de motivation",
+          "example": "Tu colles le lien d'une offre et tu demandes si elle vaut la peine d'être postulée"
+        },
+        {
+          "purpose": "Limites : il n'envoie pas la candidature lui-même, n'écrit pas d'e-mails et ne téléverse pas tes données sur son serveur",
+          "example": "Tu relis les brouillons et c'est toi seul qui appuies sur Envoyer"
+        },
+        {
+          "purpose": "Le même skill de recherche d'emploi pour différentes CLI d'IA",
+          "example": "Dans Claude Code, tu demandes une lettre de motivation avec /career-ops cover"
+        },
+        {
+          "purpose": "Modes de tâche distincts : recherche approfondie sur l'entreprise, e-mail, entretien, préparation de l'offre",
+          "example": "Avant l'entretien, tu ouvres le mode interview et tu t'entraînes"
+        },
+        {
+          "purpose": "Sites d'emploi préconfigurés pour être parcourus",
+          "example": "Tu vois quels sites d'emploi sont déjà parcourus et tu ajoutes celui qui manque"
+        },
+        {
+          "purpose": "Tableau de bord dans le terminal qui liste, filtre et trie tes candidatures",
+          "example": "Tu vois dans le tableau de bord quelles candidatures attendent une réponse"
+        },
+        {
+          "purpose": "Fichiers de préparation aux entretiens",
+          "example": "Tu fais préparer un plan de travail spécifique à une entreprise"
+        },
+        {
+          "purpose": "Récits publics de personnes qui ont trouvé un emploi avec l'outil",
+          "example": "Quand tu es embauché, tu peux ajouter ta propre histoire"
+        }
+      ]
+    },
+    "ar": {
+      "what": "وكيل بحث عن عمل يعمل محليًا: يمسح إعلانات الوظائف ويقيّمها بحسب سيرتك الذاتية ويعدّ مستندات التقديم والتحضير للمقابلة",
+      "when": "عندما تبحث عن عمل وتريد معرفة أي إعلان يستحق التقديم وإعداد سيرة ذاتية خاصة بكل إعلان",
+      "contents": [
+        {
+          "purpose": "تثبيت بأمر واحد وتشغيله في CLI للذكاء الاصطناعي مثل Claude Code وCodex",
+          "example": "npx @santifer/career-ops init ثم تشغّل الأمر claude داخل المجلد"
+        },
+        {
+          "purpose": "يتحقق من أن الإعلان ما زال مفتوحًا، ويقيّمه من 1 إلى 5 بحسب سيرتك، ويعدّ مسودة سيرة ورسالة تغطية",
+          "example": "تلصق رابط إعلان وتسأل هل يستحق التقديم"
+        },
+        {
+          "purpose": "الحدود: لا يرسل الطلب بنفسه ولا يبعث رسائل بريد ولا يرفع بياناتك إلى خادمه",
+          "example": "تقرأ المسودات وأنت وحدك من يضغط زر الإرسال"
+        },
+        {
+          "purpose": "skill البحث عن عمل نفسه لواجهات CLI مختلفة للذكاء الاصطناعي",
+          "example": "في Claude Code تطلب رسالة تغطية بالأمر /career-ops cover"
+        },
+        {
+          "purpose": "أوضاع مهام منفصلة: بحث معمّق عن الشركة، والبريد، والمقابلة، والتحضير للعرض",
+          "example": "قبل المقابلة تفتح وضع interview وتتدرب"
+        },
+        {
+          "purpose": "مواقع وظائف مضبوطة مسبقًا ليمسحها",
+          "example": "ترى أي مواقع الوظائف ممسوحة جاهزًا وتضيف الناقص"
+        },
+        {
+          "purpose": "لوحة في الطرفية تعرض طلباتك وتصفّيها وترتّبها",
+          "example": "ترى من اللوحة أي الطلبات ينتظر ردًا"
+        },
+        {
+          "purpose": "ملفات التحضير للمقابلات",
+          "example": "تجهّز خطة دراسة خاصة بشركة معينة"
+        },
+        {
+          "purpose": "سجلات عامة لمن وجدوا عملًا باستخدام الأداة",
+          "example": "عندما تحصل على عمل يمكنك إضافة قصتك"
+        }
+      ]
+    }
+  }
+}

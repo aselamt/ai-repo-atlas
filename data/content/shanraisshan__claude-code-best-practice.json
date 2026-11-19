@@ -1,0 +1,244 @@
+{
+  "repo": "shanraisshan/claude-code-best-practice",
+  "category": "learning",
+  "parts": [
+    "best-practice",
+    "implementation",
+    "orchestration-workflow",
+    ".claude",
+    "agent-teams",
+    "tips (84)",
+    "README › Development Workflows",
+    "reports"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Claude Code'un alt ajan, komut, skill, hook, MCP gibi özelliklerini örnek uygulamalar ve ipuçlarıyla anlatan rehber deposu",
+      "when": "Claude Code'u gelişigüzel kullanmaktan çıkıp alt ajanlar, skill'ler ve iş akışlarıyla düzenli çalışmaya geçmek istediğinde.",
+      "contents": [
+        {
+          "purpose": "Her özellik için iyi uygulama yazıları (alt ajanlar, komutlar, skill'ler, bellek, ayarlar)",
+          "example": "claude-subagents.md dosyasıyla alt ajan yazmayı öğrenmek"
+        },
+        {
+          "purpose": "Aynı özelliklerin bu depoda nasıl uygulandığını gösteren açıklamalar",
+          "example": "Bir skill'in gerçek dosyalarda nasıl kurulduğunu görmek"
+        },
+        {
+          "purpose": "Komut, alt ajan ve skill'i birleştiren örnek iş akışı",
+          "example": "weather-orchestrator komutunun adım adım nasıl çalıştığını izlemek"
+        },
+        {
+          "purpose": "Örnek ajanlar, komutlar ve skill'ler (weather-fetcher, weather-svg-creator vb.)",
+          "example": "Bir örnek skill'i kopyalayıp kendi projene uyarlamak"
+        },
+        {
+          "purpose": "Birlikte çalışan ajan ekibi örneği (time-fetcher, time-svg-creator)",
+          "example": "Bir işi iki ajana bölmenin nasıl yapıldığını görmek"
+        },
+        {
+          "purpose": "Claude Code kullanım ipuçları",
+          "example": "Bağlam penceresini verimli kullanmak için bir ipucu bulmak"
+        },
+        {
+          "purpose": "Farklı geliştirme iş akışlarının listesi",
+          "example": "Kendi ekibine uygun bir planla-uygula akışı seçmek"
+        },
+        {
+          "purpose": "Konu raporları (ör. büyük mono-repolarda skill'ler, ajan belleği)",
+          "example": "Büyük bir depoda skill'leri nasıl düzenleyeceğini okumak"
+        }
+      ]
+    },
+    "en": {
+      "what": "Guide repo that explains Claude Code features such as sub-agents, commands, skills, hooks and MCP with example implementations and tips",
+      "when": "When you want to move from using Claude Code casually to working in an organized way with sub-agents, skills and workflows.",
+      "contents": [
+        {
+          "purpose": "Best-practice write-ups for each feature (sub-agents, commands, skills, memory, settings)",
+          "example": "Learn to write a sub-agent with the claude-subagents.md file"
+        },
+        {
+          "purpose": "Explanations showing how the same features are implemented in this repo",
+          "example": "See how a skill is set up in real files"
+        },
+        {
+          "purpose": "An example workflow that combines a command, a sub-agent and a skill",
+          "example": "Follow step by step how the weather-orchestrator command works"
+        },
+        {
+          "purpose": "Example agents, commands and skills (weather-fetcher, weather-svg-creator and more)",
+          "example": "Copy an example skill and adapt it to your own project"
+        },
+        {
+          "purpose": "An example of a team of agents working together (time-fetcher, time-svg-creator)",
+          "example": "See how a job is split between two agents"
+        },
+        {
+          "purpose": "Tips for using Claude Code",
+          "example": "Find a tip for using the context window efficiently"
+        },
+        {
+          "purpose": "A list of different development workflows",
+          "example": "Pick a plan-then-implement workflow that suits your team"
+        },
+        {
+          "purpose": "Topic reports (for example skills in large monorepos, agent memory)",
+          "example": "Read how to organize skills in a large repo"
+        }
+      ]
+    },
+    "de": {
+      "what": "Repository mit Anleitungen, das Funktionen von Claude Code wie Sub-Agenten, Befehle, Skills, Hooks und MCP mit Beispielanwendungen und Tipps erklärt",
+      "when": "Wenn du Claude Code nicht mehr planlos nutzen, sondern mit Sub-Agenten, Skills und Abläufen geordnet arbeiten willst.",
+      "contents": [
+        {
+          "purpose": "Best-Practice-Texte zu jeder Funktion (Sub-Agenten, Befehle, Skills, Gedächtnis, Einstellungen)",
+          "example": "Mit der Datei claude-subagents.md lernen, wie man Sub-Agenten schreibt"
+        },
+        {
+          "purpose": "Erklärungen, wie dieselben Funktionen in diesem Repository umgesetzt sind",
+          "example": "Sehen, wie ein Skill in echten Dateien aufgebaut ist"
+        },
+        {
+          "purpose": "Beispiel-Workflow, der Befehl, Sub-Agent und Skill kombiniert",
+          "example": "Verfolgen, wie der Befehl weather-orchestrator Schritt für Schritt abläuft"
+        },
+        {
+          "purpose": "Beispiel-Agenten, -Befehle und -Skills (weather-fetcher, weather-svg-creator usw.)",
+          "example": "Einen Beispiel-Skill kopieren und an das eigene Projekt anpassen"
+        },
+        {
+          "purpose": "Beispiel für ein zusammenarbeitendes Agententeam (time-fetcher, time-svg-creator)",
+          "example": "Sehen, wie man eine Aufgabe auf zwei Agenten aufteilt"
+        },
+        {
+          "purpose": "Tipps zur Nutzung von Claude Code",
+          "example": "Einen Tipp finden, um das Kontextfenster effizient zu nutzen"
+        },
+        {
+          "purpose": "Liste verschiedener Entwicklungs-Workflows",
+          "example": "Einen Plan-und-Umsetzen-Ablauf wählen, der zum eigenen Team passt"
+        },
+        {
+          "purpose": "Themenberichte (z. B. Skills in großen Monorepos, Agentengedächtnis)",
+          "example": "Nachlesen, wie man Skills in einem großen Repository organisiert"
+        }
+      ]
+    },
+    "es": {
+      "what": "Repositorio de guías que explica con aplicaciones de ejemplo y consejos las funciones de Claude Code, como subagentes, comandos, skills, hooks y MCP",
+      "when": "Cuando quieras dejar de usar Claude Code al azar y trabajar de forma ordenada con subagentes, skills y flujos de trabajo.",
+      "contents": [
+        {
+          "purpose": "Textos de buenas prácticas para cada función (subagentes, comandos, skills, memoria, ajustes)",
+          "example": "Aprender a escribir un subagente con el archivo claude-subagents.md"
+        },
+        {
+          "purpose": "Explicaciones de cómo se aplican esas mismas funciones en este repositorio",
+          "example": "Ver cómo se monta una skill en archivos reales"
+        },
+        {
+          "purpose": "Flujo de trabajo de ejemplo que combina comando, subagente y skill",
+          "example": "Seguir paso a paso cómo funciona el comando weather-orchestrator"
+        },
+        {
+          "purpose": "Agentes, comandos y skills de ejemplo (weather-fetcher, weather-svg-creator, etc.)",
+          "example": "Copiar una skill de ejemplo y adaptarla a tu propio proyecto"
+        },
+        {
+          "purpose": "Ejemplo de equipo de agentes que trabajan juntos (time-fetcher, time-svg-creator)",
+          "example": "Ver cómo se divide una tarea entre dos agentes"
+        },
+        {
+          "purpose": "Consejos de uso de Claude Code",
+          "example": "Encontrar un consejo para aprovechar bien la ventana de contexto"
+        },
+        {
+          "purpose": "Lista de distintos flujos de trabajo de desarrollo",
+          "example": "Elegir un flujo de planificar y ejecutar que se ajuste a tu equipo"
+        },
+        {
+          "purpose": "Informes por tema (por ejemplo, skills en monorepos grandes, memoria del agente)",
+          "example": "Leer cómo organizar las skills en un repositorio grande"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Dépôt de guides qui présente les fonctions de Claude Code (sous-agents, commandes, skills, hooks, MCP) avec des applications d'exemple et des astuces",
+      "when": "Quand tu veux passer d'un usage au hasard de Claude Code à un travail structuré avec des sous-agents, des skills et des flux de travail.",
+      "contents": [
+        {
+          "purpose": "Articles de bonnes pratiques pour chaque fonction (sous-agents, commandes, skills, mémoire, réglages)",
+          "example": "Apprendre à écrire un sous-agent avec le fichier claude-subagents.md"
+        },
+        {
+          "purpose": "Explications montrant comment ces mêmes fonctions sont mises en œuvre dans ce dépôt",
+          "example": "Voir comment un skill est construit dans de vrais fichiers"
+        },
+        {
+          "purpose": "Flux de travail d'exemple qui combine commande, sous-agent et skill",
+          "example": "Suivre pas à pas le fonctionnement de la commande weather-orchestrator"
+        },
+        {
+          "purpose": "Agents, commandes et skills d'exemple (weather-fetcher, weather-svg-creator, etc.)",
+          "example": "Copier un skill d'exemple et l'adapter à ton projet"
+        },
+        {
+          "purpose": "Exemple d'équipe d'agents qui travaillent ensemble (time-fetcher, time-svg-creator)",
+          "example": "Voir comment on répartit une tâche entre deux agents"
+        },
+        {
+          "purpose": "Astuces d'utilisation de Claude Code",
+          "example": "Trouver une astuce pour utiliser efficacement la fenêtre de contexte"
+        },
+        {
+          "purpose": "Liste de différents flux de développement",
+          "example": "Choisir un flux planifier-puis-exécuter adapté à ton équipe"
+        },
+        {
+          "purpose": "Rapports par sujet (par ex. skills dans de grands mono-repos, mémoire des agents)",
+          "example": "Lire comment organiser les skills dans un gros dépôt"
+        }
+      ]
+    },
+    "ar": {
+      "what": "مستودع أدلة يشرح مزايا Claude Code مثل الوكلاء الفرعيين والأوامر والـ skills والخطافات وMCP بتطبيقات نموذجية ونصائح",
+      "when": "عندما تريد الانتقال من الاستخدام العشوائي لـ Claude Code إلى عمل منظم بالوكلاء الفرعيين والـ skills وسير العمل.",
+      "contents": [
+        {
+          "purpose": "مقالات أفضل الممارسات لكل ميزة (الوكلاء الفرعيون والأوامر والـ skills والذاكرة والإعدادات)",
+          "example": "تعلّم كتابة الوكلاء الفرعيين من ملف claude-subagents.md"
+        },
+        {
+          "purpose": "شروح تبيّن كيف طُبّقت الميزات نفسها في هذا المستودع",
+          "example": "رؤية كيف يُبنى skill في الملفات الحقيقية"
+        },
+        {
+          "purpose": "سير عمل نموذجي يجمع الأمر والوكيل الفرعي والـ skill",
+          "example": "متابعة كيف يعمل الأمر weather-orchestrator خطوة بخطوة"
+        },
+        {
+          "purpose": "وكلاء وأوامر وskills نموذجية (weather-fetcher وweather-svg-creator وغيرها)",
+          "example": "نسخ skill نموذجي وتكييفه مع مشروعك"
+        },
+        {
+          "purpose": "مثال لفريق وكلاء يعملون معًا (time-fetcher وtime-svg-creator)",
+          "example": "رؤية كيف يُقسَّم عمل على وكيلين"
+        },
+        {
+          "purpose": "نصائح لاستخدام Claude Code",
+          "example": "إيجاد نصيحة لاستخدام نافذة السياق بكفاءة"
+        },
+        {
+          "purpose": "قائمة بسير عمل تطوير مختلفة",
+          "example": "اختيار سير عمل «خطط ثم نفّذ» يناسب فريقك"
+        },
+        {
+          "purpose": "تقارير مواضيع (مثل الـ skills في المستودعات الأحادية الكبيرة وذاكرة الوكيل)",
+          "example": "قراءة كيف تنظّم الـ skills في مستودع كبير"
+        }
+      ]
+    }
+  }
+}

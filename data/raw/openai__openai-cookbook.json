@@ -1,0 +1,46 @@
+{
+  "full_name": "openai/openai-cookbook",
+  "owner": "openai",
+  "name": "openai-cookbook",
+  "url": "https://github.com/openai/openai-cookbook",
+  "description": "Examples and guides for using the OpenAI API",
+  "stars": 77243,
+  "language": "Jupyter Notebook",
+  "topics": [
+    "chatgpt",
+    "gpt-4",
+    "openai",
+    "openai-api"
+  ],
+  "pushed_at": "2026-11-17T05:45:21Z",
+  "updated_at": "2026-11-19T03:15:16Z",
+  "default_branch": "main",
+  "homepage": "https://cookbook.openai.com",
+  "license": "MIT",
+  "fork": false,
+  "archived": false,
+  "top_level_dirs": [
+    ".codex",
+    ".github",
+    "articles",
+    "examples",
+    "images"
+  ],
+  "top_level_files": [
+    ".gitignore",
+    "AGENTS.md",
+    "CONTRIBUTING.md",
+    "LICENSE",
+    "README.md",
+    "authors.yaml",
+    "registry.yaml"
+  ],
+  "readme_headings": [
+    "License"
+  ],
+  "readme": "<a href=\"https://cookbook.openai.com/#gh-dark-mode-only\"><img alt=\"OpenAI Cookbook Logo\" src=\"/images/openai-cookbook-white.png\" width=\"400\"></a>\n<a href=\"https://cookbook.openai.com/#gh-light-mode-only\"><img alt=\"OpenAI Cookbook Logo\" src=\"/images/openai-cookbook.png\" width=\"400\"></a>\n\n<h3></h3>\n \n> ✨ Navigate at [cookbook.openai.com](https://cookbook.openai.com)\n\nExample code and guides for accomplishing common tasks with the [OpenAI API](https://platform.openai.com/docs/introduction). To run these examples, you'll need an OpenAI account and associated API key ([create a free account here](https://platform.openai.com/signup)). Set an environment variable called `OPENAI_API_KEY` with your API key. Alternatively, in most IDEs such as Visual Studio Code, you can create an `.env` file at the root of your repo containing `OPENAI_API_KEY=<your API key>`, which will be picked up by the notebooks.\n\nMost code examples are written in Python, though the concepts can be applied in any language.\n\nFor other useful tools, guides and courses, check out these [related resources from around the web](https://cookbook.openai.com/related_resources).\n\n## License\n\nMIT License\n",
+  "skills": [],
+  "hash_readme": "62ec26c39fe03bb6",
+  "hash_tree": "70f87eb85f7ea9da",
+  "fetched_at": "2026-11-19T06:22:13Z"
+}

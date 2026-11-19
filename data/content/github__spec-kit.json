@@ -1,0 +1,244 @@
+{
+  "repo": "github/spec-kit",
+  "category": "skills",
+  "parts": [
+    "README › Spec-Driven Development",
+    "README › Bug fixing",
+    "README › Idea assessment",
+    "templates",
+    "src",
+    "presets / workflows / extensions",
+    "integrations",
+    "docs"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Kodlama ajanlarına önce şartname, sonra plan ve kod yazdıran hazır süreçler ve şablonlar sunan araç seti",
+      "when": "Bir özelliğe kod yazmadan önce ne yapılacağını netleştirip ajana adım adım yaptırmak istediğinde",
+      "contents": [
+        {
+          "purpose": "Şartname odaklı geliştirme akışı: ilkeler, şartname, plan, görevler, uygulama",
+          "example": "/speckit-specify ile bir fotoğraf düzenleyici uygulamanın şartnamesini yazdırmak"
+        },
+        {
+          "purpose": "Hatanın nedenini bulup düzeltme ve doğrulama süreci",
+          "example": "specify extension add bug ile eklentiyi kurup bir hatayı adım adım çözmek"
+        },
+        {
+          "purpose": "Bir fikrin uğraşmaya değer olup olmadığını kanıtla değerlendirme süreci",
+          "example": "Yeni bir ürün fikri için devam ya da dur kararı almak"
+        },
+        {
+          "purpose": "Şartname, plan ve görev listesi şablonları",
+          "example": "Yeni bir özellik için spec.md oluşturmak"
+        },
+        {
+          "purpose": "specify komut satırı aracının kaynak kodu",
+          "example": "uv tool install specify-cli ile kurup specify init my-project çalıştırmak"
+        },
+        {
+          "purpose": "Şablonları ve komutları uyarlayan ön ayarlar, otomatik iş akışları ve eklentiler",
+          "example": "Şirket kurallarını bir ön ayarla tüm projelere uygulamak"
+        },
+        {
+          "purpose": "Copilot, Claude Code, Gemini gibi kodlama ajanlarıyla bağlantılar",
+          "example": "specify init my-project --integration copilot ile başlamak"
+        },
+        {
+          "purpose": "Kurulum, komut ve yöntem belgeleri",
+          "example": "Var olan bir projeye Spec Kit eklemeyi öğrenmek"
+        }
+      ]
+    },
+    "en": {
+      "what": "A toolkit of ready-made processes and templates that get coding agents to write a spec first, then a plan, then the code",
+      "when": "You want to pin down what needs to be done before writing code for a feature, and have the agent do it step by step",
+      "contents": [
+        {
+          "purpose": "A spec-driven development flow: principles, spec, plan, tasks, implementation",
+          "example": "Having /speckit-specify write the spec for a photo editor app"
+        },
+        {
+          "purpose": "A process for finding the cause of a bug, fixing it and verifying the fix",
+          "example": "Installing the extension with specify extension add bug and working through a bug step by step"
+        },
+        {
+          "purpose": "A process for judging with evidence whether an idea is worth pursuing",
+          "example": "Making a go or stop decision on a new product idea"
+        },
+        {
+          "purpose": "Templates for specs, plans and task lists",
+          "example": "Creating a spec.md for a new feature"
+        },
+        {
+          "purpose": "The source code of the specify command-line tool",
+          "example": "Installing it with uv tool install specify-cli and running specify init my-project"
+        },
+        {
+          "purpose": "Presets, automatic workflows and extensions that adapt the templates and commands",
+          "example": "Applying your company's rules to every project with a preset"
+        },
+        {
+          "purpose": "Integrations with coding agents like Copilot, Claude Code and Gemini",
+          "example": "Getting started with specify init my-project --integration copilot"
+        },
+        {
+          "purpose": "Docs on setup, commands and the method",
+          "example": "Learning how to add Spec Kit to an existing project"
+        }
+      ]
+    },
+    "de": {
+      "what": "Toolkit mit fertigen Abläufen und Vorlagen, damit Coding-Agenten zuerst eine Spezifikation, dann einen Plan und erst danach Code schreiben",
+      "when": "Wenn du vor dem Programmieren einer Funktion klären willst, was gebaut werden soll, und den Agenten das Schritt für Schritt umsetzen lassen willst",
+      "contents": [
+        {
+          "purpose": "Spezifikationsgetriebener Entwicklungsablauf: Prinzipien, Spezifikation, Plan, Aufgaben, Umsetzung",
+          "example": "Mit /speckit-specify die Spezifikation für eine Fotobearbeitungs-App schreiben lassen"
+        },
+        {
+          "purpose": "Ablauf, um die Ursache eines Fehlers zu finden, ihn zu beheben und die Behebung zu prüfen",
+          "example": "Mit specify extension add bug die Erweiterung installieren und einen Fehler Schritt für Schritt lösen"
+        },
+        {
+          "purpose": "Ablauf, um mit Belegen zu bewerten, ob sich eine Idee lohnt",
+          "example": "Für eine neue Produktidee entscheiden, ob du weitermachst oder aufhörst"
+        },
+        {
+          "purpose": "Vorlagen für Spezifikation, Plan und Aufgabenliste",
+          "example": "Für eine neue Funktion eine spec.md anlegen"
+        },
+        {
+          "purpose": "Quellcode des Kommandozeilentools specify",
+          "example": "Mit uv tool install specify-cli installieren und specify init my-project ausführen"
+        },
+        {
+          "purpose": "Voreinstellungen, automatische Abläufe und Erweiterungen, die Vorlagen und Befehle anpassen",
+          "example": "Firmenregeln über eine Voreinstellung auf alle Projekte anwenden"
+        },
+        {
+          "purpose": "Anbindungen an Coding-Agenten wie Copilot, Claude Code und Gemini",
+          "example": "Mit specify init my-project --integration copilot starten"
+        },
+        {
+          "purpose": "Dokumentation zu Installation, Befehlen und Methode",
+          "example": "Lernen, wie du Spec Kit zu einem bestehenden Projekt hinzufügst"
+        }
+      ]
+    },
+    "es": {
+      "what": "Conjunto de herramientas con procesos y plantillas listos para que los agentes de programación escriban primero la especificación, luego el plan y después el código",
+      "when": "Cuando quieres dejar claro qué se va a hacer antes de programar una función y hacer que el agente trabaje paso a paso",
+      "contents": [
+        {
+          "purpose": "Flujo de desarrollo centrado en la especificación: principios, especificación, plan, tareas, implementación",
+          "example": "Hacer que /speckit-specify escriba la especificación de una aplicación de edición de fotos"
+        },
+        {
+          "purpose": "Proceso para encontrar la causa de un error, corregirlo y verificarlo",
+          "example": "Instalar la extensión con specify extension add bug y resolver un fallo paso a paso"
+        },
+        {
+          "purpose": "Proceso para evaluar con evidencia si una idea merece el esfuerzo",
+          "example": "Decidir si seguir o parar con una idea de producto nueva"
+        },
+        {
+          "purpose": "Plantillas de especificación, plan y lista de tareas",
+          "example": "Crear spec.md para una función nueva"
+        },
+        {
+          "purpose": "Código fuente de la herramienta de línea de comandos specify",
+          "example": "Instalar con uv tool install specify-cli y ejecutar specify init my-project"
+        },
+        {
+          "purpose": "Preajustes, flujos automáticos y extensiones que adaptan las plantillas y los comandos",
+          "example": "Aplicar las reglas de la empresa a todos los proyectos mediante un preajuste"
+        },
+        {
+          "purpose": "Conexiones con agentes de programación como Copilot, Claude Code y Gemini",
+          "example": "Empezar con specify init my-project --integration copilot"
+        },
+        {
+          "purpose": "Documentación de instalación, comandos y metodología",
+          "example": "Aprender a añadir Spec Kit a un proyecto existente"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Boîte à outils de processus et de modèles qui fait écrire par les agents de code d'abord une spécification, puis un plan et le code",
+      "when": "Quand tu veux clarifier ce qu'il faut faire avant d'écrire le code d'une fonctionnalité, puis le faire exécuter à l'agent étape par étape",
+      "contents": [
+        {
+          "purpose": "Flux de développement centré sur la spécification : principes, spécification, plan, tâches, mise en œuvre",
+          "example": "Faire écrire avec /speckit-specify la spécification d'une application d'édition de photos"
+        },
+        {
+          "purpose": "Processus pour trouver la cause d'un bug, le corriger et le vérifier",
+          "example": "Installer l'extension avec specify extension add bug et résoudre un bug pas à pas"
+        },
+        {
+          "purpose": "Processus pour évaluer avec des preuves si une idée vaut la peine d'être poursuivie",
+          "example": "Décider de continuer ou d'arrêter pour une nouvelle idée de produit"
+        },
+        {
+          "purpose": "Modèles de spécification, de plan et de liste de tâches",
+          "example": "Créer un spec.md pour une nouvelle fonctionnalité"
+        },
+        {
+          "purpose": "Code source de l'outil en ligne de commande specify",
+          "example": "Installer avec uv tool install specify-cli puis lancer specify init my-project"
+        },
+        {
+          "purpose": "Préréglages, workflows automatiques et extensions qui adaptent les modèles et les commandes",
+          "example": "Appliquer les règles de l'entreprise à tous les projets avec un préréglage"
+        },
+        {
+          "purpose": "Intégrations avec des agents de code comme Copilot, Claude Code ou Gemini",
+          "example": "Démarrer avec specify init my-project --integration copilot"
+        },
+        {
+          "purpose": "Documentation d'installation, de commandes et de méthode",
+          "example": "Apprendre à ajouter Spec Kit à un projet existant"
+        }
+      ]
+    },
+    "ar": {
+      "what": "مجموعة أدوات تقدّم عمليات وقوالب جاهزة تجعل وكلاء البرمجة يكتبون المواصفة أولًا ثم الخطة ثم الشيفرة",
+      "when": "عندما تريد توضيح ما سيُنفَّذ قبل كتابة شيفرة ميزة ما ثم تكليف الوكيل بها خطوة بخطوة",
+      "contents": [
+        {
+          "purpose": "مسار تطوير قائم على المواصفة: المبادئ والمواصفة والخطة والمهام والتنفيذ",
+          "example": "كتابة مواصفة تطبيق لتحرير الصور بالأمر /speckit-specify"
+        },
+        {
+          "purpose": "عملية العثور على سبب الخطأ وإصلاحه والتحقق منه",
+          "example": "تثبيت الإضافة بـ specify extension add bug وحل خطأ خطوة بخطوة"
+        },
+        {
+          "purpose": "عملية تقييم هل الفكرة تستحق العناء بالأدلة",
+          "example": "اتخاذ قرار المتابعة أو التوقف لفكرة منتج جديد"
+        },
+        {
+          "purpose": "قوالب المواصفة والخطة وقائمة المهام",
+          "example": "إنشاء ملف spec.md لميزة جديدة"
+        },
+        {
+          "purpose": "الشيفرة المصدرية لأداة سطر الأوامر specify",
+          "example": "التثبيت بـ uv tool install specify-cli وتشغيل specify init my-project"
+        },
+        {
+          "purpose": "إعدادات مسبقة تكيّف القوالب والأوامر، وسير عمل تلقائي وإضافات",
+          "example": "تطبيق قواعد الشركة على كل المشاريع بإعداد مسبق"
+        },
+        {
+          "purpose": "روابط مع وكلاء البرمجة مثل Copilot وClaude Code وGemini",
+          "example": "البدء بـ specify init my-project --integration copilot"
+        },
+        {
+          "purpose": "وثائق التثبيت والأوامر والمنهج",
+          "example": "تعلّم إضافة Spec Kit إلى مشروع قائم"
+        }
+      ]
+    }
+  }
+}

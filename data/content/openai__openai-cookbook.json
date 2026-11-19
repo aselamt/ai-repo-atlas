@@ -1,0 +1,194 @@
+{
+  "repo": "openai/openai-cookbook",
+  "category": "learning",
+  "parts": [
+    "examples",
+    "articles",
+    "README.md",
+    "registry.yaml",
+    "authors.yaml",
+    "CONTRIBUTING.md"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "OpenAI API ile sık yapılan işler için örnek kodlar ve rehberler; örneklerin çoğu Python not defteri",
+      "when": "OpenAI API ile bir işi nasıl kodlayacağını çalışan bir örnekten görmek istediğinde.",
+      "contents": [
+        {
+          "purpose": "Çalıştırılabilir örnek not defterleri ve kodlar",
+          "example": "Bir not defterini açıp `OPENAI_API_KEY` ortam değişkenini ayarlayarak çalıştırmak"
+        },
+        {
+          "purpose": "Kavramları yazı biçiminde anlatan rehberler",
+          "example": "Kod yazmadan önce bir konunun genel mantığını okumak"
+        },
+        {
+          "purpose": "API anahtarını ortam değişkeni ya da `.env` dosyasıyla tanımlama",
+          "example": "Proje köküne `OPENAI_API_KEY=...` satırı olan bir .env dosyası koymak"
+        },
+        {
+          "purpose": "cookbook.openai.com sitesinde yayınlanan içeriklerin kayıt listesi",
+          "example": "Yeni bir örnek eklerken onu siteye çıkması için bu listeye yazmak"
+        },
+        {
+          "purpose": "İçerik yazarlarının bilgileri",
+          "example": "Katkı yaparken kendi yazar kaydını eklemek"
+        },
+        {
+          "purpose": "Katkı kuralları",
+          "example": "Yeni bir örnek göndermeden önce istenen biçimi kontrol etmek"
+        }
+      ]
+    },
+    "en": {
+      "what": "Example code and guides for common tasks with the OpenAI API; most examples are Python notebooks",
+      "when": "When you want to see from a working example how to code something with the OpenAI API.",
+      "contents": [
+        {
+          "purpose": "Runnable example notebooks and code",
+          "example": "Open a notebook and run it after setting the `OPENAI_API_KEY` environment variable"
+        },
+        {
+          "purpose": "Written guides that explain concepts",
+          "example": "Read the big picture of a topic before writing code"
+        },
+        {
+          "purpose": "Defining the API key with an environment variable or a `.env` file",
+          "example": "Put a .env file with the line `OPENAI_API_KEY=...` in the project root"
+        },
+        {
+          "purpose": "The registry of content published on cookbook.openai.com",
+          "example": "When you add a new example, list it here so it appears on the site"
+        },
+        {
+          "purpose": "Information about the content authors",
+          "example": "Add your own author entry when you contribute"
+        },
+        {
+          "purpose": "Contribution rules",
+          "example": "Check the required format before submitting a new example"
+        }
+      ]
+    },
+    "de": {
+      "what": "Beispielcode und Anleitungen für häufige Aufgaben mit der OpenAI-API; die meisten Beispiele sind Python-Notebooks",
+      "when": "Wenn du an einem funktionierenden Beispiel sehen willst, wie man eine Aufgabe mit der OpenAI-API programmiert.",
+      "contents": [
+        {
+          "purpose": "Lauffähige Beispiel-Notebooks und Code",
+          "example": "Ein Notebook öffnen, die Umgebungsvariable `OPENAI_API_KEY` setzen und es ausführen"
+        },
+        {
+          "purpose": "Anleitungen, die Konzepte als Text erklären",
+          "example": "Vor dem Programmieren die Grundidee eines Themas lesen"
+        },
+        {
+          "purpose": "Den API-Schlüssel über eine Umgebungsvariable oder eine `.env`-Datei festlegen",
+          "example": "Im Projektstamm eine .env-Datei mit der Zeile `OPENAI_API_KEY=...` anlegen"
+        },
+        {
+          "purpose": "Registerliste der Inhalte, die auf cookbook.openai.com veröffentlicht werden",
+          "example": "Ein neues Beispiel in diese Liste eintragen, damit es auf der Website erscheint"
+        },
+        {
+          "purpose": "Angaben zu den Autoren der Inhalte",
+          "example": "Bei einem Beitrag den eigenen Autoreneintrag hinzufügen"
+        },
+        {
+          "purpose": "Regeln für Beiträge",
+          "example": "Vor dem Einreichen eines neuen Beispiels das geforderte Format prüfen"
+        }
+      ]
+    },
+    "es": {
+      "what": "Código de ejemplo y guías para las tareas habituales con la API de OpenAI; la mayoría de los ejemplos son cuadernos de Python",
+      "when": "Cuando quieras ver en un ejemplo que funciona cómo programar una tarea con la API de OpenAI.",
+      "contents": [
+        {
+          "purpose": "Cuadernos y código de ejemplo ejecutables",
+          "example": "Abrir un cuaderno y ejecutarlo tras definir la variable de entorno `OPENAI_API_KEY`"
+        },
+        {
+          "purpose": "Guías que explican los conceptos en forma de texto",
+          "example": "Leer la idea general de un tema antes de escribir código"
+        },
+        {
+          "purpose": "Definir la clave de API con una variable de entorno o con un archivo `.env`",
+          "example": "Poner en la raíz del proyecto un archivo .env con la línea `OPENAI_API_KEY=...`"
+        },
+        {
+          "purpose": "Lista del registro de los contenidos publicados en el sitio cookbook.openai.com",
+          "example": "Al añadir un ejemplo nuevo, anotarlo en esta lista para que salga en el sitio"
+        },
+        {
+          "purpose": "Información de los autores del contenido",
+          "example": "Al contribuir, añadir tu propio registro de autor"
+        },
+        {
+          "purpose": "Reglas para contribuir",
+          "example": "Revisar el formato que se pide antes de enviar un ejemplo nuevo"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Exemples de code et guides pour les tâches courantes avec l'API OpenAI ; la plupart des exemples sont des notebooks Python",
+      "when": "Quand tu veux voir sur un exemple qui fonctionne comment coder une tâche avec l'API OpenAI.",
+      "contents": [
+        {
+          "purpose": "Notebooks et codes d'exemple exécutables",
+          "example": "Ouvrir un notebook et l'exécuter après avoir défini la variable d'environnement `OPENAI_API_KEY`"
+        },
+        {
+          "purpose": "Guides qui expliquent les notions sous forme d'articles",
+          "example": "Lire la logique générale d'un sujet avant d'écrire du code"
+        },
+        {
+          "purpose": "Définir la clé d'API par variable d'environnement ou fichier `.env`",
+          "example": "Placer à la racine du projet un fichier .env contenant la ligne `OPENAI_API_KEY=...`"
+        },
+        {
+          "purpose": "Registre des contenus publiés sur le site cookbook.openai.com",
+          "example": "Quand tu ajoutes un nouvel exemple, l'inscrire dans cette liste pour qu'il soit publié sur le site"
+        },
+        {
+          "purpose": "Informations sur les auteurs des contenus",
+          "example": "Ajouter ta propre fiche d'auteur en contribuant"
+        },
+        {
+          "purpose": "Règles de contribution",
+          "example": "Vérifier le format demandé avant d'envoyer un nouvel exemple"
+        }
+      ]
+    },
+    "ar": {
+      "what": "أكواد أمثلة وأدلة للأعمال الشائعة مع OpenAI API؛ معظم الأمثلة دفاتر Python",
+      "when": "عندما تريد أن ترى من مثال يعمل كيف تبرمج مهمة ما بـ OpenAI API.",
+      "contents": [
+        {
+          "purpose": "دفاتر وأكواد أمثلة قابلة للتشغيل",
+          "example": "فتح دفتر وتشغيله بعد ضبط متغير البيئة `OPENAI_API_KEY`"
+        },
+        {
+          "purpose": "أدلة تشرح المفاهيم بصيغة مقالات",
+          "example": "قراءة الفكرة العامة لموضوع قبل كتابة الكود"
+        },
+        {
+          "purpose": "تعريف مفتاح API بمتغير بيئة أو بملف `.env`",
+          "example": "وضع ملف .env في جذر المشروع فيه سطر `OPENAI_API_KEY=...`"
+        },
+        {
+          "purpose": "قائمة تسجيل المحتوى المنشور على موقع cookbook.openai.com",
+          "example": "عند إضافة مثال جديد تدوينه في هذه القائمة ليظهر على الموقع"
+        },
+        {
+          "purpose": "بيانات كتّاب المحتوى",
+          "example": "عند المساهمة إضافة سجل المؤلف الخاص بك"
+        },
+        {
+          "purpose": "قواعد المساهمة",
+          "example": "التحقق من الصيغة المطلوبة قبل إرسال مثال جديد"
+        }
+      ]
+    }
+  }
+}

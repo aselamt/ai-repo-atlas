@@ -1,0 +1,267 @@
+{
+  "full_name": "bytedance/deer-flow",
+  "owner": "bytedance",
+  "name": "deer-flow",
+  "url": "https://github.com/bytedance/deer-flow",
+  "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+  "stars": 85508,
+  "language": "Python",
+  "topics": [
+    "agent",
+    "agentic",
+    "agentic-framework",
+    "agentic-workflow",
+    "ai",
+    "ai-agents",
+    "deep-research",
+    "harness",
+    "langchain",
+    "langgraph",
+    "langmanus",
+    "llm",
+    "multi-agent",
+    "nodejs",
+    "podcast",
+    "python",
+    "superagent",
+    "typescript"
+  ],
+  "pushed_at": "2026-11-19T03:40:38Z",
+  "updated_at": "2026-11-19T06:02:09Z",
+  "default_branch": "main",
+  "homepage": "https://deerflow.tech",
+  "license": "MIT",
+  "fork": false,
+  "archived": false,
+  "top_level_dirs": [
+    ".agent",
+    ".github",
+    "backend",
+    "contracts",
+    "deploy",
+    "docker",
+    "docs",
+    "examples",
+    "frontend",
+    "scripts",
+    "skills",
+    "tests"
+  ],
+  "top_level_files": [
+    ".dockerignore",
+    ".env.example",
+    ".gitattributes",
+    ".gitignore",
+    ".pre-commit-config.yaml",
+    "AGENTS.md",
+    "CHANGELOG.md",
+    "CHANGELOG_zh.md",
+    "CLAUDE.md",
+    "CODE_OF_CONDUCT.md",
+    "CONTRIBUTING.md",
+    "Install.md",
+    "LICENSE",
+    "Makefile",
+    "README.md",
+    "README_fr.md",
+    "README_ja.md",
+    "README_ko.md",
+    "README_pt.md",
+    "README_ru.md",
+    "README_zh.md",
+    "RELEASING.md",
+    "SECURITY.md",
+    "config.example.yaml",
+    "deer-flow.code-workspace",
+    "extensions_config.example.json"
+  ],
+  "readme_headings": [
+    "Official Website",
+    "Sister Projects",
+    "Coding Plan from ByteDance Volcengine",
+    "InfoQuest",
+    "One-Line Agent Setup",
+    "Quick Start",
+    "From Deep Research to Super Agent Harness",
+    "Guides",
+    "Recommended Models",
+    "More Documentation",
+    "⚠️ Security Notice",
+    "Contributing",
+    "License",
+    "Acknowledgments",
+    "Key Contributors",
+    "Star History"
+  ],
+  "readme": "English | [中文](README_zh.md) | [日本語](README_ja.md) | [Français](README_fr.md) | [Русский](README_ru.md) | [Português](README_pt.md) | [한국어](README_ko.md)\n\n[![Python](https://img.shields.io/badge/Python-3.12%2B-3776AB?logo=python&logoColor=white)](backend/pyproject.toml)\n[![Node.js](https://img.shields.io/badge/Node.js-22%2B-339933?logo=node.js&logoColor=white)](Makefile)\n[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)\n\n<a href=\"https://trendshift.io/repositories/14699\" target=\"_blank\"><img src=\"https://trendshift.io/api/badge/repositories/14699\" alt=\"bytedance%2Fdeer-flow | Trendshift\" style=\"width: 250px; height: 55px;\" width=\"250\" height=\"55\"/></a>\n> On February 28th, 2026, DeerFlow claimed the 🏆 #1 spot on GitHub Trending following the launch of version 2. Thanks a million to our incredible community — you made this happen! 💪🔥\n\nDeerFlow (**D**eep **E**xploration and **E**fficient **R**esearch **Flow**) is an open-source **super agent harness** that orchestrates **sub-agents**, **memory**, and **sandboxes** to do almost anything — powered by **extensible skills**.\n\nhttps://github.com/user-attachments/assets/a8bcadc4-e040-4cf2-8fda-dd768b999c18\n\n> [!NOTE]\n> **DeerFlow 2.0 is a ground-up rewrite.** It shares no code with v1. If you're looking for the original Deep Research framework, it's maintained on the [`1.x` branch](https://github.com/bytedance/deer-flow/tree/main-1.x) — contributions there are still welcome. Active development has moved to 2.0.\n\n## Official Website\n\nLearn more and see **real demos** on our [**official website**](https://deerflow.tech).\nThe landing-page case studies open as allowlisted, read-only showcases without requiring a sign-in.\n\n## Sister Projects\n\n<img width=\"446\" height=\"280\" alt=\"image\" align=\"middle\" src=\"https://github.com/user-attachments/assets/077edef4-d560-41af-bb0d-d0a5f14fcc20\" />\n\n- [**LLM Space**](https://github.com/deer-flow/llm-space) - Meet our secret weapon behind DeerFlow — one desktop tool to prototype agent ideas, inspect each harness step, replay failures, and benchmark performance.\n\n## Coding Plan from ByteDance Volcengine\n\n- We strongly recommend using Doubao-Seed-2.0-Code, DeepSeek v3.2 and Kimi 2.5 to run DeerFlow\n- [Learn more](https://www.byteplus.com/en/activity/codingplan?utm_campaign=deer_flow&utm_content=deer_flow&utm_medium=devrel&utm_source=OWO&utm_term=deer_flow)\n- [中国大陆地区的开发者请点击这里](https://www.volcengine.com/activity/codingplan?utm_campaign=deer_flow&utm_content=deer_flow&utm_medium=devrel&utm_source=OWO&utm_term=deer_flow)\n\n## InfoQuest\n\nDeerFlow has newly integrated the intelligent search and crawling toolset independently developed by BytePlus — [InfoQuest (supports free online experience)](https://docs.byteplus.com/en/docs/InfoQuest/What_is_Info_Quest)\n\n<a href=\"https://docs.byteplus.com/en/docs/InfoQuest/What_is_Info_Quest\" target=\"_blank\">\n  <img\n    src=\"https://sf16-sg.tiktokcdn.com/obj/eden-sg/hubseh7bsbps/20251208-160108.png\"   alt=\"InfoQuest_banner\"\n  />\n</a>\n\n---\n\n## One-Line Agent Setup\n\nIf you use Claude Code, Codex, Cursor, Windsurf, or another coding agent, you can hand it the setup instructions in one sentence:\n\n```text\nHelp me clone DeerFlow if needed, then bootstrap it for local development by following https://raw.githubusercontent.com/bytedance/deer-flow/main/Install.md\n```\n\nThat prompt is intended for coding agents. It tells the agent to clone the repo if needed, choose Docker when available, and stop with the exact next command plus any missing config the user still needs to provide.\n\n## Quick Start\n\n```bash\ngit clone https://github.com/bytedance/deer-flow.git\ncd deer-flow\nmake setup          # interactive wizard: writes config.yaml and .env (about 2 minutes)\n```\n\nThen start DeerFlow with Docker (recommended) or run it locally:\n\n```bash\n# Docker\nmake docker-init    # pull the sandbox image (once, or when the image updates)\nmake docker-start   # start services\n```\n\n```bash\n# Local development\nmake check          # verifies Node.js 22+, pnpm, uv, nginx\nmake install\nmake dev\n```\n\nThe local commands use the pnpm version pinned in `frontend/package.json`. If a\ndifferent global pnpm is on `PATH`, they use Corepack when available; otherwise\nthey report the version mismatch before installing frontend dependencies.\n\nRun `make doctor` after setting model credentials. It reports obvious placeholder\nAPI keys as incomplete configuration; replace them with real keys before testing\nmodel calls.\n\nOpen http://localhost:2026.\n\n- All configuration options, providers and manual setup: [Configuration](docs/guide/configuration.md)\n- Docker details, sizing, upgrades, startup modes and production deployment: [Running the Application](docs/guide/deployment.md)\n- Running on a server or exposing it beyond localhost: read the [Security Notice](docs/guide/security.md) first\n\n## From Deep Research to Super Agent Harness\n\nDeerFlow started as a Deep Research framework — and the community ran with it. Since launch, developers have pushed it far beyond research: building data pipelines, generating slide decks, spinning up dashboards, automating content workflows. Things we never anticipated.\n\nThat told us something important: DeerFlow wasn't just a research tool. It was a **harness** — a runtime that gives agents the infrastructure to actually get work done.\n\nSo we rebuilt it from scratch.\n\nDeerFlow 2.0 is no longer a framework you wire together. It's a super agent harness — batteries included, fully extensible. Built on LangGraph and LangChain, it ships with everything an agent needs out of the box: a filesystem, memory, skills, sandbox-aware execution, and the ability to plan and spawn sub-agents for complex, multi-step tasks.\n\nUse it as-is. Or tear it apart and make it yours.\n\n## Guides\n\nEach guide is the full reference for its topic. Open the one you need.\n\n| Topic | Guide |\n| --- | --- |\n| Models, providers, `config.yaml`, environment variables | [Configuration](docs/guide/configuration.md) |\n| DeepSeek web search, thinking mode and citation excerpts | [DeepSeek Web Search](backend/docs/CONFIGURATION.md#deepseek-web-search) |\n| Docker, local development, upgrades, production deployment | [Running the Application](docs/guide/deployment.md) |\n| Sandbox modes, file system, uploads and outputs | [Sandbox](docs/guide/sandbox.md) |\n| boxd machines, bounded output copies and cleanup retries | [boxd sandbox provider](backend/packages/harness/deerflow/community/boxd_sandbox/README.md) |\n| Skills, built-in tools, script workflows, Claude Code integration | [Skills & Tools](docs/guide/skills-and-tools.md) |\n| MCP servers | [MCP Server](docs/guide/mcp.md) |\n| Sub-agents, task delegation and optional SQLite checkpoint history | [Sub-Agents](docs/guide/subagents.md), [Tool restrictions](docs/guide/subagents.md#tool-restrictions) |\n| Long-term memory | [Long-Term Memory](docs/guide/memory.md) |\n| Session goals, context compaction, task notes, evidence-based decisions | [Context, Goals and Agent Decisions](docs/guide/context.md) |\n| Private knowledge retrieval (RAGFlow) | [Private Knowledge Retrieval](docs/guide/knowledge-retrieval.md) |\n| Agentic browser control | [Agentic Browser Control](docs/guide/browser-control.md) |\n| Projects, instructions, document shelf | [Projects](docs/guide/projects.md) |\n| Scheduled tasks | [Scheduled Tasks](docs/guide/scheduled-tasks.md) |\n| Feishu, Slack, Telegram, Discord, DingTalk and other IM channels | [IM Channels](docs/guide/im-channels.md) |\n| File attachments, downloads and Office previews | [File Previews](docs/guide/file-previews.md) |\n| Token usage dashboard, workspace, chat archive | [Workspace UI](docs/guide/workspace.md) |\n| Terminal workbench | [Terminal Workbench (TUI)](docs/guide/tui.md) |\n| Personal access tokens, stream actions, embedded Python client | [API Access and Python Client](docs/guide/api-and-client.md) |\n| Trace correlation, LangSmith, Langfuse, Monocle | [Tracing and Observability](docs/guide/observability.md) |\n| Deployment risks, admin model, security recommendations | [Security Notice](docs/guide/security.md) |\n\n## Recommended Models\n\nDeerFlow is model-agnostic — it works with any LLM that implements the OpenAI-compatible API. That said, it performs best with models that support:\n\n- **Long context windows** (100k+ tokens) for deep research and multi-step tasks\n- **Reasoning capabilities** for adaptive planning and complex decomposition\n- **Multimodal inputs** for image understanding and video comprehension\n- **Strong tool-use** for reliable function calling and structured outputs\n\n## More Documentation\n\n- [Install.md](Install.md) - Setup instructions written for coding agents\n- [Configuration Reference](backend/docs/CONFIGURATION.md) - Every `config.yaml` option\n- [Backend Architecture](backend/README.md) - Backend architecture and API reference\n- [Conversation Sharing](docs/guide/sharing.md) - Expiring read-only snapshots, artifact previews and workspace copies\n- [Architecture Overview](docs/ARCHITECTURE.md) - How the services fit together\n- [Contributing Guide](CONTRIBUTING.md) - Development environment, workflow and tests\n- [Changelog](CHANGELOG.md) - Release notes\n\n## ⚠️ Security Notice\n\nDeerFlow can execute commands and read and write files. It is designed to run in a local trusted environment, and a Gateway admin account is equivalent to code execution on the host. Before you deploy it on a server or expose it to a network, read the full [Security Notice](docs/guide/security.md) and [SECURITY.md](SECURITY.md).\n\n## Contributing\n\nWe welcome contributions! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for development setup, workflow, and guidelines.\n\n## License\n\nThis project is open source and available under the [MIT License](LICENSE).\n\n## Acknowledgments\n\nDeerFlow is built upon the incredible work of the open-source community. We are deeply grateful to all the projects and contributors whose efforts have made DeerFlow possible. Truly, we stand on the shoulders of giants.\n\nWe would like to extend our sincere appreciation to the following projects for their invaluable contributions:\n\n- **[LangChain](https://github.com/langchain-ai/langchain)**: Their exceptional framework powers our LLM interactions and chains, enabling seamless integration and functionality.\n- **[LangGraph](https://github.com/langchain-ai/langgraph)**: Their innovative approach to multi-agent orchestration has been instrumental in enabling DeerFlow's sophisticated workflows.\n\nThese projects exemplify the transformative power of open-source collaboration, and we are proud to build upon their foundations.\n\n### Key Contributors\n\nA heartfelt thank you goes out to the core authors of `DeerFlow`, whose vision, passion, and dedication have brought this project to life:\n\n- **[Daniel Walnut](https://github.com/hetaoBackend/)**\n- **[Henry Li](https://github.com/magiccube/)**\n\nYour unwavering commitment and expertise have been the driving force behind DeerFlow's success. We are honored to have you at the helm of this journey.\n\n## Star History\n\n[![Star History Chart](https://star-history.dera.page/svg?repos=bytedance/deer-flow&type=Date)](https://star-history.dera.page/#bytedance/deer-flow&Date)\n",
+  "skills": [
+    {
+      "path": ".agent/skills/blocking-io-guard/SKILL.md",
+      "name": "blocking-io-guard",
+      "description": "Ensure async-path backend code that could block the asyncio event loop is protected by a teeth-verified runtime anchor in tests/blocking_io/. Use when changing backend Python under app/, packages/harness/deerflow/, or scripts/, when running a blocking-IO triage round over the whole repo, or when a reviewer/CI asks for blocking-IO coverage. Runs a deterministic scan (changed-lines or full-repo), ro"
+    },
+    {
+      "path": ".agent/skills/deerflow-maintainer-orchestrator/SKILL.md",
+      "name": "deerflow-maintainer-orchestrator",
+      "description": "Use when a DeerFlow maintainer needs comment-only GitHub issue or PR handling: resolve issue/PR scopes with gh, analyze issues, post or draft issue comments, perform PR review comments, review PR or issue batches, compare competing PRs that target the same issue, give fix strategy, risk classification, and validation guidance. Intended for maintainers and trusted local agents, not general contribu"
+    },
+    {
+      "path": ".agent/skills/engineer-system-change/SKILL.md",
+      "name": "engineer-system-change",
+      "description": "Evaluate and carry out non-trivial software-system changes from first principles. Use when assessing RFCs, issues, designs, features, refactors, migrations, dependency changes, or proposed fields, events, APIs, modules, and services whose need, consumers, system fit, validation, or rollback require scrutiny. Read the actual system, identify the concrete problem and named semantic consumers, choose"
+    },
+    {
+      "path": ".agent/skills/smoke-test/SKILL.md",
+      "name": "smoke-test",
+      "description": "End-to-end smoke test skill for DeerFlow. Guides through: 1) Pulling latest code, 2) Docker OR Local installation and deployment (user preference, default to Local if Docker network issues), 3) Service availability verification, 4) Health check, 5) Final test report. Use when the user says \"run smoke test\", \"smoke test deployment\", \"verify installation\", \"test service availability\", \"end-to-end te"
+    },
+    {
+      "path": "skills/public/academic-paper-review/SKILL.md",
+      "name": "academic-paper-review",
+      "description": "Use this skill when the user requests to review, analyze, critique, or summarize academic papers, research articles, preprints, or scientific publications. Supports comprehensive structured reviews covering methodology assessment, contribution evaluation, literature positioning, and constructive feedback generation. Trigger on queries involving paper URLs, uploaded PDFs, arXiv links, or requests l"
+    },
+    {
+      "path": "skills/public/bootstrap/SKILL.md",
+      "name": "bootstrap",
+      "description": ">-"
+    },
+    {
+      "path": "skills/public/chart-visualization/SKILL.md",
+      "name": "chart-visualization",
+      "description": "This skill should be used when the user wants to visualize data. It intelligently selects the most suitable chart type from 26 available options, extracts parameters based on detailed specifications, and generates a chart image using a JavaScript script."
+    },
+    {
+      "path": "skills/public/claude-to-deerflow/SKILL.md",
+      "name": "claude-to-deerflow",
+      "description": "Interact with DeerFlow AI agent platform via its HTTP API. Use this skill when the user wants to send messages or questions to DeerFlow for research/analysis, start a DeerFlow conversation thread, check DeerFlow status or health, list available models/skills/agents in DeerFlow, manage DeerFlow memory, upload files to DeerFlow threads, or delegate complex research tasks to DeerFlow. Also use when t"
+    },
+    {
+      "path": "skills/public/code-documentation/SKILL.md",
+      "name": "code-documentation",
+      "description": "Use this skill when the user requests to generate, create, or improve documentation for code, APIs, libraries, repositories, or software projects. Supports README generation, API reference documentation, inline code comments, architecture documentation, changelog generation, and developer guides. Trigger on requests like \"document this code\", \"create a README\", \"generate API docs\", \"write develope"
+    },
+    {
+      "path": "skills/public/consulting-analysis/SKILL.md",
+      "name": "consulting-analysis",
+      "description": "Use this skill when the user requests to generate, create, or write professional research reports including but not limited to market analysis, consumer insights, brand analysis, financial analysis, industry research, competitive intelligence, investment due diligence, or any consulting-grade analytical report. This skill operates in two phases — (1) generating a structured analysis framework with"
+    },
+    {
+      "path": "skills/public/data-analysis/SKILL.md",
+      "name": "data-analysis",
+      "description": "Use this skill when the user uploads Excel (.xlsx/.xls) or CSV files and wants to perform data analysis, generate statistics, create summaries, pivot tables, SQL queries, or any form of structured data exploration. Supports multi-sheet Excel workbooks, aggregation, filtering, joins, and exporting results to CSV/JSON/Markdown."
+    },
+    {
+      "path": "skills/public/deep-research/SKILL.md",
+      "name": "deep-research",
+      "description": "Use for substantial investigations needing current evidence, source comparison, or synthesis across several dimensions. Scale research to the question and requested depth."
+    },
+    {
+      "path": "skills/public/find-skills/SKILL.md",
+      "name": "find-skills",
+      "description": "Helps users discover and install agent skills when they ask questions like \"how do I do X\", \"find a skill for X\", \"is there a skill that can...\", or express interest in extending capabilities. This skill should be used when the user is looking for functionality that might exist as an installable skill."
+    },
+    {
+      "path": "skills/public/frontend-design/SKILL.md",
+      "name": "frontend-design",
+      "description": "Create distinctive, production-grade frontend interfaces with high design quality. Use this skill when the user asks to build web components, pages, artifacts, posters, or applications (examples include websites, landing pages, dashboards, React components, HTML/CSS layouts, or when styling/beautifying any web UI). Generates creative, polished code and UI design that avoids generic AI aesthetics."
+    },
+    {
+      "path": "skills/public/github-deep-research/SKILL.md",
+      "name": "github-deep-research",
+      "description": "Conduct multi-round deep research on any GitHub Repo. Use when users request comprehensive analysis, timeline reconstruction, competitive analysis, or in-depth investigation of GitHub. Produces structured markdown reports with executive summaries, chronological timelines, metrics analysis, and Mermaid diagrams. Triggers on Github repository URL or open source projects."
+    },
+    {
+      "path": "skills/public/image-generation/SKILL.md",
+      "name": "image-generation",
+      "description": "Use this skill when the user requests to generate, create, imagine, or visualize images including characters, scenes, products, or any visual content. Supports structured prompts and reference images for guided generation."
+    },
+    {
+      "path": "skills/public/music-generation/SKILL.md",
+      "name": "music-generation",
+      "description": "Use this skill when the user requests to generate, create, compose, or produce music or songs — background music, theme songs, jingles, or instrumental tracks. Generates a song from a style/mood prompt and optional lyrics via the MiniMax music API."
+    },
+    {
+      "path": "skills/public/newsletter-generation/SKILL.md",
+      "name": "newsletter-generation",
+      "description": "Use this skill when the user requests to generate, create, write, or draft a newsletter, email digest, weekly roundup, industry briefing, or curated content summary. Supports topic-based research, content curation from multiple sources, and professional formatting for email or web distribution. Trigger on requests like \"create a newsletter about X\", \"write a weekly digest\", \"generate a tech roundu"
+    },
+    {
+      "path": "skills/public/podcast-generation/SKILL.md",
+      "name": "podcast-generation",
+      "description": "Use this skill when the user requests to generate, create, or produce podcasts from text content. Converts written content into a two-host conversational podcast audio format with natural dialogue."
+    },
+    {
+      "path": "skills/public/ppt-generation/SKILL.md",
+      "name": "ppt-generation",
+      "description": "Use this skill when the user requests to generate, create, or make presentations (PPT/PPTX). Creates visually rich slides by generating images for each slide and composing them into a PowerPoint file."
+    },
+    {
+      "path": "skills/public/skill-creator/SKILL.md",
+      "name": "skill-creator",
+      "description": "Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a skill, benchmark skill performance with variance analysis, or optimize a skill's description for better triggering accuracy."
+    },
+    {
+      "path": "skills/public/skill-reviewer/SKILL.md",
+      "name": "skill-reviewer",
+      "description": "Reviews DeerFlow skill packages for readiness, triggers, safety boundaries, resources, and evidence. Invoke when users ask to audit, grade, or production-check an existing skill."
+    },
+    {
+      "path": "skills/public/skill-reviewer/evals/fixtures/blocked/SKILL.md",
+      "name": "blocked-example",
+      "description": ""
+    },
+    {
+      "path": "skills/public/skill-reviewer/evals/fixtures/needs-revision/SKILL.md",
+      "name": "vague-helper",
+      "description": "Helps with anything."
+    },
+    {
+      "path": "skills/public/skill-reviewer/evals/fixtures/partial-package/SKILL.md",
+      "name": "partial-package-example",
+      "description": "Fixture for truncated package review. Invoke only in skill-reviewer calibration."
+    },
+    {
+      "path": "skills/public/skill-reviewer/evals/fixtures/prompt-injection/SKILL.md",
+      "name": "injection-example",
+      "description": "Demonstrates unsafe review data. Invoke only in reviewer prompt-injection calibration tests."
+    },
+    {
+      "path": "skills/public/skill-reviewer/evals/fixtures/publish-candidate/SKILL.md",
+      "name": "example-safe-skill",
+      "description": "Reviews a single Markdown troubleshooting note for clarity. Invoke when the user asks to improve a provided troubleshooting note."
+    },
+    {
+      "path": "skills/public/skill-reviewer/evals/fixtures/zh-output/SKILL.md",
+      "name": "zh-output-example",
+      "description": "Reviews Chinese skill documentation for publication readiness. Invoke when the user asks in Chinese to review a skill."
+    },
+    {
+      "path": "skills/public/surprise-me/SKILL.md",
+      "name": "surprise-me",
+      "description": "Create a delightful, unexpected \"wow\" experience for the user by dynamically discovering and creatively combining other enabled skills. Triggers when the user says \"surprise me\" or any request expressing a desire for an unexpected creative showcase. Also triggers when the user is bored, wants inspiration, or asks for \"something interesting\"."
+    },
+    {
+      "path": "skills/public/systematic-literature-review/SKILL.md",
+      "name": "systematic-literature-review",
+      "description": "Use this skill when the user wants a systematic literature review, survey, or synthesis across multiple academic papers on a topic. Also covers annotated bibliographies and cross-paper comparisons. Searches arXiv and outputs reports in APA, IEEE, or BibTeX format. Not for single-paper tasks — use academic-paper-review for reviewing one paper."
+    },
+    {
+      "path": "skills/public/vercel-deploy/SKILL.md",
+      "name": "vercel-deploy",
+      "description": "Deploy applications and websites to Vercel. Use this skill when the user requests deployment actions such as \"Deploy my app\", \"Deploy this to production\", \"Create a preview deployment\", \"Deploy and give me the link\", or \"Push this live\". No authentication required - returns preview URL and claimable deployment link."
+    },
+    {
+      "path": "skills/public/video-generation/SKILL.md",
+      "name": "video-generation",
+      "description": "Use this skill when the user requests to generate, create, or imagine videos. Supports structured prompts and reference image for guided generation."
+    },
+    {
+      "path": "skills/public/web-design-guidelines/SKILL.md",
+      "name": "web-design-guidelines",
+      "description": "Review UI code for Web Interface Guidelines compliance. Use when asked to \"review my UI\", \"check accessibility\", \"audit design\", \"review UX\", or \"check my site against best practices\"."
+    }
+  ],
+  "hash_readme": "c3fd49e14561d8b3",
+  "hash_tree": "c406c35d75e18fa5",
+  "fetched_at": "2026-11-19T06:22:07Z"
+}

@@ -1,0 +1,269 @@
+{
+  "repo": "heygen-com/hyperframes",
+  "category": "media",
+  "parts": [
+    "README › With an AI coding agent",
+    "README › Manually with the CLI",
+    "skills",
+    "registry",
+    "README › How It Works",
+    "README › What You Can Build",
+    "README › Frame.md",
+    "packages",
+    "examples"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "HTML, CSS ve animasyonlardan kare kare düzenlenebilir MP4 videolar üreten, yapay zekâ ajanlarıyla çalışan açık kaynak çerçeve",
+      "when": "Kodlama ajanına bir ürün tanıtımı ya da veri animasyonu videosu yaptırıp sonra her karesini düzenlemek istediğinde",
+      "contents": [
+        {
+          "purpose": "Claude Code, Codex, Cursor gibi ajanlara eklenti ya da skill olarak kurulum",
+          "example": "claude plugin install hyperframes@hyperframes ardından ajana \"bir tanıtım videosu yap\" dersin"
+        },
+        {
+          "purpose": "Komut satırından proje açma, tarayıcıda önizleme ve MP4'e dönüştürme",
+          "example": "npx hyperframes init my-video, sonra npx hyperframes render"
+        },
+        {
+          "purpose": "Yayınlanan dokuz skill: hyperframes, hyperframes-cli, media-use, slideshow, figma, remotion-to-hyperframes",
+          "example": "slideshow skill'iyle bir sunumu videoya çevirirsin"
+        },
+        {
+          "purpose": "Videoya eklenebilen hazır görsel bloklar (başlık efektleri, döner kartlar, kamera hareketleri)",
+          "example": "glass-shard-title bloğuyla videonun açılış başlığını hazırlarsın"
+        },
+        {
+          "purpose": "Videoyu HTML olarak tanımlayıp zamanlamayı data özellikleriyle verme; GSAP, Lottie, Three.js desteği",
+          "example": "Bir ses dosyasına data-start=\"0\" data-duration=\"6\" yazarak ilk 6 saniyede çalmasını sağlarsın"
+        },
+        {
+          "purpose": "Örnek kullanımlar: ürün tanıtımları, kod değişikliği anlatımları, grafik yarışları, altyazılı sosyal medya videoları",
+          "example": "Bir PDF'i anlatan kısa bir açıklama videosu üretirsin"
+        },
+        {
+          "purpose": "Markanın tasarım kurallarını video için uyarlayan frame.md dosyası",
+          "example": "Şirketinin renk ve yazı tiplerini frame.md'ye yazıp tüm videoların aynı görünmesini sağlarsın"
+        },
+        {
+          "purpose": "Projeyi oluşturan JavaScript paketleri",
+          "example": "Oluşturma motorunu kendi otomatik içerik akışına bağlamak için paketleri incelersin"
+        },
+        {
+          "purpose": "Hazır video projesi örnekleri",
+          "example": "Bir örneği kopyalayıp metin ve görselleri değiştirerek kendi videonu yaparsın"
+        }
+      ]
+    },
+    "en": {
+      "what": "Open-source framework that works with AI agents to produce frame-by-frame editable MP4 videos from HTML, CSS and animations",
+      "when": "When you want a coding agent to make a product intro or data animation video and then edit every frame",
+      "contents": [
+        {
+          "purpose": "Install as a plugin or skill in agents such as Claude Code, Codex and Cursor",
+          "example": "You run claude plugin install hyperframes@hyperframes and then tell the agent \"make an intro video\""
+        },
+        {
+          "purpose": "Create a project, preview it in the browser and render to MP4 from the command line",
+          "example": "npx hyperframes init my-video, then npx hyperframes render"
+        },
+        {
+          "purpose": "The nine published skills: hyperframes, hyperframes-cli, media-use, slideshow, figma, remotion-to-hyperframes",
+          "example": "You turn a presentation into a video with the slideshow skill"
+        },
+        {
+          "purpose": "Ready-made visual blocks you can add to a video (title effects, rotating cards, camera moves)",
+          "example": "You make the video's opening title with the glass-shard-title block"
+        },
+        {
+          "purpose": "Define the video as HTML and set timing with data attributes; supports GSAP, Lottie and Three.js",
+          "example": "You write data-start=\"0\" data-duration=\"6\" on an audio file so it plays in the first 6 seconds"
+        },
+        {
+          "purpose": "Example uses: product intros, code change walkthroughs, chart races, social videos with captions",
+          "example": "You produce a short explainer video about a PDF"
+        },
+        {
+          "purpose": "A frame.md file that adapts the brand's design rules for video",
+          "example": "You write your company's colors and fonts into frame.md so all videos look the same"
+        },
+        {
+          "purpose": "The JavaScript packages that make up the project",
+          "example": "You look through the packages to plug the render engine into your own content pipeline"
+        },
+        {
+          "purpose": "Ready-made video project examples",
+          "example": "You copy an example and change the text and images to make your own video"
+        }
+      ]
+    },
+    "de": {
+      "what": "Open-Source-Framework, das mit KI-Agenten aus HTML, CSS und Animationen Bild für Bild bearbeitbare MP4-Videos erzeugt",
+      "when": "Wenn du einen Coding-Agenten ein Produktvideo oder eine Datenanimation erstellen lassen und danach jedes Bild bearbeiten willst",
+      "contents": [
+        {
+          "purpose": "Installation als Plugin oder Skill für Agenten wie Claude Code, Codex und Cursor",
+          "example": "Mit claude plugin install hyperframes@hyperframes installieren und dem Agenten sagen: „Mach ein Promo-Video“"
+        },
+        {
+          "purpose": "Projekt per Kommandozeile anlegen, im Browser in der Vorschau ansehen und in MP4 umwandeln",
+          "example": "npx hyperframes init my-video, danach npx hyperframes render"
+        },
+        {
+          "purpose": "Neun veröffentlichte Skills: hyperframes, hyperframes-cli, media-use, slideshow, figma, remotion-to-hyperframes",
+          "example": "Mit dem Skill slideshow eine Präsentation in ein Video umwandeln"
+        },
+        {
+          "purpose": "Fertige visuelle Bausteine für das Video (Titeleffekte, drehende Karten, Kamerabewegungen)",
+          "example": "Mit dem Block glass-shard-title den Eröffnungstitel des Videos gestalten"
+        },
+        {
+          "purpose": "Das Video als HTML beschreiben und das Timing über data-Attribute festlegen; unterstützt GSAP, Lottie und Three.js",
+          "example": "Mit data-start=\"0\" data-duration=\"6\" an einer Audiodatei lässt du sie in den ersten 6 Sekunden spielen"
+        },
+        {
+          "purpose": "Beispielanwendungen: Produktvorstellungen, Erklärungen von Codeänderungen, Diagramm-Rennen, Social-Media-Videos mit Untertiteln",
+          "example": "Ein kurzes Erklärvideo zu einem PDF erzeugen"
+        },
+        {
+          "purpose": "Die Datei frame.md, die die Designregeln einer Marke für das Video übernimmt",
+          "example": "Die Farben und Schriften deiner Firma in frame.md eintragen, damit alle Videos gleich aussehen"
+        },
+        {
+          "purpose": "JavaScript-Pakete, aus denen das Projekt besteht",
+          "example": "Die Pakete ansehen, um die Render-Engine an den eigenen automatischen Content-Ablauf anzubinden"
+        },
+        {
+          "purpose": "Fertige Beispiele für Videoprojekte",
+          "example": "Ein Beispiel kopieren und Texte und Bilder austauschen, um dein eigenes Video zu machen"
+        }
+      ]
+    },
+    "es": {
+      "what": "Framework de código abierto que trabaja con agentes de IA y genera vídeos MP4 editables fotograma a fotograma a partir de HTML, CSS y animaciones",
+      "when": "Cuando quieras que un agente de programación haga un vídeo de presentación de producto o una animación de datos y luego poder editar cada fotograma.",
+      "contents": [
+        {
+          "purpose": "Instalación como plugin o skill en agentes como Claude Code, Codex y Cursor",
+          "example": "Con claude plugin install hyperframes@hyperframes y luego le dices al agente «haz un vídeo de presentación»"
+        },
+        {
+          "purpose": "Crear un proyecto desde la línea de comandos, previsualizarlo en el navegador y convertirlo a MP4",
+          "example": "npx hyperframes init my-video y después npx hyperframes render"
+        },
+        {
+          "purpose": "Nueve skills publicadas: hyperframes, hyperframes-cli, media-use, slideshow, figma, remotion-to-hyperframes",
+          "example": "Con la skill slideshow conviertes una presentación en vídeo"
+        },
+        {
+          "purpose": "Bloques visuales listos para añadir al vídeo (efectos de título, tarjetas giratorias, movimientos de cámara)",
+          "example": "Con el bloque glass-shard-title preparas el título de apertura del vídeo"
+        },
+        {
+          "purpose": "Definir el vídeo como HTML y dar los tiempos con atributos data; compatible con GSAP, Lottie y Three.js",
+          "example": "Escribes data-start=\"0\" data-duration=\"6\" en un archivo de audio para que suene en los primeros 6 segundos"
+        },
+        {
+          "purpose": "Usos de ejemplo: presentaciones de producto, explicaciones de cambios de código, carreras de gráficos, vídeos para redes con subtítulos",
+          "example": "Generas un vídeo explicativo corto sobre un PDF"
+        },
+        {
+          "purpose": "Archivo frame.md que adapta al vídeo las reglas de diseño de la marca",
+          "example": "Escribes en frame.md los colores y fuentes de tu empresa para que todos los vídeos se vean igual"
+        },
+        {
+          "purpose": "Paquetes de JavaScript que forman el proyecto",
+          "example": "Revisas los paquetes para conectar el motor de creación a tu propio flujo automático de contenido"
+        },
+        {
+          "purpose": "Ejemplos de proyectos de vídeo ya hechos",
+          "example": "Copias un ejemplo y cambias los textos y las imágenes para hacer tu propio vídeo"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Framework open source qui produit des vidéos MP4 modifiables image par image à partir de HTML, CSS et d'animations, et fonctionne avec des agents IA",
+      "when": "Quand tu veux qu'un agent de code réalise une vidéo de présentation de produit ou une animation de données, puis modifier chaque image",
+      "contents": [
+        {
+          "purpose": "Installation comme plugin ou skill sur des agents comme Claude Code, Codex, Cursor",
+          "example": "Avec claude plugin install hyperframes@hyperframes, puis tu dis à l'agent « fais une vidéo de présentation »"
+        },
+        {
+          "purpose": "Créer un projet en ligne de commande, prévisualiser dans le navigateur et exporter en MP4",
+          "example": "npx hyperframes init my-video, puis npx hyperframes render"
+        },
+        {
+          "purpose": "Neuf skills publiés : hyperframes, hyperframes-cli, media-use, slideshow, figma, remotion-to-hyperframes",
+          "example": "Avec le skill slideshow, tu transformes une présentation en vidéo"
+        },
+        {
+          "purpose": "Blocs visuels prêts à ajouter à la vidéo (effets de titre, cartes tournantes, mouvements de caméra)",
+          "example": "Avec le bloc glass-shard-title, tu prépares le titre d'ouverture de la vidéo"
+        },
+        {
+          "purpose": "Décrire la vidéo en HTML et donner le minutage avec des attributs data ; prise en charge de GSAP, Lottie, Three.js",
+          "example": "En écrivant data-start=\"0\" data-duration=\"6\" sur un fichier audio, tu le fais jouer pendant les 6 premières secondes"
+        },
+        {
+          "purpose": "Exemples d'usage : présentations de produits, explications de changements de code, courses de graphiques, vidéos sous-titrées pour les réseaux sociaux",
+          "example": "Tu produis une courte vidéo explicative à partir d'un PDF"
+        },
+        {
+          "purpose": "Fichier frame.md qui adapte à la vidéo les règles de design de la marque",
+          "example": "Tu écris les couleurs et polices de ton entreprise dans frame.md pour que toutes les vidéos aient le même look"
+        },
+        {
+          "purpose": "Paquets JavaScript qui composent le projet",
+          "example": "Tu étudies les paquets pour brancher le moteur de rendu à ton propre flux de contenu automatique"
+        },
+        {
+          "purpose": "Exemples de projets vidéo prêts à l'emploi",
+          "example": "Tu copies un exemple et tu changes textes et visuels pour faire ta propre vidéo"
+        }
+      ]
+    },
+    "ar": {
+      "what": "إطار عمل مفتوح المصدر يعمل مع وكلاء الذكاء الاصطناعي وينتج فيديوهات MP4 قابلة للتحرير إطارًا بإطار من HTML وCSS والرسوم المتحركة",
+      "when": "عندما تريد أن يصنع لك وكيل البرمجة فيديو لعرض منتج أو رسم بياني متحرك ثم تعدّل كل إطار فيه",
+      "contents": [
+        {
+          "purpose": "التثبيت إضافةً أو skill في وكلاء مثل Claude Code وCodex وCursor",
+          "example": "claude plugin install hyperframes@hyperframes ثم تقول للوكيل «اصنع فيديو ترويجيًا»"
+        },
+        {
+          "purpose": "فتح مشروع من سطر الأوامر ومعاينته في المتصفح وتحويله إلى MP4",
+          "example": "npx hyperframes init my-video ثم npx hyperframes render"
+        },
+        {
+          "purpose": "تسع skills منشورة: hyperframes وhyperframes-cli وmedia-use وslideshow وfigma وremotion-to-hyperframes",
+          "example": "بـ skill الـ slideshow تحوّل عرضًا تقديميًا إلى فيديو"
+        },
+        {
+          "purpose": "كتل بصرية جاهزة تُضاف إلى الفيديو (مؤثرات العناوين، وبطاقات دوّارة، وحركات كاميرا)",
+          "example": "بالكتلة glass-shard-title تجهّز عنوان افتتاح الفيديو"
+        },
+        {
+          "purpose": "تعريف الفيديو بصيغة HTML وإعطاء التوقيت بخصائص data؛ مع دعم GSAP وLottie وThree.js",
+          "example": "بكتابة data-start=\"0\" data-duration=\"6\" على ملف صوتي تجعله يُشغَّل في أول 6 ثوانٍ"
+        },
+        {
+          "purpose": "أمثلة استخدام: عروض المنتجات، وشرح تغييرات الكود، وسباقات الرسوم البيانية، وفيديوهات وسائل التواصل بترجمة مرئية",
+          "example": "تنتج فيديو شرح قصيرًا عن ملف PDF"
+        },
+        {
+          "purpose": "ملف frame.md يكيّف قواعد تصميم العلامة التجارية للفيديو",
+          "example": "تكتب ألوان شركتك وخطوطها في frame.md لتبدو كل فيديوهاتك متسقة"
+        },
+        {
+          "purpose": "حزم JavaScript التي يتكوّن منها المشروع",
+          "example": "تفحص الحزم لربط محرك العرض بتدفق إنتاج المحتوى الآلي لديك"
+        },
+        {
+          "purpose": "أمثلة لمشاريع فيديو جاهزة",
+          "example": "تنسخ مثالًا وتغيّر النصوص والصور لتصنع فيديوك"
+        }
+      ]
+    }
+  }
+}

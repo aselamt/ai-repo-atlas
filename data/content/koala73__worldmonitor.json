@@ -1,0 +1,269 @@
+{
+  "repo": "koala73/worldmonitor",
+  "category": "apps",
+  "parts": [
+    "README › Ways to Use It",
+    "README › What It Does",
+    "README › Quick Start",
+    "README › Programmatic Access",
+    "claude-plugin",
+    "public/.well-known/agent-skills",
+    "src-tauri",
+    "SELF_HOSTING.md / docker-compose.yml",
+    "sdk"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Dünyadaki haberleri, çatışmaları, piyasaları ve altyapı olaylarını tek ekranda canlı gösteren yapay zekâ destekli izleme panosu",
+      "when": "Jeopolitik gelişmeleri, doğal afetleri ya da piyasa hareketlerini tek bir haritada takip etmek istediğinde",
+      "contents": [
+        {
+          "purpose": "Kullanım yolları: web sitesi, masaüstü uygulaması, terminal panosu, CLI, SDK'lar ve MCP sunucusu",
+          "example": "npx worldmonitor ile canlı haritayı ve haberleri terminalde açarsın"
+        },
+        {
+          "purpose": "Özellikler: yapay zekâyla özetlenen haber akışları, 3B küre ve düz harita, ülke istikrarsızlık endeksi, finans radarı",
+          "example": "Ollama ile her şeyi API anahtarı olmadan kendi bilgisayarında çalıştırırsın"
+        },
+        {
+          "purpose": "Docker ile tüm sistemi tek komutla kendi sunucunda kurma ve yerel geliştirme",
+          "example": "curl -fsSL https://www.worldmonitor.app/install.sh | bash ardından localhost:3000'i açarsın"
+        },
+        {
+          "purpose": "Ajanlar ve betikler için MCP sunucusu ve diğer erişim yolları",
+          "example": "Claude'a https://worldmonitor.app/mcp adresini ekleyip güncel dünya verisini sorarsın"
+        },
+        {
+          "purpose": "Claude için hazır skill'ler: ülke brifingi, çatışma nabzı, afet izleme, piyasa özeti",
+          "example": "country-briefing ile bir ülkenin güncel durum özetini çıkarırsın"
+        },
+        {
+          "purpose": "Ajanların kullanabileceği 30'dan fazla görev skill'i: deprem takibi, gümrük vergisi sorgulama, siber tehdit tarama",
+          "example": "track-earthquakes ile son depremleri listeletirsin"
+        },
+        {
+          "purpose": "Windows, macOS ve Linux için Tauri tabanlı masaüstü uygulaması",
+          "example": "Panoyu tarayıcı açmadan ayrı bir masaüstü penceresinde kullanırsın"
+        },
+        {
+          "purpose": "Kendi sunucunda barındırma ayrıntıları ve Docker yapılandırması",
+          "example": "Üretim ortamı notlarını okuyup sistemi kendi VPS'ine kurarsın"
+        },
+        {
+          "purpose": "Python, Ruby ve Go için istemci kütüphaneleri",
+          "example": "Python betiğinden worldmonitor-sdk ile veri çekersin"
+        }
+      ]
+    },
+    "en": {
+      "what": "AI-assisted monitoring dashboard that shows world news, conflicts, markets and infrastructure events live on a single screen",
+      "when": "When you want to follow geopolitical developments, natural disasters or market moves on one map",
+      "contents": [
+        {
+          "purpose": "Ways to use it: website, desktop app, terminal dashboard, CLI, SDKs and an MCP server",
+          "example": "You open the live map and news in the terminal with npx worldmonitor"
+        },
+        {
+          "purpose": "Features: AI-summarized news feeds, 3D globe and flat map, country instability index, finance radar",
+          "example": "You run everything on your own computer without API keys by using Ollama"
+        },
+        {
+          "purpose": "Set up the whole system on your own server with Docker in one command, and local development",
+          "example": "You run curl -fsSL https://www.worldmonitor.app/install.sh | bash and then open localhost:3000"
+        },
+        {
+          "purpose": "An MCP server and other access routes for agents and scripts",
+          "example": "You add https://worldmonitor.app/mcp to Claude and ask about current world data"
+        },
+        {
+          "purpose": "Ready-made skills for Claude: country briefing, conflict pulse, disaster monitoring, market summary",
+          "example": "You get a summary of a country's current situation with country-briefing"
+        },
+        {
+          "purpose": "More than 30 task skills agents can use: earthquake tracking, tariff lookup, cyber threat scanning",
+          "example": "You have it list recent earthquakes with track-earthquakes"
+        },
+        {
+          "purpose": "A Tauri-based desktop app for Windows, macOS and Linux",
+          "example": "You use the dashboard in its own desktop window without opening a browser"
+        },
+        {
+          "purpose": "Self-hosting details and the Docker configuration",
+          "example": "You read the production notes and install the system on your own VPS"
+        },
+        {
+          "purpose": "Client libraries for Python, Ruby and Go",
+          "example": "You fetch data from a Python script with worldmonitor-sdk"
+        }
+      ]
+    },
+    "de": {
+      "what": "KI-gestütztes Monitoring-Dashboard, das Nachrichten, Konflikte, Märkte und Infrastrukturereignisse weltweit live auf einem Bildschirm zeigt",
+      "when": "Wenn du geopolitische Entwicklungen, Naturkatastrophen oder Marktbewegungen auf einer einzigen Karte verfolgen willst",
+      "contents": [
+        {
+          "purpose": "Nutzungswege: Website, Desktop-App, Terminal-Dashboard, CLI, SDKs und MCP-Server",
+          "example": "Mit npx worldmonitor öffnest du die Live-Karte und die Nachrichten im Terminal"
+        },
+        {
+          "purpose": "Funktionen: KI-zusammengefasste Nachrichtenströme, 3D-Globus und flache Karte, Instabilitätsindex für Länder, Finanzradar",
+          "example": "Mit Ollama läuft alles ohne API-Schlüssel auf deinem eigenen Rechner"
+        },
+        {
+          "purpose": "Das ganze System per Docker mit einem Befehl auf dem eigenen Server aufsetzen und lokale Entwicklung",
+          "example": "Du führst curl -fsSL https://www.worldmonitor.app/install.sh | bash aus und öffnest danach localhost:3000"
+        },
+        {
+          "purpose": "MCP-Server und weitere Zugriffswege für Agenten und Skripte",
+          "example": "Du fügst Claude die Adresse https://worldmonitor.app/mcp hinzu und fragst nach aktuellen Weltdaten"
+        },
+        {
+          "purpose": "Fertige Skills für Claude: Länderbriefing, Konfliktpuls, Katastrophenüberwachung, Marktüberblick",
+          "example": "Mit country-briefing erstellst du eine Zusammenfassung der aktuellen Lage eines Landes"
+        },
+        {
+          "purpose": "Über 30 Aufgaben-Skills für Agenten: Erdbebenverfolgung, Zollabfrage, Scan nach Cyberbedrohungen",
+          "example": "Mit track-earthquakes lässt du dir die letzten Erdbeben auflisten"
+        },
+        {
+          "purpose": "Auf Tauri basierende Desktop-App für Windows, macOS und Linux",
+          "example": "Du nutzt das Dashboard in einem eigenen Desktop-Fenster, ohne den Browser zu öffnen"
+        },
+        {
+          "purpose": "Details zum Self-Hosting und die Docker-Konfiguration",
+          "example": "Du liest die Hinweise zum Produktivbetrieb und installierst das System auf deinem eigenen VPS"
+        },
+        {
+          "purpose": "Client-Bibliotheken für Python, Ruby und Go",
+          "example": "Aus einem Python-Skript holst du Daten mit worldmonitor-sdk"
+        }
+      ]
+    },
+    "es": {
+      "what": "Panel de monitoreo con IA que muestra en una sola pantalla, en vivo, noticias, conflictos, mercados y eventos de infraestructura del mundo",
+      "when": "Cuando quieras seguir en un solo mapa los acontecimientos geopolíticos, los desastres naturales o los movimientos del mercado.",
+      "contents": [
+        {
+          "purpose": "Formas de uso: sitio web, aplicación de escritorio, panel de terminal, CLI, SDK y servidor MCP",
+          "example": "Con npx worldmonitor abres el mapa en vivo y las noticias en la terminal"
+        },
+        {
+          "purpose": "Funciones: flujos de noticias resumidos con IA, globo 3D y mapa plano, índice de inestabilidad por país, radar financiero",
+          "example": "Con Ollama lo ejecutas todo en tu equipo sin claves de API"
+        },
+        {
+          "purpose": "Instalar todo el sistema en tu propio servidor con Docker en un solo comando, y desarrollo local",
+          "example": "curl -fsSL https://www.worldmonitor.app/install.sh | bash y luego abres localhost:3000"
+        },
+        {
+          "purpose": "Servidor MCP y otras vías de acceso para agentes y scripts",
+          "example": "Añades a Claude la dirección https://worldmonitor.app/mcp y le preguntas por datos actuales del mundo"
+        },
+        {
+          "purpose": "Skills listas para Claude: informe por país, pulso de conflictos, vigilancia de desastres, resumen de mercados",
+          "example": "Con country-briefing sacas un resumen de la situación actual de un país"
+        },
+        {
+          "purpose": "Más de 30 skills de tareas que pueden usar los agentes: seguimiento de terremotos, consulta de aranceles, escaneo de amenazas informáticas",
+          "example": "Con track-earthquakes listas los terremotos recientes"
+        },
+        {
+          "purpose": "Aplicación de escritorio basada en Tauri para Windows, macOS y Linux",
+          "example": "Usas el panel en una ventana de escritorio propia, sin abrir el navegador"
+        },
+        {
+          "purpose": "Detalles para alojarlo en tu propio servidor y configuración de Docker",
+          "example": "Lees las notas de producción e instalas el sistema en tu propio VPS"
+        },
+        {
+          "purpose": "Bibliotecas cliente para Python, Ruby y Go",
+          "example": "Obtienes datos desde un script de Python con worldmonitor-sdk"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Tableau de bord de veille assisté par IA qui affiche en direct sur un seul écran l'actualité mondiale, les conflits, les marchés et les incidents d'infrastructure",
+      "when": "Quand tu veux suivre sur une seule carte les évolutions géopolitiques, les catastrophes naturelles ou les mouvements des marchés",
+      "contents": [
+        {
+          "purpose": "Modes d'utilisation : site web, application de bureau, tableau de bord dans le terminal, CLI, SDK et serveur MCP",
+          "example": "Avec npx worldmonitor, tu ouvres la carte en direct et les actualités dans le terminal"
+        },
+        {
+          "purpose": "Fonctions : flux d'actualités résumés par IA, globe 3D et carte plane, indice d'instabilité des pays, radar financier",
+          "example": "Avec Ollama, tu fais tout tourner sur ton ordinateur sans clé d'API"
+        },
+        {
+          "purpose": "Installer tout le système sur ton serveur en une commande avec Docker, et développement local",
+          "example": "curl -fsSL https://www.worldmonitor.app/install.sh | bash puis tu ouvres localhost:3000"
+        },
+        {
+          "purpose": "Serveur MCP et autres moyens d'accès pour agents et scripts",
+          "example": "Tu ajoutes l'adresse https://worldmonitor.app/mcp à Claude et tu l'interroges sur les données mondiales actuelles"
+        },
+        {
+          "purpose": "Skills prêts pour Claude : briefing pays, pouls des conflits, suivi des catastrophes, résumé des marchés",
+          "example": "Avec country-briefing, tu obtiens un résumé de la situation actuelle d'un pays"
+        },
+        {
+          "purpose": "Plus de 30 skills de tâches utilisables par les agents : suivi des séismes, consultation des droits de douane, analyse des cybermenaces",
+          "example": "Avec track-earthquakes, tu fais lister les derniers séismes"
+        },
+        {
+          "purpose": "Application de bureau basée sur Tauri pour Windows, macOS et Linux",
+          "example": "Tu utilises le tableau de bord dans une fenêtre de bureau à part, sans ouvrir de navigateur"
+        },
+        {
+          "purpose": "Détails de l'auto-hébergement et configuration Docker",
+          "example": "Tu lis les notes de production et tu installes le système sur ton propre VPS"
+        },
+        {
+          "purpose": "Bibliothèques clientes pour Python, Ruby et Go",
+          "example": "Depuis un script Python, tu récupères des données avec worldmonitor-sdk"
+        }
+      ]
+    },
+    "ar": {
+      "what": "لوحة مراقبة مدعومة بالذكاء الاصطناعي تعرض الأخبار والنزاعات والأسواق وأحداث البنية التحتية في العالم مباشرةً على شاشة واحدة",
+      "when": "عندما تريد متابعة التطورات الجيوسياسية أو الكوارث الطبيعية أو حركة الأسواق على خريطة واحدة",
+      "contents": [
+        {
+          "purpose": "طرق الاستخدام: موقع ويب وتطبيق سطح مكتب ولوحة في الطرفية وCLI وSDK وخادم MCP",
+          "example": "بالأمر npx worldmonitor تفتح الخريطة الحية والأخبار في الطرفية"
+        },
+        {
+          "purpose": "المزايا: خلاصات أخبار يلخصها الذكاء الاصطناعي، وكرة ثلاثية الأبعاد وخريطة مسطحة، ومؤشر عدم استقرار الدول، ورادار مالي",
+          "example": "مع Ollama تشغّل كل شيء على حاسوبك دون مفتاح API"
+        },
+        {
+          "purpose": "تثبيت النظام كله على خادمك بأمر واحد عبر Docker، وتطوير محلي",
+          "example": "curl -fsSL https://www.worldmonitor.app/install.sh | bash ثم تفتح localhost:3000"
+        },
+        {
+          "purpose": "خادم MCP للوكلاء والسكربتات وطرق وصول أخرى",
+          "example": "تضيف العنوان https://worldmonitor.app/mcp إلى Claude وتسأله عن بيانات العالم الحالية"
+        },
+        {
+          "purpose": "skills جاهزة لـ Claude: إحاطة عن دولة، ونبض النزاعات، ومراقبة الكوارث، وملخص الأسواق",
+          "example": "بـ country-briefing تستخرج ملخصًا عن الوضع الحالي لدولة ما"
+        },
+        {
+          "purpose": "أكثر من 30 skill مهمة يمكن للوكلاء استخدامها: تتبّع الزلازل، والاستعلام عن الرسوم الجمركية، وفحص التهديدات السيبرانية",
+          "example": "بـ track-earthquakes تطلب قائمة بآخر الزلازل"
+        },
+        {
+          "purpose": "تطبيق سطح مكتب مبني على Tauri لأنظمة Windows وmacOS وLinux",
+          "example": "تستخدم اللوحة في نافذة سطح مكتب مستقلة دون فتح المتصفح"
+        },
+        {
+          "purpose": "تفاصيل الاستضافة على خادمك وإعدادات Docker",
+          "example": "تقرأ ملاحظات بيئة الإنتاج وتثبّت النظام على VPS الخاص بك"
+        },
+        {
+          "purpose": "مكتبات عملاء لـ Python وRuby وGo",
+          "example": "تجلب البيانات من سكربت بايثون عبر worldmonitor-sdk"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "repo": "mlabonne/llm-course",
+  "category": "learning",
+  "parts": [
+    "README › Notebooks",
+    "README › Fine-tuning",
+    "README › Quantization",
+    "README › LLM Fundamentals",
+    "README › The LLM Scientist",
+    "README › The LLM Engineer",
+    "img"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Büyük dil modellerini temelden ince ayara ve uygulama geliştirmeye kadar yol haritaları ve Colab defterleriyle anlatan ücretsiz kurs",
+      "when": "LLM'leri öğrenmeye nereden başlayacağını bilmediğinde ya da model eğitme ve uygulama yapma konusunda düzenli bir yol arıyorsan",
+      "contents": [
+        {
+          "purpose": "Tek tıkla çalışan Colab defterleri: model değerlendirme, birleştirme, ince ayar, sıkıştırma",
+          "example": "LazyMergekit defteriyle iki modeli tek tıkla birleştirirsin"
+        },
+        {
+          "purpose": "Llama gibi modelleri Unsloth ve benzeri araçlarla kendi verinle eğitme defterleri",
+          "example": "Fine-tune Llama 3.1 with Unsloth defterini Colab'da açıp çalıştırırsın"
+        },
+        {
+          "purpose": "Modelleri GGUF, GPTQ gibi biçimlerde küçülterek daha az bellekle çalıştırma",
+          "example": "AutoQuant ile bir modeli GGUF biçimine çevirip kendi bilgisayarında çalıştırırsın"
+        },
+        {
+          "purpose": "İsteğe bağlı temel bölüm: matematik, Python, sinir ağları ve doğal dil işleme",
+          "example": "Doğrusal cebir ve olasılık eksiklerini kapatmak için önerilen kaynakları izlersin"
+        },
+        {
+          "purpose": "En iyi modeli kurmak için mimari, ön eğitim, ince ayar, tercih hizalama ve değerlendirme",
+          "example": "Supervised Fine-Tuning bölümüyle kendi verinle model eğitmeyi öğrenirsin"
+        },
+        {
+          "purpose": "LLM tabanlı uygulama yapma: model çalıştırma, vektör veritabanı, RAG, ajanlar, dağıtım ve güvenlik",
+          "example": "Retrieval Augmented Generation bölümünü izleyip belgelerinle soru-cevap uygulaması kurarsın"
+        },
+        {
+          "purpose": "Kursta kullanılan yol haritası görselleri",
+          "example": "Yol haritası şemasını indirip öğrenme planına göre işaretlersin"
+        }
+      ]
+    },
+    "en": {
+      "what": "Free course that teaches large language models from the basics to fine-tuning and app building, with roadmaps and Colab notebooks",
+      "when": "When you do not know where to start learning LLMs, or you want an organized path to training models and building apps",
+      "contents": [
+        {
+          "purpose": "One-click Colab notebooks: model evaluation, merging, fine-tuning, compression",
+          "example": "You merge two models in one click with the LazyMergekit notebook"
+        },
+        {
+          "purpose": "Notebooks for training models such as Llama on your own data with Unsloth and similar tools",
+          "example": "You open the Fine-tune Llama 3.1 with Unsloth notebook in Colab and run it"
+        },
+        {
+          "purpose": "Shrinking models into formats like GGUF and GPTQ so they run with less memory",
+          "example": "You convert a model to GGUF with AutoQuant and run it on your own computer"
+        },
+        {
+          "purpose": "An optional fundamentals section: math, Python, neural networks and natural language processing",
+          "example": "You follow the recommended resources to fill gaps in linear algebra and probability"
+        },
+        {
+          "purpose": "Building the best model: architecture, pre-training, fine-tuning, preference alignment and evaluation",
+          "example": "You learn to train a model on your own data with the Supervised Fine-Tuning section"
+        },
+        {
+          "purpose": "Building LLM-based apps: running models, vector databases, RAG, agents, deployment and security",
+          "example": "You follow the Retrieval Augmented Generation section and build a Q&A app over your documents"
+        },
+        {
+          "purpose": "The roadmap images used in the course",
+          "example": "You download the roadmap diagram and check things off as you learn"
+        }
+      ]
+    },
+    "de": {
+      "what": "Kostenloser Kurs mit Roadmaps und Colab-Notebooks, der große Sprachmodelle von den Grundlagen über das Fine-Tuning bis zur Anwendungsentwicklung erklärt",
+      "when": "Wenn du nicht weißt, wo du beim Lernen über LLMs anfangen sollst, oder einen geordneten Weg zum Trainieren von Modellen und zum Bauen von Anwendungen suchst",
+      "contents": [
+        {
+          "purpose": "Colab-Notebooks, die mit einem Klick laufen: Modelle bewerten, zusammenführen, feinabstimmen, komprimieren",
+          "example": "Mit dem Notebook LazyMergekit führst du zwei Modelle mit einem Klick zusammen"
+        },
+        {
+          "purpose": "Notebooks, um Modelle wie Llama mit Unsloth und ähnlichen Tools mit deinen eigenen Daten zu trainieren",
+          "example": "Du öffnest das Notebook Fine-tune Llama 3.1 with Unsloth in Colab und führst es aus"
+        },
+        {
+          "purpose": "Modelle in Formate wie GGUF oder GPTQ verkleinern, damit sie mit weniger Speicher laufen",
+          "example": "Mit AutoQuant wandelst du ein Modell ins GGUF-Format um und führst es auf deinem Rechner aus"
+        },
+        {
+          "purpose": "Optionaler Grundlagenteil: Mathematik, Python, neuronale Netze und Natural Language Processing",
+          "example": "Um Lücken in linearer Algebra und Wahrscheinlichkeit zu schließen, folgst du den empfohlenen Quellen"
+        },
+        {
+          "purpose": "Das beste Modell bauen: Architektur, Pretraining, Fine-Tuning, Präferenz-Alignment und Evaluation",
+          "example": "Mit dem Abschnitt Supervised Fine-Tuning lernst du, ein Modell mit deinen eigenen Daten zu trainieren"
+        },
+        {
+          "purpose": "LLM-basierte Anwendungen bauen: Modelle ausführen, Vektordatenbank, RAG, Agenten, Bereitstellung und Sicherheit",
+          "example": "Du folgst dem Abschnitt Retrieval Augmented Generation und baust eine Frage-Antwort-App für deine Dokumente"
+        },
+        {
+          "purpose": "Roadmap-Grafiken, die im Kurs verwendet werden",
+          "example": "Du lädst das Roadmap-Schema herunter und hakst es nach deinem Lernplan ab"
+        }
+      ]
+    },
+    "es": {
+      "what": "Curso gratuito sobre modelos de lenguaje grandes, desde los fundamentos hasta el ajuste fino y el desarrollo de aplicaciones, con hojas de ruta y cuadernos de Colab",
+      "when": "Cuando no sabes por dónde empezar a aprender sobre LLM o buscas una ruta ordenada para entrenar modelos y crear aplicaciones.",
+      "contents": [
+        {
+          "purpose": "Cuadernos de Colab que funcionan con un clic: evaluación, fusión, ajuste fino y compresión de modelos",
+          "example": "Con el cuaderno LazyMergekit fusionas dos modelos con un clic"
+        },
+        {
+          "purpose": "Cuadernos para entrenar modelos como Llama con tus propios datos usando Unsloth y herramientas similares",
+          "example": "Abres en Colab el cuaderno Fine-tune Llama 3.1 with Unsloth y lo ejecutas"
+        },
+        {
+          "purpose": "Reducir los modelos a formatos como GGUF y GPTQ para ejecutarlos con menos memoria",
+          "example": "Con AutoQuant conviertes un modelo al formato GGUF y lo ejecutas en tu equipo"
+        },
+        {
+          "purpose": "Sección básica opcional: matemáticas, Python, redes neuronales y procesamiento del lenguaje natural",
+          "example": "Sigues los recursos recomendados para cubrir lagunas de álgebra lineal y probabilidad"
+        },
+        {
+          "purpose": "Arquitectura, preentrenamiento, ajuste fino, alineación de preferencias y evaluación para construir el mejor modelo",
+          "example": "Con la sección Supervised Fine-Tuning aprendes a entrenar un modelo con tus datos"
+        },
+        {
+          "purpose": "Crear aplicaciones basadas en LLM: ejecución de modelos, bases de datos vectoriales, RAG, agentes, despliegue y seguridad",
+          "example": "Sigues la sección Retrieval Augmented Generation y montas una aplicación de preguntas y respuestas con tus documentos"
+        },
+        {
+          "purpose": "Imágenes de las hojas de ruta usadas en el curso",
+          "example": "Descargas el esquema de la hoja de ruta y vas marcando tu plan de aprendizaje"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Cours gratuit qui enseigne les grands modèles de langage, des bases au fine-tuning et au développement d'applications, avec des feuilles de route et des notebooks Colab",
+      "when": "Quand tu ne sais pas par où commencer avec les LLM ou que tu cherches un parcours structuré pour entraîner des modèles et créer des applications",
+      "contents": [
+        {
+          "purpose": "Notebooks Colab qui s'exécutent en un clic : évaluation, fusion, fine-tuning, compression de modèles",
+          "example": "Avec le notebook LazyMergekit, tu fusionnes deux modèles en un clic"
+        },
+        {
+          "purpose": "Notebooks pour entraîner des modèles comme Llama sur tes propres données avec Unsloth et d'autres outils",
+          "example": "Tu ouvres et exécutes dans Colab le notebook Fine-tune Llama 3.1 with Unsloth"
+        },
+        {
+          "purpose": "Réduire la taille des modèles (GGUF, GPTQ, etc.) pour les faire tourner avec moins de mémoire",
+          "example": "Avec AutoQuant, tu convertis un modèle au format GGUF et tu l'exécutes sur ton ordinateur"
+        },
+        {
+          "purpose": "Partie fondamentale facultative : maths, Python, réseaux de neurones et traitement du langage naturel",
+          "example": "Tu suis les ressources recommandées pour combler tes lacunes en algèbre linéaire et en probabilités"
+        },
+        {
+          "purpose": "Architecture, pré-entraînement, fine-tuning, alignement sur les préférences et évaluation pour construire le meilleur modèle",
+          "example": "Avec la section Supervised Fine-Tuning, tu apprends à entraîner un modèle sur tes données"
+        },
+        {
+          "purpose": "Créer des applications à base de LLM : exécution de modèles, base vectorielle, RAG, agents, déploiement et sécurité",
+          "example": "Tu suis la section Retrieval Augmented Generation pour monter une application de questions-réponses sur tes documents"
+        },
+        {
+          "purpose": "Images des feuilles de route utilisées dans le cours",
+          "example": "Tu télécharges le schéma de la feuille de route et tu y marques ta progression selon ton plan d'apprentissage"
+        }
+      ]
+    },
+    "ar": {
+      "what": "دورة مجانية تشرح نماذج اللغة الكبيرة من الأساس إلى الضبط الدقيق وبناء التطبيقات بخرائط طريق ودفاتر Colab",
+      "when": "عندما لا تعرف من أين تبدأ في تعلّم LLM أو تبحث عن طريق منظم لتدريب النماذج وبناء التطبيقات",
+      "contents": [
+        {
+          "purpose": "دفاتر Colab تعمل بنقرة واحدة: تقييم النماذج ودمجها وضبطها وضغطها",
+          "example": "بدفتر LazyMergekit تدمج نموذجين بنقرة واحدة"
+        },
+        {
+          "purpose": "دفاتر لتدريب نماذج مثل Llama على بياناتك بأدوات مثل Unsloth",
+          "example": "تفتح دفتر Fine-tune Llama 3.1 with Unsloth في Colab وتشغّله"
+        },
+        {
+          "purpose": "تصغير النماذج بصيغ مثل GGUF وGPTQ لتشغيلها بذاكرة أقل",
+          "example": "بـ AutoQuant تحوّل نموذجًا إلى صيغة GGUF وتشغّله على حاسوبك"
+        },
+        {
+          "purpose": "قسم أساسي اختياري: الرياضيات وPython والشبكات العصبية ومعالجة اللغة الطبيعية",
+          "example": "تتبع المصادر الموصى بها لسدّ نقصك في الجبر الخطي والاحتمالات"
+        },
+        {
+          "purpose": "البنية والتدريب المسبق والضبط الدقيق ومواءمة التفضيلات والتقييم لبناء أفضل نموذج",
+          "example": "من قسم Supervised Fine-Tuning تتعلم تدريب نموذج على بياناتك"
+        },
+        {
+          "purpose": "بناء تطبيقات مبنية على LLM: تشغيل النماذج وقواعد البيانات المتجهية وRAG والوكلاء والنشر والأمان",
+          "example": "تتبع قسم Retrieval Augmented Generation وتبني تطبيق أسئلة وأجوبة على مستنداتك"
+        },
+        {
+          "purpose": "صور خرائط الطريق المستخدمة في الدورة",
+          "example": "تنزّل مخطط خريطة الطريق وتعلّم عليه وفق خطتك التعليمية"
+        }
+      ]
+    }
+  }
+}

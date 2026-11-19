@@ -1,0 +1,513 @@
+{
+  "full_name": "koala73/worldmonitor",
+  "owner": "koala73",
+  "name": "worldmonitor",
+  "url": "https://github.com/koala73/worldmonitor",
+  "description": "Real-time global intelligence dashboard. AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface",
+  "stars": 90918,
+  "language": "TypeScript",
+  "topics": [
+    "agent",
+    "ai",
+    "dashboard",
+    "gemini-cli-extension",
+    "geopolitics",
+    "mcp",
+    "mcp-server",
+    "monitoring",
+    "news",
+    "opensource",
+    "osint",
+    "palantir",
+    "situation"
+  ],
+  "pushed_at": "2026-11-19T06:13:25Z",
+  "updated_at": "2026-11-19T06:10:51Z",
+  "default_branch": "main",
+  "homepage": "https://worldmonitor.app",
+  "license": "AGPL-3.0",
+  "fork": false,
+  "archived": false,
+  "top_level_dirs": [
+    ".agents",
+    ".antigravity-plugin",
+    ".github",
+    ".husky",
+    ".oss-scanner",
+    "api",
+    "blog-site",
+    "claude-plugin",
+    "cli",
+    "consumer-prices-core",
+    "convex",
+    "data",
+    "demos",
+    "docker",
+    "docs",
+    "e2e",
+    "integrations",
+    "pro-test",
+    "proto",
+    "public",
+    "scripts",
+    "sdk",
+    "server",
+    "shared",
+    "skills",
+    "src",
+    "src-tauri",
+    "tests",
+    "vendor",
+    "workers"
+  ],
+  "top_level_files": [
+    ".dockerignore",
+    ".env.example",
+    ".gitattributes",
+    ".gitignore",
+    ".impeccable.md",
+    ".markdownlint-cli2.jsonc",
+    ".npmrc",
+    ".nvmrc",
+    ".vercelignore",
+    "AGENTS.md",
+    "ARCHITECTURE.md",
+    "CHANGELOG.md",
+    "CODE_OF_CONDUCT.md",
+    "CONCEPTS.md",
+    "CONTRIBUTING.md",
+    "Dockerfile",
+    "Dockerfile.digest-notifications",
+    "Dockerfile.publish-bootstrap-tiers",
+    "Dockerfile.relay",
+    "Dockerfile.seed-bundle-portwatch-port-activity",
+    "Dockerfile.seed-bundle-resilience-validation",
+    "Dockerfile.umami",
+    "Dockerfile.umami-retention",
+    "LICENSE",
+    "Makefile",
+    "README.ja-JP.md",
+    "README.md",
+    "README.ru.md",
+    "README.zh-CN.md",
+    "SECURITY.md",
+    "SELF_HOSTING.md",
+    "biome.json",
+    "compound-engineering.local.md",
+    "country.html",
+    "desktop-sign-in.html",
+    "docker-compose.yml",
+    "embed.html",
+    "gemini-extension.json",
+    "glama.json",
+    "index.html",
+    "live-channels.html",
+    "market.html",
+    "mcp-grant.html",
+    "mcp.json",
+    "mcp_config.json",
+    "middleware.ts",
+    "nixpacks.toml",
+    "package-lock.json",
+    "package.json",
+    "playwright.config.ts",
+    "plugin.html",
+    "plugin.json",
+    "server.json",
+    "settings.html",
+    "tsconfig.api.json",
+    "tsconfig.contract-tests.json",
+    "tsconfig.dom-tests.json",
+    "tsconfig.json",
+    "vercel.json",
+    "verify.html",
+    "vite.config.ts",
+    "vite.plugin.config.ts",
+    "vitest.config.mts",
+    "vitest.dom.config.mts"
+  ],
+  "readme_headings": [
+    "World Monitor",
+    "Ways to Use It",
+    "What It Does",
+    "Support Status",
+    "Quick Start",
+    "Tech Stack",
+    "Programmatic Access",
+    "Flight Data",
+    "Supported By",
+    "Data Sources",
+    "Contributing",
+    "License",
+    "Author",
+    "Contributors",
+    "Security Acknowledgments",
+    "Star History"
+  ],
+  "readme": "# World Monitor\n\n[简体中文](README.zh-CN.md) | [日本語](README.ja-JP.md) | [Русский](README.ru.md)\n\n**Real-time global intelligence dashboard** — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface.\n\nThe World Monitor name and wordmark identify the official site at [www.worldmonitor.app](https://www.worldmonitor.app), so please don't present a fork as the official site.\n\n[![GitHub stars](https://img.shields.io/github/stars/koala73/worldmonitor?style=social)](https://github.com/koala73/worldmonitor/stargazers)\n[![License: AGPL v3](https://img.shields.io/badge/License-AGPL%20v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)\n[![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)\n[![Last commit](https://img.shields.io/github/last-commit/koala73/worldmonitor)](https://github.com/koala73/worldmonitor/commits/main)\n[![Latest release](https://img.shields.io/github/v/release/koala73/worldmonitor?style=flat)](https://github.com/koala73/worldmonitor/releases/latest)\n[![npm: worldmonitor](https://img.shields.io/npm/v/worldmonitor?logo=npm&label=npm)](https://www.npmjs.com/package/worldmonitor)\n[![skills.sh](https://skills.sh/b/koala73/worldmonitor)](https://skills.sh/koala73/worldmonitor)\n\n<p align=\"center\">\n  <a href=\"https://www.worldmonitor.app\"><img src=\"https://img.shields.io/badge/Web_App-worldmonitor.app-blue?style=for-the-badge&logo=googlechrome&logoColor=white\" alt=\"Web App\"></a>&nbsp;\n  <a href=\"https://tech.worldmonitor.app\"><img src=\"https://img.shields.io/badge/Tech_Variant-tech.worldmonitor.app-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white\" alt=\"Tech Variant\"></a>&nbsp;\n  <a href=\"https://finance.worldmonitor.app\"><img src=\"https://img.shields.io/badge/Finance_Variant-finance.worldmonitor.app-059669?style=for-the-badge&logo=googlechrome&logoColor=white\" alt=\"Finance Variant\"></a>&nbsp;\n  <a href=\"https://commodity.worldmonitor.app\"><img src=\"https://img.shields.io/badge/Commodity_Variant-commodity.worldmonitor.app-b45309?style=for-the-badge&logo=googlechrome&logoColor=white\" alt=\"Commodity Variant\"></a>&nbsp;\n  <a href=\"https://happy.worldmonitor.app\"><img src=\"https://img.shields.io/badge/Happy_Variant-happy.worldmonitor.app-f59e0b?style=for-the-badge&logo=googlechrome&logoColor=white\" alt=\"Happy Variant\"></a>&nbsp;\n  <a href=\"https://energy.worldmonitor.app\"><img src=\"https://img.shields.io/badge/Energy_Variant-energy.worldmonitor.app-eab308?style=for-the-badge&logo=googlechrome&logoColor=white\" alt=\"Energy Variant\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://www.npmjs.com/package/worldmonitor\"><img src=\"https://img.shields.io/npm/v/worldmonitor?style=for-the-badge&logo=npm&logoColor=white&label=npm%20i%20worldmonitor&color=CB3837\" alt=\"npm i worldmonitor\"></a>&nbsp;\n  <a href=\"https://www.worldmonitor.app/docs/cli-dashboard\"><img src=\"https://img.shields.io/badge/Terminal_Dashboard-npx%20worldmonitor-CB3837?style=for-the-badge&logo=gnometerminal&logoColor=white\" alt=\"Terminal dashboard: npx worldmonitor\"></a>&nbsp;\n  <a href=\"https://pypi.org/project/worldmonitor-sdk/\"><img src=\"https://img.shields.io/pypi/v/worldmonitor-sdk?style=for-the-badge&logo=pypi&logoColor=white&label=pip%20install%20worldmonitor-sdk&color=3775A9\" alt=\"pip install worldmonitor-sdk\"></a>&nbsp;\n  <a href=\"https://rubygems.org/gems/worldmonitor\"><img src=\"https://img.shields.io/gem/v/worldmonitor?style=for-the-badge&logo=rubygems&logoColor=white&label=gem%20install%20worldmonitor&color=E9573F\" alt=\"gem install worldmonitor\"></a>&nbsp;\n  <a href=\"https://pkg.go.dev/github.com/koala73/worldmonitor/sdk/go\"><img src=\"https://img.shields.io/badge/go%20get-sdk%2Fgo-00ADD8?style=for-the-badge&logo=go&logoColor=white\" alt=\"go get github.com/koala73/worldmonitor/sdk/go\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://www.worldmonitor.app/api/download?platform=windows-exe\"><img src=\"https://img.shields.io/badge/Download-Windows_(.exe)-0078D4?style=for-the-badge&logo=windows&logoColor=white\" alt=\"Download Windows\"></a>&nbsp;\n  <a href=\"https://www.worldmonitor.app/api/download?platform=macos-arm64\"><img src=\"https://img.shields.io/badge/Download-macOS_Apple_Silicon-000000?style=for-the-badge&logo=apple&logoColor=white\" alt=\"Download macOS ARM\"></a>&nbsp;\n  <a href=\"https://www.worldmonitor.app/api/download?platform=macos-x64\"><img src=\"https://img.shields.io/badge/Download-macOS_Intel-555555?style=for-the-badge&logo=apple&logoColor=white\" alt=\"Download macOS Intel\"></a>&nbsp;\n  <a href=\"https://www.worldmonitor.app/api/download?platform=linux-appimage\"><img src=\"https://img.shields.io/badge/Download-Linux_(.AppImage)-FCC624?style=for-the-badge&logo=linux&logoColor=black\" alt=\"Download Linux\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://www.worldmonitor.app/docs/documentation\"><strong>Documentation</strong></a> &nbsp;·&nbsp;\n  <a href=\"https://github.com/koala73/worldmonitor/releases/latest\"><strong>Releases</strong></a> &nbsp;·&nbsp;\n  <a href=\"https://www.worldmonitor.app/docs/contributing\"><strong>Contributing</strong></a>\n</p>\n\n![World Monitor Dashboard](docs/images/worldmonitor-7-mar-2026.jpg)\n\n## Ways to Use It\n\n| Surface | Get it | Docs |\n|---------|--------|------|\n| **Web app** | [worldmonitor.app](https://www.worldmonitor.app) and the tech, finance, commodity, happy and energy variants | [Getting Started](https://www.worldmonitor.app/docs/getting-started) |\n| **Desktop app** (Tauri) | Windows, macOS and Linux downloads above | [Desktop App](https://www.worldmonitor.app/docs/desktop-app) |\n| **Terminal dashboard** | `npx worldmonitor` | [Terminal Dashboard](https://www.worldmonitor.app/docs/cli-dashboard) |\n| **CLI** | `npm install -g worldmonitor` or `brew install worldmonitor` | [Command-Line Client](https://www.worldmonitor.app/docs/cli) |\n| **SDKs** | Python `worldmonitor-sdk`, Ruby `worldmonitor`, Go `sdk/go` | [SDKs](https://www.worldmonitor.app/docs/sdks) |\n| **MCP server** | `https://worldmonitor.app/mcp` | [MCP Overview](https://www.worldmonitor.app/docs/mcp-overview) |\n\nThe terminal dashboard runs the same live data in your shell: world map, news, markets, conflict, military flights, cyber, climate, prediction markets and live TV, with mouse support and colour themes. No API key needed.\n\n![World Monitor terminal dashboard](docs/images/tui/overview.webp)\n\n---\n\n## What It Does\n\n- **Curated news feeds** across global and regional categories, AI-synthesized into briefs\n- **Dual map engine** — 3D globe (globe.gl) and WebGL flat map (deck.gl) with a shared map-layer catalog\n- **Panel inventory** — concrete panel implementations across specialized variants\n- **Cross-stream correlation** — military, economic, disaster, and escalation signal convergence\n- **[Country Instability Index (CII)](https://www.worldmonitor.app/country-instability-index/)** — live CII v14 scores, bands, and approximate 24-hour movement for 31 Tier-1 countries\n- **Finance radar** — stock exchanges, commodities, crypto, and a market composite\n- **Local AI** — run everything with Ollama, no API keys required\n- **Site variants** from a single codebase (world, tech, finance, commodity, happy, energy)\n- **Native desktop app** (Tauri 2) for macOS, Windows, and Linux\n- **Multilingual UI** with native-language feeds and RTL support\n\nFor the full feature list, architecture, data sources, and algorithms, see the **[documentation](https://www.worldmonitor.app/docs/documentation)**.\n\n---\n\n## Support Status\n\nAll site variants and desktop binaries are built from a single codebase and ship from the same release process. The table below clarifies maintenance status so you know which surfaces are safe to depend on.\n\n| Surface | Status | Notes |\n|---------|--------|-------|\n| `worldmonitor.app`, `tech.`, `finance.`, `commodity.`, `happy.`, `energy.` | Stable | Public deployments built from this repo, actively maintained |\n| Desktop binaries (Windows / macOS Apple Silicon / macOS Intel / Linux AppImage x64 and ARM64) | Stable | One Tauri binary for every variant — install World Monitor and switch to tech, finance, commodity, energy, or happy in-app. There is deliberately no per-variant download |\n| `worldmonitor` npm package (terminal dashboard and CLI) | Stable | Published from [`cli/`](cli/) on every `cli-v*` tag |\n\nIssues filed against any of the above are triaged from the same backlog — see the [issues board](https://github.com/koala73/worldmonitor/issues) for currently-open work.\n\n---\n\n## Quick Start\n\n**One-line install** (self-host the full stack with Docker — dashboard, Redis, AIS relay, seeded public data):\n\n```bash\ncurl -fsSL https://www.worldmonitor.app/install.sh | bash\n```\n\nThis clones into `./worldmonitor` (or reuses your checkout), generates the required secrets, starts the stack, and seeds data. Then open [localhost:3000](http://localhost:3000). Options: `--dir`, `--port`, `--no-seed`, `--no-build`, passed after `bash -s --` (see `scripts/install.sh --help`). API keys are optional. Details, production notes, and uninstall: [SELF_HOSTING.md](./SELF_HOSTING.md).\n\n**Local development** (hot-reload Vite server):\n\nRequires Node.js 24, the version pinned in `.nvmrc`. Distribution packages are often older. Debian 12 and Raspberry Pi OS ship Node.js 18 with npm 9.2.0, where `npm install` stops with `Invalid comparator: file:vendor/braces`. Install Node.js 24 with [nvm](https://github.com/nvm-sh/nvm) (`nvm install` inside the checkout reads `.nvmrc`) or from [nodejs.org](https://nodejs.org/en/download).\n\n```bash\ngit clone https://github.com/koala73/worldmonitor.git\ncd worldmonitor\nnpm install\nnpm run dev\n```\n\nOpen [localhost:3000](http://localhost:3000) (override the port with `DEV_PORT` in `.env.local`). The app runs with no environment variables.\n\nFeature-specific data sources may require credentials. See `.env.example` for the full list.\n\nFor variant-specific development:\n\n```bash\nnpm run dev:tech       # tech.worldmonitor.app\nnpm run dev:finance    # finance.worldmonitor.app\nnpm run dev:commodity  # commodity.worldmonitor.app\nnpm run dev:happy      # happy.worldmonitor.app\nnpm run dev:energy     # energy.worldmonitor.app\n```\n\nSee the **[self-hosting guide](https://www.worldmonitor.app/docs/getting-started)** for deployment options (Vercel, Docker, static).\n\n---\n\n## Tech Stack\n\n| Category | Technologies |\n|----------|-------------|\n| **Frontend** | Vanilla TypeScript, Vite, globe.gl + Three.js, deck.gl + MapLibre GL |\n| **Desktop** | Tauri 2 (Rust) with Node.js sidecar |\n| **AI/ML** | Ollama / OpenRouter, Transformers.js (browser-side) |\n| **API Contracts** | Protocol Buffers and sebuf HTTP annotations |\n| **Deployment** | Vercel Edge Functions, Railway relay, Tauri, PWA |\n| **Caching** | Redis (Upstash), 3-tier cache, CDN, service worker |\n\nFull stack details in the **[architecture docs](https://www.worldmonitor.app/docs/architecture)**.\n\n---\n\n## Programmatic Access\n\nWorld Monitor is built for agents and scripts as well as browsers:\n\n- **MCP server** — `https://worldmonitor.app/mcp` (Streamable HTTP). Public `tools/list`; `tools/call` authenticates with a `X-WorldMonitor-Key` header or OAuth.\n  The server also publishes its Agent Skills through the draft `io.modelcontextprotocol/skills` extension (`skills/list`, `skills/get`, and `skill://…` resource reads).\n- **Google Antigravity and Gemini listing preparation** — install the bundled Antigravity plugin (`.antigravity-plugin/plugin.json` + `mcp_config.json`) with `agy plugin install ./worldmonitor`. Gemini custom apps and Connected Apps sign in through Google's OAuth callbacks. See [Gemini and Antigravity](https://www.worldmonitor.app/docs/gemini-antigravity).\n- **REST API** — base `https://api.worldmonitor.app`, described by the [OpenAPI spec](https://worldmonitor.app/openapi.yaml).\n- **CLI** — the official [`worldmonitor`](https://www.npmjs.com/package/worldmonitor) npm package (source in [`cli/`](cli/)). Run it with no arguments in a terminal for the [terminal dashboard](https://www.worldmonitor.app/docs/cli-dashboard):\n\n  ```sh\n  npx worldmonitor tools          # run ad-hoc — list every MCP tool (no key needed)\n  npm install -g worldmonitor     # or install the `worldmonitor` (alias `wm`) command\n  brew install worldmonitor       # or install it with Homebrew\n  worldmonitor risk IR --api-key wm_xxx\n  ```\n\n- **SDKs** — official zero-dependency client libraries mirroring the CLI: Python [`worldmonitor-sdk`](https://pypi.org/project/worldmonitor-sdk/) (source in [`sdk/python/`](sdk/python/)), Ruby [`worldmonitor`](https://rubygems.org/gems/worldmonitor) ([`sdk/ruby/`](sdk/ruby/)), Go [`github.com/koala73/worldmonitor/sdk/go`](https://pkg.go.dev/github.com/koala73/worldmonitor/sdk/go) ([`sdk/go/`](sdk/go/)). Guide: [worldmonitor.app/docs/sdks](https://www.worldmonitor.app/docs/sdks).\n\nAgent discovery files: [`llms.txt`](https://worldmonitor.app/llms.txt) · [agent-skills manifest](https://worldmonitor.app/.well-known/agent-skills/index.json) · [api-catalog](https://worldmonitor.app/.well-known/api-catalog). Get an API key at [worldmonitor.app/pro](https://www.worldmonitor.app/pro).\n\n---\n\n## Flight Data\n\nFlight data provided graciously by [Wingbits](https://wingbits.com?utm_source=worldmonitor&utm_medium=referral&utm_campaign=worldmonitor), the most advanced ADS-B flight data solution.\n\n---\n\n## Supported By\n\nWorld Monitor's web app and API run on [Vercel](https://vercel.com?utm_source=worldmonitor&utm_medium=referral&utm_campaign=worldmonitor). Thank you to Vercel for their generous support of the project.\n\n---\n\n## Data Sources\n\nWorldMonitor aggregates attributed upstream sources across geopolitics, finance, energy, climate, aviation, cyber, military, infrastructure, and news intelligence. Curated feeds and freshness-tracked source groups are published in the full [data sources catalog](https://www.worldmonitor.app/docs/data-sources), with provider, feed-tier, license-posture, and collection-method details.\n\n---\n\n## Contributing\n\nContributions welcome! See [CONTRIBUTING.md](./CONTRIBUTING.md) for guidelines.\n\n```bash\nnpm run typecheck        # Type checking\nnpm run build:full       # Production build\n```\n\n---\n\n## License\n\n**AGPL-3.0-only** for the source code. Commercial use is permitted under the AGPL when you comply with its copyleft and source-availability terms.\n\n| Use Case | Allowed? |\n|----------|----------|\n| Personal / research / educational | Yes, under AGPL-3.0-only |\n| Self-hosted instance | Yes, under AGPL-3.0-only |\n| Fork and modify | Yes, share source under AGPL-3.0-only when required |\n| Commercial use / SaaS | Yes, under AGPL-3.0-only when you comply with AGPL obligations |\n| Private-source proprietary use or official branding rights | Separate commercial or trademark permission needed |\n\nSee [LICENSE](LICENSE) for the full code license and [docs/license.mdx](docs/license.mdx) for a plain-language summary. Commercial licensing is available as an alternative option for teams that need non-AGPL terms.\n\nCopyright (C) 2026 Elie Habib. All rights reserved.\n\n---\n\n## Author\n\n**Elie Habib** — [GitHub](https://github.com/koala73)\n\n## Contributors\n\n<a href=\"https://github.com/koala73/worldmonitor/graphs/contributors\">\n  <img src=\"https://contrib.rocks/image?repo=koala73/worldmonitor\" />\n</a>\n\n## Security Acknowledgments\n\nWe thank the following researchers for responsibly disclosing security issues:\n\n- **Cody Richard** — Disclosed three security findings covering IPC command exposure, renderer-to-sidecar trust boundary analysis, and fetch patch credential injection architecture (2026)\n\nSee our [Security Policy](./SECURITY.md) for responsible disclosure guidelines.\n\n---\n\n<p align=\"center\">\n  <a href=\"https://www.worldmonitor.app\">worldmonitor.app</a> &nbsp;·&nbsp;\n  <a href=\"https://www.worldmonitor.app/docs/documentation\">docs.worldmonitor.app</a> &nbsp;·&nbsp;\n  <a href=\"https://finance.worldmonitor.app\">finance.worldmonitor.app</a> &nbsp;·&nbsp;\n  <a href=\"https://commodity.worldmonitor.app\">commodity.worldmonitor.app</a>\n</p>\n\n## Star History\n\n<a href=\"https://star-history.dera.page/#koala73/worldmonitor&type=Date\">\n <picture>\n   <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://star-history.dera.page/svg?repos=koala73/worldmonitor&type=Date&theme=dark\" />\n   <img alt=\"Star History Chart\" src=\"https://star-history.dera.page/svg?repos=koala73/worldmonitor&type=Date\" />\n </picture>\n</a>\n",
+  "skills": [
+    {
+      "path": ".agents/skills/add-data-source/SKILL.md",
+      "name": "add-data-source",
+      "description": "Add a new WorldMonitor data source or map layer end to end — Railway seeder, Redis seed-meta and health registration, RPC, service, layer toggle, source attribution, and docs. Use when integrating a new API or dataset, adding a seed-*.mjs worker, or adding a map layer."
+    },
+    {
+      "path": ".agents/skills/add-rpc-endpoint/SKILL.md",
+      "name": "add-rpc-endpoint",
+      "description": "Add a WorldMonitor JSON API endpoint as a sebuf RPC — proto definition, make generate, handler, gateway, client wrapper, and contract checks. Use when adding or changing an RPC method or service, or when tempted to add a standalone api/*.js or api/*.ts data endpoint."
+    },
+    {
+      "path": ".agents/skills/add-rss-feed/SKILL.md",
+      "name": "add-rss-feed",
+      "description": "Add or change a WorldMonitor news/RSS feed — catalog entry, RSS proxy allowlist mirrors, source tier, propaganda-risk review, and attribution. Use when adding a feed URL, a publisher, or a domain that the RSS proxy must fetch."
+    },
+    {
+      "path": ".agents/skills/review-worldmonitor-change/SKILL.md",
+      "name": "review-worldmonitor-change",
+      "description": "Review a WorldMonitor diff or PR with the repo's review lenses (TypeScript quality, security, performance, architecture, simplicity) and its key code patterns. Use when asked to review a change, self-review before opening a PR, or check a branch against WorldMonitor conventions. Read-only unless the user asks for fixes."
+    },
+    {
+      "path": ".agents/skills/sentry-triage/SKILL.md",
+      "name": "sentry-triage",
+      "description": "Triage WorldMonitor Sentry issues — classify unresolved events as noise, already-fixed, product bugs, or needs-human; optionally ship a tested fix. Use when the user says triage Sentry, pastes a WORLDMONITOR-* ID or sentry.io URL, or asks to investigate production errors."
+    },
+    {
+      "path": ".agents/skills/verify-worldmonitor/SKILL.md",
+      "name": "verify-worldmonitor",
+      "description": "Verify WorldMonitor dashboard behavior with existing browser tests or a scoped manual drive. Use for panels, map layers, settings, search, country briefs, boot, or dashboard screenshots."
+    },
+    {
+      "path": "claude-plugin/skills/chokepoint-check/SKILL.md",
+      "name": "chokepoint-check",
+      "description": "Check shipping disruption at maritime chokepoints such as Hormuz, Suez, Bab el-Mandeb, Malacca and Panama - vessel transits today, week-over-week change, risk level and incidents - from World Monitor. Use when the user asks whether a strait or canal is disrupted, congested or safe for shipping."
+    },
+    {
+      "path": "claude-plugin/skills/conflict-pulse/SKILL.md",
+      "name": "conflict-pulse",
+      "description": "Report active armed-conflict and unrest events with fatalities, dates and locations, alongside alert-flagged news for the same place, from World Monitor. Use when the user asks where fighting is happening, about a specific war or unrest, or for a conflict update on a country or region."
+    },
+    {
+      "path": "claude-plugin/skills/country-briefing/SKILL.md",
+      "name": "country-briefing",
+      "description": "Build a country risk briefing from World Monitor - instability score and its components, travel advisory, sanctions exposure, an AI-written assessment with citations, and IMF macro indicators. Use when the user asks how risky or stable a country is, or wants a briefing on one country."
+    },
+    {
+      "path": "claude-plugin/skills/hazard-watch/SKILL.md",
+      "name": "hazard-watch",
+      "description": "List recent significant earthquakes, active wildfires and other natural hazard events worldwide or near a place, from World Monitor's USGS, NRCan and NASA FIRMS feeds. Use when the user asks about recent earthquakes, wildfires, storms or other natural disasters."
+    },
+    {
+      "path": "claude-plugin/skills/market-snapshot/SKILL.md",
+      "name": "market-snapshot",
+      "description": "Give a market snapshot from World Monitor - equity, commodity and crypto movers, sector performance and the Fear and Greed index - with quote times. Use when the user asks how markets are doing, for the biggest movers, or for a pre-market or end-of-day summary."
+    },
+    {
+      "path": "claude-plugin/skills/world-brief/SKILL.md",
+      "name": "world-brief",
+      "description": "Summarize the main global developments right now from World Monitor's hourly, source-checked world brief. Use when the user asks what is happening in the world today, for the top headlines, or for a morning news briefing."
+    },
+    {
+      "path": "public/.well-known/agent-skills/assess-energy-shock/SKILL.md",
+      "name": "assess-energy-shock",
+      "description": "Model oil or gas supply shock exposure for a country and chokepoint. Use when the user asks how an energy disruption could affect fuel supply, strategic cover, or product deficits."
+    },
+    {
+      "path": "public/.well-known/agent-skills/check-airport-delays/SKILL.md",
+      "name": "check-airport-delays",
+      "description": "Retrieve current airport delay and cancellation alerts worldwide — delay type, severity, average delay minutes, and affected-flight percentages per airport. Use when the user asks whether an airport is delayed, disrupted, or experiencing cancellations."
+    },
+    {
+      "path": "public/.well-known/agent-skills/check-chokepoint-status/SKILL.md",
+      "name": "check-chokepoint-status",
+      "description": "Retrieve live disruption status for the 13 monitored maritime chokepoints (Suez, Hormuz, Malacca, Bab el-Mandeb, Panama, and more). Use when the user asks whether a strait or canal is disrupted, congested, or safe for shipping right now."
+    },
+    {
+      "path": "public/.well-known/agent-skills/check-country-risk/SKILL.md",
+      "name": "check-country-risk",
+      "description": "Retrieve composite country risk intelligence — Country Instability Index (CII), travel advisory level, and active sanctions exposure — for one country by ISO code. Use when the user asks how risky or unstable a country is right now."
+    },
+    {
+      "path": "public/.well-known/agent-skills/check-forecast-signals/SKILL.md",
+      "name": "check-forecast-signals",
+      "description": "Retrieve probabilistic forecasts and their scorecard context. Use when the user asks what World Monitor is forecasting, how probabilities shifted, or how calibrated the forecasts are."
+    },
+    {
+      "path": "public/.well-known/agent-skills/check-sanctions-pressure/SKILL.md",
+      "name": "check-sanctions-pressure",
+      "description": "Retrieve normalized OFAC sanctions pressure — designation summaries, recent additions, and per-country/per-program aggregates including sanctioned vessels and aircraft. Use when the user asks which countries or programs face sanctions pressure, or what was recently designated."
+    },
+    {
+      "path": "public/.well-known/agent-skills/compare-macro-history/SKILL.md",
+      "name": "compare-macro-history",
+      "description": "Compare CPI, interest rates and sovereign yield histories from seeded official reports. Use for inflation or rate trends; preserve country provenance, index base, frequency, yield measure and missing readings."
+    },
+    {
+      "path": "public/.well-known/agent-skills/fetch-country-brief/SKILL.md",
+      "name": "fetch-country-brief",
+      "description": "Open the WorldMonitor country interface in a UI-capable MCP host. Use the text assessment endpoint for explicit text-only requests or clients without embedded UI."
+    },
+    {
+      "path": "public/.well-known/agent-skills/fetch-news-digest/SKILL.md",
+      "name": "fetch-news-digest",
+      "description": "Retrieve the pre-aggregated digest of World Monitor's curated news feeds, bucketed by category, with per-article threat classification and alert flags. Use when the user asks what's in the news right now, wants headlines by topic, or needs a current-events sweep."
+    },
+    {
+      "path": "public/.well-known/agent-skills/fetch-resilience-score/SKILL.md",
+      "name": "fetch-resilience-score",
+      "description": "Retrieve the composite country resilience score (0-100) and its domain/pillar breakdown for a single country. Use when the user asks how resilient a country is, or wants its numeric resilience score, trend, or per-domain breakdown."
+    },
+    {
+      "path": "public/.well-known/agent-skills/get-market-quotes/SKILL.md",
+      "name": "get-market-quotes",
+      "description": "Retrieve real-time equity, index, and ETF quotes with price, change, and sparkline history. Use when the user asks for current market prices, how a ticker is doing, or a quick market snapshot."
+    },
+    {
+      "path": "public/.well-known/agent-skills/get-prediction-markets/SKILL.md",
+      "name": "get-prediction-markets",
+      "description": "Retrieve active prediction-market contracts (Polymarket) with live yes-price probabilities, volume, and close dates, filterable by category or keyword. Use when the user asks what the market odds are on a geopolitical, economic, or election outcome."
+    },
+    {
+      "path": "public/.well-known/agent-skills/lookup-bilateral-tariff/SKILL.md",
+      "name": "lookup-bilateral-tariff",
+      "description": "Look up the applied tariff on one HS6 product imported by one country from another (MFN, partner-specific preferential, and the best available applied rate), from UNCTAD TRAINS via World Bank WITS. Use when the user asks what duty a specific product pays between two specific countries."
+    },
+    {
+      "path": "public/.well-known/agent-skills/lookup-us-import-duty/SKILL.md",
+      "name": "lookup-us-import-duty",
+      "description": "Look up the current US import duty on one HTS product from one country — the HTS column rate (MFN, trade-agreement or column 2) plus the Section 301 and 232 duties in chapter 99 — from the live USITC Harmonized Tariff Schedule. Use when the user asks what the US charges today on a product from a specific country, including China tariffs and other additional duties."
+    },
+    {
+      "path": "public/.well-known/agent-skills/monitor-energy-disruptions/SKILL.md",
+      "name": "monitor-energy-disruptions",
+      "description": "Retrieve the curated energy disruption event log for pipelines and storage facilities. Use when the user asks what energy assets are disrupted, sanctioned, offline, or under watch."
+    },
+    {
+      "path": "public/.well-known/agent-skills/monitor-health-alerts/SKILL.md",
+      "name": "monitor-health-alerts",
+      "description": "Retrieve disease outbreak alerts and PM2.5 air-quality health warnings. Use when the user asks about current public-health risks in a country, city, or region."
+    },
+    {
+      "path": "public/.well-known/agent-skills/monitor-internet-outages/SKILL.md",
+      "name": "monitor-internet-outages",
+      "description": "Retrieve detected internet outages (Cloudflare Radar) with country, cause, severity, and time bounds. Use when the user asks whether a country's internet is down, throttled, or experiencing a shutdown."
+    },
+    {
+      "path": "public/.well-known/agent-skills/monitor-supply-chain-stress/SKILL.md",
+      "name": "monitor-supply-chain-stress",
+      "description": "Retrieve current shipping market stress from carrier and freight indicators. Use when the user asks whether supply chains or container shipping are under pressure right now."
+    },
+    {
+      "path": "public/.well-known/agent-skills/monitor-webcams/SKILL.md",
+      "name": "monitor-webcams",
+      "description": "Discover webcams and recent visual context in a map viewport and resolve thumbnails or player URLs. Use when the user asks for visual context near a location, route, border, port, or city."
+    },
+    {
+      "path": "public/.well-known/agent-skills/prepare-travel-risk-assessment/SKILL.md",
+      "name": "prepare-travel-risk-assessment",
+      "description": "Draft a sourced travel risk assessment for an itinerary of up to 6 countries, for an analyst to review and finish. Use when the user is planning a trip or a duty-of-care review and needs government advice, security, hazards, health, airport and outage findings with a source and date on each."
+    },
+    {
+      "path": "public/.well-known/agent-skills/research-stocks/SKILL.md",
+      "name": "research-stocks",
+      "description": "Read current stock research, technical backtests, saved analyses or saved backtests. Use for a named ticker or watchlist research history; preserve source dates, model limitations and risk factors."
+    },
+    {
+      "path": "public/.well-known/agent-skills/scan-cyber-threats/SKILL.md",
+      "name": "scan-cyber-threats",
+      "description": "Retrieve active cyber-threat intelligence — malware IOCs, C2 infrastructure, and CISA known-exploited vulnerabilities — filterable by type, source, and severity. Use when the user asks about current cyber threats, IOCs, or actively exploited CVEs."
+    },
+    {
+      "path": "public/.well-known/agent-skills/trace-trade-flows/SKILL.md",
+      "name": "trace-trade-flows",
+      "description": "Retrieve strategic UN Comtrade commodity flows with anomaly flags. Use when the user asks who trades a critical commodity, which flows changed sharply, or how trade exposure is shifting."
+    },
+    {
+      "path": "public/.well-known/agent-skills/track-climate-hazards/SKILL.md",
+      "name": "track-climate-hazards",
+      "description": "Retrieve climate-relevant disaster events, anomalies, and climate news. Use when the user asks about floods, cyclones, droughts, heatwaves, wildfires, or climate disruption."
+    },
+    {
+      "path": "public/.well-known/agent-skills/track-conflict-events/SKILL.md",
+      "name": "track-conflict-events",
+      "description": "Retrieve geolocated armed-conflict events (UCDP) with parties, fatality estimates, and violence type, filterable by country and date range. Use when the user asks about recent fighting, attacks, or conflict activity in a country or region."
+    },
+    {
+      "path": "public/.well-known/agent-skills/track-earthquakes/SKILL.md",
+      "name": "track-earthquakes",
+      "description": "Retrieve recent earthquakes (USGS) with magnitude, depth, location, and a concern score that flags proximity to nuclear test sites. Use when the user asks about recent seismic activity or whether an earthquake was natural."
+    },
+    {
+      "path": "public/.well-known/agent-skills/track-military-flights/SKILL.md",
+      "name": "track-military-flights",
+      "description": "Retrieve tracked military aircraft positions (OpenSky + Wingbits) with callsign, type, operator, altitude, and activity clusters, filterable by bounding box, operator, and aircraft type. Use when the user asks about military air activity in a region."
+    },
+    {
+      "path": "public/.well-known/agent-skills/track-tariff-trends/SKILL.md",
+      "name": "track-tariff-trends",
+      "description": "Retrieve a country's average applied tariff over time — the MFN rate on all products, or the rate it applies on goods from one partner and/or in one product group — plus the optional US effective tariff rate. Use when the user asks how a country's tariffs have changed, or what it charges another country on average. For one product between two countries, use lookup-bilateral-tariff."
+    },
+    {
+      "path": "public/.well-known/agent-skills/track-unrest-events/SKILL.md",
+      "name": "track-unrest-events",
+      "description": "Retrieve seeded protest, riot, strike, and civil unrest events. Use when the user asks whether social unrest is occurring in a country or over a recent time window."
+    },
+    {
+      "path": "public/.well-known/agent-skills/track-vessel-traffic/SKILL.md",
+      "name": "track-vessel-traffic",
+      "description": "Retrieve a point-in-time AIS vessel-traffic snapshot with disruption candidates and optional tanker overlay, filterable by bounding box. Use when the user asks what ships are in an area, or whether maritime traffic is disrupted."
+    },
+    {
+      "path": "skills/assess-energy-shock/SKILL.md",
+      "name": "assess-energy-shock",
+      "description": "Model oil or gas supply shock exposure for a country and chokepoint. Use when the user asks how an energy disruption could affect fuel supply, strategic cover, or product deficits."
+    },
+    {
+      "path": "skills/check-airport-delays/SKILL.md",
+      "name": "check-airport-delays",
+      "description": "Retrieve current airport delay and cancellation alerts worldwide — delay type, severity, average delay minutes, and affected-flight percentages per airport. Use when the user asks whether an airport is delayed, disrupted, or experiencing cancellations."
+    },
+    {
+      "path": "skills/check-chokepoint-status/SKILL.md",
+      "name": "check-chokepoint-status",
+      "description": "Retrieve live disruption status for the 13 monitored maritime chokepoints (Suez, Hormuz, Malacca, Bab el-Mandeb, Panama, and more). Use when the user asks whether a strait or canal is disrupted, congested, or safe for shipping right now."
+    },
+    {
+      "path": "skills/check-country-risk/SKILL.md",
+      "name": "check-country-risk",
+      "description": "Retrieve composite country risk intelligence — Country Instability Index (CII), travel advisory level, and active sanctions exposure — for one country by ISO code. Use when the user asks how risky or unstable a country is right now."
+    },
+    {
+      "path": "skills/check-forecast-signals/SKILL.md",
+      "name": "check-forecast-signals",
+      "description": "Retrieve probabilistic forecasts and their scorecard context. Use when the user asks what World Monitor is forecasting, how probabilities shifted, or how calibrated the forecasts are."
+    },
+    {
+      "path": "skills/check-sanctions-pressure/SKILL.md",
+      "name": "check-sanctions-pressure",
+      "description": "Retrieve normalized OFAC sanctions pressure — designation summaries, recent additions, and per-country/per-program aggregates including sanctioned vessels and aircraft. Use when the user asks which countries or programs face sanctions pressure, or what was recently designated."
+    },
+    {
+      "path": "skills/compare-macro-history/SKILL.md",
+      "name": "compare-macro-history",
+      "description": "Compare CPI, interest rates and sovereign yield histories from seeded official reports. Use for inflation or rate trends; preserve country provenance, index base, frequency, yield measure and missing readings."
+    },
+    {
+      "path": "skills/fetch-country-brief/SKILL.md",
+      "name": "fetch-country-brief",
+      "description": "Open the WorldMonitor country interface in a UI-capable MCP host. Use the text assessment endpoint for explicit text-only requests or clients without embedded UI."
+    },
+    {
+      "path": "skills/fetch-news-digest/SKILL.md",
+      "name": "fetch-news-digest",
+      "description": "Retrieve the pre-aggregated digest of World Monitor's curated news feeds, bucketed by category, with per-article threat classification and alert flags. Use when the user asks what's in the news right now, wants headlines by topic, or needs a current-events sweep."
+    },
+    {
+      "path": "skills/fetch-resilience-score/SKILL.md",
+      "name": "fetch-resilience-score",
+      "description": "Retrieve the composite country resilience score (0-100) and its domain/pillar breakdown for a single country. Use when the user asks how resilient a country is, or wants its numeric resilience score, trend, or per-domain breakdown."
+    },
+    {
+      "path": "skills/get-market-quotes/SKILL.md",
+      "name": "get-market-quotes",
+      "description": "Retrieve real-time equity, index, and ETF quotes with price, change, and sparkline history. Use when the user asks for current market prices, how a ticker is doing, or a quick market snapshot."
+    },
+    {
+      "path": "skills/get-prediction-markets/SKILL.md",
+      "name": "get-prediction-markets",
+      "description": "Retrieve active prediction-market contracts (Polymarket) with live yes-price probabilities, volume, and close dates, filterable by category or keyword. Use when the user asks what the market odds are on a geopolitical, economic, or election outcome."
+    },
+    {
+      "path": "skills/lookup-bilateral-tariff/SKILL.md",
+      "name": "lookup-bilateral-tariff",
+      "description": "Look up the applied tariff on one HS6 product imported by one country from another (MFN, partner-specific preferential, and the best available applied rate), from UNCTAD TRAINS via World Bank WITS. Use when the user asks what duty a specific product pays between two specific countries."
+    },
+    {
+      "path": "skills/lookup-us-import-duty/SKILL.md",
+      "name": "lookup-us-import-duty",
+      "description": "Look up the current US import duty on one HTS product from one country — the HTS column rate (MFN, trade-agreement or column 2) plus the Section 301 and 232 duties in chapter 99 — from the live USITC Harmonized Tariff Schedule. Use when the user asks what the US charges today on a product from a specific country, including China tariffs and other additional duties."
+    },
+    {
+      "path": "skills/monitor-energy-disruptions/SKILL.md",
+      "name": "monitor-energy-disruptions",
+      "description": "Retrieve the curated energy disruption event log for pipelines and storage facilities. Use when the user asks what energy assets are disrupted, sanctioned, offline, or under watch."
+    },
+    {
+      "path": "skills/monitor-health-alerts/SKILL.md",
+      "name": "monitor-health-alerts",
+      "description": "Retrieve disease outbreak alerts and PM2.5 air-quality health warnings. Use when the user asks about current public-health risks in a country, city, or region."
+    },
+    {
+      "path": "skills/monitor-internet-outages/SKILL.md",
+      "name": "monitor-internet-outages",
+      "description": "Retrieve detected internet outages (Cloudflare Radar) with country, cause, severity, and time bounds. Use when the user asks whether a country's internet is down, throttled, or experiencing a shutdown."
+    },
+    {
+      "path": "skills/monitor-supply-chain-stress/SKILL.md",
+      "name": "monitor-supply-chain-stress",
+      "description": "Retrieve current shipping market stress from carrier and freight indicators. Use when the user asks whether supply chains or container shipping are under pressure right now."
+    },
+    {
+      "path": "skills/monitor-webcams/SKILL.md",
+      "name": "monitor-webcams",
+      "description": "Discover webcams and recent visual context in a map viewport and resolve thumbnails or player URLs. Use when the user asks for visual context near a location, route, border, port, or city."
+    },
+    {
+      "path": "skills/prepare-travel-risk-assessment/SKILL.md",
+      "name": "prepare-travel-risk-assessment",
+      "description": "Draft a sourced travel risk assessment for an itinerary of up to 6 countries, for an analyst to review and finish. Use when the user is planning a trip or a duty-of-care review and needs government advice, security, hazards, health, airport and outage findings with a source and date on each."
+    },
+    {
+      "path": "skills/research-stocks/SKILL.md",
+      "name": "research-stocks",
+      "description": "Read current stock research, technical backtests, saved analyses or saved backtests. Use for a named ticker or watchlist research history; preserve source dates, model limitations and risk factors."
+    },
+    {
+      "path": "skills/scan-cyber-threats/SKILL.md",
+      "name": "scan-cyber-threats",
+      "description": "Retrieve active cyber-threat intelligence — malware IOCs, C2 infrastructure, and CISA known-exploited vulnerabilities — filterable by type, source, and severity. Use when the user asks about current cyber threats, IOCs, or actively exploited CVEs."
+    },
+    {
+      "path": "skills/trace-trade-flows/SKILL.md",
+      "name": "trace-trade-flows",
+      "description": "Retrieve strategic UN Comtrade commodity flows with anomaly flags. Use when the user asks who trades a critical commodity, which flows changed sharply, or how trade exposure is shifting."
+    },
+    {
+      "path": "skills/track-climate-hazards/SKILL.md",
+      "name": "track-climate-hazards",
+      "description": "Retrieve climate-relevant disaster events, anomalies, and climate news. Use when the user asks about floods, cyclones, droughts, heatwaves, wildfires, or climate disruption."
+    },
+    {
+      "path": "skills/track-conflict-events/SKILL.md",
+      "name": "track-conflict-events",
+      "description": "Retrieve geolocated armed-conflict events (UCDP) with parties, fatality estimates, and violence type, filterable by country and date range. Use when the user asks about recent fighting, attacks, or conflict activity in a country or region."
+    },
+    {
+      "path": "skills/track-earthquakes/SKILL.md",
+      "name": "track-earthquakes",
+      "description": "Retrieve recent earthquakes (USGS) with magnitude, depth, location, and a concern score that flags proximity to nuclear test sites. Use when the user asks about recent seismic activity or whether an earthquake was natural."
+    },
+    {
+      "path": "skills/track-military-flights/SKILL.md",
+      "name": "track-military-flights",
+      "description": "Retrieve tracked military aircraft positions (OpenSky + Wingbits) with callsign, type, operator, altitude, and activity clusters, filterable by bounding box, operator, and aircraft type. Use when the user asks about military air activity in a region."
+    },
+    {
+      "path": "skills/track-tariff-trends/SKILL.md",
+      "name": "track-tariff-trends",
+      "description": "Retrieve a country's average applied tariff over time — the MFN rate on all products, or the rate it applies on goods from one partner and/or in one product group — plus the optional US effective tariff rate. Use when the user asks how a country's tariffs have changed, or what it charges another country on average. For one product between two countries, use lookup-bilateral-tariff."
+    },
+    {
+      "path": "skills/track-unrest-events/SKILL.md",
+      "name": "track-unrest-events",
+      "description": "Retrieve seeded protest, riot, strike, and civil unrest events. Use when the user asks whether social unrest is occurring in a country or over a recent time window."
+    },
+    {
+      "path": "skills/track-vessel-traffic/SKILL.md",
+      "name": "track-vessel-traffic",
+      "description": "Retrieve a point-in-time AIS vessel-traffic snapshot with disruption candidates and optional tanker overlay, filterable by bounding box. Use when the user asks what ships are in an area, or whether maritime traffic is disrupted."
+    }
+  ],
+  "hash_readme": "07fd55b7550766ca",
+  "hash_tree": "d3f4bbd3402e256a",
+  "fetched_at": "2026-11-19T06:22:10Z"
+}

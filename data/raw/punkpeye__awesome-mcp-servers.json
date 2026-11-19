@@ -1,0 +1,42 @@
+{
+  "full_name": "punkpeye/awesome-mcp-servers",
+  "owner": "punkpeye",
+  "name": "awesome-mcp-servers",
+  "url": "https://github.com/punkpeye/awesome-mcp-servers",
+  "description": "A collection of MCP servers.",
+  "stars": 98127,
+  "language": null,
+  "topics": [
+    "ai",
+    "mcp"
+  ],
+  "pushed_at": "2026-11-17T05:21:40Z",
+  "updated_at": "2026-11-19T06:18:11Z",
+  "default_branch": "main",
+  "homepage": "https://glama.ai/mcp/servers",
+  "license": "MIT",
+  "fork": false,
+  "archived": false,
+  "top_level_dirs": [
+    ".github"
+  ],
+  "top_level_files": [
+    ".gitignore",
+    "CONTRIBUTING.md",
+    "LICENSE",
+    "README-fa-ir.md",
+    "README-ja.md",
+    "README-ko.md",
+    "README-pt_BR.md",
+    "README-th.md",
+    "README-zh.md",
+    "README-zh_TW.md",
+    "README.md"
+  ],
+  "readme_headings": [],
+  "readme": "",
+  "skills": [],
+  "hash_readme": "e3b0c44298fc1c14",
+  "hash_tree": "a91475e1518df4a5",
+  "fetched_at": "2026-11-19T06:21:26Z"
+}

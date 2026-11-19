@@ -1,0 +1,269 @@
+{
+  "repo": "ollama/ollama",
+  "category": "models",
+  "parts": [
+    "README › Download",
+    "README › Chat with a model",
+    "README › Coding",
+    "cmd / app",
+    "api / server",
+    "openai / anthropic",
+    "llama / mlx / mlxrunner",
+    "model / create",
+    "README › Community Integrations"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Gemma, Qwen, DeepSeek, Kimi gibi açık modelleri kendi bilgisayarında tek komutla indirip çalıştıran araç",
+      "when": "Verini internete göndermeden yerel bir yapay zekâ modeli kullanmak istediğinde",
+      "contents": [
+        {
+          "purpose": "macOS, Windows, Linux ve Docker için kurulum",
+          "example": "curl -fsSL https://ollama.com/install.sh | sh"
+        },
+        {
+          "purpose": "Bir modeli indirip terminalde sohbet etme",
+          "example": "ollama run gemma4"
+        },
+        {
+          "purpose": "Ollama'yı Claude Code, Codex, OpenCode gibi kodlama ajanlarına bağlama",
+          "example": "ollama launch claude"
+        },
+        {
+          "purpose": "ollama komutunun ve masaüstü uygulamasının kodu",
+          "example": "Modelleri listelemek için ollama list"
+        },
+        {
+          "purpose": "Yerel REST API sunucusu (11434 numaralı port)",
+          "example": "Kendi programından localhost:11434/api/chat adresine istek göndermek"
+        },
+        {
+          "purpose": "OpenAI ve Anthropic API biçimiyle çalışan uyumluluk katmanları",
+          "example": "OpenAI'ye bağlanan bir uygulamayı yerel modele yönlendirmek"
+        },
+        {
+          "purpose": "Model çalıştırma motorları: llama.cpp ve Apple'ın MLX'i",
+          "example": "Mac'te Apple Silicon çipinden yararlanmak"
+        },
+        {
+          "purpose": "Model tanımları ve Modelfile ile özel model oluşturma",
+          "example": "Kendi sistem istemine sahip bir model hazırlamak"
+        },
+        {
+          "purpose": "Ollama ile çalışan sohbet arayüzleri, editör eklentileri, RAG araçları ve botların uzun listesi",
+          "example": "Ollama için hazır bir masaüstü sohbet uygulaması bulmak"
+        }
+      ]
+    },
+    "en": {
+      "what": "A tool that downloads and runs open models like Gemma, Qwen, DeepSeek and Kimi on your own computer with a single command",
+      "when": "You want to use a local AI model without sending your data over the internet",
+      "contents": [
+        {
+          "purpose": "Install for macOS, Windows, Linux and Docker",
+          "example": "curl -fsSL https://ollama.com/install.sh | sh"
+        },
+        {
+          "purpose": "Downloading a model and chatting with it in the terminal",
+          "example": "ollama run gemma4"
+        },
+        {
+          "purpose": "Connecting Ollama to coding agents like Claude Code, Codex and OpenCode",
+          "example": "ollama launch claude"
+        },
+        {
+          "purpose": "The code for the ollama command and the desktop app",
+          "example": "Listing models with ollama list"
+        },
+        {
+          "purpose": "A local REST API server (port 11434)",
+          "example": "Sending a request from your own program to localhost:11434/api/chat"
+        },
+        {
+          "purpose": "Compatibility layers that work with the OpenAI and Anthropic API formats",
+          "example": "Pointing an app that connects to OpenAI at a local model"
+        },
+        {
+          "purpose": "The model-running engines: llama.cpp and Apple's MLX",
+          "example": "Making use of the Apple Silicon chip on a Mac"
+        },
+        {
+          "purpose": "Model definitions, and creating custom models with a Modelfile",
+          "example": "Preparing a model with your own system prompt"
+        },
+        {
+          "purpose": "A long list of chat interfaces, editor plugins, RAG tools and bots that work with Ollama",
+          "example": "Finding a ready-made desktop chat app for Ollama"
+        }
+      ]
+    },
+    "de": {
+      "what": "Tool, das offene Modelle wie Gemma, Qwen, DeepSeek oder Kimi mit einem Befehl auf dem eigenen Rechner herunterlädt und ausführt",
+      "when": "Wenn du ein lokales KI-Modell nutzen willst, ohne deine Daten ins Internet zu schicken",
+      "contents": [
+        {
+          "purpose": "Installation für macOS, Windows, Linux und Docker",
+          "example": "curl -fsSL https://ollama.com/install.sh | sh"
+        },
+        {
+          "purpose": "Ein Modell herunterladen und im Terminal mit ihm chatten",
+          "example": "ollama run gemma4"
+        },
+        {
+          "purpose": "Ollama mit Coding-Agenten wie Claude Code, Codex oder OpenCode verbinden",
+          "example": "ollama launch claude"
+        },
+        {
+          "purpose": "Code des Befehls ollama und der Desktop-App",
+          "example": "Mit ollama list die Modelle auflisten"
+        },
+        {
+          "purpose": "Lokaler REST-API-Server (Port 11434)",
+          "example": "Aus deinem eigenen Programm eine Anfrage an localhost:11434/api/chat senden"
+        },
+        {
+          "purpose": "Kompatibilitätsschichten, die mit dem Format der OpenAI- und Anthropic-API arbeiten",
+          "example": "Eine App, die sich mit OpenAI verbindet, auf ein lokales Modell umleiten"
+        },
+        {
+          "purpose": "Engines zum Ausführen von Modellen: llama.cpp und Apples MLX",
+          "example": "Auf dem Mac den Apple-Silicon-Chip nutzen"
+        },
+        {
+          "purpose": "Modelldefinitionen und eigene Modelle über ein Modelfile",
+          "example": "Ein Modell mit eigenem System-Prompt vorbereiten"
+        },
+        {
+          "purpose": "Lange Liste von Chat-Oberflächen, Editor-Plugins, RAG-Tools und Bots, die mit Ollama funktionieren",
+          "example": "Eine fertige Desktop-Chat-App für Ollama finden"
+        }
+      ]
+    },
+    "es": {
+      "what": "Herramienta que descarga y ejecuta en tu ordenador, con un solo comando, modelos abiertos como Gemma, Qwen, DeepSeek o Kimi",
+      "when": "Cuando quieres usar un modelo de IA local sin enviar tus datos a internet",
+      "contents": [
+        {
+          "purpose": "Instalación para macOS, Windows, Linux y Docker",
+          "example": "curl -fsSL https://ollama.com/install.sh | sh"
+        },
+        {
+          "purpose": "Descargar un modelo y chatear con él en la terminal",
+          "example": "ollama run gemma4"
+        },
+        {
+          "purpose": "Conectar Ollama a agentes de programación como Claude Code, Codex u OpenCode",
+          "example": "ollama launch claude"
+        },
+        {
+          "purpose": "Código del comando ollama y de la aplicación de escritorio",
+          "example": "ollama list para ver los modelos"
+        },
+        {
+          "purpose": "Servidor de API REST local (puerto 11434)",
+          "example": "Enviar una petición a localhost:11434/api/chat desde tu propio programa"
+        },
+        {
+          "purpose": "Capas de compatibilidad que funcionan con el formato de las API de OpenAI y Anthropic",
+          "example": "Redirigir a un modelo local una aplicación que se conecta a OpenAI"
+        },
+        {
+          "purpose": "Motores para ejecutar modelos: llama.cpp y MLX de Apple",
+          "example": "Aprovechar el chip Apple Silicon en un Mac"
+        },
+        {
+          "purpose": "Definiciones de modelos y creación de modelos propios con Modelfile",
+          "example": "Preparar un modelo con tu propio prompt de sistema"
+        },
+        {
+          "purpose": "Larga lista de interfaces de chat, extensiones de editor, herramientas de RAG y bots que funcionan con Ollama",
+          "example": "Encontrar una aplicación de chat de escritorio ya hecha para Ollama"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Outil qui télécharge et exécute sur ton ordinateur, en une commande, des modèles ouverts comme Gemma, Qwen, DeepSeek ou Kimi",
+      "when": "Quand tu veux utiliser un modèle d'IA en local sans envoyer tes données sur internet",
+      "contents": [
+        {
+          "purpose": "Installation pour macOS, Windows, Linux et Docker",
+          "example": "curl -fsSL https://ollama.com/install.sh | sh"
+        },
+        {
+          "purpose": "Télécharger un modèle et discuter avec lui dans le terminal",
+          "example": "ollama run gemma4"
+        },
+        {
+          "purpose": "Brancher Ollama à des agents de code comme Claude Code, Codex ou OpenCode",
+          "example": "ollama launch claude"
+        },
+        {
+          "purpose": "Code de la commande ollama et de l'application de bureau",
+          "example": "ollama list pour lister les modèles"
+        },
+        {
+          "purpose": "Serveur d'API REST local (port 11434)",
+          "example": "Envoyer une requête à localhost:11434/api/chat depuis ton programme"
+        },
+        {
+          "purpose": "Couches de compatibilité avec les formats d'API d'OpenAI et d'Anthropic",
+          "example": "Rediriger vers un modèle local une application qui se connecte à OpenAI"
+        },
+        {
+          "purpose": "Moteurs d'exécution des modèles : llama.cpp et MLX d'Apple",
+          "example": "Profiter de la puce Apple Silicon sur un Mac"
+        },
+        {
+          "purpose": "Définitions de modèles et création de modèles personnalisés avec un Modelfile",
+          "example": "Préparer un modèle avec ton propre prompt système"
+        },
+        {
+          "purpose": "Longue liste d'interfaces de chat, de plugins d'éditeur, d'outils RAG et de bots qui fonctionnent avec Ollama",
+          "example": "Trouver une application de chat de bureau toute prête pour Ollama"
+        }
+      ]
+    },
+    "ar": {
+      "what": "أداة تنزّل نماذج مفتوحة مثل Gemma وQwen وDeepSeek وKimi وتشغّلها على حاسوبك بأمر واحد",
+      "when": "عندما تريد استخدام نموذج ذكاء اصطناعي محلي دون إرسال بياناتك إلى الإنترنت",
+      "contents": [
+        {
+          "purpose": "التثبيت لأنظمة macOS وWindows وLinux وDocker",
+          "example": "curl -fsSL https://ollama.com/install.sh | sh"
+        },
+        {
+          "purpose": "تنزيل نموذج ومحادثته في الطرفية",
+          "example": "ollama run gemma4"
+        },
+        {
+          "purpose": "ربط Ollama بوكلاء البرمجة مثل Claude Code وCodex وOpenCode",
+          "example": "ollama launch claude"
+        },
+        {
+          "purpose": "شيفرة الأمر ollama وتطبيق سطح المكتب",
+          "example": "عرض النماذج بالأمر ollama list"
+        },
+        {
+          "purpose": "خادم REST API محلي (المنفذ 11434)",
+          "example": "إرسال طلب من برنامجك إلى localhost:11434/api/chat"
+        },
+        {
+          "purpose": "طبقات توافق تعمل بصيغة API الخاصة بـ OpenAI وAnthropic",
+          "example": "توجيه تطبيق يتصل بـ OpenAI إلى نموذج محلي"
+        },
+        {
+          "purpose": "محركات تشغيل النماذج: llama.cpp وMLX من Apple",
+          "example": "الاستفادة من شريحة Apple Silicon على Mac"
+        },
+        {
+          "purpose": "تعريفات النماذج وإنشاء نموذج خاص بملف Modelfile",
+          "example": "تجهيز نموذج له موجّه نظام (system prompt) خاص بك"
+        },
+        {
+          "purpose": "قائمة طويلة بواجهات المحادثة وإضافات المحررات وأدوات RAG والبوتات التي تعمل مع Ollama",
+          "example": "العثور على تطبيق محادثة جاهز لسطح المكتب يعمل مع Ollama"
+        }
+      ]
+    }
+  }
+}

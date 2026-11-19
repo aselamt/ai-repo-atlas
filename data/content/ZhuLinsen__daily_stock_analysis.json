@@ -1,0 +1,219 @@
+{
+  "repo": "ZhuLinsen/daily_stock_analysis",
+  "category": "automation",
+  "parts": [
+    "README › GitHub Actions",
+    "data_provider",
+    "strategies",
+    "bot",
+    "apps / webui.py",
+    "docker",
+    "SKILL.md"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "İzlediğin hisseleri her gün yapay zekâyla analiz edip karar özetini Telegram, Slack, e-posta gibi kanallara gönderen sistem",
+      "when": "Çin, Hong Kong, ABD gibi borsalardaki hisselerini her gün elle takip etmek yerine otomatik bir rapor almak istediğinde (çıktılar yatırım tavsiyesi değildir).",
+      "contents": [
+        {
+          "purpose": "Sunucusuz kurulum: depoyu fork'layıp API anahtarlarını Secrets'a ekleyerek her gün ücretsiz çalıştırma",
+          "example": "Secrets'a `GEMINI_API_KEY` ekleyip Actions'ı açmak"
+        },
+        {
+          "purpose": "AkShare, Tushare, YFinance gibi kaynaklardan fiyat ve haber verisi çeken modüller",
+          "example": "Ücretsiz YFinance kaynağıyla bir ABD hissesinin verisini almak"
+        },
+        {
+          "purpose": "Ajanla soru-cevapta kullanılan hazır analiz stratejileri (hareketli ortalama, dalga, trend vb.)",
+          "example": "Bir hisseyi trend stratejisine göre değerlendirmesini istemek"
+        },
+        {
+          "purpose": "Sohbet botu üzerinden hisse sorma ve rapor alma",
+          "example": "Bot'a bir hisse kodu yazıp kısa analiz istemek"
+        },
+        {
+          "purpose": "Web ve masaüstü çalışma alanı: elle analiz, geçmiş raporlar, geri test, ayarlar",
+          "example": "Geçmiş raporları web arayüzünde açıp karşılaştırmak"
+        },
+        {
+          "purpose": "Docker ile kendi sunucunda çalıştırma dosyaları",
+          "example": "Ev sunucusunda zamanlanmış görev olarak çalıştırmak"
+        },
+        {
+          "purpose": "Kodlama ajanlarının bu sistemi kullanması için skill tanımı (stock_analyzer)",
+          "example": "Bir ajandan izleme listesindeki hisseler için günlük rapor istemek"
+        }
+      ]
+    },
+    "en": {
+      "what": "System that analyzes the stocks you follow with AI every day and sends a decision summary to channels such as Telegram, Slack and email",
+      "when": "When you want an automatic report instead of tracking your stocks on exchanges like China, Hong Kong and the US by hand every day (outputs are not investment advice).",
+      "contents": [
+        {
+          "purpose": "Serverless setup: fork the repo and add your API keys to Secrets to run it free every day",
+          "example": "Add `GEMINI_API_KEY` to Secrets and turn on Actions"
+        },
+        {
+          "purpose": "Modules that pull price and news data from sources such as AkShare, Tushare and YFinance",
+          "example": "Get a US stock's data from the free YFinance source"
+        },
+        {
+          "purpose": "Ready-made analysis strategies used in agent Q&A (moving average, wave, trend and more)",
+          "example": "Ask for a stock to be evaluated by the trend strategy"
+        },
+        {
+          "purpose": "Asking about stocks and getting reports through a chat bot",
+          "example": "Write a stock code to the bot and ask for a short analysis"
+        },
+        {
+          "purpose": "A web and desktop workspace: manual analysis, past reports, backtesting, settings",
+          "example": "Open past reports in the web interface and compare them"
+        },
+        {
+          "purpose": "Files for running it on your own server with Docker",
+          "example": "Run it as a scheduled job on a home server"
+        },
+        {
+          "purpose": "A skill definition (stock_analyzer) so coding agents can use this system",
+          "example": "Ask an agent for a daily report on the stocks in your watchlist"
+        }
+      ]
+    },
+    "de": {
+      "what": "System, das die von dir beobachteten Aktien täglich per KI analysiert und eine Entscheidungszusammenfassung an Kanäle wie Telegram, Slack oder E-Mail schickt",
+      "when": "Wenn du für Aktien an Börsen in China, Hongkong, den USA und anderswo täglich einen automatischen Bericht bekommen willst, statt sie von Hand zu verfolgen (die Ausgaben sind keine Anlageberatung).",
+      "contents": [
+        {
+          "purpose": "Serverlose Einrichtung: das Repository forken, API-Schlüssel in den Secrets hinterlegen und täglich kostenlos ausführen",
+          "example": "`GEMINI_API_KEY` zu den Secrets hinzufügen und Actions aktivieren"
+        },
+        {
+          "purpose": "Module, die Preis- und Nachrichtendaten aus Quellen wie AkShare, Tushare und YFinance abrufen",
+          "example": "Mit der kostenlosen Quelle YFinance Daten einer US-Aktie holen"
+        },
+        {
+          "purpose": "Fertige Analysestrategien für Frage und Antwort mit dem Agenten (gleitender Durchschnitt, Wellen, Trend usw.)",
+          "example": "Eine Aktie nach der Trendstrategie bewerten lassen"
+        },
+        {
+          "purpose": "Aktien über einen Chatbot abfragen und Berichte erhalten",
+          "example": "Dem Bot ein Aktienkürzel schreiben und eine Kurzanalyse anfordern"
+        },
+        {
+          "purpose": "Web- und Desktop-Arbeitsbereich: manuelle Analyse, frühere Berichte, Backtests, Einstellungen",
+          "example": "Frühere Berichte in der Weboberfläche öffnen und vergleichen"
+        },
+        {
+          "purpose": "Dateien, um es mit Docker auf dem eigenen Server auszuführen",
+          "example": "Auf dem Heimserver als geplante Aufgabe laufen lassen"
+        },
+        {
+          "purpose": "Skill-Definition (stock_analyzer), damit Coding-Agenten dieses System nutzen können",
+          "example": "Einen Agenten um einen Tagesbericht für die Aktien auf der Beobachtungsliste bitten"
+        }
+      ]
+    },
+    "es": {
+      "what": "Sistema que analiza cada día con IA las acciones que sigues y envía el resumen de decisión por canales como Telegram, Slack y correo",
+      "when": "Cuando, en lugar de seguir a mano cada día tus acciones de bolsas como las de China, Hong Kong o EE. UU., quieras recibir un informe automático (los resultados no son asesoramiento de inversión).",
+      "contents": [
+        {
+          "purpose": "Instalación sin servidor: hacer fork del repositorio y añadir las claves de API a Secrets para ejecutarlo gratis cada día",
+          "example": "Añadir `GEMINI_API_KEY` a Secrets y activar Actions"
+        },
+        {
+          "purpose": "Módulos que obtienen datos de precios y noticias de fuentes como AkShare, Tushare y YFinance",
+          "example": "Obtener los datos de una acción de EE. UU. con la fuente gratuita YFinance"
+        },
+        {
+          "purpose": "Estrategias de análisis ya hechas para las preguntas y respuestas con el agente (medias móviles, ondas, tendencia, etc.)",
+          "example": "Pedir que evalúe una acción según la estrategia de tendencia"
+        },
+        {
+          "purpose": "Consultar acciones y recibir informes a través de un bot de chat",
+          "example": "Escribir el código de una acción al bot y pedir un análisis breve"
+        },
+        {
+          "purpose": "Espacio de trabajo web y de escritorio: análisis manual, informes anteriores, backtesting, ajustes",
+          "example": "Abrir y comparar informes anteriores en la interfaz web"
+        },
+        {
+          "purpose": "Archivos para ejecutarlo en tu propio servidor con Docker",
+          "example": "Ejecutarlo como tarea programada en un servidor doméstico"
+        },
+        {
+          "purpose": "Definición de skill (stock_analyzer) para que los agentes de programación usen este sistema",
+          "example": "Pedirle a un agente un informe diario de las acciones de tu lista de seguimiento"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Système qui analyse chaque jour par IA les actions que tu suis et envoie un résumé de décision sur Telegram, Slack, par e-mail ou d'autres canaux",
+      "when": "Quand tu veux recevoir un rapport automatique plutôt que de suivre à la main chaque jour tes actions en Chine, à Hong Kong, aux États-Unis, etc. (les résultats ne sont pas des conseils d'investissement).",
+      "contents": [
+        {
+          "purpose": "Installation sans serveur : forker le dépôt et ajouter les clés d'API dans Secrets pour l'exécuter gratuitement chaque jour",
+          "example": "Ajouter `GEMINI_API_KEY` dans Secrets et activer Actions"
+        },
+        {
+          "purpose": "Modules qui récupèrent prix et actualités depuis des sources comme AkShare, Tushare, YFinance",
+          "example": "Récupérer les données d'une action américaine avec la source gratuite YFinance"
+        },
+        {
+          "purpose": "Stratégies d'analyse prêtes à l'emploi pour les questions-réponses avec l'agent (moyenne mobile, vagues, tendance, etc.)",
+          "example": "Demander d'évaluer une action selon la stratégie de tendance"
+        },
+        {
+          "purpose": "Interroger une action et recevoir un rapport via un bot de chat",
+          "example": "Envoyer au bot le code d'une action et demander une courte analyse"
+        },
+        {
+          "purpose": "Espace de travail web et bureau : analyse manuelle, rapports passés, backtest, réglages",
+          "example": "Ouvrir les rapports passés dans l'interface web et les comparer"
+        },
+        {
+          "purpose": "Fichiers pour l'exécuter sur ton propre serveur avec Docker",
+          "example": "L'exécuter comme tâche planifiée sur un serveur à la maison"
+        },
+        {
+          "purpose": "Définition de skill pour que des agents de code utilisent ce système (stock_analyzer)",
+          "example": "Demander à un agent un rapport quotidien sur les actions de ta liste de suivi"
+        }
+      ]
+    },
+    "ar": {
+      "what": "نظام يحلل الأسهم التي تتابعها بالذكاء الاصطناعي كل يوم ويرسل ملخص القرار إلى قنوات مثل Telegram وSlack والبريد",
+      "when": "عندما تريد الحصول على تقرير آلي عن أسهمك في بورصات مثل الصين وهونغ كونغ والولايات المتحدة بدل متابعتها يدويًا كل يوم (المخرجات ليست نصيحة استثمارية).",
+      "contents": [
+        {
+          "purpose": "تثبيت دون خادم: انسخ المستودع (fork) وأضف مفاتيح API إلى Secrets ليعمل كل يوم مجانًا",
+          "example": "إضافة `GEMINI_API_KEY` إلى Secrets وتفعيل Actions"
+        },
+        {
+          "purpose": "وحدات تجلب بيانات الأسعار والأخبار من مصادر مثل AkShare وTushare وYFinance",
+          "example": "جلب بيانات سهم أمريكي من مصدر YFinance المجاني"
+        },
+        {
+          "purpose": "استراتيجيات تحليل جاهزة يستخدمها الوكيل في الأسئلة والأجوبة (المتوسط المتحرك، والموجات، والاتجاه وغيرها)",
+          "example": "أن تطلب تقييم سهم وفق استراتيجية الاتجاه"
+        },
+        {
+          "purpose": "السؤال عن الأسهم والحصول على التقارير عبر روبوت دردشة",
+          "example": "كتابة رمز سهم للروبوت وطلب تحليل موجز"
+        },
+        {
+          "purpose": "مساحة عمل للويب وسطح المكتب: تحليل يدوي وتقارير سابقة واختبار رجعي وإعدادات",
+          "example": "فتح التقارير السابقة ومقارنتها في واجهة الويب"
+        },
+        {
+          "purpose": "ملفات التشغيل على خادمك بواسطة Docker",
+          "example": "تشغيله كمهمة مجدولة على خادم منزلي"
+        },
+        {
+          "purpose": "تعريف skill (stock_analyzer) ليستخدم وكلاء البرمجة هذا النظام",
+          "example": "أن تطلب من وكيل تقريرًا يوميًا عن الأسهم في قائمة المتابعة"
+        }
+      ]
+    }
+  }
+}

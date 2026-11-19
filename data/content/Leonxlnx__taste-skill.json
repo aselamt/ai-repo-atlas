@@ -1,0 +1,219 @@
+{
+  "repo": "Leonxlnx/taste-skill",
+  "category": "skills",
+  "parts": [
+    "design-taste-frontend",
+    "README › Install",
+    "README › How 2.5 works",
+    "README › The tools",
+    "examples",
+    "README › Moved skills",
+    "install.sh"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Kodlama ajanlarının hazır kalıp sayfalar yerine özenli, gerçek fotoğraflı şirket siteleri yapmasını sağlayan tasarım skill'i",
+      "when": "Ajanın yaptığı şirket sitesinin sıradan bir yapay zekâ sayfası gibi görünmesini istemediğinde",
+      "contents": [
+        {
+          "purpose": "Depodaki tek skill: sektöre göre palet, yazı tipi ve düzen seçip sayfayı tarayıcıda kontrol eder",
+          "example": "Bir kafe için tanıtım sitesi yaptırmak"
+        },
+        {
+          "purpose": "npx skills, Claude Code eklentisi ya da Codex eklentisiyle kurulum",
+          "example": "npx skills add https://github.com/Leonxlnx/taste-skill --skill \"design-taste-frontend\""
+        },
+        {
+          "purpose": "Çalışma adımları: işi sınıflandırma, palet ve düzen seçme, gerçek görseller, efektleri yalnızca teknoloji sayfalarında kullanma",
+          "example": "Bir yazılım şirketi sayfasında gerçek ürün arayüzü kartları göstermek"
+        },
+        {
+          "purpose": "Skill'in Node betikleri: palet seçici, fotoğraf ve ikon bulucu, sayfayı farklı ekran boyutlarında denetleyen kontrolcü",
+          "example": "Sayfayı telefon ve masaüstü genişliğinde otomatik kontrol ettirmek"
+        },
+        {
+          "purpose": "Örnek çıktılar",
+          "example": "Skill'in ne tür sayfalar ürettiğini görmek"
+        },
+        {
+          "purpose": "Başka depolara taşınan eski skill'lerin listesi",
+          "example": "Eski minimalist-ui skill'inin yeni yerini bulmak"
+        },
+        {
+          "purpose": "Skill'i kopyalamak yerine bağlantıyla kuran betik; git pull ile güncellenir",
+          "example": "./install.sh --all-agents ile Claude Code ve Codex'e kurmak"
+        }
+      ]
+    },
+    "en": {
+      "what": "A design skill that gets coding agents to build polished company sites with real photos instead of cookie-cutter pages",
+      "when": "You don't want the company site your agent builds to look like a generic AI page",
+      "contents": [
+        {
+          "purpose": "The repo's one skill: picks a palette, fonts and layout by industry, then checks the page in the browser",
+          "example": "Having it build a promo site for a cafe"
+        },
+        {
+          "purpose": "Installing with npx skills, the Claude Code plugin or the Codex plugin",
+          "example": "npx skills add https://github.com/Leonxlnx/taste-skill --skill \"design-taste-frontend\""
+        },
+        {
+          "purpose": "How it works: classify the job, pick a palette and layout, use real images, use effects only on tech pages",
+          "example": "Showing real product interface cards on a software company page"
+        },
+        {
+          "purpose": "The skill's Node scripts: a palette picker, a photo and icon finder, and a checker that tests the page at different screen sizes",
+          "example": "Having the page checked automatically at phone and desktop widths"
+        },
+        {
+          "purpose": "Sample outputs",
+          "example": "Seeing what kind of pages the skill produces"
+        },
+        {
+          "purpose": "A list of old skills that moved to other repos",
+          "example": "Finding the new home of the old minimalist-ui skill"
+        },
+        {
+          "purpose": "A script that installs the skill by link instead of copying it; updated with git pull",
+          "example": "Installing it into Claude Code and Codex with ./install.sh --all-agents"
+        }
+      ]
+    },
+    "de": {
+      "what": "Design-Skill, mit dem Coding-Agenten sorgfältige Firmenwebsites mit echten Fotos statt Schablonenseiten bauen",
+      "when": "Wenn die vom Agenten gebaute Firmenwebsite nicht wie eine gewöhnliche KI-Seite aussehen soll",
+      "contents": [
+        {
+          "purpose": "Der einzige Skill im Repository: wählt je nach Branche Palette, Schrift und Layout und prüft die Seite im Browser",
+          "example": "Eine Präsentationswebsite für ein Café erstellen lassen"
+        },
+        {
+          "purpose": "Installation über npx skills, als Claude-Code-Plugin oder als Codex-Plugin",
+          "example": "npx skills add https://github.com/Leonxlnx/taste-skill --skill \"design-taste-frontend\""
+        },
+        {
+          "purpose": "Arbeitsschritte: die Aufgabe einordnen, Palette und Layout wählen, echte Bilder verwenden, Effekte nur auf Technikseiten einsetzen",
+          "example": "Auf der Seite eines Softwareunternehmens Karten mit echten Produktoberflächen zeigen"
+        },
+        {
+          "purpose": "Node-Skripte des Skills: Palettenwähler, Foto- und Icon-Finder sowie ein Prüfer, der die Seite in verschiedenen Bildschirmgrößen kontrolliert",
+          "example": "Die Seite automatisch in Handy- und Desktopbreite prüfen lassen"
+        },
+        {
+          "purpose": "Beispielergebnisse",
+          "example": "Sehen, welche Art von Seiten der Skill erzeugt"
+        },
+        {
+          "purpose": "Liste älterer Skills, die in andere Repositories umgezogen sind",
+          "example": "Den neuen Ort des alten Skills minimalist-ui finden"
+        },
+        {
+          "purpose": "Skript, das den Skill per Verknüpfung statt per Kopie installiert; Aktualisierung mit git pull",
+          "example": "Mit ./install.sh --all-agents in Claude Code und Codex installieren"
+        }
+      ]
+    },
+    "es": {
+      "what": "Skill de diseño que hace que los agentes de programación creen sitios de empresa cuidados y con fotos reales, en lugar de páginas hechas con plantilla",
+      "when": "Cuando no quieres que el sitio de empresa que hace el agente parezca una página genérica de IA",
+      "contents": [
+        {
+          "purpose": "El único skill del repositorio: elige paleta, tipografía y disposición según el sector y comprueba la página en el navegador",
+          "example": "Pedir un sitio de presentación para una cafetería"
+        },
+        {
+          "purpose": "Instalación con npx skills, plugin de Claude Code o plugin de Codex",
+          "example": "npx skills add https://github.com/Leonxlnx/taste-skill --skill \"design-taste-frontend\""
+        },
+        {
+          "purpose": "Pasos de trabajo: clasificar la tarea, elegir paleta y disposición, imágenes reales, usar efectos solo en páginas de tecnología",
+          "example": "Mostrar en la página de una empresa de software tarjetas con la interfaz real del producto"
+        },
+        {
+          "purpose": "Scripts de Node del skill: selector de paleta, buscador de fotos e iconos y verificador que revisa la página en distintos tamaños de pantalla",
+          "example": "Hacer que se revise automáticamente la página en ancho de móvil y de escritorio"
+        },
+        {
+          "purpose": "Ejemplos de resultados",
+          "example": "Ver qué tipo de páginas produce el skill"
+        },
+        {
+          "purpose": "Lista de skills antiguos que se han trasladado a otros repositorios",
+          "example": "Encontrar la nueva ubicación del antiguo skill minimalist-ui"
+        },
+        {
+          "purpose": "Script que instala el skill mediante un enlace en lugar de copiarlo; se actualiza con git pull",
+          "example": "Instalarlo en Claude Code y Codex con ./install.sh --all-agents"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Skill de design qui amène les agents de code à produire des sites d'entreprise soignés, avec de vraies photos, plutôt que des pages toutes faites",
+      "when": "Quand tu ne veux pas que le site d'entreprise fait par l'agent ressemble à une page d'IA banale",
+      "contents": [
+        {
+          "purpose": "Le seul skill du dépôt : choisit palette, police et mise en page selon le secteur, puis vérifie la page dans le navigateur",
+          "example": "Faire réaliser le site vitrine d'un café"
+        },
+        {
+          "purpose": "Installation avec npx skills, le plugin Claude Code ou le plugin Codex",
+          "example": "npx skills add https://github.com/Leonxlnx/taste-skill --skill \"design-taste-frontend\""
+        },
+        {
+          "purpose": "Étapes de travail : classer la demande, choisir palette et mise en page, vraies images, effets réservés aux pages technologiques",
+          "example": "Montrer de vraies cartes d'interface produit sur la page d'une société de logiciels"
+        },
+        {
+          "purpose": "Scripts Node du skill : sélecteur de palette, chercheur de photos et d'icônes, contrôleur qui vérifie la page à différentes tailles d'écran",
+          "example": "Faire contrôler automatiquement la page en largeur téléphone et bureau"
+        },
+        {
+          "purpose": "Exemples de résultats",
+          "example": "Voir quel genre de pages le skill produit"
+        },
+        {
+          "purpose": "Liste d'anciens skills déplacés vers d'autres dépôts",
+          "example": "Retrouver le nouvel emplacement de l'ancien skill minimalist-ui"
+        },
+        {
+          "purpose": "Script qui installe le skill par lien au lieu de le copier ; mise à jour avec git pull",
+          "example": "Installer sur Claude Code et Codex avec ./install.sh --all-agents"
+        }
+      ]
+    },
+    "ar": {
+      "what": "skill تصميم يجعل وكلاء البرمجة يصنعون مواقع شركات مدروسة بصور حقيقية بدل الصفحات القالبية الجاهزة",
+      "when": "عندما لا تريد أن يبدو موقع الشركة الذي يصنعه الوكيل كصفحة ذكاء اصطناعي عادية",
+      "contents": [
+        {
+          "purpose": "الـ skill الوحيد في المستودع: يختار اللوحة والخط والتخطيط حسب القطاع ويفحص الصفحة في المتصفح",
+          "example": "صنع موقع تعريفي لمقهى"
+        },
+        {
+          "purpose": "التثبيت عبر npx skills أو إضافة Claude Code أو إضافة Codex",
+          "example": "npx skills add https://github.com/Leonxlnx/taste-skill --skill \"design-taste-frontend\""
+        },
+        {
+          "purpose": "خطوات العمل: تصنيف المهمة واختيار اللوحة والتخطيط والصور الحقيقية واستخدام المؤثرات في صفحات التقنية فقط",
+          "example": "عرض بطاقات واجهة منتج حقيقية في صفحة شركة برمجيات"
+        },
+        {
+          "purpose": "سكربتات Node الخاصة بالـ skill: منتقي اللوحات ومكتشف الصور والأيقونات ومدقق يفحص الصفحة بأحجام شاشات مختلفة",
+          "example": "فحص الصفحة تلقائيًا بعرض الهاتف وسطح المكتب"
+        },
+        {
+          "purpose": "أمثلة مخرجات",
+          "example": "رؤية نوع الصفحات التي يولّدها الـ skill"
+        },
+        {
+          "purpose": "قائمة الـ skills القديمة التي نُقلت إلى مستودعات أخرى",
+          "example": "العثور على المكان الجديد لـ skill ‏minimalist-ui القديم"
+        },
+        {
+          "purpose": "سكربت يثبّت الـ skill بالربط بدل النسخ، ويُحدَّث بـ git pull",
+          "example": "التثبيت لـ Claude Code وCodex بـ ./install.sh --all-agents"
+        }
+      ]
+    }
+  }
+}

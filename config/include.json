@@ -1,0 +1,18 @@
+{
+  "_note": "Konu etiketi olmayan (ya da listedeki konuları taşımayan) ama yapay zekâ olan depolar. Biçim: \"sahip/depo\". Bunlar konu sonuçlarıyla birlikte yıldıza göre sıralanır.",
+  "repos": [
+    "anthropics/claude-code",
+    "openclaw/openclaw",
+    "obra/superpowers",
+    "anomalyco/opencode",
+    "microsoft/markitdown",
+    "github/spec-kit",
+    "x1xhlol/system-prompts-and-models-of-ai-tools",
+    "openai/codex",
+    "ggml-org/llama.cpp",
+    "openai/whisper",
+    "modelcontextprotocol/servers",
+    "ChatGPTNextWeb/NextChat",
+    "cline/cline"
+  ]
+}

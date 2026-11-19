@@ -1,0 +1,194 @@
+{
+  "repo": "harry0703/MoneyPrinterTurbo",
+  "category": "media",
+  "parts": [
+    "webui",
+    "app",
+    "config.example.toml",
+    "cli.py",
+    "docker-compose.yml / Dockerfile.gpu",
+    "README-en.md"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Bir konu ya da anahtar kelimeden metin, seslendirme, görüntü, altyazı ve müzikle otomatik HD kısa video üreten araç",
+      "when": "Sosyal medya için dikey ya da yatay kısa videoları elle kurgulamadan hazırlamak istediğinde",
+      "contents": [
+        {
+          "purpose": "Tarayıcı arayüzü: konuyu yaz, ayarları seç, videoyu üret",
+          "example": "\"Sağlıklı beslenme\" konusunda kısa video üretmek"
+        },
+        {
+          "purpose": "Video üretim hattı ve API: metin yazma, stok görüntü bulma, seslendirme, altyazı, müzik ve kurgu",
+          "example": "Dikey (9:16) bir TikTok videosu hazırlamak"
+        },
+        {
+          "purpose": "Ayar dosyası örneği: dil modeli, seslendirme ve görüntü kaynağı anahtarları",
+          "example": "Video metnini hangi modelin yazacağını seçmek"
+        },
+        {
+          "purpose": "Tarayıcısız, komut satırından video üretme",
+          "example": "Bir betikle birden çok videoyu toplu üretmek"
+        },
+        {
+          "purpose": "Docker ile kurulum, ekran kartlı sürüm dahil",
+          "example": "docker compose up ile arayüzü ve API'yi birlikte başlatmak"
+        },
+        {
+          "purpose": "İngilizce README (ana README Çince)",
+          "example": "Kurulum adımlarını İngilizce okumak"
+        }
+      ]
+    },
+    "en": {
+      "what": "A tool that automatically makes HD short videos from a topic or keyword, with script, voiceover, footage, subtitles and music",
+      "when": "You want to prepare vertical or horizontal short videos for social media without editing them by hand",
+      "contents": [
+        {
+          "purpose": "Browser interface: type the topic, pick the settings, generate the video",
+          "example": "Making a short video on \"healthy eating\""
+        },
+        {
+          "purpose": "The video production pipeline and API: writing the script, finding stock footage, voiceover, subtitles, music and editing",
+          "example": "Preparing a vertical (9:16) TikTok video"
+        },
+        {
+          "purpose": "An example settings file: keys for the language model, voiceover and footage sources",
+          "example": "Choosing which model writes the video script"
+        },
+        {
+          "purpose": "Making videos from the command line, without a browser",
+          "example": "Producing several videos in bulk with a script"
+        },
+        {
+          "purpose": "Install with Docker, including a GPU version",
+          "example": "Starting the interface and the API together with docker compose up"
+        },
+        {
+          "purpose": "The English README (the main README is in Chinese)",
+          "example": "Reading the install steps in English"
+        }
+      ]
+    },
+    "de": {
+      "what": "Tool, das aus einem Thema oder Stichwort automatisch kurze HD-Videos mit Text, Sprachausgabe, Bildmaterial, Untertiteln und Musik erzeugt",
+      "when": "Wenn du Kurzvideos im Hoch- oder Querformat für soziale Medien erstellen willst, ohne sie von Hand zu schneiden",
+      "contents": [
+        {
+          "purpose": "Browseroberfläche: Thema eingeben, Einstellungen wählen, Video erzeugen",
+          "example": "Ein Kurzvideo zum Thema „Gesunde Ernährung“ erzeugen"
+        },
+        {
+          "purpose": "Videoerzeugung und API: Text schreiben, Stockmaterial finden, Sprachausgabe, Untertitel, Musik und Schnitt",
+          "example": "Ein Hochformat-Video (9:16) für TikTok vorbereiten"
+        },
+        {
+          "purpose": "Beispiel einer Konfigurationsdatei: Schlüssel für Sprachmodell, Sprachausgabe und Bildquelle",
+          "example": "Wählen, welches Modell den Videotext schreibt"
+        },
+        {
+          "purpose": "Videos ohne Browser über die Kommandozeile erzeugen",
+          "example": "Mehrere Videos mit einem Skript in einem Rutsch erzeugen"
+        },
+        {
+          "purpose": "Installation mit Docker, auch in der Version mit Grafikkarte",
+          "example": "Mit docker compose up Oberfläche und API gemeinsam starten"
+        },
+        {
+          "purpose": "Englische README (die Haupt-README ist auf Chinesisch)",
+          "example": "Die Installationsschritte auf Englisch lesen"
+        }
+      ]
+    },
+    "es": {
+      "what": "Herramienta que genera automáticamente vídeos cortos en HD a partir de un tema o una palabra clave, con texto, locución, imágenes, subtítulos y música",
+      "when": "Cuando quieres preparar vídeos cortos verticales u horizontales para redes sociales sin montarlos a mano",
+      "contents": [
+        {
+          "purpose": "Interfaz en el navegador: escribes el tema, eliges los ajustes y generas el vídeo",
+          "example": "Generar un vídeo corto sobre «alimentación saludable»"
+        },
+        {
+          "purpose": "Cadena de producción de vídeo y API: redacción del texto, búsqueda de imágenes de archivo, locución, subtítulos, música y montaje",
+          "example": "Preparar un vídeo vertical (9:16) para TikTok"
+        },
+        {
+          "purpose": "Ejemplo de archivo de ajustes: claves del modelo de lenguaje, de la locución y de la fuente de imágenes",
+          "example": "Elegir qué modelo escribe el texto del vídeo"
+        },
+        {
+          "purpose": "Generación de vídeos desde la línea de comandos, sin navegador",
+          "example": "Producir varios vídeos de una vez con un script"
+        },
+        {
+          "purpose": "Instalación con Docker, incluida la versión con tarjeta gráfica",
+          "example": "Iniciar la interfaz y la API juntas con docker compose up"
+        },
+        {
+          "purpose": "README en inglés (el README principal está en chino)",
+          "example": "Leer los pasos de instalación en inglés"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Outil qui génère automatiquement une courte vidéo HD, avec texte, voix off, images, sous-titres et musique, à partir d'un sujet ou d'un mot-clé",
+      "when": "Quand tu veux préparer des vidéos courtes verticales ou horizontales pour les réseaux sociaux sans montage manuel",
+      "contents": [
+        {
+          "purpose": "Interface dans le navigateur : écris le sujet, choisis les réglages, génère la vidéo",
+          "example": "Générer une courte vidéo sur le thème « alimentation saine »"
+        },
+        {
+          "purpose": "Chaîne de production vidéo et API : écriture du texte, recherche d'images libres, voix off, sous-titres, musique et montage",
+          "example": "Préparer une vidéo TikTok verticale (9:16)"
+        },
+        {
+          "purpose": "Exemple de fichier de configuration : clés du modèle de langage, de la voix off et de la source d'images",
+          "example": "Choisir quel modèle écrit le texte de la vidéo"
+        },
+        {
+          "purpose": "Génération de vidéos en ligne de commande, sans navigateur",
+          "example": "Générer plusieurs vidéos d'un coup avec un script"
+        },
+        {
+          "purpose": "Installation avec Docker, y compris la version avec carte graphique",
+          "example": "Lancer l'interface et l'API ensemble avec docker compose up"
+        },
+        {
+          "purpose": "README en anglais (le README principal est en chinois)",
+          "example": "Lire les étapes d'installation en anglais"
+        }
+      ]
+    },
+    "ar": {
+      "what": "أداة تولّد تلقائيًا فيديوهات قصيرة عالية الدقة من موضوع أو كلمة مفتاحية بنص وتعليق صوتي وصور وترجمة وموسيقى",
+      "when": "عندما تريد تجهيز فيديوهات قصيرة عمودية أو أفقية لوسائل التواصل دون مونتاج يدوي",
+      "contents": [
+        {
+          "purpose": "واجهة المتصفح: اكتب الموضوع واختر الإعدادات ثم ولّد الفيديو",
+          "example": "توليد فيديو قصير عن «التغذية الصحية»"
+        },
+        {
+          "purpose": "خط إنتاج الفيديو وAPI: كتابة النص وإيجاد الصور وتعليق صوتي وترجمة وموسيقى ومونتاج",
+          "example": "تجهيز فيديو TikTok عمودي (9:16)"
+        },
+        {
+          "purpose": "مثال ملف الإعداد: مفاتيح النموذج اللغوي والتعليق الصوتي ومصدر الصور",
+          "example": "اختيار النموذج الذي يكتب نص الفيديو"
+        },
+        {
+          "purpose": "توليد الفيديو من سطر الأوامر دون متصفح",
+          "example": "توليد عدة فيديوهات دفعة واحدة بسكربت"
+        },
+        {
+          "purpose": "التثبيت بـ Docker بما فيه نسخة بطاقة الرسوميات",
+          "example": "تشغيل الواجهة وAPI معًا بـ docker compose up"
+        },
+        {
+          "purpose": "README بالإنجليزية (README الرئيسي بالصينية)",
+          "example": "قراءة خطوات التثبيت بالإنجليزية"
+        }
+      ]
+    }
+  }
+}

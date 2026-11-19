@@ -1,0 +1,403 @@
+{
+  "full_name": "ruvnet/RuView",
+  "owner": "ruvnet",
+  "name": "RuView",
+  "url": "https://github.com/ruvnet/RuView",
+  "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+  "stars": 104599,
+  "language": "Rust",
+  "topics": [
+    "claude",
+    "claude-code",
+    "esp32",
+    "firmware",
+    "home-assistant",
+    "home-automation",
+    "iot",
+    "mcp",
+    "monitoring",
+    "networking",
+    "pose-estimation",
+    "react",
+    "rf",
+    "self-learning",
+    "spatial-intelligence",
+    "typescript",
+    "webassembly",
+    "wifi",
+    "wifi-security"
+  ],
+  "pushed_at": "2026-11-19T06:17:11Z",
+  "updated_at": "2026-11-19T05:38:07Z",
+  "default_branch": "main",
+  "homepage": "https://cognitum.one",
+  "license": "MIT",
+  "fork": false,
+  "archived": false,
+  "top_level_dirs": [
+    ".claude",
+    ".claude-flow",
+    ".claude-plugin",
+    ".github",
+    ".swarm",
+    ".vscode",
+    "aether-arena",
+    "archive",
+    "assets",
+    "benchmarks",
+    "dashboard",
+    "data",
+    "docker",
+    "docs",
+    "examples",
+    "firmware",
+    "harness",
+    "integrations",
+    "logging",
+    "monitoring",
+    "plans",
+    "plugins",
+    "python",
+    "references",
+    "releases",
+    "scripts",
+    "semconv",
+    "templates",
+    "tests",
+    "tools",
+    "ui",
+    "v2",
+    "vendor",
+    "wifi-veil",
+    "wifi_densepose"
+  ],
+  "top_level_files": [
+    ".dockerignore",
+    ".gitattributes",
+    ".gitignore",
+    ".gitmodules",
+    ".mcp.json",
+    "AGENTS.md",
+    "CHANGELOG.md",
+    "CLAUDE.md",
+    "LICENSE",
+    "Makefile",
+    "NOTICE",
+    "PROOF.md",
+    "README.md",
+    "benchmark_baseline.json",
+    "deploy.sh",
+    "example.env",
+    "install.sh",
+    "pyproject.toml",
+    "requirements-dev.txt",
+    "requirements.txt",
+    "verify"
+  ],
+  "readme_headings": [
+    "π RuView",
+    "See through walls with WiFi",
+    "π RuView is a WiFi sensing platform that turns radio signals into spatial intelligence.",
+    "Built for low-power edge applications",
+    "🤗 Pretrained model on Hugging Face",
+    "Results & proof",
+    "Model weights: what's real, what's not",
+    "🧩 Edge Module Catalog",
+    "🫀 Health &mdash; 14 modules",
+    "🔒 Security &mdash; 14 modules",
+    "🏢 Building &mdash; 11 modules",
+    "🛍️ Retail &mdash; 7 modules",
+    "🏭 Industrial &mdash; 7 modules",
+    "🔬 Research &mdash; 12 modules",
+    "🤖 Ai &mdash; 15 modules",
+    "🐝 Swarm &mdash; 11 modules",
+    "📡 Signal &mdash; 6 modules",
+    "🌐 Network &mdash; 1 modules",
+    "🛠️ Developer &mdash; 7 modules",
+    "🔬 How It Works",
+    "🏢 Use Cases & Applications",
+    "🧠 Self-Learning WiFi AI",
+    "🧩 Claude Code & Codex Plugin",
+    "📖 Documentation",
+    "🚧 Beta software",
+    "📄 License",
+    "🤝 Creator Affiliate Program",
+    "📞 Support"
+  ],
+  "readme": "# π RuView\n\n<p align=\"center\">\n  <a href=\"https://cognitum.one/seed\">\n    <img src=\"assets/ruview-hero-h3-v3.gif\" alt=\"RuView - WiFi DensePose — animated visualization of real-time pose estimation, breathing, and heart-rate sensing through WiFi\" width=\"100%\">\n  </a>\n</p>\n\n[![RuView: spaces become signals, with an animated conceptual RF field](assets/readme/hero-spatial-v6.svg)](docs/user-guide.md)\n\n<table>\n<tr>\n<td align=\"center\" width=\"33%\"><a href=\"docs/user-guide.md\"><img src=\"assets/readme/nav-start-spatial-v4.svg\" width=\"180\" alt=\"Start here\" /></a><br/><a href=\"docs/user-guide.md\">Start here</a></td>\n<td align=\"center\" width=\"33%\"><a href=\"firmware/esp32-csi-node/README.md\"><img src=\"assets/readme/nav-hardware-spatial-v4.svg\" width=\"180\" alt=\"Hardware\" /></a><br/><a href=\"firmware/esp32-csi-node/README.md\">Hardware</a></td>\n<td align=\"center\" width=\"33%\"><a href=\"https://huggingface.co/ruvnet/wifi-densepose-pretrained\"><img src=\"assets/readme/nav-models-spatial-v4.svg\" width=\"180\" alt=\"Models\" /></a><br/><a href=\"https://huggingface.co/ruvnet/wifi-densepose-pretrained\">Models</a></td>\n</tr>\n<tr>\n<td align=\"center\" width=\"33%\"><a href=\"harness/ruview/README.md\"><img src=\"assets/readme/nav-agents-spatial-v4.svg\" width=\"180\" alt=\"AI toolkit\" /></a><br/><a href=\"harness/ruview/README.md\">AI toolkit</a></td>\n<td align=\"center\" width=\"33%\"><a href=\"docs/integrations/home-assistant.md\"><img src=\"assets/readme/nav-home-spatial-v4.svg\" width=\"180\" alt=\"Smart home\" /></a><br/><a href=\"docs/integrations/home-assistant.md\">Smart home</a></td>\n<td align=\"center\" width=\"33%\"><a href=\"https://cognitum.one/seed\"><img src=\"assets/readme/nav-seed-spatial-v4.svg\" width=\"180\" alt=\"Cognitum Seed\" /></a><br/><a href=\"https://cognitum.one/seed\">Cognitum Seed</a></td>\n</tr>\n</table>\n\n<p align=\"center\">\n  <a href=\"https://ruos.cognitum.one\">\n    <img src=\"assets/ruos-animated.svg\" alt=\"RuView — WiFi becomes spatial awareness, with Ruflo coordination and a ruOS sensing workspace\" width=\"100%\">\n  </a>\n</p>\n\n\n## **See through walls with WiFi** ##\n\n**Turn ordinary WiFi into a spatial intelligence / sensing system.** Detect people, measure breathing and heart rate, track movement, and monitor rooms — through walls, in the dark, with no cameras or wearables. Just physics.\n\nWorks natively with the four major smart-home ecosystems: **[Home Assistant](docs/integrations/home-assistant.md)** via the HA-DISCO MQTT publisher, **[Apple Home & HomePod](docs/user-guide-apple-homepod.md)** as a discoverable HAP-1.1 bridge, **[Google Home](docs/integrations/home-assistant.md)** + **[Amazon Alexa](docs/integrations/home-assistant.md)** via the same HA bridge or a [Matter](docs/adr/ADR-122-bfld-ruview-ha-matter-exposure.md) endpoint. Siri, Google Assistant, and Alexa can voice presence and vitals by room with zero custom skills.\n\n[![Works with Home Assistant](https://img.shields.io/badge/Works%20with-Home%20Assistant-blue?logo=home-assistant&logoColor=white&labelColor=41BDF5)](docs/integrations/home-assistant.md) [![Works with Matter](https://img.shields.io/badge/Works%20with-Matter-blue?labelColor=4285F4)](docs/adr/ADR-122-bfld-ruview-ha-matter-exposure.md) [![Works with Apple Home](https://img.shields.io/badge/Works%20with-Apple%20Home-black?logo=apple)](docs/user-guide-apple-homepod.md) [![Works with Google Home](https://img.shields.io/badge/Works%20with-Google%20Home-blue?logo=googlehome)](docs/integrations/home-assistant.md) [![Works with Alexa](https://img.shields.io/badge/Works%20with-Alexa-blue?logo=amazon&logoColor=white&labelColor=00CAFF)](docs/integrations/home-assistant.md)\n\n> Drop into any **Home Assistant** install with one `--mqtt` flag. Or pair into **Apple Home / Google Home / Alexa / SmartThings** as a Matter Bridge. Ships 21 entities per node (11 raw signals + 10 inferred semantic states: someone-sleeping, possible-distress, room-active, elderly-inactivity-anomaly, meeting-in-progress, bathroom-occupied, fall-risk-elevated, bed-exit, no-movement, multi-room-transition) plus 3 starter HA Blueprints. See [`docs/integrations/home-assistant.md`](docs/integrations/home-assistant.md) · [ADR-115](docs/adr/ADR-115-home-assistant-integration.md).\n\n### π RuView is a WiFi sensing platform that turns radio signals into spatial intelligence.\n\nEvery WiFi router already fills your space with radio waves. When people move, breathe, or even sit still, they disturb those waves in measurable ways. RuView captures these disturbances using Channel State Information (CSI) from low-cost ESP32 sensors and turns them into actionable data: who's there, what they're doing, and whether they're okay.\n\n[![Explore RuView sensing, models and automation](assets/readme/header-features-spatial-v4.svg)](docs/user-guide.md)\n\n**What it senses:**\n- **Presence and occupancy** — detect people through walls, count them, track entries and exits\n- **Vital signs** — breathing rate and heart rate, contactless, while sleeping or sitting\n- **Activity recognition** — walking, sitting, gestures, falls — from temporal CSI patterns\n- **Environment mapping** — RF fingerprinting identifies rooms, detects moved furniture, spots new objects\n- **Sleep quality** — overnight monitoring with sleep stage classification and apnea screening\n\n**Also included:**\n\n- **Camera-free pose** — estimate 17 body keypoints from WiFi CSI\n- **Built-in model workflow** — record CSI, train models, load RVF files, and switch LoRA profiles\n- **Local automation** — HOMECORE provides state, history, automations, signed Wasm plugins, voice hooks, and HomeKit support\n- **Unified RF world model** — combine WiFi CSI, radar, UWB, and cellular sensing in one privacy-bounded scene model; accuracy is still synthetic until real-data validation\n- **Governed evidence** — attach privacy policy, uncertainty, provenance, and witness records to sensing events\n- **RuView MetaHarness** — use an AI operator to onboard, calibrate, train, verify, and check sensing claims\n\n<!-- ruview-capability-cards -->\n<table>\n<tr>\n<td width=\"50%\"><a href=\"docs/user-guide.md\"><img src=\"assets/readme/feature-presence-spatial-v4.svg\" width=\"580\" alt=\"Presence and motion: open documentation and current limitations\" /></a><br/><a href=\"docs/user-guide.md\">Presence and motion</a></td>\n<td width=\"50%\"><a href=\"v2/crates/wifi-densepose-signal/README.md\"><img src=\"assets/readme/feature-vitals-spatial-v4.svg\" width=\"580\" alt=\"Breathing and vital signals: open documentation and current limitations\" /></a><br/><a href=\"v2/crates/wifi-densepose-signal/README.md\">Breathing and vital signals</a></td>\n</tr>\n<tr>\n<td width=\"50%\"><a href=\"docs/benchmarks/pose-estimation-cog.md\"><img src=\"assets/readme/feature-pose-spatial-v6.svg\" width=\"580\" alt=\"Pose research and limitations: open documentation and current limitations\" /></a><br/><a href=\"docs/benchmarks/pose-estimation-cog.md\">Pose research and limitations</a></td>\n<td width=\"50%\"><a href=\"firmware/esp32-csi-node/README.md\"><img src=\"assets/readme/feature-edge-spatial-v4.svg\" width=\"580\" alt=\"Edge sensor mesh: open documentation and current limitations\" /></a><br/><a href=\"firmware/esp32-csi-node/README.md\">Edge sensor mesh</a></td>\n</tr>\n<tr>\n<td width=\"50%\"><a href=\"docs/integrations/home-assistant.md\"><img src=\"assets/readme/feature-automation-spatial-v4.svg\" width=\"580\" alt=\"Local automation: open documentation and current limitations\" /></a><br/><a href=\"docs/integrations/home-assistant.md\">Local automation</a></td>\n<td width=\"50%\"><a href=\"harness/ruview/README.md\"><img src=\"assets/readme/feature-agents-spatial-v4.svg\" width=\"580\" alt=\"Guided AI operator: open documentation and current limitations\" /></a><br/><a href=\"harness/ruview/README.md\">Guided AI operator</a></td>\n</tr>\n</table>\n\n<details>\n<summary><strong>RuView MetaHarness</strong> — guided operation for humans and AI agents</summary>\n\nThe RuView-specific metaharness we created is published as [`@ruvnet/ruview`](harness/ruview/README.md). It provides:\n- source-cited guidance;\n- device access for CSI nodes, radar and LiDAR;\n- firmware flashing with boot evidence;\n- one MCP server, usable over stdio or HTTP for ChatGPT, with a live console widget;\n- a Claude Code mod;\n- guarded Claude Code/Codex agents;\n- deterministic verification;\n- an honesty check for accuracy claims.\n\nCompanion packages: [`homecore`](harness/homecore/README.md) (Homecore developer metaharness) and [`@ruvnet/ruview-kernel`](harness/ruview-kernel/README.md) (the vitals pipeline as WASM).\n\n```bash\n# Check the local setup and get source-cited guidance\nnpx @ruvnet/ruview@0.9.1 doctor\nnpx @ruvnet/ruview@0.9.1 guidance --topic sensing --query \"model loading\"\n\n# Hardware: what is plugged in, live CSI from your nodes, a 60 GHz radar kit\nnpx @ruvnet/ruview@0.9.1 devices\nnpx @ruvnet/ruview@0.9.1 esp32 --watch                       # ESP32 + Realtek RAC1 nodes, live view\nnpx @ruvnet/ruview@0.9.1 esp32 --seconds 45 --analyze        # live CSI through the vitals kernel\nnpx @ruvnet/ruview@0.9.1 mmwave --source esphome --host <kit-ip>\n\n# Agents: MCP over stdio, or over HTTP for ChatGPT (token-protected, read tools only)\nnpx @ruvnet/ruview@0.9.1 mcp start\nRUVIEW_MCP_GRANTS=device-access npx @ruvnet/ruview@0.9.1 mcp start --http\n\n# Claude Code: a live sensing pane (/ruview), shipped in the package\nnpx @ruvnet/ruview@0.9.1 mod\n\n# Run a read-only RuView agent through Codex\nnpx @ruvnet/ruview@0.9.1 agent run --host codex --repo . \\\n  --prompt \"Find the nearest tests and cite the source files\"\n\n# Check claims, replay the deterministic proof, search the reviewed brain\nnpx @ruvnet/ruview@0.9.1 claim-check --file REPORT.md\nnpx @ruvnet/ruview@0.9.1 verify\nnpx @ruvnet/ruview@0.9.1 brain search --query \"calibration\"\n```\n\n**Safety:**\n- Agent runs are read-only by default. Workspace writes require both `--allow-write` and `--confirm`.\n- Hardware reads need the `device-access` grant.\n- Flashing and calibration never run over the HTTP transport.\n- Device-reported vitals are labelled as unvalidated.\n- Retrieved brain content is evidence, not authority.\n\nA single `npx ruview` package bundling all of this is ready (ADR-376). It is waiting on npm to release the unscoped name.\n\nFull walkthrough: [user guide → RuView npm toolkit](docs/user-guide.md#ruview-npm-toolkit-ruvnetruview).\n\n</details>\n\nBuilt on [RuVector](https://github.com/ruvnet/ruvector/) and [Cognitum Seed](https://cognitum.one), RuView runs entirely on edge hardware — an ESP32 mesh (as low as $9 per node) paired with a Cognitum Seed for persistent memory, cryptographic attestation, and AI integration. No cloud, no cameras, no internet required.\n\nThe system learns each environment locally using spiking neural networks that adapt in under 30 seconds, with multi-frequency mesh scanning across 6 WiFi channels that uses your neighbors' routers as free radar illuminators. Every measurement is cryptographically attested via an Ed25519 witness chain.\n\nRuView turns ordinary WiFi into a contactless sensor. A $9 ESP32 board reads the radio reflections off the people in a room, and a small pretrained model — published on Hugging Face at [`ruvnet/wifi-densepose-pretrained`](https://huggingface.co/ruvnet/wifi-densepose-pretrained) — tells you who's there, how they're breathing, and how their heart rate is trending. The model fits in 8 KB (4-bit quantized) and runs in microseconds on a Raspberry Pi. (The [v2 encoder](https://huggingface.co/ruvnet/wifi-densepose-pretrained) reports an honest, label-free held-out **temporal-triplet accuracy of 82.3%** — up from 66.4% raw; the older \"100% presence\" figure was measured on a single-class recording and has been retracted in favor of this.) No cameras, no wearables, no app on the user's phone.\n\n### Built for low-power edge applications\n\n[Edge modules](#edge-intelligence-adr-041) are small programs that run directly on the ESP32 sensor — no internet needed, no cloud fees, instant response.\n\n[![Rust 1.85+](https://img.shields.io/badge/rust-1.85+-orange.svg)](https://www.rust-lang.org/)\n[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)\n[![Tests: 1463](https://img.shields.io/badge/tests-1463%20passed-brightgreen.svg)](https://github.com/ruvnet/RuView)\n[![Docker: multi-arch](https://img.shields.io/badge/docker-amd64%20%2B%20arm64-blue.svg)](https://hub.docker.com/r/ruvnet/wifi-densepose)\n[![Vital Signs](https://img.shields.io/badge/vital%20signs-breathing%20%2B%20heartbeat-red.svg)](#vital-sign-detection)\n[![ESP32 Ready](https://img.shields.io/badge/ESP32--S3-CSI%20streaming-purple.svg)](#esp32-s3-hardware-pipeline)\n[![crates.io](https://img.shields.io/crates/v/wifi-densepose-ruvector.svg)](https://crates.io/crates/wifi-densepose-ruvector)\n[![Downloads](https://img.shields.io/badge/downloads-10M%2B-brightgreen.svg)](#-edge-module-catalog)\n\n \n> | What | How | Speed / scale |\n> |------|-----|---------------|\n> | 🫁 **Breathing rate** | Bandpass 0.1–0.5 Hz on wrapped phase, circular variance, zero-crossing BPM ([#593](https://github.com/ruvnet/RuView/issues/593)) | 6–30 BPM, real-time |\n> | 💓 **Heart rate** | Bandpass 0.8–2.0 Hz, zero-crossing BPM | 40–120 BPM, real-time |\n> | 👤 **Presence detection** | Trained head on Hugging Face ([`ruvnet/wifi-densepose-pretrained`](https://huggingface.co/ruvnet/wifi-densepose-pretrained); v2 encoder = 82.3% held-out temporal-triplet acc, honestly re-benchmarked) + a phase-variance fallback that needs no model | < 1 ms, ~30 s ambient calibration |\n> | 🧬 **CSI embeddings** | 128-dim contrastive encoder shipped on Hugging Face, 4-bit quantised variant fits in 8 KB | **164,183 emb/s** on M4 Pro |\n> | 🦴 **17-keypoint pose estimation** | `cog-pose-estimation` Cog v0.0.1 — signed aarch64 + x86_64 binaries on GCS, loads `pose_v1.safetensors` via Candle (the committed `pose_v1` is a **first-cut** on-device model: PCK@20 = 3.0%, below the ADR-079 ≥35% target, and its runtime path is still a `confidence=0` stub — see [Model weights: what's real, what's not](#model-weights-whats-real-whats-not); the **82.69%** figure below is the separate published MM-Fi benchmark, not this live cog). Train your own from paired data in 2.1 s on an RTX 5080 ([ADR-101](docs/adr/ADR-101-pose-estimation-cog.md), [benchmarks](docs/benchmarks/pose-estimation-cog.md)). **SOTA on MM-Fi:** [`ruvnet/wifi-densepose-mmfi-pose`](https://huggingface.co/ruvnet/wifi-densepose-mmfi-pose) hits **82.69% torso-PCK@20** (ensemble 83.59%), beating MultiFormer (72.25%) and CSI2Pose (68.41%) on the matched MM-Fi `random_split` protocol — self-corrected and auditable on [AetherArena](https://huggingface.co/spaces/ruvnet/aether-arena) | 8.4 ms cold-start on a Pi 5 |\n> | 🚶 **Motion / activity** | Motion-band power + phase acceleration | Real-time |\n> | 🤸 **Fall detection** | Phase-acceleration threshold + 3-frame debounce + 5 s cooldown ([#263](https://github.com/ruvnet/RuView/issues/263)) | < 200 ms |\n> | 🧮 **Multi-person count** | Adaptive P95 normalisation + runtime-tunable dedup factor (`/api/v1/config/dedup-factor`, [#491](https://github.com/ruvnet/RuView/pull/491)). Six specialised learned counters available as Cogs: `occupancy-zones`, `elevator-count`, `queue-length`, `customer-flow`, `clean-room`, `person-matching` | Real-time, self-calibrating |\n> | 🌍 **World model prediction** | OccWorld TransVQVAE — 15-frame future occupancy prediction, 209 ms inference, 3.4 GB VRAM on RTX 5080; fine-tune on your space with `occworld_retrain.py` ([ADR-147](docs/adr/ADR-147-nvidia-cosmos-world-foundation-model-integration.md)) | 15 frames × 200×200×16 vox |\n> | 🧱 **Through-wall sensing** | Fresnel-zone geometry + multipath modeling | Up to ~5 m, signal-dependent |\n> | 🧠 **Edge intelligence** | **105-cog catalog** ([ADR-102](docs/adr/ADR-102-edge-module-registry.md)) live from `app-registry.json` — health, security, building, retail, industrial, research, AI, swarm, signal, network, and developer modules. Optional Cognitum Seed adds persistent vector store + kNN + witness chain | $140 total BOM |\n> | 🎯 **Camera-free pre-training** | Self-supervised contrastive encoder, 12.2M training steps on 60K frames, shipped on Hugging Face | 84 s/epoch retrain on M4 Pro |\n> | 📷 **Camera-supervised fine-tune** | MediaPipe + ESP32 CSI paired training, end-to-end Candle pipeline on RTX 5080 ([ADR-079](docs/adr/ADR-079-camera-ground-truth-training.md)) | 2.1 s for 400 epochs (~5 ms/epoch) |\n> | 📡 **Multi-frequency mesh** | Channel hopping across 6 bands, TDM slot scheduling ([ADR-029](docs/adr/ADR-029-ruvsense-multistatic-sensing-mode.md)) | 3× sensing bandwidth |\n> | 🌐 **3D point cloud fusion** | Camera depth (MiDaS) + WiFi CSI + mmWave radar → unified spatial model | 22 ms pipeline · 19K+ points/frame |\n>\n> Browse the full 105-module catalog (with practical descriptions, sizes, and difficulty) below in [🧩 Edge Module Catalog](#-edge-module-catalog), or visit [seed.cognitum.one/store](https://seed.cognitum.one/store).\n>\n> 🤗 **Pretrained weights**: download from [`ruvnet/wifi-densepose-pretrained`](https://huggingface.co/ruvnet/wifi-densepose-pretrained) — see [Loading the pretrained model](#loading-the-pretrained-model) below for one-command setup.\n\n<details>\n<summary><strong>Quick start options</strong> — Docker, ESP32-S3/C6, Cognitum Seed, and Python</summary>\n\n```bash\n# Option 1: Docker (simulated data, no hardware needed)\ndocker pull ruvnet/wifi-densepose:latest\nexport RUVIEW_API_TOKEN=$(openssl rand -hex 32)   # required; the container exits 64 without it\ndocker run -p 127.0.0.1:3000:3000 -e RUVIEW_API_TOKEN ruvnet/wifi-densepose:latest\n# Open http://localhost:3000\n# ESP32 nodes in Docker also need a UDP source guard (RUVIEW_UDP_ALLOW);\n# see docs/user-guide.md \"Receiving ESP32 frames in Docker\".\n\n# Option 2a: Live sensing with ESP32-S3 hardware ($9)\n# Flash firmware, provision WiFi, and start sensing:\npython -m esptool --chip esp32s3 --port COM9 --baud 460800 \\\n  write_flash 0x0 bootloader.bin 0x8000 partition-table.bin \\\n  0xf000 ota_data_initial.bin 0x20000 esp32-csi-node.bin\npython firmware/esp32-csi-node/provision.py --port COM9 \\\n  --ssid \"YourWiFi\" --password \"secret\" --target-ip 192.168.1.20\n\n# Option 2b: WiFi 6 + 802.15.4 research sensing with ESP32-C6 ($6-10, ADR-110)\n# Same csi-node firmware compiled for the C6 target — picks up the C6\n# overlay (sdkconfig.defaults.esp32c6) automatically.\ncd firmware/esp32-csi-node\nidf.py set-target esp32c6 && idf.py build\nidf.py -p COM6 flash\n# C6 boot extras (vs S3): HE-LTF subcarrier tagging in ADR-018 bytes 18-19,\n#   802.15.4 mesh time-sync on channel 15, TWT setup when the AP supports it,\n#   opt-in LP-core wake-on-motion for ~5 µA battery seed nodes.\n# v0.6.7 adds: real LP-core RISC-V motion-gate program (debounce + motion\n#   counter) and a Wi-Fi 6 soft-AP with TWT Responder so two C6 boards can\n#   benchmark real iTWT without buying an 11ax router. Both default off,\n#   flip CONFIG_C6_{LP_CORE,SOFTAP_HE}_ENABLE to turn them on.\n\n# Option 3: Full system with Cognitum Seed ($140)\n# ESP32 streams CSI → bridge forwards to Seed for persistent storage + kNN + witness chain\nnode scripts/rf-scan.js --port 5006           # Live RF room scan\nnode scripts/snn-csi-processor.js --port 5006  # SNN real-time learning\nnode scripts/mincut-person-counter.js --port 5006  # Correct person counting\n\n# Option 4: Python — live on PyPI (ADR-117)\npip install ruview                        # or: pip install wifi-densepose\n# Both ship the same compiled PyO3 wheel (~250 KB, abi3-py310, Linux/macOS/Windows).\n# Add [client] for the asyncio WebSocket + paho-mqtt clients:\npip install \"ruview[client]\"              # or: pip install \"wifi-densepose[client]\"\n\n# from ruview import BreathingExtractor, HeartRateExtractor   # equivalent to:\n# from wifi_densepose import BreathingExtractor, HeartRateExtractor\n# from ruview.client import SensingClient, RuViewMqttClient\n```\n\n</details>\n\n[![PyPI ruview](https://img.shields.io/pypi/v/ruview?label=ruview)](https://pypi.org/project/ruview/) [![PyPI wifi-densepose](https://img.shields.io/pypi/v/wifi-densepose?label=wifi-densepose)](https://pypi.org/project/wifi-densepose/)\n\n> [!NOTE]\n> **CSI-capable hardware recommended.** Presence, vital signs, through-wall sensing, and all advanced capabilities require Channel State Information (CSI) from an ESP32-S3 ($9) or research NIC. The Docker image r",
+  "skills": [
+    {
+      "path": ".claude/skills/agentdb-advanced/SKILL.md",
+      "name": "AgentDB Advanced Features",
+      "description": "Master advanced AgentDB features including QUIC synchronization, multi-database management, custom distance metrics, hybrid search, and distributed systems integration. Use when building distributed AI systems, multi-agent coordination, or advanced vector search applications."
+    },
+    {
+      "path": ".claude/skills/agentdb-learning/SKILL.md",
+      "name": "AgentDB Learning Plugins",
+      "description": "Create and train AI learning plugins with AgentDB's 9 reinforcement learning algorithms. Includes Decision Transformer, Q-Learning, SARSA, Actor-Critic, and more. Use when building self-learning agents, implementing RL, or optimizing agent behavior through experience."
+    },
+    {
+      "path": ".claude/skills/agentdb-memory-patterns/SKILL.md",
+      "name": "AgentDB Memory Patterns",
+      "description": "Implement persistent memory patterns for AI agents using AgentDB. Includes session memory, long-term storage, pattern learning, and context management. Use when building stateful agents, chat systems, or intelligent assistants."
+    },
+    {
+      "path": ".claude/skills/agentdb-optimization/SKILL.md",
+      "name": "AgentDB Performance Optimization",
+      "description": "Optimize AgentDB performance with quantization (4-32x memory reduction), HNSW indexing (150x faster search), caching, and batch operations. Use when optimizing memory usage, improving search speed, or scaling to millions of vectors."
+    },
+    {
+      "path": ".claude/skills/agentdb-vector-search/SKILL.md",
+      "name": "AgentDB Vector Search",
+      "description": "Implement semantic vector search with AgentDB for intelligent document retrieval, similarity matching, and context-aware querying. Use when building RAG systems, semantic search engines, or intelligent knowledge bases."
+    },
+    {
+      "path": ".claude/skills/browser/SKILL.md",
+      "name": "browser",
+      "description": "Web browser automation with AI-optimized snapshots for claude-flow agents"
+    },
+    {
+      "path": ".claude/skills/github-code-review/SKILL.md",
+      "name": "github-code-review",
+      "description": "Comprehensive GitHub code review with AI-powered swarm coordination"
+    },
+    {
+      "path": ".claude/skills/github-multi-repo/SKILL.md",
+      "name": "github-multi-repo",
+      "description": "Multi-repository coordination, synchronization, and architecture management with AI swarm orchestration"
+    },
+    {
+      "path": ".claude/skills/github-project-management/SKILL.md",
+      "name": "github-project-management",
+      "description": "Comprehensive GitHub project management with swarm-coordinated issue tracking, project board automation, and sprint planning"
+    },
+    {
+      "path": ".claude/skills/github-release-management/SKILL.md",
+      "name": "github-release-management",
+      "description": "Comprehensive GitHub release orchestration with AI swarm coordination for automated versioning, testing, deployment, and rollback management"
+    },
+    {
+      "path": ".claude/skills/github-workflow-automation/SKILL.md",
+      "name": "github-workflow-automation",
+      "description": "Advanced GitHub Actions workflow automation with AI swarm coordination, intelligent CI/CD pipelines, and comprehensive repository management"
+    },
+    {
+      "path": ".claude/skills/hooks-automation/SKILL.md",
+      "name": "Hooks Automation",
+      "description": "Automated coordination, formatting, and learning from Claude Code operations using intelligent hooks with MCP integration. Includes pre/post task hooks, session management, Git integration, memory coordination, and neural pattern training for enhanced development workflows."
+    },
+    {
+      "path": ".claude/skills/pair-programming/SKILL.md",
+      "name": "Pair Programming",
+      "description": "AI-assisted pair programming with multiple modes (driver/navigator/switch), real-time verification, quality monitoring, and comprehensive testing. Supports TDD, debugging, refactoring, and learning sessions. Features automatic role switching, continuous code review, security scanning, and performance optimization with truth-score verification."
+    },
+    {
+      "path": ".claude/skills/reasoningbank-agentdb/SKILL.md",
+      "name": "ReasoningBank with AgentDB",
+      "description": "Implement ReasoningBank adaptive learning with AgentDB's 150x faster vector database. Includes trajectory tracking, verdict judgment, memory distillation, and pattern recognition. Use when building self-learning agents, optimizing decision-making, or implementing experience replay systems."
+    },
+    {
+      "path": ".claude/skills/reasoningbank-intelligence/SKILL.md",
+      "name": "ReasoningBank Intelligence",
+      "description": "Implement adaptive learning with ReasoningBank for pattern recognition, strategy optimization, and continuous improvement. Use when building self-learning agents, optimizing workflows, or implementing meta-cognitive systems."
+    },
+    {
+      "path": ".claude/skills/skill-builder/SKILL.md",
+      "name": "Skill Builder",
+      "description": "Create new Claude Code Skills with proper YAML frontmatter, progressive disclosure structure, and complete directory organization. Use when you need to build custom skills for specific workflows, generate skill templates, or understand the Claude Skills specification."
+    },
+    {
+      "path": ".claude/skills/sparc-methodology/SKILL.md",
+      "name": "sparc-methodology",
+      "description": "SPARC (Specification, Pseudocode, Architecture, Refinement, Completion) comprehensive development methodology with multi-agent orchestration"
+    },
+    {
+      "path": ".claude/skills/stream-chain/SKILL.md",
+      "name": "stream-chain",
+      "description": "Stream-JSON chaining for multi-agent pipelines, data transformation, and sequential workflows"
+    },
+    {
+      "path": ".claude/skills/swarm-advanced/SKILL.md",
+      "name": "swarm-advanced",
+      "description": "Advanced swarm orchestration patterns for research, development, testing, and complex distributed workflows"
+    },
+    {
+      "path": ".claude/skills/swarm-orchestration/SKILL.md",
+      "name": "Swarm Orchestration",
+      "description": "Orchestrate multi-agent swarms with agentic-flow for parallel task execution, dynamic topology, and intelligent coordination. Use when scaling beyond single agents, implementing complex workflows, or building distributed AI systems."
+    },
+    {
+      "path": ".claude/skills/v3-cli-modernization/SKILL.md",
+      "name": "V3 CLI Modernization",
+      "description": "CLI modernization and hooks system enhancement for claude-flow v3. Implements interactive prompts, command decomposition, enhanced hooks integration, and intelligent workflow automation."
+    },
+    {
+      "path": ".claude/skills/v3-core-implementation/SKILL.md",
+      "name": "V3 Core Implementation",
+      "description": "Core module implementation for claude-flow v3. Implements DDD domains, clean architecture patterns, dependency injection, and modular TypeScript codebase with comprehensive testing."
+    },
+    {
+      "path": ".claude/skills/v3-ddd-architecture/SKILL.md",
+      "name": "V3 DDD Architecture",
+      "description": "Domain-Driven Design architecture for claude-flow v3. Implements modular, bounded context architecture with clean separation of concerns and microkernel pattern."
+    },
+    {
+      "path": ".claude/skills/v3-integration-deep/SKILL.md",
+      "name": "V3 Deep Integration",
+      "description": "Deep agentic-flow@alpha integration implementing ADR-001. Eliminates 10,000+ duplicate lines by building claude-flow as specialized extension rather than parallel implementation."
+    },
+    {
+      "path": ".claude/skills/v3-mcp-optimization/SKILL.md",
+      "name": "V3 MCP Optimization",
+      "description": "MCP server optimization and transport layer enhancement for claude-flow v3. Implements connection pooling, load balancing, tool registry optimization, and performance monitoring for sub-100ms response times."
+    },
+    {
+      "path": ".claude/skills/v3-memory-unification/SKILL.md",
+      "name": "V3 Memory Unification",
+      "description": "Unify 6+ memory systems into AgentDB with HNSW indexing for 150x-12,500x search improvements. Implements ADR-006 (Unified Memory Service) and ADR-009 (Hybrid Memory Backend)."
+    },
+    {
+      "path": ".claude/skills/v3-performance-optimization/SKILL.md",
+      "name": "V3 Performance Optimization",
+      "description": "Achieve aggressive v3 performance targets: 2.49x-7.47x Flash Attention speedup, 150x-12,500x search improvements, 50-75% memory reduction. Comprehensive benchmarking and optimization suite."
+    },
+    {
+      "path": ".claude/skills/v3-security-overhaul/SKILL.md",
+      "name": "V3 Security Overhaul",
+      "description": "Complete security architecture overhaul for claude-flow v3. Addresses critical CVEs (CVE-1, CVE-2, CVE-3) and implements secure-by-default patterns. Use for security-first v3 implementation."
+    },
+    {
+      "path": ".claude/skills/v3-swarm-coordination/SKILL.md",
+      "name": "V3 Swarm Coordination",
+      "description": "15-agent hierarchical mesh coordination for v3 implementation. Orchestrates parallel execution across security, core, and integration domains following 10 ADRs with 14-week timeline."
+    },
+    {
+      "path": ".claude/skills/verification-quality/SKILL.md",
+      "name": "Verification & Quality Assurance",
+      "description": "Comprehensive truth scoring, code quality verification, and automatic rollback system with 0.95 accuracy threshold for ensuring high-quality agent outputs and codebase reliability."
+    },
+    {
+      "path": "harness/homecore/.claude/skills/explore/SKILL.md",
+      "name": "explore-homecore",
+      "description": "Map a Homecore capability to reviewed source, tests, ADRs, and limitations."
+    },
+    {
+      "path": "harness/homecore/.claude/skills/migrate/SKILL.md",
+      "name": "review-homecore-migration",
+      "description": "Review Home Assistant migration as untrusted versioned input and no-clobber output."
+    },
+    {
+      "path": "harness/homecore/.claude/skills/operate-server/SKILL.md",
+      "name": "review-homecore-server",
+      "description": "Review Homecore server startup, restore, authentication, feature, and provider configuration."
+    },
+    {
+      "path": "harness/homecore/.claude/skills/secure-plugin/SKILL.md",
+      "name": "secure-homecore-plugin",
+      "description": "Review native registration or external Wasm plugin trust boundaries."
+    },
+    {
+      "path": "harness/homecore/.claude/skills/verify/SKILL.md",
+      "name": "verify-homecore",
+      "description": "Run the smallest relevant core, Wasmtime, HAP, or full Homecore test profile."
+    },
+    {
+      "path": "harness/ruview/.claude/skills/calibrate-room/SKILL.md",
+      "name": "calibrate-room",
+      "description": "Run the ADR-151 per-room calibration pipeline — baseline → enroll → extract → train → a bank of small specialists (presence/posture/breathing/heartbeat/restlessness/anomaly)."
+    },
+    {
+      "path": "harness/ruview/.claude/skills/cognitum-spaces/SKILL.md",
+      "name": "",
+      "description": ""
+    },
+    {
+      "path": "harness/ruview/.claude/skills/device-access/SKILL.md",
+      "name": "device-access",
+      "description": "Reach RuView sensing hardware from the machine it is attached to — ESP32 CSI nodes (serial + UDP stream), 60 GHz MR60BHA2 / 24 GHz LD2410 mmWave radars, RPLIDAR and iPhone LiDAR — and from other machines over SSH, read-only."
+    },
+    {
+      "path": "harness/ruview/.claude/skills/onboard/SKILL.md",
+      "name": "onboard",
+      "description": "Zero-to-sensing path picker for RuView (WiFi-DensePose) — pick docker-demo, repo-build, or live-esp32 and run the next concrete step."
+    },
+    {
+      "path": "harness/ruview/.claude/skills/provision-node/SKILL.md",
+      "name": "provision-node",
+      "description": "Build, flash, and provision an ESP32-S3/C6 CSI node for RuView — firmware variant choice, cross-platform checksum-verified esptool flashing, NVS/WiFi/channel/MAC-filter overrides, boot-log evidence."
+    },
+    {
+      "path": "harness/ruview/.claude/skills/train-pose/SKILL.md",
+      "name": "train-pose",
+      "description": "Train/evaluate WiFi pose models honestly — camera-supervised (MediaPipe + CSI) and camera-free (WiFlow), always checked against the mean-pose baseline before any PCK is quoted."
+    },
+    {
+      "path": "harness/ruview/.claude/skills/verify/SKILL.md",
+      "name": "verify",
+      "description": "Prove a RuView result is real — run the deterministic SHA-256 proof and the witness bundle (ADR-028), and lint any claim for MEASURED-vs-CLAIMED honesty."
+    },
+    {
+      "path": "harness/wifi-densepose-sar/.claude/skills/evolve/SKILL.md",
+      "name": "evolve",
+      "description": "Evolve this harness with Darwin Mode — frozen model, evolving harness (real, sandboxed, safety-gated)."
+    },
+    {
+      "path": "harness/wifi-densepose-sar/.claude/skills/plan-change/SKILL.md",
+      "name": "plan-change",
+      "description": "Turn a feature request into a minimal, file-level implementation plan before any code."
+    },
+    {
+      "path": "plugins/ruview/skills/ruview-advanced-sensing/SKILL.md",
+      "name": "ruview-advanced-sensing",
+      "description": "Advanced RuView capabilities — RuvSense multistatic sensing (attention-weighted fusion, geometric diversity, persistent field model), cross-viewpoint fusion across multiple nodes, RF tomography (ISTA L1 solver, voxel grids), longitudinal biomechanics drift, pre-movement intention signals, adversarial signal detection, and multistatic mesh security hardening. Use for research-grade or multi-node de"
+    },
+    {
+      "path": "plugins/ruview/skills/ruview-applications/SKILL.md",
+      "name": "ruview-applications",
+      "description": "Run RuView sensing applications — presence/occupancy, breathing & heart rate, activity & fall detection, 17-keypoint pose estimation (WiFlow), sleep monitoring & apnea screening, environment mapping, Mass Casualty Assessment (MAT), and the 3D point-cloud fusion demo. Use when someone wants to actually *do* something with a working RuView setup."
+    },
+    {
+      "path": "plugins/ruview/skills/ruview-cli-api/SKILL.md",
+      "name": "ruview-cli-api",
+      "description": "Use the RuView `wifi-densepose` CLI binary (incl. MAT scan/status/zones/survivors/alerts/export subcommands), the REST API (`wifi-densepose-api`, Axum), and the browser/WASM build (`wifi-densepose-wasm`, `wifi-densepose-wasm-edge`). Use when integrating RuView into another program, scripting it from the shell, exposing it over HTTP, or shipping it to the browser / ESP32-WASM3."
+    },
+    {
+      "path": "plugins/ruview/skills/ruview-configure/SKILL.md",
+      "name": "ruview-configure",
+      "description": "Configure RuView — ESP32 sdkconfig variants, NVS provisioning, WiFi channel / MAC filter overrides (ADR-060), edge intelligence modules (ADR-041), sensing-server flags, multi-node mesh, and Cognitum Seed integration. Use when adjusting how a deployed RuView system behaves without changing code."
+    },
+    {
+      "path": "plugins/ruview/skills/ruview-hardware-setup/SKILL.md",
+      "name": "ruview-hardware-setup",
+      "description": "ESP32-S3 / ESP32-C6 firmware build, flash, WiFi provisioning, and serial monitoring for RuView CSI sensing nodes. Use when setting up physical hardware, reflashing a node, or debugging a device that isn't streaming CSI."
+    },
+    {
+      "path": "plugins/ruview/skills/ruview-mmwave/SKILL.md",
+      "name": "ruview-mmwave",
+      "description": "Set up and run RuView mmWave / FMCW radar sensing — ESP32-C6 + Seeed MR60BHA2 (60 GHz, heart rate / breathing rate / presence) and HLK-LD2410 (24 GHz, presence + distance), plus mmWave↔WiFi-CSI sensor fusion (48-byte fused vitals, MR60BHA2/LD2410 auto-detect, v0.5.0+). Use when the deployment includes a millimetre-wave radar alongside or instead of WiFi CSI."
+    },
+    {
+      "path": "plugins/ruview/skills/ruview-model-training/SKILL.md",
+      "name": "ruview-model-training",
+      "description": "Train RuView models — camera-free WiFlow pose (10 sensor signals, no labels), camera-supervised pose (MediaPipe + ESP32 CSI → 92.9% PCK@20, ADR-079), RuVector contrastive embeddings (AETHER, ADR-024), domain generalization (MERIDIAN, ADR-027), local SNN environment adaptation, plus GPU training on GCloud and Hugging Face publishing. Use when building, fine-tuning, evaluating, or shipping a model."
+    },
+    {
+      "path": "plugins/ruview/skills/ruview-quickstart/SKILL.md",
+      "name": "ruview-quickstart",
+      "description": "Onboarding and first-run for RuView (WiFi-DensePose) — Docker demo with simulated data, repo build, and the fastest path to a live sensing dashboard. Use when someone is new to RuView or wants the shortest path to \"it works on my machine\"."
+    },
+    {
+      "path": "plugins/ruview/skills/ruview-rvagent/SKILL.md",
+      "name": "ruview-rvagent",
+      "description": "Explore and prototype rvAgent + RVF integration for RuView agentic flows. Use when working on cross-cog coordination, operator-facing agents reading BFLD / pose / vitals events live, or persisting agent state alongside sensing data in the same RVF container."
+    },
+    {
+      "path": "plugins/ruview/skills/ruview-verify/SKILL.md",
+      "name": "ruview-verify",
+      "description": "Verify a RuView build — full Rust workspace tests, the deterministic Python pipeline proof (SHA-256 Trust Kill Switch), firmware hash manifest, and the ADR-028 witness bundle with one-command self-verification. Use after any significant change, before merging a PR, or to produce an attestation bundle for a recipient."
+    }
+  ],
+  "hash_readme": "0d4a04f72df4e891",
+  "hash_tree": "1cc3efdfed4d5754",
+  "fetched_at": "2026-11-19T06:21:46Z"
+}

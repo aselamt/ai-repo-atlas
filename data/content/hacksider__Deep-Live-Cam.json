@@ -1,0 +1,244 @@
+{
+  "repo": "hacksider/Deep-Live-Cam",
+  "category": "media",
+  "parts": [
+    "README › Disclaimer",
+    "README › TLDR; Live Deepfake in just 3 Clicks",
+    "README › Mouth Mask",
+    "README › Face Mapping",
+    "README › Installation (Manual)",
+    "README › GPU Acceleration",
+    "modules",
+    "locales"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Tek bir fotoğrafla web kamerasında canlı ya da videoda yüz değiştirme (deepfake) yapan uygulama",
+      "when": "Kendi karakterini canlandırmak ya da izni alınmış bir yüzle video ve canlı yayın efekti hazırlamak istediğinde.",
+      "contents": [
+        {
+          "purpose": "Kullanım kuralları: gerçek bir kişinin yüzü için izin al, paylaşırken deepfake olduğunu belirt; uygunsuz içerik engellenir.",
+          "example": "Paylaşılan videoya “deepfake” etiketi koymak"
+        },
+        {
+          "purpose": "Üç adımda canlı kullanım: yüz seç, kamera seç, canlı başlat.",
+          "example": "Görüntülü görüşmede kendi çizdiğin karakterin yüzünü kullanmak"
+        },
+        {
+          "purpose": "Kendi ağız hareketini koruyarak daha doğal konuşma görüntüsü.",
+          "example": "Konuşurken dudak hareketlerinin doğal kalması"
+        },
+        {
+          "purpose": "Aynı görüntüdeki birden çok kişiye farklı yüzler atama.",
+          "example": "İki kişilik bir videoda iki ayrı yüz kullanmak"
+        },
+        {
+          "purpose": "Elle kurulum; ilk çalıştırmada yaklaşık 300 MB model indirilir.",
+          "example": "`python run.py`"
+        },
+        {
+          "purpose": "NVIDIA (CUDA), Apple Silicon (CoreML) gibi donanımlarda hızlandırma.",
+          "example": "`python run.py --execution-provider cuda`"
+        },
+        {
+          "purpose": "Yüz bulma, değiştirme ve arayüz kodları.",
+          "example": "Yüz değiştirme adımının nasıl çalıştığını incelemek"
+        },
+        {
+          "purpose": "Arayüzün dil dosyaları.",
+          "example": "Arayüze yeni bir dil çevirisi eklemek"
+        }
+      ]
+    },
+    "en": {
+      "what": "App that swaps faces in real time on a webcam or in a video using just one photo",
+      "when": "When you want to bring your own character to life, or make video and live-stream effects with a face you have permission to use.",
+      "contents": [
+        {
+          "purpose": "Usage rules: get consent for a real person's face and say it is a deepfake when you share; inappropriate content is blocked.",
+          "example": "Add a \"deepfake\" label to a video you share"
+        },
+        {
+          "purpose": "Live use in three steps: pick a face, pick a camera, start live.",
+          "example": "Use the face of a character you drew in a video call"
+        },
+        {
+          "purpose": "Keeps your own mouth movement for more natural-looking speech.",
+          "example": "Lip movements stay natural while you talk"
+        },
+        {
+          "purpose": "Assign different faces to several people in the same frame.",
+          "example": "Use two different faces in a video with two people"
+        },
+        {
+          "purpose": "Manual installation; about 300 MB of models are downloaded on first run.",
+          "example": "`python run.py`"
+        },
+        {
+          "purpose": "Acceleration on hardware such as NVIDIA (CUDA) and Apple Silicon (CoreML).",
+          "example": "`python run.py --execution-provider cuda`"
+        },
+        {
+          "purpose": "Code for face detection, swapping and the interface.",
+          "example": "Study how the face-swap step works"
+        },
+        {
+          "purpose": "Language files for the interface.",
+          "example": "Add a new interface language translation"
+        }
+      ]
+    },
+    "de": {
+      "what": "App, die mit nur einem Foto in Echtzeit per Webcam oder im Video Gesichter austauscht (Deepfake)",
+      "when": "Wenn du deine eigene Figur zum Leben erwecken oder Videos und Livestream-Effekte mit einem Gesicht machen willst, für das du die Erlaubnis hast.",
+      "contents": [
+        {
+          "purpose": "Nutzungsregeln: Hol dir die Erlaubnis, wenn du das Gesicht einer echten Person verwendest, und kennzeichne geteilte Inhalte als Deepfake; unangemessene Inhalte werden blockiert.",
+          "example": "Ein geteiltes Video mit dem Hinweis „Deepfake“ versehen"
+        },
+        {
+          "purpose": "Live-Nutzung in drei Schritten: Gesicht wählen, Kamera wählen, Live starten.",
+          "example": "Im Videoanruf das Gesicht einer selbst gezeichneten Figur verwenden"
+        },
+        {
+          "purpose": "Für ein natürlicheres Sprechbild bleibt deine eigene Mundbewegung erhalten.",
+          "example": "Die Lippenbewegungen beim Sprechen bleiben natürlich"
+        },
+        {
+          "purpose": "Verschiedenen Personen im selben Bild unterschiedliche Gesichter zuweisen.",
+          "example": "In einem Video mit zwei Personen zwei verschiedene Gesichter einsetzen"
+        },
+        {
+          "purpose": "Manuelle Installation; beim ersten Start werden etwa 300 MB Modelle heruntergeladen.",
+          "example": "`python run.py`"
+        },
+        {
+          "purpose": "Beschleunigung auf Hardware wie NVIDIA (CUDA) oder Apple Silicon (CoreML).",
+          "example": "`python run.py --execution-provider cuda`"
+        },
+        {
+          "purpose": "Code für Gesichtserkennung, Austausch und Oberfläche.",
+          "example": "Nachvollziehen, wie der Gesichtsaustausch funktioniert"
+        },
+        {
+          "purpose": "Sprachdateien der Oberfläche.",
+          "example": "Eine neue Übersetzung für die Oberfläche hinzufügen"
+        }
+      ]
+    },
+    "es": {
+      "what": "Aplicación que cambia la cara en la cámara web en vivo o en un vídeo usando una sola foto (deepfake)",
+      "when": "Cuando quieras dar vida a tu propio personaje o preparar un vídeo o un efecto para directos con una cara cuyo uso esté autorizado.",
+      "contents": [
+        {
+          "purpose": "Reglas de uso: pide permiso para usar la cara de una persona real, avisa de que es un deepfake al compartir; el contenido inapropiado se bloquea.",
+          "example": "Poner la etiqueta «deepfake» a un vídeo que vas a compartir"
+        },
+        {
+          "purpose": "Uso en vivo en tres pasos: elegir la cara, elegir la cámara y empezar el directo.",
+          "example": "Usar la cara de un personaje que tú dibujaste en una videollamada"
+        },
+        {
+          "purpose": "Mantiene el movimiento real de tu boca para que el resultado al hablar sea más natural.",
+          "example": "Que los labios se muevan con naturalidad mientras hablas"
+        },
+        {
+          "purpose": "Asignar caras distintas a varias personas de la misma imagen.",
+          "example": "Usar dos caras diferentes en un vídeo con dos personas"
+        },
+        {
+          "purpose": "Instalación manual; en la primera ejecución se descargan unos 300 MB de modelos.",
+          "example": "`python run.py`"
+        },
+        {
+          "purpose": "Aceleración en hardware como NVIDIA (CUDA) y Apple Silicon (CoreML).",
+          "example": "`python run.py --execution-provider cuda`"
+        },
+        {
+          "purpose": "Código para detectar y cambiar caras y para la interfaz.",
+          "example": "Revisar cómo funciona el paso de cambio de cara"
+        },
+        {
+          "purpose": "Archivos de idioma de la interfaz.",
+          "example": "Añadir una traducción nueva a la interfaz"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Application qui remplace un visage (deepfake) en direct sur la webcam ou dans une vidéo, à partir d'une seule photo",
+      "when": "Quand tu veux incarner ton propre personnage ou créer une vidéo ou un effet de live avec un visage dont tu as l'autorisation.",
+      "contents": [
+        {
+          "purpose": "Règles d'usage : demande l'accord pour le visage d'une vraie personne, indique qu'il s'agit d'un deepfake lors du partage ; les contenus inappropriés sont bloqués.",
+          "example": "Ajouter la mention « deepfake » à une vidéo partagée"
+        },
+        {
+          "purpose": "Utilisation en direct en trois étapes : choisir le visage, choisir la caméra, lancer le direct.",
+          "example": "Utiliser le visage d'un personnage que tu as dessiné pendant un appel vidéo"
+        },
+        {
+          "purpose": "Garde tes propres mouvements de bouche pour un rendu de parole plus naturel.",
+          "example": "Garder des mouvements de lèvres naturels quand tu parles"
+        },
+        {
+          "purpose": "Attribution de visages différents à plusieurs personnes dans la même image.",
+          "example": "Utiliser deux visages distincts dans une vidéo à deux personnes"
+        },
+        {
+          "purpose": "Installation manuelle ; environ 300 Mo de modèles sont téléchargés au premier lancement.",
+          "example": "`python run.py`"
+        },
+        {
+          "purpose": "Accélération sur du matériel comme NVIDIA (CUDA) ou Apple Silicon (CoreML).",
+          "example": "`python run.py --execution-provider cuda`"
+        },
+        {
+          "purpose": "Code de détection, d'échange de visages et d'interface.",
+          "example": "Étudier le fonctionnement de l'étape d'échange de visage"
+        },
+        {
+          "purpose": "Fichiers de langue de l'interface.",
+          "example": "Ajouter la traduction d'une nouvelle langue à l'interface"
+        }
+      ]
+    },
+    "ar": {
+      "what": "تطبيق يبدّل الوجه مباشرةً على كاميرا الويب أو في الفيديو (ديب فيك) بصورة واحدة فقط",
+      "when": "عندما تريد تجسيد شخصيتك الخاصة أو تجهيز فيديو أو مؤثرات بث مباشر بوجه حصلت على إذن باستخدامه.",
+      "contents": [
+        {
+          "purpose": "قواعد الاستخدام: خذ إذنًا عند استخدام وجه شخص حقيقي، وبيّن عند النشر أنه ديب فيك؛ ويُحجب المحتوى غير اللائق.",
+          "example": "وضع وسم «deepfake» على الفيديو المنشور"
+        },
+        {
+          "purpose": "الاستخدام المباشر في ثلاث خطوات: اختر الوجه، اختر الكاميرا، ابدأ البث.",
+          "example": "استخدام وجه شخصية رسمتَها بنفسك في مكالمة فيديو"
+        },
+        {
+          "purpose": "الحفاظ على حركة فمك لتبدو المحادثة أكثر طبيعية.",
+          "example": "بقاء حركة الشفاه طبيعية أثناء الكلام"
+        },
+        {
+          "purpose": "تعيين وجوه مختلفة لعدة أشخاص في المشهد نفسه.",
+          "example": "استخدام وجهين مختلفين في فيديو فيه شخصان"
+        },
+        {
+          "purpose": "تثبيت يدوي؛ يُنزَّل نموذج بحجم نحو 300 MB عند التشغيل الأول.",
+          "example": "`python run.py`"
+        },
+        {
+          "purpose": "تسريع على عتاد مثل NVIDIA (CUDA) وApple Silicon (CoreML).",
+          "example": "`python run.py --execution-provider cuda`"
+        },
+        {
+          "purpose": "أكواد اكتشاف الوجه واستبداله والواجهة.",
+          "example": "فحص كيفية عمل خطوة استبدال الوجه"
+        },
+        {
+          "purpose": "ملفات اللغات الخاصة بالواجهة.",
+          "example": "إضافة ترجمة للواجهة بلغة جديدة"
+        }
+      ]
+    }
+  }
+}

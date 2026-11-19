@@ -1,0 +1,244 @@
+{
+  "repo": "langgenius/dify",
+  "category": "automation",
+  "parts": [
+    "README › Quick start",
+    "README › Key features",
+    "api",
+    "web",
+    "docker",
+    "dify-agent / dify-agent-runtime",
+    "cli / difyctl",
+    "sdks"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Yapay zekâ iş akışları, ajanlar ve belgelerden cevap veren (RAG) uygulamaları görsel olarak kurduğun ekip platformu",
+      "when": "Şirket belgelerinden cevap veren bir sohbet botunu ya da çok adımlı bir yapay zekâ akışını kod yazmadan kurmak istediğinde",
+      "contents": [
+        {
+          "purpose": "Docker Compose ile kendi sunucunda kurulum (en az 2 çekirdek, 4 GB bellek)",
+          "example": "docker klasöründe .env dosyasını hazırlayıp docker compose up -d"
+        },
+        {
+          "purpose": "Özellik özeti: görsel iş akışı, yüzlerce model desteği, istem editörü, RAG, ajanlar, izleme ve API",
+          "example": "Dify ile neleri kurabileceğini görmek"
+        },
+        {
+          "purpose": "Python ile yazılmış sunucu: model bağlantıları, bilgi tabanı (RAG) ve iş akışı motoru",
+          "example": "Belgelerini yükleyip bir bilgi tabanı oluşturmak"
+        },
+        {
+          "purpose": "Görsel iş akışı ve uygulama editörünün arayüzü",
+          "example": "Kutuları bağlayarak bir sohbet botu kurmak"
+        },
+        {
+          "purpose": "Docker Compose kurulum dosyaları ve yükseltme rehberi",
+          "example": "Dify'ı kendi bilgisayarında çalıştırmak"
+        },
+        {
+          "purpose": "Kendi yalıtılmış ortamında komut çalıştıran, dosya düzenleyen ajan bileşenleri",
+          "example": "Araç kullanan bir ajanı iş akışının bir adımı yapmak"
+        },
+        {
+          "purpose": "Dify sunucusunu komut satırından yönetme aracı ve onu ajanlara öğreten skill",
+          "example": "Bir iş akışını terminalden test edip yayımlamak"
+        },
+        {
+          "purpose": "Dify uygulamalarını kendi kodundan çağırmak için yazılım kitleri",
+          "example": "Kurduğun botu kendi sitene bağlamak"
+        }
+      ]
+    },
+    "en": {
+      "what": "A team platform for visually building AI workflows, agents and apps that answer from documents (RAG)",
+      "when": "You want to build a chatbot that answers from company documents, or a multi-step AI flow, without writing code",
+      "contents": [
+        {
+          "purpose": "Installing on your own server with Docker Compose (at least 2 cores, 4 GB memory)",
+          "example": "Preparing the .env file in the docker folder and running docker compose up -d"
+        },
+        {
+          "purpose": "A feature summary: visual workflows, support for hundreds of models, a prompt editor, RAG, agents, monitoring and an API",
+          "example": "Seeing what you can build with Dify"
+        },
+        {
+          "purpose": "The server written in Python: model connections, the knowledge base (RAG) and the workflow engine",
+          "example": "Uploading your documents to create a knowledge base"
+        },
+        {
+          "purpose": "The interface of the visual workflow and app editor",
+          "example": "Building a chatbot by connecting boxes"
+        },
+        {
+          "purpose": "Docker Compose install files and an upgrade guide",
+          "example": "Running Dify on your own computer"
+        },
+        {
+          "purpose": "Agent components that run commands and edit files in their own isolated environment",
+          "example": "Making an agent that uses tools one step of your workflow"
+        },
+        {
+          "purpose": "A command-line tool for managing the Dify server, and a skill that teaches it to agents",
+          "example": "Testing and publishing a workflow from the terminal"
+        },
+        {
+          "purpose": "SDKs for calling Dify apps from your own code",
+          "example": "Connecting the bot you built to your own site"
+        }
+      ]
+    },
+    "de": {
+      "what": "Team-Plattform, auf der du KI-Workflows, Agenten und Anwendungen, die aus Dokumenten antworten (RAG), visuell baust",
+      "when": "Wenn du einen Chatbot, der aus Firmendokumenten antwortet, oder einen mehrstufigen KI-Ablauf ohne Programmieren bauen willst",
+      "contents": [
+        {
+          "purpose": "Installation auf dem eigenen Server mit Docker Compose (mindestens 2 Kerne, 4 GB Arbeitsspeicher)",
+          "example": "Im Ordner docker die Datei .env vorbereiten und docker compose up -d ausführen"
+        },
+        {
+          "purpose": "Funktionsüberblick: visueller Workflow, Unterstützung für hunderte Modelle, Prompt-Editor, RAG, Agenten, Überwachung und API",
+          "example": "Sehen, was du mit Dify alles bauen kannst"
+        },
+        {
+          "purpose": "In Python geschriebener Server: Modellanbindungen, Wissensbasis (RAG) und Workflow-Engine",
+          "example": "Deine Dokumente hochladen und eine Wissensbasis anlegen"
+        },
+        {
+          "purpose": "Oberfläche des visuellen Workflow- und Anwendungseditors",
+          "example": "Einen Chatbot bauen, indem du Kästchen verbindest"
+        },
+        {
+          "purpose": "Docker-Compose-Installationsdateien und Update-Anleitung",
+          "example": "Dify auf dem eigenen Rechner betreiben"
+        },
+        {
+          "purpose": "Agenten-Komponenten, die in einer eigenen isolierten Umgebung Befehle ausführen und Dateien bearbeiten",
+          "example": "Einen Agenten mit Tools zu einem Schritt im Workflow machen"
+        },
+        {
+          "purpose": "Tool zur Verwaltung des Dify-Servers auf der Kommandozeile und ein Skill, der es Agenten beibringt",
+          "example": "Einen Workflow im Terminal testen und veröffentlichen"
+        },
+        {
+          "purpose": "Software-Kits, um Dify-Anwendungen aus dem eigenen Code aufzurufen",
+          "example": "Den gebauten Bot in die eigene Website einbinden"
+        }
+      ]
+    },
+    "es": {
+      "what": "Plataforma de equipo para montar visualmente flujos de trabajo de IA, agentes y aplicaciones que responden a partir de documentos (RAG)",
+      "when": "Cuando quieres montar sin código un chatbot que responda con documentos de tu empresa o un flujo de IA de varios pasos",
+      "contents": [
+        {
+          "purpose": "Instalación en tu servidor con Docker Compose (mínimo 2 núcleos y 4 GB de memoria)",
+          "example": "Preparar el archivo .env en la carpeta docker y ejecutar docker compose up -d"
+        },
+        {
+          "purpose": "Resumen de funciones: flujo de trabajo visual, soporte de cientos de modelos, editor de prompts, RAG, agentes, monitorización y API",
+          "example": "Ver qué puedes montar con Dify"
+        },
+        {
+          "purpose": "Servidor escrito en Python: conexiones a modelos, base de conocimiento (RAG) y motor de flujos de trabajo",
+          "example": "Subir tus documentos y crear una base de conocimiento"
+        },
+        {
+          "purpose": "Interfaz del editor visual de flujos y aplicaciones",
+          "example": "Montar un chatbot conectando cajas"
+        },
+        {
+          "purpose": "Archivos de instalación con Docker Compose y guía de actualización",
+          "example": "Ejecutar Dify en tu propio ordenador"
+        },
+        {
+          "purpose": "Componentes de agente que ejecutan comandos y editan archivos en su propio entorno aislado",
+          "example": "Convertir un agente que usa herramientas en un paso del flujo de trabajo"
+        },
+        {
+          "purpose": "Herramienta para gestionar el servidor de Dify desde la línea de comandos y el skill que se la enseña a los agentes",
+          "example": "Probar y publicar un flujo de trabajo desde la terminal"
+        },
+        {
+          "purpose": "Kits de desarrollo para llamar a las aplicaciones de Dify desde tu propio código",
+          "example": "Conectar a tu sitio web el bot que montaste"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Plateforme d'équipe où l'on construit visuellement des workflows IA, des agents et des applications qui répondent à partir de documents (RAG)",
+      "when": "Quand tu veux créer sans coder un chatbot qui répond à partir des documents de l'entreprise, ou un flux IA en plusieurs étapes",
+      "contents": [
+        {
+          "purpose": "Installation sur ton serveur avec Docker Compose (au moins 2 cœurs et 4 Go de mémoire)",
+          "example": "Préparer le fichier .env dans le dossier docker, puis docker compose up -d"
+        },
+        {
+          "purpose": "Résumé des fonctions : workflow visuel, des centaines de modèles pris en charge, éditeur de prompts, RAG, agents, suivi et API",
+          "example": "Voir ce que tu peux construire avec Dify"
+        },
+        {
+          "purpose": "Serveur écrit en Python : connexions aux modèles, base de connaissances (RAG) et moteur de workflows",
+          "example": "Charger tes documents pour créer une base de connaissances"
+        },
+        {
+          "purpose": "Interface de l'éditeur visuel de workflows et d'applications",
+          "example": "Construire un chatbot en reliant des blocs"
+        },
+        {
+          "purpose": "Fichiers d'installation Docker Compose et guide de mise à jour",
+          "example": "Faire tourner Dify sur ton propre ordinateur"
+        },
+        {
+          "purpose": "Composants d'agents qui exécutent des commandes et modifient des fichiers dans leur propre environnement isolé",
+          "example": "Faire d'un agent qui utilise des outils une étape de ton workflow"
+        },
+        {
+          "purpose": "Outil en ligne de commande pour piloter le serveur Dify, et le skill qui l'enseigne aux agents",
+          "example": "Tester et publier un workflow depuis le terminal"
+        },
+        {
+          "purpose": "Kits de développement pour appeler des applications Dify depuis ton propre code",
+          "example": "Connecter le bot que tu as construit à ton site"
+        }
+      ]
+    },
+    "ar": {
+      "what": "منصة فرق تبني بها بصريًا سير عمل ذكاء اصطناعي ووكلاء وتطبيقات تجيب من المستندات (RAG)",
+      "when": "عندما تريد بناء روبوت محادثة يجيب من مستندات الشركة أو سير ذكاء اصطناعي متعدد الخطوات دون كتابة شيفرة",
+      "contents": [
+        {
+          "purpose": "التثبيت على خادمك بـ Docker Compose (نواتان وذاكرة 4 GB على الأقل)",
+          "example": "تجهيز ملف .env في مجلد docker ثم docker compose up -d"
+        },
+        {
+          "purpose": "ملخص الميزات: سير عمل مرئي ودعم مئات النماذج ومحرر موجّهات وRAG ووكلاء ومراقبة وAPI",
+          "example": "معرفة ما يمكنك بناؤه بـ Dify"
+        },
+        {
+          "purpose": "الخادم المكتوب بـ Python: روابط النماذج وقاعدة المعرفة (RAG) ومحرك سير العمل",
+          "example": "رفع مستنداتك وإنشاء قاعدة معرفة"
+        },
+        {
+          "purpose": "واجهة محرر سير العمل والتطبيقات المرئي",
+          "example": "بناء روبوت محادثة بوصل الصناديق"
+        },
+        {
+          "purpose": "ملفات التثبيت بـ Docker Compose ودليل الترقية",
+          "example": "تشغيل Dify على حاسوبك"
+        },
+        {
+          "purpose": "مكونات وكلاء تشغّل الأوامر وتعدّل الملفات في بيئتها المعزولة",
+          "example": "جعل وكيل يستخدم الأدوات خطوة في سير العمل"
+        },
+        {
+          "purpose": "أداة لإدارة خادم Dify من سطر الأوامر وskill يعلّمها للوكلاء",
+          "example": "اختبار سير عمل ونشره من الطرفية"
+        },
+        {
+          "purpose": "حزم تطوير لاستدعاء تطبيقات Dify من شيفرتك",
+          "example": "ربط الروبوت الذي بنيته بموقعك"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "repo": "tesseract-ocr/tesseract",
+  "category": "rag",
+  "parts": [
+    "README › Running Tesseract",
+    "README › Installing Tesseract",
+    "src",
+    "include",
+    "tessdata",
+    "CMakeLists.txt / autogen.sh",
+    "unittest"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Görüntülerdeki yazıyı metne çeviren açık kaynak OCR motoru ve komut satırı programı; 100'den fazla dili tanır",
+      "when": "Taranmış bir belgedeki ya da fotoğraftaki yazıyı düzenlenebilir metne veya aranabilir PDF'e çevirmek istediğinde.",
+      "contents": [
+        {
+          "purpose": "Komut satırı kullanımı: görüntü, çıktı adı, dil ve motor kipi seçenekleri",
+          "example": "`tesseract fatura.png cikti -l tur` ile Türkçe metni cikti.txt'ye almak"
+        },
+        {
+          "purpose": "Hazır paketle ya da kaynaktan kurulum yolları",
+          "example": "Linux'ta dağıtımın paket yöneticisinden hazır paketi kurmak"
+        },
+        {
+          "purpose": "OCR motorunun (libtesseract) ve tesseract programının C++ kaynak kodu",
+          "example": "Satır tanıyan LSTM motorunun nasıl çalıştığını incelemek"
+        },
+        {
+          "purpose": "Kendi uygulamanda kullanmak için C ve C++ API başlık dosyaları",
+          "example": "baseapi.h ile bir C++ programına yazı tanıma eklemek"
+        },
+        {
+          "purpose": "Dil verisi (traineddata) dosyalarının konduğu klasör",
+          "example": "tur.traineddata dosyasını ekleyip Türkçe tanımayı açmak"
+        },
+        {
+          "purpose": "CMake ya da autotools ile kaynaktan derleme dosyaları",
+          "example": "Kendi makinende en yeni sürümü kaynaktan derlemek"
+        },
+        {
+          "purpose": "Motorun birim testleri",
+          "example": "Kodda değişiklik yaptıktan sonra testleri çalıştırıp bir şeyin bozulmadığını görmek"
+        }
+      ]
+    },
+    "en": {
+      "what": "Open-source OCR engine and command-line program that turns text in images into text; recognizes more than 100 languages",
+      "when": "When you want to turn text in a scanned document or photo into editable text or a searchable PDF.",
+      "contents": [
+        {
+          "purpose": "Command-line usage: image, output name, and language and engine mode options",
+          "example": "Get Turkish text into cikti.txt with `tesseract fatura.png cikti -l tur`"
+        },
+        {
+          "purpose": "Ways to install: from a prebuilt package or from source",
+          "example": "On Linux, install the prebuilt package from your distribution's package manager"
+        },
+        {
+          "purpose": "C++ source code of the OCR engine (libtesseract) and the tesseract program",
+          "example": "Study how the line-recognizing LSTM engine works"
+        },
+        {
+          "purpose": "C and C++ API header files for using it in your own application",
+          "example": "Add text recognition to a C++ program with baseapi.h"
+        },
+        {
+          "purpose": "The folder where language data (traineddata) files go",
+          "example": "Add the tur.traineddata file to turn on Turkish recognition"
+        },
+        {
+          "purpose": "Build files for compiling from source with CMake or autotools",
+          "example": "Build the latest version from source on your own machine"
+        },
+        {
+          "purpose": "Unit tests for the engine",
+          "example": "After changing the code, run the tests to see that nothing broke"
+        }
+      ]
+    },
+    "de": {
+      "what": "Open-Source-OCR-Engine und Kommandozeilenprogramm, das Text in Bildern in Text umwandelt; erkennt über 100 Sprachen",
+      "when": "Wenn du Text aus einem gescannten Dokument oder einem Foto in bearbeitbaren Text oder ein durchsuchbares PDF umwandeln willst.",
+      "contents": [
+        {
+          "purpose": "Nutzung auf der Kommandozeile: Bild, Ausgabename, Sprache und Engine-Modus als Optionen",
+          "example": "Mit `tesseract rechnung.png ausgabe -l deu` den deutschen Text in ausgabe.txt schreiben"
+        },
+        {
+          "purpose": "Installation über ein fertiges Paket oder aus dem Quellcode",
+          "example": "Unter Linux das fertige Paket über den Paketmanager der Distribution installieren"
+        },
+        {
+          "purpose": "C++-Quellcode der OCR-Engine (libtesseract) und des Programms tesseract",
+          "example": "Nachvollziehen, wie die LSTM-Engine zur Zeilenerkennung funktioniert"
+        },
+        {
+          "purpose": "Header-Dateien der C- und C++-API, um es in der eigenen Anwendung zu nutzen",
+          "example": "Mit baseapi.h einem C++-Programm Texterkennung hinzufügen"
+        },
+        {
+          "purpose": "Ordner, in den die Sprachdaten (traineddata) gelegt werden",
+          "example": "Die Datei deu.traineddata hinzufügen und die deutsche Erkennung aktivieren"
+        },
+        {
+          "purpose": "Dateien zum Bauen aus dem Quellcode mit CMake oder Autotools",
+          "example": "Auf dem eigenen Rechner die neueste Version aus dem Quellcode bauen"
+        },
+        {
+          "purpose": "Unit-Tests der Engine",
+          "example": "Nach einer Änderung im Code die Tests ausführen und prüfen, dass nichts kaputtgegangen ist"
+        }
+      ]
+    },
+    "es": {
+      "what": "Motor de OCR de código abierto y programa de línea de comandos que convierte en texto lo escrito en las imágenes; reconoce más de 100 idiomas",
+      "when": "Cuando quieras convertir en texto editable o en un PDF con búsqueda lo escrito en un documento escaneado o en una foto.",
+      "contents": [
+        {
+          "purpose": "Uso por línea de comandos: opciones de imagen, nombre de salida, idioma y modo del motor",
+          "example": "Con `tesseract factura.png salida -l spa` guardar el texto en español en salida.txt"
+        },
+        {
+          "purpose": "Formas de instalación con un paquete ya hecho o desde el código fuente",
+          "example": "En Linux, instalar el paquete desde el gestor de paquetes de tu distribución"
+        },
+        {
+          "purpose": "Código fuente en C++ del motor de OCR (libtesseract) y del programa tesseract",
+          "example": "Revisar cómo funciona el motor LSTM que reconoce líneas de texto"
+        },
+        {
+          "purpose": "Archivos de cabecera de la API en C y C++ para usarlo en tu propia aplicación",
+          "example": "Añadir reconocimiento de texto a un programa en C++ con baseapi.h"
+        },
+        {
+          "purpose": "Carpeta donde se colocan los archivos de datos de idioma (traineddata)",
+          "example": "Añadir el archivo spa.traineddata para activar el reconocimiento del español"
+        },
+        {
+          "purpose": "Archivos para compilar desde el código fuente con CMake o autotools",
+          "example": "Compilar la versión más reciente desde el código fuente en tu equipo"
+        },
+        {
+          "purpose": "Pruebas unitarias del motor",
+          "example": "Ejecutar las pruebas tras cambiar el código para ver que no se haya roto nada"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Moteur d'OCR open source et programme en ligne de commande qui convertit le texte des images en texte ; reconnaît plus de 100 langues",
+      "when": "Quand tu veux convertir le texte d'un document scanné ou d'une photo en texte modifiable ou en PDF consultable par recherche.",
+      "contents": [
+        {
+          "purpose": "Utilisation en ligne de commande : image, nom de sortie, langue et options de mode de moteur",
+          "example": "Avec `tesseract facture.png sortie -l fra`, obtenir le texte français dans sortie.txt"
+        },
+        {
+          "purpose": "Façons de l'installer : paquet prêt à l'emploi ou depuis les sources",
+          "example": "Sous Linux, installer le paquet prêt à l'emploi avec le gestionnaire de paquets de ta distribution"
+        },
+        {
+          "purpose": "Code source C++ du moteur d'OCR (libtesseract) et du programme tesseract",
+          "example": "Étudier le fonctionnement du moteur LSTM qui reconnaît les lignes"
+        },
+        {
+          "purpose": "Fichiers d'en-tête des API C et C++ pour l'utiliser dans ta propre application",
+          "example": "Ajouter la reconnaissance de texte à un programme C++ avec baseapi.h"
+        },
+        {
+          "purpose": "Dossier où l'on place les fichiers de données de langue (traineddata)",
+          "example": "Ajouter le fichier fra.traineddata pour activer la reconnaissance du français"
+        },
+        {
+          "purpose": "Fichiers de compilation depuis les sources avec CMake ou autotools",
+          "example": "Compiler la toute dernière version depuis les sources sur ta machine"
+        },
+        {
+          "purpose": "Tests unitaires du moteur",
+          "example": "Après une modification du code, lancer les tests pour vérifier que rien n'est cassé"
+        }
+      ]
+    },
+    "ar": {
+      "what": "محرك OCR مفتوح المصدر وبرنامج سطر أوامر يحوّل الكتابة في الصور إلى نص؛ يتعرف على أكثر من 100 لغة",
+      "when": "عندما تريد تحويل الكتابة في مستند ممسوح أو صورة إلى نص قابل للتحرير أو إلى PDF قابل للبحث.",
+      "contents": [
+        {
+          "purpose": "الاستخدام من سطر الأوامر: الصورة واسم المخرجات واللغة وخيارات وضع المحرك",
+          "example": "`tesseract fatura.png cikti -l tur` للحصول على النص التركي في cikti.txt"
+        },
+        {
+          "purpose": "طرق التثبيت بحزمة جاهزة أو من المصدر",
+          "example": "على Linux تثبيت الحزمة الجاهزة من مدير حزم التوزيعة"
+        },
+        {
+          "purpose": "الكود المصدري بـ C++ لمحرك OCR (libtesseract) وبرنامج tesseract",
+          "example": "فحص كيف يعمل محرك LSTM الذي يتعرف على الأسطر"
+        },
+        {
+          "purpose": "ملفات ترويسة واجهات C وC++ لاستخدامها في تطبيقك",
+          "example": "إضافة التعرف على الكتابة إلى برنامج C++ بـ baseapi.h"
+        },
+        {
+          "purpose": "المجلد الذي توضع فيه ملفات بيانات اللغة (traineddata)",
+          "example": "إضافة ملف tur.traineddata لتفعيل التعرف على التركية"
+        },
+        {
+          "purpose": "ملفات البناء من المصدر بـ CMake أو autotools",
+          "example": "بناء أحدث إصدار من المصدر على جهازك"
+        },
+        {
+          "purpose": "اختبارات الوحدة للمحرك",
+          "example": "تشغيل الاختبارات بعد تعديل الكود للتأكد من أن شيئًا لم يتعطل"
+        }
+      ]
+    }
+  }
+}

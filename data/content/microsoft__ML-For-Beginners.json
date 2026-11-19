@@ -1,0 +1,269 @@
+{
+  "repo": "microsoft/ML-For-Beginners",
+  "category": "learning",
+  "parts": [
+    "1-Introduction",
+    "2-Regression",
+    "3-Web-App",
+    "4-Classification / 5-Clustering",
+    "6-NLP",
+    "7-TimeSeries",
+    "8-Reinforcement",
+    "9-Real-World",
+    "quiz-app"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Microsoft'un 12 haftalık, 26 dersli klasik makine öğrenmesi müfredatı (Python, R ve scikit-learn ile)",
+      "when": "Makine öğrenmesini sıfırdan, quiz ve küçük projelerle adım adım öğrenmek istediğinde.",
+      "contents": [
+        {
+          "purpose": "Makine öğrenmesine giriş dersleri.",
+          "example": "Temel kavramları öğrenip ilk ortamı kurmak"
+        },
+        {
+          "purpose": "Regresyonla sayısal tahmin yapma.",
+          "example": "Geçmiş verilerden fiyat tahmin etmek"
+        },
+        {
+          "purpose": "Eğitilen modeli bir web uygulamasında kullanma.",
+          "example": "Modeli küçük bir web sayfasına bağlamak"
+        },
+        {
+          "purpose": "Sınıflandırma ve kümeleme dersleri.",
+          "example": "Verileri gruplara ayırmak"
+        },
+        {
+          "purpose": "Doğal dil işleme (metinle çalışma).",
+          "example": "Yorumların olumlu mu olumsuz mu olduğunu bulmak"
+        },
+        {
+          "purpose": "Zaman serisi tahmini.",
+          "example": "Geçmiş tüketimden gelecek ayı tahmin etmek"
+        },
+        {
+          "purpose": "Pekiştirmeli öğrenme.",
+          "example": "Deneme yanılmayla öğrenen basit bir ajan yazmak"
+        },
+        {
+          "purpose": "Makine öğrenmesinin gerçek hayattaki kullanımları.",
+          "example": "Sektörlerden örnek uygulamaları incelemek"
+        },
+        {
+          "purpose": "Ders öncesi ve sonrası quizleri içeren uygulama.",
+          "example": "Dersten önce ısınma quizini çözmek"
+        }
+      ]
+    },
+    "en": {
+      "what": "Microsoft's 12-week, 26-lesson classic machine learning curriculum (with Python, R and scikit-learn)",
+      "when": "When you want to learn machine learning from scratch, step by step, with quizzes and small projects.",
+      "contents": [
+        {
+          "purpose": "Introductory machine learning lessons.",
+          "example": "Learn the basic concepts and set up your first environment"
+        },
+        {
+          "purpose": "Making numeric predictions with regression.",
+          "example": "Predict prices from past data"
+        },
+        {
+          "purpose": "Using a trained model in a web app.",
+          "example": "Connect the model to a small web page"
+        },
+        {
+          "purpose": "Classification and clustering lessons.",
+          "example": "Split data into groups"
+        },
+        {
+          "purpose": "Natural language processing (working with text).",
+          "example": "Find out whether reviews are positive or negative"
+        },
+        {
+          "purpose": "Time series forecasting.",
+          "example": "Predict next month from past consumption"
+        },
+        {
+          "purpose": "Reinforcement learning.",
+          "example": "Write a simple agent that learns by trial and error"
+        },
+        {
+          "purpose": "Real-world uses of machine learning.",
+          "example": "Look at example applications from different industries"
+        },
+        {
+          "purpose": "An app with pre- and post-lesson quizzes.",
+          "example": "Take the warm-up quiz before a lesson"
+        }
+      ]
+    },
+    "de": {
+      "what": "Microsofts klassischer Machine-Learning-Lehrplan mit 12 Wochen und 26 Lektionen (mit Python, R und scikit-learn)",
+      "when": "Wenn du Machine Learning von Grund auf Schritt für Schritt mit Quiz und kleinen Projekten lernen willst.",
+      "contents": [
+        {
+          "purpose": "Einführungslektionen zu Machine Learning.",
+          "example": "Die Grundbegriffe lernen und die erste Umgebung einrichten"
+        },
+        {
+          "purpose": "Zahlen mit Regression vorhersagen.",
+          "example": "Aus vergangenen Daten Preise vorhersagen"
+        },
+        {
+          "purpose": "Ein trainiertes Modell in einer Web-App verwenden.",
+          "example": "Das Modell an eine kleine Webseite anbinden"
+        },
+        {
+          "purpose": "Lektionen zu Klassifikation und Clustering.",
+          "example": "Daten in Gruppen einteilen"
+        },
+        {
+          "purpose": "Natural Language Processing (Arbeit mit Text).",
+          "example": "Herausfinden, ob Bewertungen positiv oder negativ sind"
+        },
+        {
+          "purpose": "Zeitreihenprognose.",
+          "example": "Aus dem bisherigen Verbrauch den nächsten Monat vorhersagen"
+        },
+        {
+          "purpose": "Reinforcement Learning.",
+          "example": "Einen einfachen Agenten schreiben, der durch Ausprobieren lernt"
+        },
+        {
+          "purpose": "Reale Anwendungen von Machine Learning.",
+          "example": "Beispielanwendungen aus verschiedenen Branchen ansehen"
+        },
+        {
+          "purpose": "App mit Quiz vor und nach den Lektionen.",
+          "example": "Vor der Lektion das Aufwärm-Quiz lösen"
+        }
+      ]
+    },
+    "es": {
+      "what": "Currículo de Microsoft de aprendizaje automático clásico, de 12 semanas y 26 lecciones (con Python, R y scikit-learn)",
+      "when": "Cuando quieras aprender aprendizaje automático desde cero, paso a paso, con cuestionarios y pequeños proyectos.",
+      "contents": [
+        {
+          "purpose": "Lecciones de introducción al aprendizaje automático.",
+          "example": "Aprender los conceptos básicos y preparar el primer entorno"
+        },
+        {
+          "purpose": "Hacer predicciones numéricas con regresión.",
+          "example": "Predecir precios a partir de datos del pasado"
+        },
+        {
+          "purpose": "Usar el modelo entrenado en una aplicación web.",
+          "example": "Conectar el modelo a una pequeña página web"
+        },
+        {
+          "purpose": "Lecciones de clasificación y agrupamiento.",
+          "example": "Separar los datos en grupos"
+        },
+        {
+          "purpose": "Procesamiento del lenguaje natural (trabajar con texto).",
+          "example": "Saber si unos comentarios son positivos o negativos"
+        },
+        {
+          "purpose": "Predicción de series temporales.",
+          "example": "Estimar el consumo del mes que viene a partir del pasado"
+        },
+        {
+          "purpose": "Aprendizaje por refuerzo.",
+          "example": "Escribir un agente sencillo que aprende por ensayo y error"
+        },
+        {
+          "purpose": "Usos del aprendizaje automático en la vida real.",
+          "example": "Revisar aplicaciones de ejemplo de distintos sectores"
+        },
+        {
+          "purpose": "Aplicación con cuestionarios antes y después de cada lección.",
+          "example": "Resolver el cuestionario de calentamiento antes de la lección"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Programme de Microsoft sur 12 semaines et 26 leçons consacré au machine learning classique (avec Python, R et scikit-learn)",
+      "when": "Quand tu veux apprendre le machine learning depuis zéro, pas à pas, avec des quiz et de petits projets.",
+      "contents": [
+        {
+          "purpose": "Leçons d'introduction au machine learning.",
+          "example": "Apprendre les notions de base et installer ton premier environnement"
+        },
+        {
+          "purpose": "Prédictions numériques par régression.",
+          "example": "Prédire des prix à partir de données passées"
+        },
+        {
+          "purpose": "Utiliser le modèle entraîné dans une application web.",
+          "example": "Brancher le modèle sur une petite page web"
+        },
+        {
+          "purpose": "Leçons de classification et de clustering.",
+          "example": "Répartir des données en groupes"
+        },
+        {
+          "purpose": "Traitement du langage naturel (travail sur le texte).",
+          "example": "Déterminer si des avis sont positifs ou négatifs"
+        },
+        {
+          "purpose": "Prévision de séries temporelles.",
+          "example": "Prévoir le mois prochain à partir de la consommation passée"
+        },
+        {
+          "purpose": "Apprentissage par renforcement.",
+          "example": "Écrire un agent simple qui apprend par essais et erreurs"
+        },
+        {
+          "purpose": "Usages réels du machine learning.",
+          "example": "Étudier des applications concrètes dans différents secteurs"
+        },
+        {
+          "purpose": "Application avec des quiz avant et après chaque leçon.",
+          "example": "Faire le quiz d'échauffement avant la leçon"
+        }
+      ]
+    },
+    "ar": {
+      "what": "منهج Microsoft في تعلّم الآلة الكلاسيكي: 12 أسبوعًا و26 درسًا (بـ Python وR وscikit-learn)",
+      "when": "عندما تريد تعلّم تعلّم الآلة من الصفر خطوة بخطوة مع اختبارات ومشاريع صغيرة.",
+      "contents": [
+        {
+          "purpose": "دروس مدخل إلى تعلّم الآلة.",
+          "example": "تعلّم المفاهيم الأساسية وتجهيز أول بيئة"
+        },
+        {
+          "purpose": "التنبؤ بالأرقام عبر الانحدار.",
+          "example": "توقع الأسعار من بيانات سابقة"
+        },
+        {
+          "purpose": "استخدام النموذج المدرَّب في تطبيق ويب.",
+          "example": "ربط النموذج بصفحة ويب صغيرة"
+        },
+        {
+          "purpose": "دروس التصنيف والتجميع.",
+          "example": "تقسيم البيانات إلى مجموعات"
+        },
+        {
+          "purpose": "معالجة اللغة الطبيعية (العمل مع النصوص).",
+          "example": "معرفة ما إذا كانت التعليقات إيجابية أم سلبية"
+        },
+        {
+          "purpose": "التنبؤ بالسلاسل الزمنية.",
+          "example": "توقع استهلاك الشهر القادم من الاستهلاك السابق"
+        },
+        {
+          "purpose": "التعلّم المعزَّز.",
+          "example": "كتابة وكيل بسيط يتعلم بالتجربة والخطأ"
+        },
+        {
+          "purpose": "استخدامات تعلّم الآلة في الحياة الواقعية.",
+          "example": "دراسة أمثلة تطبيقية من قطاعات مختلفة"
+        },
+        {
+          "purpose": "تطبيق يضم اختبارات قبل الدرس وبعده.",
+          "example": "حل اختبار التسخين قبل الدرس"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "repo": "opencv/opencv",
+  "category": "media",
+  "parts": [
+    "modules",
+    "samples",
+    "include",
+    "apps",
+    "CMakeLists.txt / cmake",
+    "doc",
+    "README › Resources",
+    "README › Contributing"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Görüntü ve video işleme, nesne tanıma ve kamera kalibrasyonu için açık kaynak bilgisayarlı görü kütüphanesi",
+      "when": "Bir programda fotoğraf ya da kamera görüntüsünü işlemek, yüz veya nesne bulmak istediğinde",
+      "contents": [
+        {
+          "purpose": "Kütüphanenin asıl kodu; görüntü işleme, video, derin öğrenme gibi bölümler ayrı modüllerde",
+          "example": "Bir resmi bulanıklaştırmak ya da kenarlarını bulmak için görüntü işleme modülünü kullanırsın"
+        },
+        {
+          "purpose": "C++, Python ve diğer diller için çalıştırılabilir örnek programlar",
+          "example": "Kameradan canlı görüntü alan bir Python örneğini çalıştırıp kendi koduna uyarlarsın"
+        },
+        {
+          "purpose": "C++ projelerinde kullanılan başlık dosyaları",
+          "example": "Kendi C++ projende #include <opencv2/opencv.hpp> yazarak kütüphaneyi çağırırsın"
+        },
+        {
+          "purpose": "Kütüphaneyle birlikte gelen yardımcı uygulamalar",
+          "example": "Bazı işleri kod yazmadan bu hazır uygulamalarla yaparsın"
+        },
+        {
+          "purpose": "Kütüphaneyi kaynaktan derlemek için CMake ayarları",
+          "example": "cmake .. && make komutlarıyla OpenCV'yi kendi bilgisayarında derlersin"
+        },
+        {
+          "purpose": "Eğitimler ve başvuru belgelerinin kaynakları",
+          "example": "Başlangıç eğitimlerini okuyarak ilk görüntü işleme programını yazarsın"
+        },
+        {
+          "purpose": "Resmi site, belgeler, soru-cevap forumu ve ek modüller (opencv_contrib) bağlantıları",
+          "example": "Takıldığın bir hatayı forum.opencv.org'da sorarsın"
+        },
+        {
+          "purpose": "Katkı kuralları: her sorun için bir PR, test ve belge ekleme, kod stili",
+          "example": "Bir hata düzeltmesi gönderirken testini de aynı PR'a eklersin"
+        }
+      ]
+    },
+    "en": {
+      "what": "Open-source computer vision library for image and video processing, object recognition and camera calibration",
+      "when": "When you want to process photos or camera images in a program, or detect faces or objects",
+      "contents": [
+        {
+          "purpose": "The library's core code; image processing, video, deep learning and other areas are separate modules",
+          "example": "You use the image processing module to blur a picture or find its edges"
+        },
+        {
+          "purpose": "Runnable sample programs for C++, Python and other languages",
+          "example": "You run a Python sample that takes live video from the camera and adapt it to your own code"
+        },
+        {
+          "purpose": "Header files used in C++ projects",
+          "example": "In your own C++ project you write #include <opencv2/opencv.hpp> to use the library"
+        },
+        {
+          "purpose": "Helper applications that ship with the library",
+          "example": "You do some tasks with these ready-made apps without writing code"
+        },
+        {
+          "purpose": "CMake settings for building the library from source",
+          "example": "You build OpenCV on your own computer with cmake .. && make"
+        },
+        {
+          "purpose": "Sources of the tutorials and reference documentation",
+          "example": "You read the beginner tutorials and write your first image processing program"
+        },
+        {
+          "purpose": "Links to the official site, documentation, Q&A forum and extra modules (opencv_contrib)",
+          "example": "You ask about an error you are stuck on at forum.opencv.org"
+        },
+        {
+          "purpose": "Contribution rules: one PR per issue, add tests and docs, follow the code style",
+          "example": "When you send a bug fix, you add its test to the same PR"
+        }
+      ]
+    },
+    "de": {
+      "what": "Open-Source-Bibliothek für Computer Vision: Bild- und Videoverarbeitung, Objekterkennung und Kamerakalibrierung",
+      "when": "Wenn du in einem Programm Fotos oder Kamerabilder verarbeiten oder Gesichter und Objekte finden willst",
+      "contents": [
+        {
+          "purpose": "Der eigentliche Code der Bibliothek; Bildverarbeitung, Video, Deep Learning und mehr liegen in eigenen Modulen",
+          "example": "Mit dem Bildverarbeitungsmodul weichzeichnest du ein Bild oder findest seine Kanten"
+        },
+        {
+          "purpose": "Lauffähige Beispielprogramme für C++, Python und andere Sprachen",
+          "example": "Du führst ein Python-Beispiel aus, das Live-Bilder von der Kamera holt, und passt es für deinen Code an"
+        },
+        {
+          "purpose": "Header-Dateien für C++-Projekte",
+          "example": "In deinem C++-Projekt schreibst du #include <opencv2/opencv.hpp>, um die Bibliothek einzubinden"
+        },
+        {
+          "purpose": "Hilfsanwendungen, die mit der Bibliothek ausgeliefert werden",
+          "example": "Manche Aufgaben erledigst du mit diesen fertigen Anwendungen ganz ohne Code"
+        },
+        {
+          "purpose": "CMake-Einstellungen, um die Bibliothek aus dem Quellcode zu bauen",
+          "example": "Mit den Befehlen cmake .. && make baust du OpenCV auf deinem Rechner"
+        },
+        {
+          "purpose": "Quellen der Tutorials und der Referenzdokumentation",
+          "example": "Mit den Einsteiger-Tutorials schreibst du dein erstes Bildverarbeitungsprogramm"
+        },
+        {
+          "purpose": "Links zur offiziellen Website, Dokumentation, zum Frage-Antwort-Forum und zu Zusatzmodulen (opencv_contrib)",
+          "example": "Einen Fehler, bei dem du nicht weiterkommst, fragst du auf forum.opencv.org"
+        },
+        {
+          "purpose": "Regeln für Beiträge: ein PR pro Problem, Tests und Dokumentation hinzufügen, Code-Stil",
+          "example": "Wenn du einen Bugfix einreichst, fügst du den Test im selben PR hinzu"
+        }
+      ]
+    },
+    "es": {
+      "what": "Biblioteca de visión por computador de código abierto para procesar imágenes y vídeo, reconocer objetos y calibrar cámaras",
+      "when": "Cuando quieras procesar fotos o imágenes de cámara en un programa, o encontrar caras u objetos.",
+      "contents": [
+        {
+          "purpose": "El código principal de la biblioteca; partes como procesamiento de imágenes, vídeo y aprendizaje profundo están en módulos separados",
+          "example": "Usas el módulo de procesamiento de imágenes para desenfocar una imagen o encontrar sus bordes"
+        },
+        {
+          "purpose": "Programas de ejemplo ejecutables en C++, Python y otros lenguajes",
+          "example": "Ejecutas un ejemplo de Python que toma imagen en vivo de la cámara y lo adaptas a tu código"
+        },
+        {
+          "purpose": "Archivos de cabecera que se usan en proyectos de C++",
+          "example": "En tu proyecto de C++ llamas a la biblioteca con #include <opencv2/opencv.hpp>"
+        },
+        {
+          "purpose": "Aplicaciones auxiliares que vienen con la biblioteca",
+          "example": "Haces algunas tareas sin escribir código, con estas aplicaciones ya hechas"
+        },
+        {
+          "purpose": "Ajustes de CMake para compilar la biblioteca desde el código fuente",
+          "example": "Compilas OpenCV en tu equipo con los comandos cmake .. && make"
+        },
+        {
+          "purpose": "Fuentes de los tutoriales y de la documentación de referencia",
+          "example": "Lees los tutoriales de inicio y escribes tu primer programa de procesamiento de imágenes"
+        },
+        {
+          "purpose": "Enlaces al sitio oficial, la documentación, el foro de preguntas y respuestas y los módulos extra (opencv_contrib)",
+          "example": "Preguntas en forum.opencv.org por un error en el que te has atascado"
+        },
+        {
+          "purpose": "Reglas para contribuir: un PR por cada problema, añadir pruebas y documentación, estilo de código",
+          "example": "Al enviar la corrección de un error, incluyes su prueba en el mismo PR"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Bibliothèque open source de vision par ordinateur pour le traitement d'images et de vidéos, la reconnaissance d'objets et l'étalonnage de caméras",
+      "when": "Quand tu veux traiter une photo ou une image de caméra dans un programme, ou détecter des visages ou des objets",
+      "contents": [
+        {
+          "purpose": "Le code principal de la bibliothèque ; traitement d'image, vidéo, deep learning, etc. sont répartis en modules séparés",
+          "example": "Tu utilises le module de traitement d'image pour flouter une image ou en trouver les contours"
+        },
+        {
+          "purpose": "Programmes d'exemple exécutables en C++, Python et d'autres langages",
+          "example": "Tu lances un exemple Python qui capte la caméra en direct et tu l'adaptes à ton code"
+        },
+        {
+          "purpose": "Fichiers d'en-tête utilisés dans les projets C++",
+          "example": "Dans ton projet C++, tu appelles la bibliothèque avec #include <opencv2/opencv.hpp>"
+        },
+        {
+          "purpose": "Applications utilitaires fournies avec la bibliothèque",
+          "example": "Tu fais certaines tâches sans écrire de code avec ces applications toutes prêtes"
+        },
+        {
+          "purpose": "Réglages CMake pour compiler la bibliothèque depuis les sources",
+          "example": "Tu compiles OpenCV sur ton ordinateur avec cmake .. && make"
+        },
+        {
+          "purpose": "Sources des tutoriels et de la documentation de référence",
+          "example": "Tu lis les tutoriels de démarrage pour écrire ton premier programme de traitement d'image"
+        },
+        {
+          "purpose": "Liens vers le site officiel, la documentation, le forum de questions-réponses et les modules supplémentaires (opencv_contrib)",
+          "example": "Tu poses ta question sur une erreur qui te bloque sur forum.opencv.org"
+        },
+        {
+          "purpose": "Règles de contribution : une PR par problème, ajout de tests et de documentation, style de code",
+          "example": "Quand tu envoies une correction de bug, tu ajoutes son test dans la même PR"
+        }
+      ]
+    },
+    "ar": {
+      "what": "مكتبة رؤية حاسوبية مفتوحة المصدر لمعالجة الصور والفيديو والتعرف على الأجسام ومعايرة الكاميرا",
+      "when": "عندما تريد معالجة صورة أو لقطة كاميرا داخل برنامج أو إيجاد وجوه أو أجسام",
+      "contents": [
+        {
+          "purpose": "الكود الأساسي للمكتبة؛ معالجة الصور والفيديو والتعلم العميق وغيرها في وحدات منفصلة",
+          "example": "لتغبيش صورة أو إيجاد حوافها تستخدم وحدة معالجة الصور"
+        },
+        {
+          "purpose": "برامج أمثلة قابلة للتشغيل بـ C++ وPython ولغات أخرى",
+          "example": "تشغّل مثال بايثون يلتقط صورة حية من الكاميرا ثم تكيّفه لكودك"
+        },
+        {
+          "purpose": "ملفات الترويسة (headers) المستخدمة في مشاريع C++",
+          "example": "في مشروع C++ الخاص بك تكتب #include <opencv2/opencv.hpp> لاستدعاء المكتبة"
+        },
+        {
+          "purpose": "تطبيقات مساعدة تأتي مع المكتبة",
+          "example": "تنجز بعض الأعمال بهذه التطبيقات الجاهزة دون كتابة كود"
+        },
+        {
+          "purpose": "إعدادات CMake لبناء المكتبة من المصدر",
+          "example": "تبني OpenCV على حاسوبك بالأمرين cmake .. && make"
+        },
+        {
+          "purpose": "مصادر الدروس التعليمية والوثائق المرجعية",
+          "example": "تقرأ دروس البداية لتكتب أول برنامج لمعالجة الصور"
+        },
+        {
+          "purpose": "روابط الموقع الرسمي والوثائق ومنتدى الأسئلة والأجوبة والوحدات الإضافية (opencv_contrib)",
+          "example": "تسأل في forum.opencv.org عن خطأ علقت فيه"
+        },
+        {
+          "purpose": "قواعد المساهمة: PR لكل مشكلة، وإضافة الاختبار والوثائق، وأسلوب الكود",
+          "example": "عند إرسال إصلاح خطأ تضيف اختباره في الـ PR نفسه"
+        }
+      ]
+    }
+  }
+}

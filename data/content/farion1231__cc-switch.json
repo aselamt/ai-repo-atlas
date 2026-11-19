@@ -1,0 +1,219 @@
+{
+  "repo": "farion1231/cc-switch",
+  "category": "apps",
+  "parts": [
+    "src / src-tauri",
+    "README › Provider Management",
+    "README › Local Routing & Failover",
+    "README › MCP, Prompts & Skills",
+    "README › Usage & Cost Tracking",
+    "README › Session Manager & Workspace",
+    "README_TR.md"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Claude Code, Codex, Gemini CLI, OpenCode gibi kodlama ajanlarının API sağlayıcılarını ve ayarlarını tek yerden yöneten masaüstü uygulaması",
+      "when": "Birkaç kodlama ajanı ve API sağlayıcısı arasında ayar dosyalarını elle düzenlemeden geçiş yapmak istediğinde",
+      "contents": [
+        {
+          "purpose": "Uygulamanın kodu: arayüz (src) ve Tauri ile yazılmış Rust masaüstü tarafı (src-tauri)",
+          "example": "Uygulamayı kaynaktan derlemek"
+        },
+        {
+          "purpose": "API sağlayıcılarını ekleme ve tek tıkla değiştirme",
+          "example": "Claude Code'u başka bir API sağlayıcısına geçirmek"
+        },
+        {
+          "purpose": "İstekleri yerelde yönlendirme ve bir sağlayıcı çalışmazsa diğerine geçme",
+          "example": "Bir sağlayıcı kesildiğinde işin yedek sağlayıcıyla sürmesi"
+        },
+        {
+          "purpose": "MCP sunucularını, istemleri ve skill'leri tüm ajanlar için tek yerden yönetme",
+          "example": "Bir MCP sunucusunu hem Claude Code'a hem Codex'e eklemek"
+        },
+        {
+          "purpose": "Kullanım ve maliyet takibi",
+          "example": "Bu ay hangi sağlayıcıya ne kadar harcandığını görmek"
+        },
+        {
+          "purpose": "Ajan oturumlarını ve çalışma alanlarını yönetme",
+          "example": "Eski bir oturumu bulup kaldığın yerden devam etmek"
+        },
+        {
+          "purpose": "Türkçe README",
+          "example": "Kurulum ve kullanımı Türkçe okumak"
+        }
+      ]
+    },
+    "en": {
+      "what": "A desktop app that manages the API providers and settings of coding agents like Claude Code, Codex, Gemini CLI and OpenCode from one place",
+      "when": "You want to switch between several coding agents and API providers without editing config files by hand",
+      "contents": [
+        {
+          "purpose": "The app's code: the interface (src) and the Rust desktop side built with Tauri (src-tauri)",
+          "example": "Building the app from source"
+        },
+        {
+          "purpose": "Adding API providers and switching between them with one click",
+          "example": "Moving Claude Code to a different API provider"
+        },
+        {
+          "purpose": "Routing requests locally and falling back to another provider when one stops working",
+          "example": "Keeping your work going on a backup provider when one goes down"
+        },
+        {
+          "purpose": "Managing MCP servers, prompts and skills for all agents from one place",
+          "example": "Adding one MCP server to both Claude Code and Codex"
+        },
+        {
+          "purpose": "Tracking usage and cost",
+          "example": "Seeing how much was spent on each provider this month"
+        },
+        {
+          "purpose": "Managing agent sessions and workspaces",
+          "example": "Finding an old session and picking up where you left off"
+        },
+        {
+          "purpose": "A Turkish README",
+          "example": "Reading the install and usage steps in Turkish"
+        }
+      ]
+    },
+    "de": {
+      "what": "Desktop-App, die die API-Anbieter und Einstellungen von Coding-Agenten wie Claude Code, Codex, Gemini CLI und OpenCode an einer Stelle verwaltet",
+      "when": "Wenn du zwischen mehreren Coding-Agenten und API-Anbietern wechseln willst, ohne Konfigurationsdateien von Hand zu bearbeiten",
+      "contents": [
+        {
+          "purpose": "Code der App: die Oberfläche (src) und die mit Tauri geschriebene Rust-Desktop-Seite (src-tauri)",
+          "example": "Die App aus dem Quellcode bauen"
+        },
+        {
+          "purpose": "API-Anbieter hinzufügen und mit einem Klick wechseln",
+          "example": "Claude Code auf einen anderen API-Anbieter umstellen"
+        },
+        {
+          "purpose": "Anfragen lokal weiterleiten und zu einem anderen Anbieter wechseln, wenn einer ausfällt",
+          "example": "Wenn ein Anbieter ausfällt, mit dem Ersatzanbieter weiterarbeiten"
+        },
+        {
+          "purpose": "MCP-Server, Prompts und Skills für alle Agenten an einer Stelle verwalten",
+          "example": "Einen MCP-Server sowohl zu Claude Code als auch zu Codex hinzufügen"
+        },
+        {
+          "purpose": "Nutzungs- und Kostenverfolgung",
+          "example": "Sehen, wie viel in diesem Monat bei welchem Anbieter ausgegeben wurde"
+        },
+        {
+          "purpose": "Agenten-Sitzungen und Arbeitsbereiche verwalten",
+          "example": "Eine alte Sitzung finden und dort weitermachen, wo du aufgehört hast"
+        },
+        {
+          "purpose": "Türkische README",
+          "example": "Installation und Nutzung auf Türkisch lesen"
+        }
+      ]
+    },
+    "es": {
+      "what": "Aplicación de escritorio que gestiona en un solo lugar los proveedores de API y los ajustes de agentes de programación como Claude Code, Codex, Gemini CLI y OpenCode",
+      "when": "Cuando quieres cambiar entre varios agentes de programación y proveedores de API sin editar a mano los archivos de configuración",
+      "contents": [
+        {
+          "purpose": "Código de la aplicación: la interfaz (src) y la parte de escritorio en Rust hecha con Tauri (src-tauri)",
+          "example": "Compilar la aplicación desde el código fuente"
+        },
+        {
+          "purpose": "Añadir proveedores de API y cambiar entre ellos con un clic",
+          "example": "Pasar Claude Code a otro proveedor de API"
+        },
+        {
+          "purpose": "Redirigir las peticiones en local y pasar a otro proveedor si uno falla",
+          "example": "Que el trabajo siga con un proveedor de respaldo cuando se cae uno"
+        },
+        {
+          "purpose": "Gestionar en un solo lugar los servidores MCP, los prompts y los skills para todos los agentes",
+          "example": "Añadir un servidor MCP a Claude Code y a Codex a la vez"
+        },
+        {
+          "purpose": "Seguimiento del uso y del coste",
+          "example": "Ver cuánto se gastó este mes con cada proveedor"
+        },
+        {
+          "purpose": "Gestión de sesiones y espacios de trabajo de los agentes",
+          "example": "Encontrar una sesión antigua y retomarla donde la dejaste"
+        },
+        {
+          "purpose": "README en turco",
+          "example": "Leer en turco la instalación y el uso"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Application de bureau qui gère au même endroit les fournisseurs d'API et les réglages d'agents de code comme Claude Code, Codex, Gemini CLI ou OpenCode",
+      "when": "Quand tu veux passer d'un agent de code ou d'un fournisseur d'API à un autre sans modifier les fichiers de config à la main",
+      "contents": [
+        {
+          "purpose": "Code de l'application : interface (src) et partie bureau en Rust écrite avec Tauri (src-tauri)",
+          "example": "Compiler l'application depuis les sources"
+        },
+        {
+          "purpose": "Ajouter des fournisseurs d'API et en changer en un clic",
+          "example": "Faire passer Claude Code sur un autre fournisseur d'API"
+        },
+        {
+          "purpose": "Redirection locale des requêtes et bascule vers un autre fournisseur si l'un tombe en panne",
+          "example": "Continuer à travailler avec un fournisseur de secours quand un autre est coupé"
+        },
+        {
+          "purpose": "Gérer au même endroit les serveurs MCP, les prompts et les skills pour tous les agents",
+          "example": "Ajouter un serveur MCP à Claude Code et à Codex à la fois"
+        },
+        {
+          "purpose": "Suivi de l'usage et des coûts",
+          "example": "Voir combien a été dépensé chez chaque fournisseur ce mois-ci"
+        },
+        {
+          "purpose": "Gestion des sessions et des espaces de travail des agents",
+          "example": "Retrouver une ancienne session et reprendre là où tu t'étais arrêté"
+        },
+        {
+          "purpose": "README en turc",
+          "example": "Lire l'installation et l'utilisation en turc"
+        }
+      ]
+    },
+    "ar": {
+      "what": "تطبيق سطح مكتب يدير مزوّدي API وإعدادات وكلاء البرمجة مثل Claude Code وCodex وGemini CLI وOpenCode من مكان واحد",
+      "when": "عندما تريد التنقل بين عدة وكلاء برمجة ومزوّدي API دون تعديل ملفات الإعداد يدويًا",
+      "contents": [
+        {
+          "purpose": "شيفرة التطبيق: الواجهة (src) وجانب سطح المكتب المكتوب بـ Rust عبر Tauri (src-tauri)",
+          "example": "بناء التطبيق من المصدر"
+        },
+        {
+          "purpose": "إضافة مزوّدي API والتبديل بينهم بنقرة",
+          "example": "تحويل Claude Code إلى مزوّد API آخر"
+        },
+        {
+          "purpose": "توجيه الطلبات محليًا والانتقال إلى مزوّد آخر إذا تعطل أحدهم",
+          "example": "استمرار العمل بمزوّد احتياطي عند انقطاع مزوّد"
+        },
+        {
+          "purpose": "إدارة خوادم MCP والموجّهات والـ skills لكل الوكلاء من مكان واحد",
+          "example": "إضافة خادم MCP إلى Claude Code وCodex معًا"
+        },
+        {
+          "purpose": "تتبّع الاستخدام والتكلفة",
+          "example": "معرفة ما أُنفق على كل مزوّد هذا الشهر"
+        },
+        {
+          "purpose": "إدارة جلسات الوكلاء ومساحات العمل",
+          "example": "العثور على جلسة قديمة ومتابعتها من حيث توقفت"
+        },
+        {
+          "purpose": "README بالتركية",
+          "example": "قراءة التثبيت والاستخدام بالتركية"
+        }
+      ]
+    }
+  }
+}

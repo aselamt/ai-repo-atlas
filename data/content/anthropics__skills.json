@@ -1,0 +1,269 @@
+{
+  "repo": "anthropics/skills",
+  "category": "skills",
+  "parts": [
+    "docx / pdf / pptx / xlsx",
+    "frontend-design",
+    "skill-creator",
+    "mcp-builder",
+    "webapp-testing / web-artifacts-builder",
+    "canvas-design / algorithmic-art / slack-gif-creator",
+    "brand-guidelines / theme-factory",
+    "doc-coauthoring / internal-comms",
+    "template / spec"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Anthropic'in resmi skill deposu: Word, PDF, Excel, sunum, tasarım, test ve skill yazma için hazır skill'ler",
+      "when": "Claude'a belge, sunum ya da tasarım işleri için hazır ve denenmiş skill'ler eklemek istediğinde",
+      "contents": [
+        {
+          "purpose": "Word, PDF, PowerPoint ve Excel dosyalarını oluşturma, okuma ve düzenleme",
+          "example": "Toplantı notlarından bir PowerPoint sunumu çıkarmak"
+        },
+        {
+          "purpose": "Arayüz tasarlarken sıradan görünmeyen, bilinçli bir görsel yön ve yazı tipi seçimi sağlar",
+          "example": "Bir tanıtım sayfasını daha özenli göstermek"
+        },
+        {
+          "purpose": "Yeni skill oluşturma, düzenleme ve skill'in başarısını ölçme",
+          "example": "Sık tekrarladığın bir işi skill'e dönüştürmek"
+        },
+        {
+          "purpose": "Claude'un dış hizmetlere bağlanması için iyi tasarlanmış bir MCP sunucusu yazdırır",
+          "example": "Claude'a kendi veritabanını bağlamak"
+        },
+        {
+          "purpose": "Yerel web uygulamasını Playwright ile tarayıcıda test etme ve React ile çok parçalı HTML sayfalar kurma",
+          "example": "Bir formun düzgün çalıştığını tarayıcıda denetlemek"
+        },
+        {
+          "purpose": "Afiş ve görsel, p5.js ile algoritmik sanat ve Slack için hareketli GIF üretimi",
+          "example": "Bir etkinlik afişini PNG olarak hazırlamak"
+        },
+        {
+          "purpose": "Anthropic'in marka renk ve yazı tipleri ile 10 hazır tema",
+          "example": "Sunum ve belgelere aynı renk ve yazı tipini uygulamak"
+        },
+        {
+          "purpose": "Belgeyi adım adım birlikte yazma ve şirket içi duyurular",
+          "example": "Ekibe haftalık durum notu yazmak"
+        },
+        {
+          "purpose": "Boş skill şablonu ve skill biçiminin şartnamesi",
+          "example": "Sıfırdan doğru biçimde bir skill yazmak"
+        }
+      ]
+    },
+    "en": {
+      "what": "Anthropic's official skills repo: ready-made skills for Word, PDF, Excel, slides, design, testing and writing skills",
+      "when": "You want to give Claude ready-made, tested skills for documents, presentations or design work",
+      "contents": [
+        {
+          "purpose": "Creating, reading and editing Word, PDF, PowerPoint and Excel files",
+          "example": "Turning meeting notes into a PowerPoint presentation"
+        },
+        {
+          "purpose": "Gives interfaces a deliberate visual direction and font choice so they don't look generic",
+          "example": "Making a promo page look more polished"
+        },
+        {
+          "purpose": "Creating and editing skills, and measuring how well a skill works",
+          "example": "Turning a job you repeat often into a skill"
+        },
+        {
+          "purpose": "Has Claude write a well-designed MCP server for connecting to outside services",
+          "example": "Connecting your own database to Claude"
+        },
+        {
+          "purpose": "Testing a local web app in the browser with Playwright, and building multi-part HTML pages with React",
+          "example": "Checking in the browser that a form works properly"
+        },
+        {
+          "purpose": "Producing posters and images, algorithmic art with p5.js, and animated GIFs for Slack",
+          "example": "Preparing an event poster as a PNG"
+        },
+        {
+          "purpose": "Anthropic's brand colors and fonts, plus 10 ready-made themes",
+          "example": "Applying the same colors and fonts to slides and documents"
+        },
+        {
+          "purpose": "Writing a document together step by step, and internal company announcements",
+          "example": "Writing a weekly status note for the team"
+        },
+        {
+          "purpose": "An empty skill template and the specification of the skill format",
+          "example": "Writing a skill from scratch in the correct format"
+        }
+      ]
+    },
+    "de": {
+      "what": "Offizielles Skill-Repository von Anthropic mit fertigen Skills für Word, PDF, Excel, Präsentationen, Design, Tests und das Schreiben von Skills",
+      "when": "Wenn du Claude fertige, erprobte Skills für Dokumente, Präsentationen oder Design hinzufügen willst",
+      "contents": [
+        {
+          "purpose": "Word-, PDF-, PowerPoint- und Excel-Dateien erstellen, lesen und bearbeiten",
+          "example": "Aus Besprechungsnotizen eine PowerPoint-Präsentation machen"
+        },
+        {
+          "purpose": "Sorgt beim Gestalten von Oberflächen für eine bewusste visuelle Richtung und Schriftwahl statt Standardoptik",
+          "example": "Eine Landingpage sorgfältiger aussehen lassen"
+        },
+        {
+          "purpose": "Neue Skills erstellen, bearbeiten und ihren Erfolg messen",
+          "example": "Eine Aufgabe, die du oft wiederholst, in einen Skill verwandeln"
+        },
+        {
+          "purpose": "Lässt Claude einen gut gestalteten MCP-Server für die Anbindung externer Dienste schreiben",
+          "example": "Claude mit deiner eigenen Datenbank verbinden"
+        },
+        {
+          "purpose": "Lokale Web-Anwendungen mit Playwright im Browser testen und mehrteilige HTML-Seiten mit React bauen",
+          "example": "Im Browser prüfen, ob ein Formular richtig funktioniert"
+        },
+        {
+          "purpose": "Erstellt Plakate und Bilder, algorithmische Kunst mit p5.js und animierte GIFs für Slack",
+          "example": "Ein Veranstaltungsplakat als PNG vorbereiten"
+        },
+        {
+          "purpose": "Markenfarben und Schriften von Anthropic sowie 10 fertige Themes",
+          "example": "Dieselben Farben und Schriften auf Präsentationen und Dokumente anwenden"
+        },
+        {
+          "purpose": "Dokumente Schritt für Schritt gemeinsam schreiben und interne Ankündigungen",
+          "example": "Dem Team eine wöchentliche Statusnotiz schreiben"
+        },
+        {
+          "purpose": "Leere Skill-Vorlage und Spezifikation des Skill-Formats",
+          "example": "Einen Skill von Grund auf im richtigen Format schreiben"
+        }
+      ]
+    },
+    "es": {
+      "what": "Repositorio oficial de skills de Anthropic: skills listos para Word, PDF, Excel, presentaciones, diseño, pruebas y para escribir skills",
+      "when": "Cuando quieres dar a Claude skills ya probados para trabajar con documentos, presentaciones o diseño",
+      "contents": [
+        {
+          "purpose": "Crear, leer y editar archivos de Word, PDF, PowerPoint y Excel",
+          "example": "Sacar una presentación de PowerPoint a partir de notas de una reunión"
+        },
+        {
+          "purpose": "Aporta una dirección visual y una elección de tipografías deliberadas, para que las interfaces no parezcan genéricas",
+          "example": "Hacer que una página de presentación se vea más cuidada"
+        },
+        {
+          "purpose": "Crear y editar skills nuevos y medir su rendimiento",
+          "example": "Convertir en skill una tarea que repites a menudo"
+        },
+        {
+          "purpose": "Hace que Claude escriba un servidor MCP bien diseñado para conectarse a servicios externos",
+          "example": "Conectar a Claude tu propia base de datos"
+        },
+        {
+          "purpose": "Probar en el navegador una aplicación web local con Playwright y montar páginas HTML de varias partes con React",
+          "example": "Comprobar en el navegador que un formulario funciona bien"
+        },
+        {
+          "purpose": "Producir carteles e imágenes, arte algorítmico con p5.js y GIF animados para Slack",
+          "example": "Preparar como PNG el cartel de un evento"
+        },
+        {
+          "purpose": "Colores y tipografías de la marca Anthropic y 10 temas ya hechos",
+          "example": "Aplicar los mismos colores y tipografías a presentaciones y documentos"
+        },
+        {
+          "purpose": "Redactar un documento paso a paso en colaboración y comunicados internos de empresa",
+          "example": "Escribir la nota semanal de estado para el equipo"
+        },
+        {
+          "purpose": "Plantilla de skill vacía y la especificación del formato de skills",
+          "example": "Escribir un skill desde cero con el formato correcto"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Dépôt officiel de skills d'Anthropic : skills prêts à l'emploi pour Word, PDF, Excel, présentations, design, tests et rédaction de skills",
+      "when": "Quand tu veux donner à Claude des skills éprouvés pour les documents, les présentations ou le design",
+      "contents": [
+        {
+          "purpose": "Créer, lire et modifier des fichiers Word, PDF, PowerPoint et Excel",
+          "example": "Tirer une présentation PowerPoint de notes de réunion"
+        },
+        {
+          "purpose": "Donne une direction visuelle et un choix de polices réfléchis, loin du banal, pour concevoir des interfaces",
+          "example": "Donner un aspect plus soigné à une page de présentation"
+        },
+        {
+          "purpose": "Créer et modifier des skills et mesurer leur efficacité",
+          "example": "Transformer une tâche que tu répètes souvent en skill"
+        },
+        {
+          "purpose": "Fait écrire un serveur MCP bien conçu pour que Claude se connecte à des services externes",
+          "example": "Connecter ta propre base de données à Claude"
+        },
+        {
+          "purpose": "Tester une application web locale dans le navigateur avec Playwright et construire des pages HTML à plusieurs parties avec React",
+          "example": "Vérifier dans le navigateur qu'un formulaire fonctionne correctement"
+        },
+        {
+          "purpose": "Création d'affiches et d'images, d'art algorithmique avec p5.js et de GIF animés pour Slack",
+          "example": "Préparer en PNG l'affiche d'un événement"
+        },
+        {
+          "purpose": "Couleurs et polices de la marque Anthropic et 10 thèmes prêts à l'emploi",
+          "example": "Appliquer les mêmes couleurs et polices aux présentations et aux documents"
+        },
+        {
+          "purpose": "Rédiger un document pas à pas en collaboration et annonces internes à l'entreprise",
+          "example": "Écrire la note d'avancement hebdomadaire pour l'équipe"
+        },
+        {
+          "purpose": "Modèle de skill vide et spécification du format d'un skill",
+          "example": "Écrire un skill dans le bon format depuis zéro"
+        }
+      ]
+    },
+    "ar": {
+      "what": "مستودع skills الرسمي من Anthropic: skills جاهزة لـ Word وPDF وExcel والعروض والتصميم والاختبار وكتابة الـ skills",
+      "when": "عندما تريد إضافة skills جاهزة ومجرَّبة إلى Claude لأعمال المستندات والعروض والتصميم",
+      "contents": [
+        {
+          "purpose": "إنشاء ملفات Word وPDF وPowerPoint وExcel وقراءتها وتعديلها",
+          "example": "إعداد عرض PowerPoint من ملاحظات اجتماع"
+        },
+        {
+          "purpose": "يمنح تصميم الواجهات اتجاهًا بصريًا واضحًا واختيار خطوط لا يبدو عاديًا",
+          "example": "جعل صفحة تعريفية تبدو أكثر عناية"
+        },
+        {
+          "purpose": "إنشاء skill جديد وتعديله وقياس نجاحه",
+          "example": "تحويل عمل تكرره كثيرًا إلى skill"
+        },
+        {
+          "purpose": "يكتب لك خادم MCP جيد التصميم ليتصل Claude بخدمات خارجية",
+          "example": "ربط قاعدة بياناتك بـ Claude"
+        },
+        {
+          "purpose": "اختبار تطبيق ويب محلي في المتصفح بـ Playwright وبناء صفحات HTML متعددة الأجزاء بـ React",
+          "example": "التحقق في المتصفح من أن نموذجًا يعمل بشكل صحيح"
+        },
+        {
+          "purpose": "إنتاج الملصقات والصور والفن الخوارزمي بـ p5.js وملفات GIF متحركة لـ Slack",
+          "example": "تجهيز ملصق فعالية بصيغة PNG"
+        },
+        {
+          "purpose": "ألوان وخطوط علامة Anthropic التجارية و10 سمات جاهزة",
+          "example": "تطبيق اللون والخط نفسيهما على العروض والمستندات"
+        },
+        {
+          "purpose": "كتابة مستند بالتعاون خطوة بخطوة وإعلانات داخل الشركة",
+          "example": "كتابة ملاحظة حالة أسبوعية للفريق"
+        },
+        {
+          "purpose": "قالب skill فارغ ومواصفات صيغة الـ skill",
+          "example": "كتابة skill من الصفر بالصيغة الصحيحة"
+        }
+      ]
+    }
+  }
+}

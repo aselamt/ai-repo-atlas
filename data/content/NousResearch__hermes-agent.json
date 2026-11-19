@@ -1,0 +1,244 @@
+{
+  "repo": "NousResearch/hermes-agent",
+  "category": "agents",
+  "parts": [
+    "README › Quick Install",
+    "agent / hermes_agent",
+    "skills / optional-skills",
+    "gateway",
+    "cron",
+    "providers / optional-mcps",
+    "ui-tui / tui_gateway",
+    "README › Migrating from OpenClaw"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Deneyimlerinden skill üreten, kalıcı bellek tutan ve seni zamanla tanıyan, kendini geliştiren yapay zekâ ajanı",
+      "when": "Uzun süre seninle çalışacak ve telefondan da ulaşabileceğin kişisel bir asistan istediğinde",
+      "contents": [
+        {
+          "purpose": "Linux, macOS, WSL2 ve Windows için tek komutluk kurulum",
+          "example": "curl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash"
+        },
+        {
+          "purpose": "Ajanın çekirdeği: öğrenme döngüsü, kendi yazdığı skill'ler ve oturumlar arası bellek",
+          "example": "Ajanın sık yaptığın bir işi zamanla öğrenip skill'e dönüştürmesi"
+        },
+        {
+          "purpose": "Hazır ve isteğe bağlı skill'ler: yaratıcı işler, finans, devops, veri bilimi, e-posta, MLOps…",
+          "example": "Ajana sunum ya da Excel hazırlama yeteneği eklemek"
+        },
+        {
+          "purpose": "Telegram, Discord, Slack, WhatsApp ve Signal'i tek süreçten bağlayan geçit",
+          "example": "Ajan bulut sunucuda çalışırken ona Telegram'dan görev vermek"
+        },
+        {
+          "purpose": "Doğal dille kurulan zamanlanmış görevler; sonucu istediğin kanala gönderir",
+          "example": "Her sabah günlük rapor gönderen bir görev kurmak"
+        },
+        {
+          "purpose": "Model sağlayıcıları (Nous Portal, OpenRouter, OpenAI, kendi sunucun…) ve isteğe bağlı MCP bağlantıları",
+          "example": "hermes model ile kod değiştirmeden başka bir modele geçmek"
+        },
+        {
+          "purpose": "Çok satırlı yazma, komut tamamlama ve geçmişi olan terminal arayüzü",
+          "example": "Ajanla terminalden çalışmak"
+        },
+        {
+          "purpose": "OpenClaw ya da başka bir ajandan geçiş rehberi",
+          "example": "Eski asistanının ayarlarını Hermes'e taşımak"
+        }
+      ]
+    },
+    "en": {
+      "what": "A self-improving AI agent that builds skills from its experience, keeps persistent memory and gets to know you over time",
+      "when": "You want a personal assistant that works with you for a long time and that you can also reach from your phone",
+      "contents": [
+        {
+          "purpose": "One-command install for Linux, macOS, WSL2 and Windows",
+          "example": "curl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash"
+        },
+        {
+          "purpose": "The agent's core: the learning loop, skills it writes itself and memory that carries across sessions",
+          "example": "The agent learning a job you do often and turning it into a skill"
+        },
+        {
+          "purpose": "Built-in and optional skills: creative work, finance, devops, data science, email, MLOps...",
+          "example": "Giving the agent the ability to prepare slides or Excel files"
+        },
+        {
+          "purpose": "A gateway that connects Telegram, Discord, Slack, WhatsApp and Signal from a single process",
+          "example": "Giving the agent tasks over Telegram while it runs on a cloud server"
+        },
+        {
+          "purpose": "Scheduled tasks set up in plain language; the result is sent to the channel you choose",
+          "example": "Setting up a task that sends a daily report every morning"
+        },
+        {
+          "purpose": "Model providers (Nous Portal, OpenRouter, OpenAI, your own server...) and optional MCP connections",
+          "example": "Switching to another model with hermes model without changing code"
+        },
+        {
+          "purpose": "A terminal interface with multi-line input, command completion and history",
+          "example": "Working with the agent from the terminal"
+        },
+        {
+          "purpose": "A migration guide from OpenClaw or another agent",
+          "example": "Moving your old assistant's settings over to Hermes"
+        }
+      ]
+    },
+    "de": {
+      "what": "Sich selbst verbessernder KI-Agent, der aus Erfahrung Skills erzeugt, ein dauerhaftes Gedächtnis führt und dich mit der Zeit kennenlernt",
+      "when": "Wenn du einen persönlichen Assistenten willst, der lange mit dir arbeitet und auch vom Handy aus erreichbar ist",
+      "contents": [
+        {
+          "purpose": "Installation mit einem Befehl für Linux, macOS, WSL2 und Windows",
+          "example": "curl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash"
+        },
+        {
+          "purpose": "Kern des Agenten: Lernschleife, selbst geschriebene Skills und sitzungsübergreifendes Gedächtnis",
+          "example": "Der Agent lernt eine Aufgabe, die du oft erledigst, und macht daraus mit der Zeit einen Skill"
+        },
+        {
+          "purpose": "Fertige und optionale Skills: Kreatives, Finanzen, DevOps, Data Science, E-Mail, MLOps …",
+          "example": "Dem Agenten die Fähigkeit geben, Präsentationen oder Excel-Dateien zu erstellen"
+        },
+        {
+          "purpose": "Gateway, das Telegram, Discord, Slack, WhatsApp und Signal in einem Prozess verbindet",
+          "example": "Dem Agenten per Telegram Aufgaben geben, während er auf einem Cloud-Server läuft"
+        },
+        {
+          "purpose": "In natürlicher Sprache eingerichtete zeitgesteuerte Aufgaben; das Ergebnis geht an den Kanal deiner Wahl",
+          "example": "Eine Aufgabe einrichten, die jeden Morgen einen Tagesbericht schickt"
+        },
+        {
+          "purpose": "Modellanbieter (Nous Portal, OpenRouter, OpenAI, dein eigener Server …) und optionale MCP-Anbindungen",
+          "example": "Mit hermes model auf ein anderes Modell wechseln, ohne Code zu ändern"
+        },
+        {
+          "purpose": "Terminaloberfläche mit mehrzeiliger Eingabe, Befehlsvervollständigung und Verlauf",
+          "example": "Mit dem Agenten im Terminal arbeiten"
+        },
+        {
+          "purpose": "Umzugsanleitung von OpenClaw oder einem anderen Agenten",
+          "example": "Die Einstellungen deines alten Assistenten zu Hermes mitnehmen"
+        }
+      ]
+    },
+    "es": {
+      "what": "Agente de IA que se mejora a sí mismo: crea skills a partir de su experiencia, guarda memoria persistente y te va conociendo con el tiempo",
+      "when": "Cuando quieres un asistente personal que trabaje contigo a largo plazo y al que también puedas llegar desde el móvil",
+      "contents": [
+        {
+          "purpose": "Instalación con un solo comando para Linux, macOS, WSL2 y Windows",
+          "example": "curl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash"
+        },
+        {
+          "purpose": "Núcleo del agente: el ciclo de aprendizaje, los skills que escribe él mismo y la memoria entre sesiones",
+          "example": "Que el agente aprenda con el tiempo una tarea que haces a menudo y la convierta en un skill"
+        },
+        {
+          "purpose": "Skills listos y opcionales: trabajos creativos, finanzas, devops, ciencia de datos, correo, MLOps…",
+          "example": "Dar al agente la capacidad de preparar presentaciones o archivos de Excel"
+        },
+        {
+          "purpose": "Pasarela que conecta Telegram, Discord, Slack, WhatsApp y Signal desde un solo proceso",
+          "example": "Encargar tareas al agente por Telegram mientras corre en un servidor en la nube"
+        },
+        {
+          "purpose": "Tareas programadas que se configuran en lenguaje natural y envían el resultado al canal que quieras",
+          "example": "Crear una tarea que envíe un informe diario cada mañana"
+        },
+        {
+          "purpose": "Proveedores de modelos (Nous Portal, OpenRouter, OpenAI, tu propio servidor…) y conexiones MCP opcionales",
+          "example": "Cambiar a otro modelo con hermes model sin modificar código"
+        },
+        {
+          "purpose": "Interfaz de terminal con escritura multilínea, autocompletado de comandos e historial",
+          "example": "Trabajar con el agente desde la terminal"
+        },
+        {
+          "purpose": "Guía de migración desde OpenClaw u otro agente",
+          "example": "Trasladar a Hermes la configuración de tu asistente anterior"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Agent IA qui s'améliore tout seul : il crée des skills à partir de son expérience, garde une mémoire durable et te connaît de mieux en mieux",
+      "when": "Quand tu veux un assistant personnel qui travaille avec toi sur la durée et que tu peux aussi joindre depuis ton téléphone",
+      "contents": [
+        {
+          "purpose": "Installation en une commande pour Linux, macOS, WSL2 et Windows",
+          "example": "curl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash"
+        },
+        {
+          "purpose": "Cœur de l'agent : boucle d'apprentissage, skills qu'il écrit lui-même et mémoire entre les sessions",
+          "example": "L'agent apprend peu à peu une tâche que tu fais souvent et la transforme en skill"
+        },
+        {
+          "purpose": "Skills fournis et optionnels : création, finance, devops, science des données, e-mail, MLOps…",
+          "example": "Donner à l'agent la capacité de préparer des présentations ou des fichiers Excel"
+        },
+        {
+          "purpose": "Passerelle qui relie Telegram, Discord, Slack, WhatsApp et Signal en un seul processus",
+          "example": "Confier une tâche à l'agent via Telegram pendant qu'il tourne sur un serveur cloud"
+        },
+        {
+          "purpose": "Tâches planifiées créées en langage naturel ; le résultat est envoyé sur le canal de ton choix",
+          "example": "Mettre en place une tâche qui envoie un rapport chaque matin"
+        },
+        {
+          "purpose": "Fournisseurs de modèles (Nous Portal, OpenRouter, OpenAI, ton propre serveur…) et connexions MCP optionnelles",
+          "example": "Passer à un autre modèle avec hermes model sans modifier le code"
+        },
+        {
+          "purpose": "Interface de terminal avec saisie multiligne, complétion de commandes et historique",
+          "example": "Travailler avec l'agent depuis le terminal"
+        },
+        {
+          "purpose": "Guide de migration depuis OpenClaw ou un autre agent",
+          "example": "Transférer les réglages de ton ancien assistant vers Hermes"
+        }
+      ]
+    },
+    "ar": {
+      "what": "وكيل ذكاء اصطناعي يطوّر نفسه: يصنع skills من خبراته ويحتفظ بذاكرة دائمة ويتعرّف عليك بمرور الوقت",
+      "when": "عندما تريد مساعدًا شخصيًا يعمل معك طويلًا ويمكنك الوصول إليه من الهاتف أيضًا",
+      "contents": [
+        {
+          "purpose": "تثبيت بأمر واحد لأنظمة Linux وmacOS وWSL2 وWindows",
+          "example": "curl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash"
+        },
+        {
+          "purpose": "نواة الوكيل: حلقة التعلّم وskills التي يكتبها بنفسه والذاكرة بين الجلسات",
+          "example": "أن يتعلم الوكيل عملًا تكرره كثيرًا ويحوّله مع الوقت إلى skill"
+        },
+        {
+          "purpose": "skills جاهزة واختيارية: أعمال إبداعية ومالية وdevops وعلم بيانات وبريد إلكتروني وMLOps…",
+          "example": "إضافة قدرة إعداد العروض أو جداول Excel إلى الوكيل"
+        },
+        {
+          "purpose": "البوابة التي تربط Telegram وDiscord وSlack وWhatsApp وSignal في عملية واحدة",
+          "example": "إعطاء الوكيل مهمة من Telegram وهو يعمل على خادم سحابي"
+        },
+        {
+          "purpose": "مهام مجدولة تُنشأ بلغة طبيعية وترسل نتيجتها إلى القناة التي تريدها",
+          "example": "إنشاء مهمة ترسل تقريرًا يوميًا كل صباح"
+        },
+        {
+          "purpose": "مزوّدو النماذج (Nous Portal وOpenRouter وOpenAI وخادمك الخاص…) وروابط MCP الاختيارية",
+          "example": "الانتقال إلى نموذج آخر بالأمر hermes model دون تغيير الشيفرة"
+        },
+        {
+          "purpose": "واجهة طرفية تدعم الكتابة متعددة الأسطر وإكمال الأوامر والسجل",
+          "example": "العمل مع الوكيل من الطرفية"
+        },
+        {
+          "purpose": "دليل الانتقال من OpenClaw أو وكيل آخر",
+          "example": "نقل إعدادات مساعدك القديم إلى Hermes"
+        }
+      ]
+    }
+  }
+}

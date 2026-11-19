@@ -1,0 +1,244 @@
+{
+  "repo": "JuliusBrussee/caveman",
+  "category": "skills",
+  "parts": [
+    "README › Install",
+    "README › Six rocks, one install",
+    "caveman",
+    "caveman-compress",
+    "caveman-commit / caveman-review",
+    "skills",
+    "proxy",
+    "README › Commands"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Kodlama ajanlarının daha kısa cevap vermesini ve daha az çıktı okumasını sağlayarak token harcamasını azaltan skill ve yerel vekil sunucu",
+      "when": "Claude Code ya da Codex kullanırken token harcamasını ve maliyeti düşürmek istediğinde",
+      "contents": [
+        {
+          "purpose": "Tek komutla kurulum; bilgisayarındaki ajanları bulup ayarlar",
+          "example": "npx @caveman-ai/cli@latest"
+        },
+        {
+          "purpose": "Altı parça: kısa cevap, kısaltılmış araç çıktısı, otomatik model seçimi, betik saklama, israf düzeltme, sıkıştırılmış web sayfası",
+          "example": "caveman off browse ile bir parçayı kapatmak"
+        },
+        {
+          "purpose": "Ana skill: ajanın kod dışındaki cevaplarını kısaltır, kod aynen kalır",
+          "example": "/caveman yazıp kısa cevap moduna geçmek"
+        },
+        {
+          "purpose": "CLAUDE.md gibi bellek dosyalarını yedek alarak kısaltır",
+          "example": "/caveman-compress ile CLAUDE.md'yi küçültmek"
+        },
+        {
+          "purpose": "Tek satırlık commit mesajı ve satır başına tek bulgu veren kod incelemesi",
+          "example": "/caveman-review ile kısa bir inceleme almak"
+        },
+        {
+          "purpose": "Diğer skill'ler: önce araştır, güvenli yeniden düzenleme, dar kapsamlı yama, doğrula ve dur",
+          "example": "safe-refactor ile kodu davranışı bozmadan düzenletmek"
+        },
+        {
+          "purpose": "Araç çıktılarını model okumadan önce kısaltan yerel vekil sunucu",
+          "example": "Uzun test çıktısının daha az token tutması"
+        },
+        {
+          "purpose": "Terminal ve ajan içi komutlar",
+          "example": "caveman stats ile token geçmişini görmek"
+        }
+      ]
+    },
+    "en": {
+      "what": "A skill and local proxy server that make coding agents give shorter answers and read less output, cutting token use",
+      "when": "You want to lower token use and cost while using Claude Code or Codex",
+      "contents": [
+        {
+          "purpose": "One-command install; it finds the agents on your computer and configures them",
+          "example": "npx @caveman-ai/cli@latest"
+        },
+        {
+          "purpose": "Six parts: short answers, trimmed tool output, automatic model choice, script storage, waste fixing, compressed web pages",
+          "example": "Turning one part off with caveman off browse"
+        },
+        {
+          "purpose": "The main skill: shortens the agent's answers outside of code, while code stays as it is",
+          "example": "Typing /caveman to switch to short-answer mode"
+        },
+        {
+          "purpose": "Shortens memory files like CLAUDE.md, keeping a backup",
+          "example": "Shrinking CLAUDE.md with /caveman-compress"
+        },
+        {
+          "purpose": "One-line commit messages and code reviews with one finding per line",
+          "example": "Getting a short review with /caveman-review"
+        },
+        {
+          "purpose": "Other skills: research first, safe refactoring, narrow patches, verify and stop",
+          "example": "Reworking code without changing its behavior using safe-refactor"
+        },
+        {
+          "purpose": "A local proxy server that trims tool output before the model reads it",
+          "example": "Having a long test output take fewer tokens"
+        },
+        {
+          "purpose": "Terminal and in-agent commands",
+          "example": "Seeing your token history with caveman stats"
+        }
+      ]
+    },
+    "de": {
+      "what": "Skill und lokaler Proxy-Server, die den Token-Verbrauch senken, indem Coding-Agenten kürzer antworten und weniger Ausgabe lesen",
+      "when": "Wenn du bei der Nutzung von Claude Code oder Codex Token-Verbrauch und Kosten senken willst",
+      "contents": [
+        {
+          "purpose": "Installation mit einem Befehl; findet die Agenten auf deinem Rechner und richtet sie ein",
+          "example": "npx @caveman-ai/cli@latest"
+        },
+        {
+          "purpose": "Sechs Teile: kurze Antworten, gekürzte Tool-Ausgabe, automatische Modellwahl, Skriptspeicher, Korrektur von Verschwendung, komprimierte Webseite",
+          "example": "Mit caveman off browse einen Teil abschalten"
+        },
+        {
+          "purpose": "Haupt-Skill: kürzt die Antworten des Agenten außerhalb von Code; der Code bleibt unverändert",
+          "example": "Mit /caveman in den Kurzantwort-Modus wechseln"
+        },
+        {
+          "purpose": "Kürzt Gedächtnisdateien wie CLAUDE.md und legt vorher eine Sicherung an",
+          "example": "Mit /caveman-compress die CLAUDE.md verkleinern"
+        },
+        {
+          "purpose": "Einzeilige Commit-Nachrichten und Code-Review mit einem Fund pro Zeile",
+          "example": "Mit /caveman-review ein kurzes Review erhalten"
+        },
+        {
+          "purpose": "Weitere Skills: erst recherchieren, sicheres Refactoring, eng gefasster Patch, prüfen und stoppen",
+          "example": "Mit safe-refactor Code umbauen lassen, ohne sein Verhalten zu verändern"
+        },
+        {
+          "purpose": "Lokaler Proxy-Server, der Tool-Ausgaben kürzt, bevor das Modell sie liest",
+          "example": "Dafür sorgen, dass eine lange Testausgabe weniger Token braucht"
+        },
+        {
+          "purpose": "Befehle im Terminal und im Agenten",
+          "example": "Mit caveman stats den Token-Verlauf ansehen"
+        }
+      ]
+    },
+    "es": {
+      "what": "Skill y servidor proxy local que reducen el gasto de tokens haciendo que los agentes de programación respondan más corto y lean menos salida",
+      "when": "Cuando quieres reducir el gasto de tokens y el coste al usar Claude Code o Codex",
+      "contents": [
+        {
+          "purpose": "Instalación con un solo comando; encuentra los agentes de tu ordenador y los configura",
+          "example": "npx @caveman-ai/cli@latest"
+        },
+        {
+          "purpose": "Seis piezas: respuestas cortas, salida de herramientas abreviada, elección automática de modelo, almacenamiento de scripts, corrección de desperdicios, página web comprimida",
+          "example": "Desactivar una pieza con caveman off browse"
+        },
+        {
+          "purpose": "Skill principal: acorta las respuestas del agente que no son código; el código se queda tal cual",
+          "example": "Pasar al modo de respuestas cortas escribiendo /caveman"
+        },
+        {
+          "purpose": "Acorta los archivos de memoria como CLAUDE.md haciendo antes una copia de seguridad",
+          "example": "Reducir CLAUDE.md con /caveman-compress"
+        },
+        {
+          "purpose": "Mensajes de commit de una línea y revisiones de código con un hallazgo por línea",
+          "example": "Obtener una revisión breve con /caveman-review"
+        },
+        {
+          "purpose": "Otros skills: investigar primero, refactorización segura, parches de alcance limitado, verificar y parar",
+          "example": "Refactorizar código sin alterar su comportamiento con safe-refactor"
+        },
+        {
+          "purpose": "Servidor proxy local que acorta la salida de las herramientas antes de que el modelo la lea",
+          "example": "Que una salida larga de pruebas ocupe menos tokens"
+        },
+        {
+          "purpose": "Comandos en la terminal y dentro del agente",
+          "example": "Ver el historial de tokens con caveman stats"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Skill et serveur proxy local qui réduisent la consommation de tokens des agents de code en rendant leurs réponses plus courtes et en leur faisant lire moins de sortie",
+      "when": "Quand tu veux réduire la consommation de tokens et le coût en utilisant Claude Code ou Codex",
+      "contents": [
+        {
+          "purpose": "Installation en une commande ; il repère les agents présents sur ton ordinateur et les configure",
+          "example": "npx @caveman-ai/cli@latest"
+        },
+        {
+          "purpose": "Six éléments : réponses courtes, sortie d'outils abrégée, choix automatique du modèle, conservation des scripts, correction du gaspillage, pages web compressées",
+          "example": "Désactiver un élément avec caveman off browse"
+        },
+        {
+          "purpose": "Skill principal : raccourcit les réponses de l'agent en dehors du code, le code reste intact",
+          "example": "Passer en mode réponses courtes en tapant /caveman"
+        },
+        {
+          "purpose": "Raccourcit les fichiers de mémoire comme CLAUDE.md en en faisant une sauvegarde",
+          "example": "Réduire CLAUDE.md avec /caveman-compress"
+        },
+        {
+          "purpose": "Message de commit d'une seule ligne et revue de code avec un constat par ligne",
+          "example": "Obtenir une revue courte avec /caveman-review"
+        },
+        {
+          "purpose": "Autres skills : chercher d'abord, refactorisation sûre, correctif très ciblé, vérifier et s'arrêter",
+          "example": "Faire remanier le code sans changer son comportement avec safe-refactor"
+        },
+        {
+          "purpose": "Serveur proxy local qui raccourcit la sortie des outils avant que le modèle la lise",
+          "example": "Une longue sortie de tests qui consomme moins de tokens"
+        },
+        {
+          "purpose": "Commandes du terminal et de l'agent",
+          "example": "Voir l'historique des tokens avec caveman stats"
+        }
+      ]
+    },
+    "ar": {
+      "what": "skill وخادم وسيط محلي يجعلان وكلاء البرمجة يجيبون بإيجاز ويقرؤون مخرجات أقل فيقلّ استهلاك الرموز",
+      "when": "عندما تريد خفض استهلاك الرموز (tokens) والتكلفة عند استخدام Claude Code أو Codex",
+      "contents": [
+        {
+          "purpose": "تثبيت بأمر واحد؛ يجد الوكلاء على حاسوبك ويضبطهم",
+          "example": "npx @caveman-ai/cli@latest"
+        },
+        {
+          "purpose": "ست قطع: إجابة قصيرة ومخرجات أدوات مختصرة واختيار تلقائي للنموذج وحفظ السكربتات وإصلاح الهدر وصفحات ويب مضغوطة",
+          "example": "إيقاف قطعة بالأمر caveman off browse"
+        },
+        {
+          "purpose": "الـ skill الرئيسي: يختصر إجابات الوكيل غير الشيفرة وتبقى الشيفرة كما هي",
+          "example": "كتابة /caveman للانتقال إلى وضع الإجابة القصيرة"
+        },
+        {
+          "purpose": "يختصر ملفات الذاكرة مثل CLAUDE.md مع أخذ نسخة احتياطية",
+          "example": "تصغير CLAUDE.md بالأمر /caveman-compress"
+        },
+        {
+          "purpose": "رسالة commit من سطر واحد ومراجعة شيفرة بملاحظة واحدة لكل سطر",
+          "example": "الحصول على مراجعة قصيرة بـ /caveman-review"
+        },
+        {
+          "purpose": "skills أخرى: ابحث أولًا وإعادة هيكلة آمنة وتصحيح ضيق النطاق وتحقق ثم توقف",
+          "example": "ترتيب الشيفرة دون كسر سلوكها بـ safe-refactor"
+        },
+        {
+          "purpose": "خادم وسيط محلي يختصر مخرجات الأدوات قبل أن يقرأها النموذج",
+          "example": "أن يستهلك ناتج اختبار طويل رموزًا أقل"
+        },
+        {
+          "purpose": "أوامر الطرفية وأوامر داخل الوكيل",
+          "example": "رؤية سجل الرموز بالأمر caveman stats"
+        }
+      ]
+    }
+  }
+}

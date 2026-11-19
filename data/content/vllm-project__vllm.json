@@ -1,0 +1,244 @@
+{
+  "repo": "vllm-project/vllm",
+  "category": "models",
+  "parts": [
+    "README › Getting Started",
+    "vllm",
+    "csrc",
+    "examples",
+    "recipes",
+    "docker",
+    "benchmarks",
+    ".agents"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Büyük dil modellerini yüksek hızla ve az bellekle çalıştırıp sunan çıkarım motoru",
+      "when": "Kendi GPU sunucunda açık bir modeli OpenAI uyumlu bir API ile çok sayıda kullanıcıya hızlı sunmak istediğinde.",
+      "contents": [
+        {
+          "purpose": "uv ya da pip ile kurulum; hızlı açılış için hazır çekirdekler indirilir.",
+          "example": "`uv pip install vllm` ardından `vllm download-kernels`"
+        },
+        {
+          "purpose": "Ana Python paketi: PagedAttention bellek yönetimi, sürekli toplu işleme, OpenAI uyumlu sunucu.",
+          "example": "Hugging Face'teki bir modeli API olarak sunmak"
+        },
+        {
+          "purpose": "Hız için yazılmış CUDA/C++ çekirdekleri.",
+          "example": "Bir dikkat (attention) çekirdeğinin uygulamasını incelemek"
+        },
+        {
+          "purpose": "Çevrimdışı çıkarım ve sunucu kullanım örnekleri.",
+          "example": "Bir örnekten başlayıp toplu metin üretimi yapmak"
+        },
+        {
+          "purpose": "Belirli modelleri çalıştırmak için hazır tarifler.",
+          "example": "Bir modelin önerilen ayarlarını bulmak"
+        },
+        {
+          "purpose": "Docker imajı dosyaları.",
+          "example": "vLLM'i konteyner içinde çalıştırmak"
+        },
+        {
+          "purpose": "Hız ve verim ölçüm betikleri.",
+          "example": "Kendi GPU'nda saniyedeki token sayısını ölçmek"
+        },
+        {
+          "purpose": "vLLM'e katkı veren ajanlar için skill'ler: PR kontrol listesi, Triton çekirdeği yazma gibi.",
+          "example": "Ajana PR öncesi kontrol listesini uygulatmak"
+        }
+      ]
+    },
+    "en": {
+      "what": "Inference engine that runs and serves large language models fast and with little memory",
+      "when": "When you want to serve an open model quickly to many users from your own GPU server through an OpenAI-compatible API.",
+      "contents": [
+        {
+          "purpose": "Install with uv or pip; prebuilt kernels are downloaded for a fast start.",
+          "example": "`uv pip install vllm` then `vllm download-kernels`"
+        },
+        {
+          "purpose": "Main Python package: PagedAttention memory management, continuous batching, an OpenAI-compatible server.",
+          "example": "Serve a model from Hugging Face as an API"
+        },
+        {
+          "purpose": "CUDA/C++ kernels written for speed.",
+          "example": "Look at how an attention kernel is implemented"
+        },
+        {
+          "purpose": "Examples of offline inference and server usage.",
+          "example": "Start from an example and generate text in batches"
+        },
+        {
+          "purpose": "Ready-made recipes for running specific models.",
+          "example": "Find the recommended settings for a model"
+        },
+        {
+          "purpose": "Docker image files.",
+          "example": "Run vLLM inside a container"
+        },
+        {
+          "purpose": "Scripts that measure speed and throughput.",
+          "example": "Measure tokens per second on your own GPU"
+        },
+        {
+          "purpose": "Skills for agents that contribute to vLLM, such as a PR checklist and writing Triton kernels.",
+          "example": "Have the agent run the pre-PR checklist"
+        }
+      ]
+    },
+    "de": {
+      "what": "Inferenz-Engine, die große Sprachmodelle schnell und speicherschonend ausführt und bereitstellt",
+      "when": "Wenn du ein offenes Modell auf deinem eigenen GPU-Server über eine OpenAI-kompatible API schnell für viele Nutzer bereitstellen willst.",
+      "contents": [
+        {
+          "purpose": "Installation mit uv oder pip; für einen schnellen Start werden vorgebaute Kernel heruntergeladen.",
+          "example": "`uv pip install vllm`, danach `vllm download-kernels`"
+        },
+        {
+          "purpose": "Das Haupt-Python-Paket: PagedAttention-Speicherverwaltung, Continuous Batching und ein OpenAI-kompatibler Server.",
+          "example": "Ein Modell von Hugging Face als API bereitstellen"
+        },
+        {
+          "purpose": "Auf Geschwindigkeit getrimmte CUDA/C++-Kernel.",
+          "example": "Die Umsetzung eines Attention-Kernels ansehen"
+        },
+        {
+          "purpose": "Beispiele für Offline-Inferenz und Server-Nutzung.",
+          "example": "Mit einem Beispiel starten und Texte im Stapel erzeugen"
+        },
+        {
+          "purpose": "Fertige Rezepte, um bestimmte Modelle auszuführen.",
+          "example": "Die empfohlenen Einstellungen für ein Modell finden"
+        },
+        {
+          "purpose": "Dateien für das Docker-Image.",
+          "example": "vLLM in einem Container ausführen"
+        },
+        {
+          "purpose": "Skripte zum Messen von Geschwindigkeit und Durchsatz.",
+          "example": "Auf der eigenen GPU die Tokens pro Sekunde messen"
+        },
+        {
+          "purpose": "Skills für Agenten, die zu vLLM beitragen: etwa PR-Checkliste oder Triton-Kernel schreiben.",
+          "example": "Den Agenten vor dem PR die Checkliste abarbeiten lassen"
+        }
+      ]
+    },
+    "es": {
+      "what": "Motor de inferencia que ejecuta y sirve modelos de lenguaje grandes con alta velocidad y poca memoria",
+      "when": "Cuando quieras servir un modelo abierto con rapidez a muchos usuarios desde tu propio servidor con GPU, mediante una API compatible con OpenAI.",
+      "contents": [
+        {
+          "purpose": "Instalación con uv o pip; se descargan núcleos precompilados para un arranque rápido.",
+          "example": "`uv pip install vllm` y después `vllm download-kernels`"
+        },
+        {
+          "purpose": "Paquete principal de Python: gestión de memoria PagedAttention, procesamiento por lotes continuo y servidor compatible con OpenAI.",
+          "example": "Servir como API un modelo de Hugging Face"
+        },
+        {
+          "purpose": "Núcleos CUDA/C++ escritos para ganar velocidad.",
+          "example": "Revisar la implementación de un núcleo de atención (attention)"
+        },
+        {
+          "purpose": "Ejemplos de inferencia sin conexión y de uso del servidor.",
+          "example": "Partir de un ejemplo para generar texto por lotes"
+        },
+        {
+          "purpose": "Recetas listas para ejecutar modelos concretos.",
+          "example": "Encontrar los ajustes recomendados de un modelo"
+        },
+        {
+          "purpose": "Archivos de imagen de Docker.",
+          "example": "Ejecutar vLLM dentro de un contenedor"
+        },
+        {
+          "purpose": "Scripts para medir velocidad y rendimiento.",
+          "example": "Medir los tokens por segundo de tu propia GPU"
+        },
+        {
+          "purpose": "Skills para agentes que contribuyen a vLLM: lista de comprobación de PR, escribir núcleos Triton, etc.",
+          "example": "Hacer que el agente aplique la lista de comprobación antes de un PR"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Moteur d'inférence qui exécute et sert de grands modèles de langage rapidement, avec peu de mémoire",
+      "when": "Quand tu veux servir rapidement un modèle ouvert à de nombreux utilisateurs sur ton propre serveur GPU, via une API compatible OpenAI.",
+      "contents": [
+        {
+          "purpose": "Installation avec uv ou pip ; des noyaux précompilés sont téléchargés pour un démarrage rapide.",
+          "example": "`uv pip install vllm` puis `vllm download-kernels`"
+        },
+        {
+          "purpose": "Paquet Python principal : gestion mémoire PagedAttention, traitement par lots continu, serveur compatible OpenAI.",
+          "example": "Servir sous forme d'API un modèle de Hugging Face"
+        },
+        {
+          "purpose": "Noyaux CUDA/C++ écrits pour la vitesse.",
+          "example": "Étudier l'implémentation d'un noyau d'attention"
+        },
+        {
+          "purpose": "Exemples d'inférence hors ligne et d'utilisation du serveur.",
+          "example": "Partir d'un exemple pour générer du texte par lots"
+        },
+        {
+          "purpose": "Recettes prêtes à l'emploi pour exécuter certains modèles.",
+          "example": "Trouver les réglages recommandés pour un modèle"
+        },
+        {
+          "purpose": "Fichiers d'images Docker.",
+          "example": "Exécuter vLLM dans un conteneur"
+        },
+        {
+          "purpose": "Scripts de mesure de vitesse et de débit.",
+          "example": "Mesurer le nombre de tokens par seconde sur ton GPU"
+        },
+        {
+          "purpose": "Skills pour les agents qui contribuent à vLLM : liste de contrôle des PR, écriture de noyaux Triton, etc.",
+          "example": "Faire appliquer à l'agent la liste de contrôle avant une PR"
+        }
+      ]
+    },
+    "ar": {
+      "what": "محرك استدلال يشغّل نماذج اللغة الكبيرة ويخدمها بسرعة عالية وذاكرة قليلة",
+      "when": "عندما تريد تقديم نموذج مفتوح على خادم GPU الخاص بك لعدد كبير من المستخدمين بسرعة عبر API متوافق مع OpenAI.",
+      "contents": [
+        {
+          "purpose": "التثبيت بـ uv أو pip؛ تُنزَّل أنوية جاهزة لتسريع البدء.",
+          "example": "`uv pip install vllm` ثم `vllm download-kernels`"
+        },
+        {
+          "purpose": "حزمة بايثون الرئيسية: إدارة ذاكرة PagedAttention، والمعالجة الدفعية المستمرة، وخادم متوافق مع OpenAI.",
+          "example": "تقديم نموذج من Hugging Face كـ API"
+        },
+        {
+          "purpose": "أنوية CUDA/C++ مكتوبة من أجل السرعة.",
+          "example": "فحص تنفيذ نواة الانتباه (attention)"
+        },
+        {
+          "purpose": "أمثلة على الاستدلال دون اتصال وعلى استخدام الخادم.",
+          "example": "البدء من مثال ثم توليد نصوص بالجملة"
+        },
+        {
+          "purpose": "وصفات جاهزة لتشغيل نماذج محددة.",
+          "example": "إيجاد الإعدادات الموصى بها لنموذج ما"
+        },
+        {
+          "purpose": "ملفات صورة Docker.",
+          "example": "تشغيل vLLM داخل حاوية"
+        },
+        {
+          "purpose": "سكربتات قياس السرعة والإنتاجية.",
+          "example": "قياس عدد الرموز (tokens) في الثانية على GPU الخاص بك"
+        },
+        {
+          "purpose": "skills للوكلاء المساهمين في vLLM: قائمة فحص PR وكتابة أنوية Triton وغيرها.",
+          "example": "جعل الوكيل يطبّق قائمة الفحص قبل PR"
+        }
+      ]
+    }
+  }
+}

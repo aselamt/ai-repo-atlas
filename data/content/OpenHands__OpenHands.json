@@ -1,0 +1,244 @@
+{
+  "repo": "OpenHands/OpenHands",
+  "category": "coding-agents",
+  "parts": [
+    "README › Option 1: Without a Sandbox",
+    "README › Option 2: With a Docker Sandbox",
+    "README › Option 3: With Multiple Docker Sandboxes",
+    "README › Architecture",
+    "src",
+    "electron",
+    "helm",
+    "docker"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "OpenHands, Claude Code, Codex gibi kodlama ajanlarını kendi makinende ya da sunucunda yöneten kontrol merkezi (Agent Canvas)",
+      "when": "Kodlama ajanlarını sürekli çalıştırıp GitHub issue'larını görevlere bölmek ya da Slack'e rapor göndermek gibi işleri otomatikleştirmek istediğinde.",
+      "contents": [
+        {
+          "purpose": "Ajan sunucusunu doğrudan makinede çalıştırma; ajan tüm dosyalara erişebilir.",
+          "example": "`npm install -g @openhands/agent-canvas` ardından `agent-canvas`"
+        },
+        {
+          "purpose": "Ajanları Docker konteynerinde çalıştırma; ayarlar ve konuşmalar adlandırılmış bir birimde saklanır.",
+          "example": "Ajanı dosya sisteminden yalıtılmış bir konteynerde çalıştırmak"
+        },
+        {
+          "purpose": "Birden çok ajanı ayrı Docker ortamlarında aynı anda çalıştırma.",
+          "example": "Her issue için ayrı bir sandbox açmak"
+        },
+        {
+          "purpose": "Agent Canvas'ın arka uçlarla nasıl çalıştığı ve hangi deponun neden sorumlu olduğu.",
+          "example": "Bir değişikliğin hangi OpenHands deposuna gideceğini bulmak"
+        },
+        {
+          "purpose": "Agent Canvas arayüzünün TypeScript kaynak kodu.",
+          "example": "Arayüze yeni bir ekran eklemek"
+        },
+        {
+          "purpose": "Masaüstü uygulaması paketi.",
+          "example": "Agent Canvas'ı masaüstü uygulaması olarak kullanmak"
+        },
+        {
+          "purpose": "Kubernetes'e kurulum için Helm şablonları.",
+          "example": "Şirket kümesine Agent Canvas kurmak"
+        },
+        {
+          "purpose": "Docker kurulum dosyaları.",
+          "example": "Agent Canvas'ı bir bulut sunucusunda konteynerle çalıştırmak"
+        }
+      ]
+    },
+    "en": {
+      "what": "Control center (Agent Canvas) for managing coding agents such as OpenHands, Claude Code and Codex on your own machine or server",
+      "when": "When you want to keep coding agents running and automate things like splitting GitHub issues into tasks or sending reports to Slack.",
+      "contents": [
+        {
+          "purpose": "Run the agent server directly on the machine; the agent can access all files.",
+          "example": "`npm install -g @openhands/agent-canvas` then `agent-canvas`"
+        },
+        {
+          "purpose": "Run agents in a Docker container; settings and conversations are kept in a named volume.",
+          "example": "Run the agent in a container isolated from your file system"
+        },
+        {
+          "purpose": "Run several agents at the same time in separate Docker environments.",
+          "example": "Open a separate sandbox for each issue"
+        },
+        {
+          "purpose": "How Agent Canvas works with its backends and which repository is responsible for what.",
+          "example": "Work out which OpenHands repository a change belongs in"
+        },
+        {
+          "purpose": "TypeScript source code of the Agent Canvas interface.",
+          "example": "Add a new screen to the interface"
+        },
+        {
+          "purpose": "Desktop app package.",
+          "example": "Use Agent Canvas as a desktop app"
+        },
+        {
+          "purpose": "Helm templates for installing on Kubernetes.",
+          "example": "Install Agent Canvas on your company cluster"
+        },
+        {
+          "purpose": "Docker setup files.",
+          "example": "Run Agent Canvas in a container on a cloud server"
+        }
+      ]
+    },
+    "de": {
+      "what": "Kontrollzentrum (Agent Canvas), mit dem du Coding-Agenten wie OpenHands, Claude Code und Codex auf deinem Rechner oder Server verwaltest",
+      "when": "Wenn du Coding-Agenten dauerhaft laufen lassen und Aufgaben automatisieren willst, etwa GitHub-Issues in Aufgaben aufteilen oder Berichte an Slack senden.",
+      "contents": [
+        {
+          "purpose": "Den Agent-Server direkt auf dem Rechner ausführen; der Agent hat Zugriff auf alle Dateien.",
+          "example": "`npm install -g @openhands/agent-canvas`, danach `agent-canvas`"
+        },
+        {
+          "purpose": "Agenten in einem Docker-Container ausführen; Einstellungen und Unterhaltungen liegen in einem benannten Volume.",
+          "example": "Den Agenten in einem vom Dateisystem abgeschotteten Container laufen lassen"
+        },
+        {
+          "purpose": "Mehrere Agenten gleichzeitig in getrennten Docker-Umgebungen ausführen.",
+          "example": "Für jedes Issue eine eigene Sandbox öffnen"
+        },
+        {
+          "purpose": "Wie Agent Canvas mit den Backends zusammenarbeitet und welches Repository wofür zuständig ist.",
+          "example": "Herausfinden, in welches OpenHands-Repository eine Änderung gehört"
+        },
+        {
+          "purpose": "TypeScript-Quellcode der Agent-Canvas-Oberfläche.",
+          "example": "Der Oberfläche einen neuen Bildschirm hinzufügen"
+        },
+        {
+          "purpose": "Paket der Desktop-App.",
+          "example": "Agent Canvas als Desktop-App nutzen"
+        },
+        {
+          "purpose": "Helm-Vorlagen für die Installation auf Kubernetes.",
+          "example": "Agent Canvas im Firmen-Cluster installieren"
+        },
+        {
+          "purpose": "Docker-Installationsdateien.",
+          "example": "Agent Canvas auf einem Cloud-Server im Container betreiben"
+        }
+      ]
+    },
+    "es": {
+      "what": "Centro de control (Agent Canvas) que gestiona en tu equipo o servidor agentes de programación como OpenHands, Claude Code y Codex",
+      "when": "Cuando quieras mantener agentes de programación en ejecución continua y automatizar tareas como dividir issues de GitHub en trabajos o enviar informes a Slack.",
+      "contents": [
+        {
+          "purpose": "Ejecutar el servidor de agentes directamente en tu máquina; el agente tiene acceso a todos los archivos.",
+          "example": "`npm install -g @openhands/agent-canvas` y luego `agent-canvas`"
+        },
+        {
+          "purpose": "Ejecutar los agentes en un contenedor Docker; los ajustes y las conversaciones se guardan en un volumen con nombre.",
+          "example": "Ejecutar el agente en un contenedor aislado del sistema de archivos"
+        },
+        {
+          "purpose": "Ejecutar varios agentes a la vez, cada uno en su propio entorno Docker.",
+          "example": "Abrir un sandbox distinto para cada issue"
+        },
+        {
+          "purpose": "Cómo funciona Agent Canvas con los backends y qué repositorio se encarga de qué.",
+          "example": "Saber a qué repositorio de OpenHands va un cambio"
+        },
+        {
+          "purpose": "Código fuente en TypeScript de la interfaz de Agent Canvas.",
+          "example": "Añadir una pantalla nueva a la interfaz"
+        },
+        {
+          "purpose": "Paquete de la aplicación de escritorio.",
+          "example": "Usar Agent Canvas como aplicación de escritorio"
+        },
+        {
+          "purpose": "Plantillas de Helm para instalar en Kubernetes.",
+          "example": "Instalar Agent Canvas en el clúster de la empresa"
+        },
+        {
+          "purpose": "Archivos de instalación de Docker.",
+          "example": "Ejecutar Agent Canvas con un contenedor en un servidor en la nube"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Centre de contrôle (Agent Canvas) qui gère des agents de code comme OpenHands, Claude Code ou Codex sur ta machine ou ton serveur",
+      "when": "Quand tu veux faire tourner des agents de code en continu pour automatiser des tâches, comme découper des issues GitHub en tâches ou envoyer des rapports sur Slack.",
+      "contents": [
+        {
+          "purpose": "Exécuter le serveur d'agents directement sur la machine ; l'agent a accès à tous les fichiers.",
+          "example": "`npm install -g @openhands/agent-canvas` puis `agent-canvas`"
+        },
+        {
+          "purpose": "Exécuter les agents dans un conteneur Docker ; réglages et conversations sont stockés dans un volume nommé.",
+          "example": "Faire tourner l'agent dans un conteneur isolé du système de fichiers"
+        },
+        {
+          "purpose": "Exécuter plusieurs agents en même temps dans des environnements Docker séparés.",
+          "example": "Ouvrir un sandbox distinct pour chaque issue"
+        },
+        {
+          "purpose": "Comment Agent Canvas fonctionne avec les back-ends et quel dépôt est responsable de quoi.",
+          "example": "Trouver dans quel dépôt OpenHands doit aller une modification"
+        },
+        {
+          "purpose": "Code source TypeScript de l'interface d'Agent Canvas.",
+          "example": "Ajouter un nouvel écran à l'interface"
+        },
+        {
+          "purpose": "Paquet de l'application de bureau.",
+          "example": "Utiliser Agent Canvas comme application de bureau"
+        },
+        {
+          "purpose": "Modèles Helm pour l'installation sur Kubernetes.",
+          "example": "Installer Agent Canvas sur le cluster de l'entreprise"
+        },
+        {
+          "purpose": "Fichiers d'installation Docker.",
+          "example": "Exécuter Agent Canvas dans un conteneur sur un serveur cloud"
+        }
+      ]
+    },
+    "ar": {
+      "what": "مركز تحكم (Agent Canvas) يدير وكلاء البرمجة مثل OpenHands وClaude Code وCodex على جهازك أو خادمك",
+      "when": "عندما تريد تشغيل وكلاء البرمجة باستمرار وأتمتة أعمال مثل تقسيم issues على GitHub إلى مهام أو إرسال التقارير إلى Slack.",
+      "contents": [
+        {
+          "purpose": "تشغيل خادم الوكلاء مباشرةً على الجهاز؛ يمكن للوكيل الوصول إلى كل الملفات.",
+          "example": "`npm install -g @openhands/agent-canvas` ثم `agent-canvas`"
+        },
+        {
+          "purpose": "تشغيل الوكلاء في حاوية Docker؛ تُحفظ الإعدادات والمحادثات في وحدة تخزين مسمّاة.",
+          "example": "تشغيل الوكيل في حاوية معزولة عن نظام الملفات"
+        },
+        {
+          "purpose": "تشغيل عدة وكلاء معًا في بيئات Docker منفصلة.",
+          "example": "فتح بيئة معزولة (sandbox) مستقلة لكل issue"
+        },
+        {
+          "purpose": "كيف يعمل Agent Canvas مع الواجهات الخلفية وأي مستودع مسؤول عن ماذا.",
+          "example": "معرفة مستودع OpenHands الذي يخص تغييرًا ما"
+        },
+        {
+          "purpose": "الكود المصدري بـ TypeScript لواجهة Agent Canvas.",
+          "example": "إضافة شاشة جديدة إلى الواجهة"
+        },
+        {
+          "purpose": "حزمة تطبيق سطح المكتب.",
+          "example": "استخدام Agent Canvas كتطبيق لسطح المكتب"
+        },
+        {
+          "purpose": "قوالب Helm للتثبيت على Kubernetes.",
+          "example": "تثبيت Agent Canvas على عنقود الشركة"
+        },
+        {
+          "purpose": "ملفات تثبيت Docker.",
+          "example": "تشغيل Agent Canvas في حاوية على خادم سحابي"
+        }
+      ]
+    }
+  }
+}

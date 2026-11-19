@@ -1,0 +1,244 @@
+{
+  "repo": "f/prompts.chat",
+  "category": "learning",
+  "parts": [
+    "PROMPTS.md / prompts.csv",
+    "README › The Interactive Book of Prompting",
+    "README › Prompting for Kids",
+    "README › Bots & Bot Teams",
+    "README › Self-Hosting / SELF-HOSTING.md",
+    "src / prisma",
+    "plugins / CLAUDE-PLUGIN.md",
+    "README › MCP Server"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Eski adı Awesome ChatGPT Prompts olan, topluluğun paylaştığı yapay zekâ istemleri (prompt) kütüphanesi ve sitesi",
+      "when": "Yapay zekâya ne yazacağını bilemediğinde hazır bir istem bulmak ya da istem yazmayı öğrenmek istediğinde",
+      "contents": [
+        {
+          "purpose": "Topluluğun yazdığı hazır istemlerin tamamı; Markdown ve CSV olarak",
+          "example": "Yapay zekâya “Linux terminali gibi davran” rolü vermek"
+        },
+        {
+          "purpose": "31'den fazla bölümlük ücretsiz, etkileşimli istem yazma kitabı; 17 dilde",
+          "example": "Adım adım daha iyi istem yazmayı öğrenmek"
+        },
+        {
+          "purpose": "8-14 yaş çocuklara yapay zekâyla konuşmayı oyunlarla öğreten bölüm",
+          "example": "Çocuğa yapay zekâyı güvenli ve eğlenceli tanıtmak"
+        },
+        {
+          "purpose": "Sürekli açık ajanların (bot) ve birbirine iş devreden bot takımlarının paylaşıldığı bölüm",
+          "example": "Birlikte iyi çalışan hazır bir bot takımı bulmak"
+        },
+        {
+          "purpose": "Kendi markan ve giriş ayarlarınla özel bir istem kütüphanesi kurma",
+          "example": "npx prompts.chat new my-prompt-library"
+        },
+        {
+          "purpose": "prompts.chat sitesinin kodu ve veritabanı yapısı",
+          "example": "Siteyi kendi ihtiyacına göre değiştirmek"
+        },
+        {
+          "purpose": "Claude Code eklentisi",
+          "example": "İstemleri doğrudan Claude Code içinden aramak"
+        },
+        {
+          "purpose": "İstem kütüphanesini ajanlara MCP sunucusu olarak bağlama",
+          "example": "Ajanın uygun istemi kendisinin bulması"
+        }
+      ]
+    },
+    "en": {
+      "what": "A library and website of AI prompts shared by the community, formerly known as Awesome ChatGPT Prompts",
+      "when": "You don't know what to write to an AI and want to find a ready-made prompt, or learn how to write prompts",
+      "contents": [
+        {
+          "purpose": "All the ready-made prompts written by the community, in Markdown and CSV",
+          "example": "Giving the AI the role \"act like a Linux terminal\""
+        },
+        {
+          "purpose": "A free, interactive prompt-writing book with more than 31 chapters, in 17 languages",
+          "example": "Learning step by step to write better prompts"
+        },
+        {
+          "purpose": "A section that teaches kids aged 8-14 to talk to AI through games",
+          "example": "Introducing a child to AI in a safe and fun way"
+        },
+        {
+          "purpose": "A section where always-on agents (bots) and teams of bots that hand work to each other are shared",
+          "example": "Finding a ready-made team of bots that work well together"
+        },
+        {
+          "purpose": "Setting up your own prompt library with your own branding and sign-in settings",
+          "example": "npx prompts.chat new my-prompt-library"
+        },
+        {
+          "purpose": "The code and database structure of the prompts.chat site",
+          "example": "Changing the site to fit your own needs"
+        },
+        {
+          "purpose": "A Claude Code plugin",
+          "example": "Searching prompts directly from inside Claude Code"
+        },
+        {
+          "purpose": "Connecting the prompt library to agents as an MCP server",
+          "example": "Letting the agent find a suitable prompt on its own"
+        }
+      ]
+    },
+    "de": {
+      "what": "Bibliothek und Website mit KI-Prompts aus der Community, früher unter dem Namen Awesome ChatGPT Prompts bekannt",
+      "when": "Wenn du nicht weißt, was du der KI schreiben sollst, und einen fertigen Prompt finden oder lernen willst, wie man Prompts schreibt",
+      "contents": [
+        {
+          "purpose": "Alle fertigen Prompts der Community, als Markdown und CSV",
+          "example": "Der KI die Rolle „Verhalte dich wie ein Linux-Terminal“ geben"
+        },
+        {
+          "purpose": "Kostenloses, interaktives Buch zum Prompt-Schreiben mit über 31 Kapiteln, in 17 Sprachen",
+          "example": "Schritt für Schritt lernen, bessere Prompts zu schreiben"
+        },
+        {
+          "purpose": "Bereich, der Kindern von 8 bis 14 Jahren spielerisch das Sprechen mit KI beibringt",
+          "example": "Einem Kind KI sicher und unterhaltsam vorstellen"
+        },
+        {
+          "purpose": "Bereich für dauerhaft laufende Agenten (Bots) und Bot-Teams, die einander Arbeit übergeben",
+          "example": "Ein fertiges Bot-Team finden, das gut zusammenarbeitet"
+        },
+        {
+          "purpose": "Eine eigene Prompt-Bibliothek mit eigener Marke und eigenen Anmeldeeinstellungen aufsetzen",
+          "example": "npx prompts.chat new my-prompt-library"
+        },
+        {
+          "purpose": "Code und Datenbankaufbau der Website prompts.chat",
+          "example": "Die Website an deine Bedürfnisse anpassen"
+        },
+        {
+          "purpose": "Plugin für Claude Code",
+          "example": "Prompts direkt aus Claude Code heraus suchen"
+        },
+        {
+          "purpose": "Die Prompt-Bibliothek als MCP-Server an Agenten anbinden",
+          "example": "Den Agenten den passenden Prompt selbst finden lassen"
+        }
+      ]
+    },
+    "es": {
+      "what": "Biblioteca y sitio web de prompts de IA compartidos por la comunidad, antes llamado Awesome ChatGPT Prompts",
+      "when": "Cuando no sabes qué escribirle a la IA y quieres encontrar un prompt ya hecho o aprender a escribirlos",
+      "contents": [
+        {
+          "purpose": "Todos los prompts ya hechos por la comunidad, en Markdown y CSV",
+          "example": "Darle a la IA el papel de «actúa como una terminal de Linux»"
+        },
+        {
+          "purpose": "Libro gratuito e interactivo para escribir prompts, con más de 31 capítulos, en 17 idiomas",
+          "example": "Aprender paso a paso a escribir mejores prompts"
+        },
+        {
+          "purpose": "Sección que enseña con juegos a niños de 8 a 14 años a hablar con la IA",
+          "example": "Presentar la IA a un niño de forma segura y divertida"
+        },
+        {
+          "purpose": "Sección donde se comparten agentes siempre activos (bots) y equipos de bots que se delegan trabajo entre sí",
+          "example": "Encontrar un equipo de bots ya hecho que trabaje bien en conjunto"
+        },
+        {
+          "purpose": "Montar una biblioteca de prompts propia, con tu marca y tus ajustes de acceso",
+          "example": "npx prompts.chat new my-prompt-library"
+        },
+        {
+          "purpose": "Código del sitio prompts.chat y estructura de su base de datos",
+          "example": "Adaptar el sitio a tus necesidades"
+        },
+        {
+          "purpose": "Extensión para Claude Code",
+          "example": "Buscar prompts directamente desde Claude Code"
+        },
+        {
+          "purpose": "Conectar la biblioteca de prompts a los agentes como servidor MCP",
+          "example": "Que el agente encuentre por sí mismo el prompt adecuado"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Bibliothèque et site de prompts d'IA partagés par la communauté, anciennement appelé Awesome ChatGPT Prompts",
+      "when": "Quand tu ne sais pas quoi écrire à l'IA et que tu veux trouver un prompt tout fait ou apprendre à en écrire",
+      "contents": [
+        {
+          "purpose": "Tous les prompts prêts à l'emploi écrits par la communauté, en Markdown et en CSV",
+          "example": "Donner à l'IA le rôle « fais comme un terminal Linux »"
+        },
+        {
+          "purpose": "Livre gratuit et interactif sur l'écriture de prompts, avec plus de 31 chapitres, en 17 langues",
+          "example": "Apprendre pas à pas à écrire de meilleurs prompts"
+        },
+        {
+          "purpose": "Section qui apprend aux enfants de 8 à 14 ans à parler à l'IA par le jeu",
+          "example": "Présenter l'IA à un enfant de façon sûre et amusante"
+        },
+        {
+          "purpose": "Section où l'on partage des agents toujours actifs (bots) et des équipes de bots qui se délèguent le travail",
+          "example": "Trouver une équipe de bots prête à l'emploi qui travaillent bien ensemble"
+        },
+        {
+          "purpose": "Créer une bibliothèque de prompts à toi, avec ta marque et tes réglages de connexion",
+          "example": "npx prompts.chat new my-prompt-library"
+        },
+        {
+          "purpose": "Code du site prompts.chat et structure de sa base de données",
+          "example": "Modifier le site selon tes besoins"
+        },
+        {
+          "purpose": "Plugin pour Claude Code",
+          "example": "Chercher des prompts directement depuis Claude Code"
+        },
+        {
+          "purpose": "Connecter la bibliothèque de prompts aux agents comme serveur MCP",
+          "example": "Laisser l'agent trouver lui-même le bon prompt"
+        }
+      ]
+    },
+    "ar": {
+      "what": "مكتبة وموقع لموجّهات الذكاء الاصطناعي (prompts) يشاركها المجتمع، كان اسمه سابقًا Awesome ChatGPT Prompts",
+      "when": "عندما لا تعرف ماذا تكتب للذكاء الاصطناعي فتبحث عن موجّه جاهز أو تريد تعلّم كتابة الموجّهات",
+      "contents": [
+        {
+          "purpose": "كل الموجّهات الجاهزة التي كتبها المجتمع بصيغتي Markdown وCSV",
+          "example": "أن تطلب من الذكاء الاصطناعي دور «تصرّف كأنك طرفية Linux»"
+        },
+        {
+          "purpose": "كتاب مجاني تفاعلي في كتابة الموجّهات بأكثر من 31 فصلًا وبـ 17 لغة",
+          "example": "تعلّم كتابة موجّهات أفضل خطوة بخطوة"
+        },
+        {
+          "purpose": "قسم يعلّم الأطفال من 8 إلى 14 سنة التحدث مع الذكاء الاصطناعي عبر الألعاب",
+          "example": "تعريف طفل بالذكاء الاصطناعي بطريقة آمنة وممتعة"
+        },
+        {
+          "purpose": "قسم لمشاركة الوكلاء (البوتات) الدائمة التشغيل وفرق البوتات التي يوكل بعضها الأعمال إلى بعض",
+          "example": "العثور على فريق بوتات جاهز يعمل معًا جيدًا"
+        },
+        {
+          "purpose": "إنشاء مكتبة موجّهات خاصة بعلامتك وإعدادات الدخول التي تحددها",
+          "example": "npx prompts.chat new my-prompt-library"
+        },
+        {
+          "purpose": "شيفرة موقع prompts.chat وبنية قاعدة البيانات",
+          "example": "تعديل الموقع بما يناسب احتياجك"
+        },
+        {
+          "purpose": "إضافة Claude Code",
+          "example": "البحث عن الموجّهات مباشرة من داخل Claude Code"
+        },
+        {
+          "purpose": "ربط مكتبة الموجّهات بالوكلاء كخادم MCP",
+          "example": "أن يجد الوكيل الموجّه المناسب بنفسه"
+        }
+      ]
+    }
+  }
+}

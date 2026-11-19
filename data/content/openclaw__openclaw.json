@@ -1,0 +1,244 @@
+{
+  "repo": "openclaw/openclaw",
+  "category": "agents",
+  "parts": [
+    "README › Install",
+    "src",
+    "apps / ui",
+    "extensions",
+    "skills / custodian-skills",
+    "deploy / Dockerfile / docker-compose.yml",
+    "README › Security / SECURITY.md",
+    "docs"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Kendi bilgisayarında çalışan, WhatsApp, Telegram, Slack gibi sohbet uygulamalarından konuşabildiğin açık kaynak kişisel yapay zekâ asistanı",
+      "when": "Telefondaki mesajlaşma uygulamasından yazarak bilgisayarına iş yaptırmak istediğinde",
+      "contents": [
+        {
+          "purpose": "macOS, Linux ve Windows için tek komutluk kurulum; kurulumdan sonra ayar sihirbazı açılır",
+          "example": "curl -fsSL https://openclaw.ai/install.sh | bash"
+        },
+        {
+          "purpose": "Asistanın ana kodu; oturumları, araçları ve kanal bağlantılarını yöneten yerel merkez Gateway üzerinden çalışır",
+          "example": "openclaw gateway status ile asistanın çalıştığını kontrol etmek"
+        },
+        {
+          "purpose": "macOS, iOS, Android, Windows ve Linux uygulamaları ile tarayıcıdan açılan kontrol paneli (Control UI)",
+          "example": "openclaw dashboard ile paneli açıp asistana deneme mesajı yazmak"
+        },
+        {
+          "purpose": "Kanal ve özellik eklentileri; çoğu kendi skill'iyle gelir (Discord, iMessage, FaceTime, tarayıcı, bilgi bankası…)",
+          "example": "Asistanı bir Discord sunucusuna bağlamak"
+        },
+        {
+          "purpose": "Hazır skill'ler ve kurulum-bakım skill'leri: kanal ayarlama, model sağlayıcı ekleme, Gateway sorunlarını bulma",
+          "example": "Yeni bir model sağlayıcısını asistana tanıtmak"
+        },
+        {
+          "purpose": "Sunucuya ya da Docker'a kurulum dosyaları; Fly ve Render ayarları da var",
+          "example": "Asistanı sürekli açık duran bir sunucuda çalıştırmak"
+        },
+        {
+          "purpose": "Güvenlik notları: gelen mesajlar güvenilmez sayılır, tanımadığın kişiler önce onay bekler, araçlar istenirse yalıtılmış ortamda çalışır",
+          "example": "Asistanı başkalarına açmadan önce yalıtım (sandbox) ayarını yapmak"
+        },
+        {
+          "purpose": "Kanal kurulumu, Gateway ve sorun giderme belgeleri",
+          "example": "WhatsApp bağlantısının adım adım nasıl kurulacağını okumak"
+        }
+      ]
+    },
+    "en": {
+      "what": "An open-source personal AI assistant that runs on your own computer and that you can talk to from chat apps like WhatsApp, Telegram and Slack",
+      "when": "You want to get things done on your computer by typing from a messaging app on your phone",
+      "contents": [
+        {
+          "purpose": "One-command install for macOS, Linux and Windows; a setup wizard opens afterward",
+          "example": "curl -fsSL https://openclaw.ai/install.sh | bash"
+        },
+        {
+          "purpose": "The assistant's main code; it runs through the Gateway, a local hub that manages sessions, tools and channel connections",
+          "example": "Checking that the assistant is running with openclaw gateway status"
+        },
+        {
+          "purpose": "Apps for macOS, iOS, Android, Windows and Linux, plus a browser-based control panel (Control UI)",
+          "example": "Opening the panel with openclaw dashboard and sending the assistant a test message"
+        },
+        {
+          "purpose": "Channel and feature extensions; most come with their own skill (Discord, iMessage, FaceTime, browser, knowledge base...)",
+          "example": "Connecting the assistant to a Discord server"
+        },
+        {
+          "purpose": "Ready-made skills and setup-and-maintenance skills: configuring channels, adding model providers, tracking down Gateway problems",
+          "example": "Introducing a new model provider to the assistant"
+        },
+        {
+          "purpose": "Files for installing on a server or in Docker; Fly and Render settings are included too",
+          "example": "Running the assistant on a server that stays on all the time"
+        },
+        {
+          "purpose": "Security notes: incoming messages are treated as untrusted, people you don't know must wait for approval, and tools can run in an isolated environment if you want",
+          "example": "Setting up the sandbox before opening the assistant to other people"
+        },
+        {
+          "purpose": "Docs on channel setup, the Gateway and troubleshooting",
+          "example": "Reading how to set up the WhatsApp connection step by step"
+        }
+      ]
+    },
+    "de": {
+      "what": "Quelloffener persönlicher KI-Assistent, der auf deinem eigenen Rechner läuft und mit dem du über Chat-Apps wie WhatsApp, Telegram oder Slack sprechen kannst",
+      "when": "Wenn du deinem Computer per Nachricht aus der Messenger-App auf dem Handy Aufgaben geben willst",
+      "contents": [
+        {
+          "purpose": "Installation mit einem Befehl für macOS, Linux und Windows; danach öffnet sich ein Einrichtungsassistent",
+          "example": "curl -fsSL https://openclaw.ai/install.sh | bash"
+        },
+        {
+          "purpose": "Hauptcode des Assistenten; er läuft über den lokalen Knotenpunkt Gateway, der Sitzungen, Tools und Kanalverbindungen verwaltet",
+          "example": "Mit openclaw gateway status prüfen, ob der Assistent läuft"
+        },
+        {
+          "purpose": "Apps für macOS, iOS, Android, Windows und Linux sowie das Bedienfeld (Control UI), das sich im Browser öffnet",
+          "example": "Mit openclaw dashboard das Bedienfeld öffnen und dem Assistenten eine Testnachricht schreiben"
+        },
+        {
+          "purpose": "Erweiterungen für Kanäle und Funktionen; die meisten bringen einen eigenen Skill mit (Discord, iMessage, FaceTime, Browser, Wissensdatenbank …)",
+          "example": "Den Assistenten mit einem Discord-Server verbinden"
+        },
+        {
+          "purpose": "Fertige Skills sowie Skills für Einrichtung und Wartung: Kanäle einstellen, Modellanbieter hinzufügen, Gateway-Probleme finden",
+          "example": "Einen neuen Modellanbieter beim Assistenten eintragen"
+        },
+        {
+          "purpose": "Dateien für die Installation auf einem Server oder in Docker; auch Einstellungen für Fly und Render sind dabei",
+          "example": "Den Assistenten auf einem Server laufen lassen, der dauerhaft an ist"
+        },
+        {
+          "purpose": "Sicherheitshinweise: Eingehende Nachrichten gelten als nicht vertrauenswürdig, unbekannte Personen müssen erst bestätigt werden, Tools laufen auf Wunsch in einer isolierten Umgebung",
+          "example": "Die Isolierung (Sandbox) einrichten, bevor du den Assistenten für andere öffnest"
+        },
+        {
+          "purpose": "Dokumentation zu Kanaleinrichtung, Gateway und Fehlersuche",
+          "example": "Nachlesen, wie die WhatsApp-Verbindung Schritt für Schritt eingerichtet wird"
+        }
+      ]
+    },
+    "es": {
+      "what": "Asistente personal de IA de código abierto que corre en tu ordenador y con el que puedes hablar desde apps de chat como WhatsApp, Telegram o Slack",
+      "when": "Cuando quieres que tu ordenador haga tareas escribiéndole desde la app de mensajería de tu móvil",
+      "contents": [
+        {
+          "purpose": "Instalación con un solo comando para macOS, Linux y Windows; al terminar se abre un asistente de configuración",
+          "example": "curl -fsSL https://openclaw.ai/install.sh | bash"
+        },
+        {
+          "purpose": "Código principal del asistente; funciona a través de Gateway, el centro local que gestiona sesiones, herramientas y conexiones de canales",
+          "example": "Comprobar con openclaw gateway status que el asistente está funcionando"
+        },
+        {
+          "purpose": "Apps para macOS, iOS, Android, Windows y Linux, y el panel de control (Control UI) que se abre en el navegador",
+          "example": "Abrir el panel con openclaw dashboard y escribir un mensaje de prueba al asistente"
+        },
+        {
+          "purpose": "Extensiones de canales y funciones; la mayoría vienen con su propio skill (Discord, iMessage, FaceTime, navegador, base de conocimiento…)",
+          "example": "Conectar el asistente a un servidor de Discord"
+        },
+        {
+          "purpose": "Skills listos para usar y skills de instalación y mantenimiento: configurar canales, añadir proveedores de modelos, encontrar problemas de Gateway",
+          "example": "Dar de alta un nuevo proveedor de modelos en el asistente"
+        },
+        {
+          "purpose": "Archivos de instalación en un servidor o en Docker; también hay ajustes para Fly y Render",
+          "example": "Ejecutar el asistente en un servidor que esté siempre encendido"
+        },
+        {
+          "purpose": "Notas de seguridad: los mensajes entrantes se consideran no fiables, las personas desconocidas esperan aprobación primero y las herramientas pueden correr en un entorno aislado",
+          "example": "Configurar el aislamiento (sandbox) antes de abrir el asistente a otras personas"
+        },
+        {
+          "purpose": "Documentación sobre configuración de canales, Gateway y solución de problemas",
+          "example": "Leer paso a paso cómo configurar la conexión con WhatsApp"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Assistant IA personnel open source qui tourne sur ton ordinateur et avec lequel tu peux discuter depuis WhatsApp, Telegram, Slack et d'autres applications de messagerie",
+      "when": "Quand tu veux faire travailler ton ordinateur en écrivant depuis l'application de messagerie de ton téléphone",
+      "contents": [
+        {
+          "purpose": "Installation en une commande pour macOS, Linux et Windows ; l'assistant de configuration s'ouvre après l'installation",
+          "example": "curl -fsSL https://openclaw.ai/install.sh | bash"
+        },
+        {
+          "purpose": "Code principal de l'assistant ; il fonctionne via le Gateway, le hub local qui gère les sessions, les outils et les connexions aux canaux",
+          "example": "Vérifier que l'assistant tourne avec openclaw gateway status"
+        },
+        {
+          "purpose": "Applications macOS, iOS, Android, Windows et Linux, plus le tableau de bord ouvert dans le navigateur (Control UI)",
+          "example": "Ouvrir le tableau de bord avec openclaw dashboard et envoyer un message de test à l'assistant"
+        },
+        {
+          "purpose": "Extensions de canaux et de fonctionnalités ; la plupart viennent avec leur propre skill (Discord, iMessage, FaceTime, navigateur, base de connaissances…)",
+          "example": "Connecter l'assistant à un serveur Discord"
+        },
+        {
+          "purpose": "Skills prêts à l'emploi et skills d'installation et de maintenance : configurer un canal, ajouter un fournisseur de modèles, diagnostiquer les problèmes du Gateway",
+          "example": "Déclarer un nouveau fournisseur de modèles à l'assistant"
+        },
+        {
+          "purpose": "Fichiers d'installation sur un serveur ou avec Docker ; il y a aussi des réglages pour Fly et Render",
+          "example": "Faire tourner l'assistant sur un serveur toujours allumé"
+        },
+        {
+          "purpose": "Notes de sécurité : les messages entrants sont considérés comme non fiables, les inconnus doivent d'abord être approuvés, les outils peuvent tourner dans un environnement isolé",
+          "example": "Configurer l'isolation (sandbox) avant d'ouvrir l'assistant à d'autres personnes"
+        },
+        {
+          "purpose": "Documentation sur la configuration des canaux, le Gateway et le dépannage",
+          "example": "Lire pas à pas comment configurer la connexion WhatsApp"
+        }
+      ]
+    },
+    "ar": {
+      "what": "مساعد ذكاء اصطناعي شخصي مفتوح المصدر يعمل على حاسوبك ويمكنك محادثته عبر تطبيقات مثل WhatsApp وTelegram وSlack",
+      "when": "عندما تريد أن تُنجز أعمالًا على حاسوبك بالكتابة من تطبيق المراسلة في هاتفك",
+      "contents": [
+        {
+          "purpose": "تثبيت بأمر واحد لأنظمة macOS وLinux وWindows؛ وبعده يفتح معالج الإعداد",
+          "example": "curl -fsSL https://openclaw.ai/install.sh | bash"
+        },
+        {
+          "purpose": "الشيفرة الرئيسية للمساعد؛ تعمل عبر المركز المحلي Gateway الذي يدير الجلسات والأدوات وروابط القنوات",
+          "example": "التحقق من أن المساعد يعمل بالأمر openclaw gateway status"
+        },
+        {
+          "purpose": "تطبيقات macOS وiOS وAndroid وWindows وLinux ولوحة التحكم (Control UI) التي تُفتح من المتصفح",
+          "example": "فتح اللوحة بالأمر openclaw dashboard وكتابة رسالة تجريبية للمساعد"
+        },
+        {
+          "purpose": "إضافات القنوات والميزات؛ معظمها يأتي بـ skill خاص به (Discord وiMessage وFaceTime والمتصفح وقاعدة المعرفة…)",
+          "example": "ربط المساعد بخادم Discord"
+        },
+        {
+          "purpose": "skills جاهزة وskills للإعداد والصيانة: ضبط القنوات وإضافة مزوّد نماذج وكشف مشكلات Gateway",
+          "example": "تعريف المساعد بمزوّد نماذج جديد"
+        },
+        {
+          "purpose": "ملفات التثبيت على خادم أو Docker؛ وفيها إعدادات Fly وRender أيضًا",
+          "example": "تشغيل المساعد على خادم يبقى يعمل باستمرار"
+        },
+        {
+          "purpose": "ملاحظات الأمان: الرسائل الواردة غير موثوقة، والأشخاص الذين لا تعرفهم ينتظرون موافقتك أولًا، وتعمل الأدوات في بيئة معزولة إن أردت",
+          "example": "ضبط العزل (sandbox) قبل إتاحة المساعد للآخرين"
+        },
+        {
+          "purpose": "وثائق إعداد القنوات وGateway وحل المشكلات",
+          "example": "قراءة خطوات ربط WhatsApp خطوة بخطوة"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "repo": "mem0ai/mem0",
+  "category": "rag",
+  "parts": [
+    "mem0",
+    "mem0-ts",
+    "server",
+    "cli",
+    "integrations",
+    "README › Basic Usage",
+    "examples"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Yapay zekâ ajanlarına ve uygulamalarına oturumlar arasında kalıcı hafıza ekleyen bellek katmanı",
+      "when": "Sohbet botunun ya da ajanının kullanıcı tercihlerini ve geçmiş konuşmaları bir sonraki oturumda da hatırlamasını istediğinde.",
+      "contents": [
+        {
+          "purpose": "Python kütüphanesi",
+          "example": "`pip install mem0ai` ile kurup `Memory()` nesnesiyle anı eklemek ve aramak"
+        },
+        {
+          "purpose": "TypeScript / Node.js kütüphanesi",
+          "example": "Bir Node.js sohbet botuna kullanıcı hafızası eklemek"
+        },
+        {
+          "purpose": "Kendi sunucunda çalıştırılan Mem0 sunucusu",
+          "example": "`docker compose up` ile hafıza sunucusunu kendi altyapında açmak"
+        },
+        {
+          "purpose": "Hafızayı terminalden yöneten komut satırı aracı",
+          "example": "`mem0 add \"Koyu tema tercih ediyor\"` ve `mem0 search` ile denemek"
+        },
+        {
+          "purpose": "Claude Code, Codex, Cursor, Antigravity ve Kimi eklentileri (remember, search, forget gibi skill'ler)",
+          "example": "Claude Code'da remember skill'iyle bir proje kararını kaydetmek"
+        },
+        {
+          "purpose": "Bir LLM ve embedding modeliyle hafızayı kurup sohbette kullanma örneği",
+          "example": "Her yanıttan önce ilgili anıları arayıp isteme eklemek"
+        },
+        {
+          "purpose": "Farklı kullanım örnekleri",
+          "example": "Müşteri destek botunun geçmiş talepleri hatırlamasını sağlamak"
+        }
+      ]
+    },
+    "en": {
+      "what": "Memory layer that gives AI agents and apps persistent memory across sessions",
+      "when": "When you want your chatbot or agent to remember user preferences and past conversations in the next session too.",
+      "contents": [
+        {
+          "purpose": "Python library",
+          "example": "Install with `pip install mem0ai` and add and search memories with a `Memory()` object"
+        },
+        {
+          "purpose": "TypeScript / Node.js library",
+          "example": "Add user memory to a Node.js chatbot"
+        },
+        {
+          "purpose": "The Mem0 server that runs on your own server",
+          "example": "Bring up the memory server on your own infrastructure with `docker compose up`"
+        },
+        {
+          "purpose": "A command-line tool that manages memory from the terminal",
+          "example": "Try it with `mem0 add \"Prefers dark theme\"` and `mem0 search`"
+        },
+        {
+          "purpose": "Plugins for Claude Code, Codex, Cursor, Antigravity and Kimi (skills such as remember, search, forget)",
+          "example": "Save a project decision with the remember skill in Claude Code"
+        },
+        {
+          "purpose": "An example that sets up memory with an LLM and an embedding model and uses it in a chat",
+          "example": "Search for relevant memories before each reply and add them to the prompt"
+        },
+        {
+          "purpose": "Different usage examples",
+          "example": "Let a customer support bot remember past requests"
+        }
+      ]
+    },
+    "de": {
+      "what": "Speicherschicht, die KI-Agenten und Anwendungen ein dauerhaftes Gedächtnis über Sitzungen hinweg gibt",
+      "when": "Wenn sich dein Chatbot oder Agent in der nächsten Sitzung an Nutzervorlieben und frühere Gespräche erinnern soll.",
+      "contents": [
+        {
+          "purpose": "Python-Bibliothek",
+          "example": "Mit `pip install mem0ai` installieren und mit dem Objekt `Memory()` Erinnerungen hinzufügen und suchen"
+        },
+        {
+          "purpose": "TypeScript-/Node.js-Bibliothek",
+          "example": "Einem Node.js-Chatbot ein Nutzergedächtnis hinzufügen"
+        },
+        {
+          "purpose": "Mem0-Server, der auf dem eigenen Server läuft",
+          "example": "Mit `docker compose up` den Gedächtnisserver in der eigenen Infrastruktur starten"
+        },
+        {
+          "purpose": "Kommandozeilen-Tool, das das Gedächtnis vom Terminal aus verwaltet",
+          "example": "Mit `mem0 add \"Bevorzugt dunkles Theme\"` und `mem0 search` ausprobieren"
+        },
+        {
+          "purpose": "Plugins für Claude Code, Codex, Cursor, Antigravity und Kimi (Skills wie remember, search, forget)",
+          "example": "In Claude Code mit dem Skill remember eine Projektentscheidung speichern"
+        },
+        {
+          "purpose": "Beispiel, wie man das Gedächtnis mit einem LLM und einem Embedding-Modell einrichtet und im Chat nutzt",
+          "example": "Vor jeder Antwort passende Erinnerungen suchen und dem Prompt hinzufügen"
+        },
+        {
+          "purpose": "Verschiedene Anwendungsbeispiele",
+          "example": "Einen Kundensupport-Bot frühere Anfragen im Gedächtnis behalten lassen"
+        }
+      ]
+    },
+    "es": {
+      "what": "Capa de memoria que da a los agentes y aplicaciones de IA una memoria persistente entre sesiones",
+      "when": "Cuando quieras que tu chatbot o tu agente recuerde en la sesión siguiente las preferencias del usuario y las conversaciones pasadas.",
+      "contents": [
+        {
+          "purpose": "Biblioteca de Python",
+          "example": "Instalarla con `pip install mem0ai` y añadir y buscar recuerdos con el objeto `Memory()`"
+        },
+        {
+          "purpose": "Biblioteca de TypeScript / Node.js",
+          "example": "Añadir memoria de usuario a un chatbot de Node.js"
+        },
+        {
+          "purpose": "Servidor de Mem0 que se ejecuta en tu propio servidor",
+          "example": "Levantar el servidor de memoria en tu propia infraestructura con `docker compose up`"
+        },
+        {
+          "purpose": "Herramienta de línea de comandos para gestionar la memoria desde la terminal",
+          "example": "Probarla con `mem0 add \"Prefiere el tema oscuro\"` y `mem0 search`"
+        },
+        {
+          "purpose": "Plugins para Claude Code, Codex, Cursor, Antigravity y Kimi (skills como remember, search y forget)",
+          "example": "En Claude Code, guardar una decisión del proyecto con la skill remember"
+        },
+        {
+          "purpose": "Ejemplo de cómo configurar la memoria con un LLM y un modelo de embeddings y usarla en el chat",
+          "example": "Antes de cada respuesta, buscar los recuerdos relevantes y añadirlos al prompt"
+        },
+        {
+          "purpose": "Distintos ejemplos de uso",
+          "example": "Hacer que un bot de atención al cliente recuerde las solicitudes anteriores"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Couche de mémoire qui donne aux agents IA et aux applications une mémoire persistante entre les sessions",
+      "when": "Quand tu veux que ton chatbot ou ton agent se souvienne, à la session suivante, des préférences de l'utilisateur et des conversations passées.",
+      "contents": [
+        {
+          "purpose": "Bibliothèque Python",
+          "example": "L'installer avec `pip install mem0ai` puis ajouter et chercher des souvenirs avec l'objet `Memory()`"
+        },
+        {
+          "purpose": "Bibliothèque TypeScript / Node.js",
+          "example": "Ajouter une mémoire utilisateur à un chatbot Node.js"
+        },
+        {
+          "purpose": "Serveur Mem0 exécuté sur ton propre serveur",
+          "example": "Ouvrir le serveur de mémoire sur ta propre infrastructure avec `docker compose up`"
+        },
+        {
+          "purpose": "Outil en ligne de commande qui gère la mémoire depuis le terminal",
+          "example": "L'essayer avec `mem0 add \"Préfère le thème sombre\"` et `mem0 search`"
+        },
+        {
+          "purpose": "Plugins pour Claude Code, Codex, Cursor, Antigravity et Kimi (skills comme remember, search, forget)",
+          "example": "Enregistrer une décision de projet avec le skill remember dans Claude Code"
+        },
+        {
+          "purpose": "Exemple qui monte la mémoire avec un LLM et un modèle d'embedding et l'utilise dans le chat",
+          "example": "Chercher les souvenirs pertinents avant chaque réponse et les ajouter au prompt"
+        },
+        {
+          "purpose": "Différents exemples d'usage",
+          "example": "Faire en sorte que le bot de support client se souvienne des demandes passées"
+        }
+      ]
+    },
+    "ar": {
+      "what": "طبقة ذاكرة تضيف ذاكرة دائمة بين الجلسات إلى وكلاء الذكاء الاصطناعي وتطبيقاتهم",
+      "when": "عندما تريد أن يتذكر روبوت الدردشة أو الوكيل تفضيلات المستخدم والمحادثات السابقة في الجلسة التالية أيضًا.",
+      "contents": [
+        {
+          "purpose": "مكتبة Python",
+          "example": "تثبيتها بـ `pip install mem0ai` ثم إضافة الذكريات والبحث فيها بالكائن `Memory()`"
+        },
+        {
+          "purpose": "مكتبة TypeScript / Node.js",
+          "example": "إضافة ذاكرة المستخدم إلى روبوت دردشة بـ Node.js"
+        },
+        {
+          "purpose": "خادم Mem0 الذي يعمل على خادمك",
+          "example": "تشغيل خادم الذاكرة على بنيتك التحتية بالأمر `docker compose up`"
+        },
+        {
+          "purpose": "أداة سطر أوامر لإدارة الذاكرة من الطرفية",
+          "example": "تجربتها بـ `mem0 add \"يفضّل السمة الداكنة\"` و`mem0 search`"
+        },
+        {
+          "purpose": "إضافات Claude Code وCodex وCursor وAntigravity وKimi (skills مثل remember وsearch وforget)",
+          "example": "حفظ قرار في المشروع بـ skill الـ remember في Claude Code"
+        },
+        {
+          "purpose": "مثال على إعداد الذاكرة بنموذج LLM ونموذج تضمين واستخدامها في الدردشة",
+          "example": "البحث عن الذكريات المناسبة قبل كل إجابة وإضافتها إلى الأمر"
+        },
+        {
+          "purpose": "أمثلة استخدام مختلفة",
+          "example": "جعل روبوت دعم العملاء يتذكر الطلبات السابقة"
+        }
+      ]
+    }
+  }
+}

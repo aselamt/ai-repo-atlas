@@ -1,0 +1,194 @@
+{
+  "repo": "openai/codex",
+  "category": "coding-agents",
+  "parts": [
+    "codex-rs",
+    "codex-cli",
+    "sdk",
+    "docs",
+    "README › Installing and running Codex CLI",
+    "README › Using Codex with your ChatGPT plan"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "OpenAI'nin bilgisayarında yerel olarak, terminalde çalışan hafif kodlama ajanı",
+      "when": "Terminalde ChatGPT aboneliğinle ya da API anahtarınla çalışan bir kodlama ajanı kullanmak istediğinde",
+      "contents": [
+        {
+          "purpose": "Ajanın Rust ile yazılmış ana kodu",
+          "example": "Ajanı kaynaktan derlemek"
+        },
+        {
+          "purpose": "npm ile dağıtılan komut satırı paketi",
+          "example": "npm install -g @openai/codex ile kurmak"
+        },
+        {
+          "purpose": "Codex'i kendi programından kullanmak için yazılım kiti",
+          "example": "Codex'i bir otomasyon betiğine eklemek"
+        },
+        {
+          "purpose": "Katkı, kurulum ve derleme belgeleri",
+          "example": "Kaynaktan kurulum adımlarını okumak"
+        },
+        {
+          "purpose": "Mac, Linux ve Windows kurulum komutları",
+          "example": "brew install --cask codex, ardından codex yazmak"
+        },
+        {
+          "purpose": "ChatGPT hesabıyla giriş yapıp aboneliğe dahil kullanım",
+          "example": "codex açıp Sign in with ChatGPT seçmek"
+        }
+      ]
+    },
+    "en": {
+      "what": "A lightweight coding agent from OpenAI that runs locally on your computer, in the terminal",
+      "when": "You want a coding agent in the terminal that works with your ChatGPT subscription or an API key",
+      "contents": [
+        {
+          "purpose": "The agent's main code, written in Rust",
+          "example": "Building the agent from source"
+        },
+        {
+          "purpose": "The command-line package distributed through npm",
+          "example": "Installing it with npm install -g @openai/codex"
+        },
+        {
+          "purpose": "An SDK for using Codex from your own program",
+          "example": "Adding Codex to an automation script"
+        },
+        {
+          "purpose": "Docs on contributing, installing and building",
+          "example": "Reading the steps for installing from source"
+        },
+        {
+          "purpose": "Install commands for Mac, Linux and Windows",
+          "example": "brew install --cask codex, then typing codex"
+        },
+        {
+          "purpose": "Signing in with a ChatGPT account and using it as part of your subscription",
+          "example": "Running codex and choosing Sign in with ChatGPT"
+        }
+      ]
+    },
+    "de": {
+      "what": "Leichter Coding-Agent von OpenAI, der lokal auf deinem Rechner im Terminal läuft",
+      "when": "Wenn du im Terminal einen Coding-Agenten mit deinem ChatGPT-Abo oder deinem API-Schlüssel nutzen willst",
+      "contents": [
+        {
+          "purpose": "Der in Rust geschriebene Hauptcode des Agenten",
+          "example": "Den Agenten aus dem Quellcode bauen"
+        },
+        {
+          "purpose": "Über npm verteiltes Kommandozeilenpaket",
+          "example": "Mit npm install -g @openai/codex installieren"
+        },
+        {
+          "purpose": "Software-Kit, um Codex aus dem eigenen Programm zu nutzen",
+          "example": "Codex in ein Automatisierungsskript einbauen"
+        },
+        {
+          "purpose": "Dokumentation zu Beiträgen, Installation und Build",
+          "example": "Die Schritte zur Installation aus dem Quellcode lesen"
+        },
+        {
+          "purpose": "Installationsbefehle für Mac, Linux und Windows",
+          "example": "brew install --cask codex, danach codex eingeben"
+        },
+        {
+          "purpose": "Anmeldung mit dem ChatGPT-Konto und Nutzung im Rahmen des Abos",
+          "example": "codex starten und Sign in with ChatGPT wählen"
+        }
+      ]
+    },
+    "es": {
+      "what": "Agente de programación ligero de OpenAI que se ejecuta en local, en la terminal de tu ordenador",
+      "when": "Cuando quieres usar en la terminal un agente de programación con tu suscripción de ChatGPT o con tu clave de API",
+      "contents": [
+        {
+          "purpose": "Código principal del agente, escrito en Rust",
+          "example": "Compilar el agente desde el código fuente"
+        },
+        {
+          "purpose": "Paquete de línea de comandos distribuido con npm",
+          "example": "Instalarlo con npm install -g @openai/codex"
+        },
+        {
+          "purpose": "Kit de desarrollo para usar Codex desde tu propio programa",
+          "example": "Añadir Codex a un script de automatización"
+        },
+        {
+          "purpose": "Documentación de contribución, instalación y compilación",
+          "example": "Leer los pasos para instalar desde el código fuente"
+        },
+        {
+          "purpose": "Comandos de instalación para Mac, Linux y Windows",
+          "example": "brew install --cask codex y luego escribir codex"
+        },
+        {
+          "purpose": "Iniciar sesión con tu cuenta de ChatGPT y usarlo incluido en la suscripción",
+          "example": "Abrir codex y elegir Sign in with ChatGPT"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Agent de code léger d'OpenAI qui tourne en local dans le terminal de ton ordinateur",
+      "when": "Quand tu veux un agent de code dans le terminal, utilisable avec ton abonnement ChatGPT ou une clé d'API",
+      "contents": [
+        {
+          "purpose": "Code principal de l'agent, écrit en Rust",
+          "example": "Compiler l'agent depuis les sources"
+        },
+        {
+          "purpose": "Paquet en ligne de commande distribué via npm",
+          "example": "L'installer avec npm install -g @openai/codex"
+        },
+        {
+          "purpose": "Kit de développement pour utiliser Codex depuis ton propre programme",
+          "example": "Intégrer Codex dans un script d'automatisation"
+        },
+        {
+          "purpose": "Documentation sur la contribution, l'installation et la compilation",
+          "example": "Lire les étapes d'installation depuis les sources"
+        },
+        {
+          "purpose": "Commandes d'installation pour Mac, Linux et Windows",
+          "example": "brew install --cask codex, puis taper codex"
+        },
+        {
+          "purpose": "Connexion avec un compte ChatGPT et usage inclus dans l'abonnement",
+          "example": "Ouvrir codex et choisir Sign in with ChatGPT"
+        }
+      ]
+    },
+    "ar": {
+      "what": "وكيل برمجة خفيف من OpenAI يعمل محليًا في طرفية حاسوبك",
+      "when": "عندما تريد وكيل برمجة في الطرفية يعمل باشتراك ChatGPT أو بمفتاح API",
+      "contents": [
+        {
+          "purpose": "الشيفرة الرئيسية للوكيل المكتوبة بـ Rust",
+          "example": "بناء الوكيل من المصدر"
+        },
+        {
+          "purpose": "حزمة سطر الأوامر الموزّعة عبر npm",
+          "example": "التثبيت بـ npm install -g @openai/codex"
+        },
+        {
+          "purpose": "حزمة تطوير لاستخدام Codex من برنامجك",
+          "example": "إضافة Codex إلى سكربت أتمتة"
+        },
+        {
+          "purpose": "وثائق المساهمة والتثبيت والبناء",
+          "example": "قراءة خطوات التثبيت من المصدر"
+        },
+        {
+          "purpose": "أوامر التثبيت لأنظمة Mac وLinux وWindows",
+          "example": "brew install --cask codex ثم كتابة codex"
+        },
+        {
+          "purpose": "تسجيل الدخول بحساب ChatGPT والاستخدام ضمن الاشتراك",
+          "example": "فتح codex واختيار Sign in with ChatGPT"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "repo": "rtk-ai/rtk",
+  "category": "coding-agents",
+  "parts": [
+    "README › Install & forget",
+    "README › Measure it: rtk gain",
+    "README › Out of the box: the bash compressor",
+    "README › Want to go further? Pipelines.",
+    "README › RTK Proxy",
+    "README › Works in your agent",
+    "src",
+    "hooks",
+    ".claude/skills"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Kodlama ajanlarının okuduğu komut çıktısını kısaltıp token harcamasını büyük ölçüde azaltan tek dosyalık Rust aracı",
+      "when": "Claude Code gibi bir ajan test, git ya da derleme çıktılarını okurken çok fazla token harcıyorsa",
+      "contents": [
+        {
+          "purpose": "Kurulum ve ajana bağlama; sonrasında ajan komutları kendiliğinden kısaltılmış hâliyle görür",
+          "example": "brew install rtk ardından rtk init -g ile Claude Code'a bağlarsın"
+        },
+        {
+          "purpose": "Ne kadar token tasarruf edildiğini gösteren özet ekranı",
+          "example": "rtk gain yazarak bugüne kadarki tasarrufunu görürsün"
+        },
+        {
+          "purpose": "Test, diff, log gibi yaygın komutların çıktısını sıkıştıran hazır filtreler",
+          "example": "Ajan git status çalıştırınca 40 satır yerine 3 satırlık özet okur"
+        },
+        {
+          "purpose": "Ek adımlar tanımlayan tek dosyalık yapılandırma (pipeline)",
+          "example": "Büyük dosyaların okunmasını daha ucuz bir modele devreden bir pipeline eklersin"
+        },
+        {
+          "purpose": "Ajanın model sağlayıcısına giden trafiğini de sadeleştiren isteğe bağlı arka plan servisi",
+          "example": "rtk claude ile servisi başlatıp Claude'u onun üzerinden açarsın"
+        },
+        {
+          "purpose": "Claude Code dışındaki ajanlar için kurulum yolları",
+          "example": "Kullandığın ajana uygun rtk init seçeneğini buradan bulursun"
+        },
+        {
+          "purpose": "Rust kaynak kodu; komut filtreleri burada",
+          "example": "Kendi sık kullandığın bir komut için yeni bir filtre yazarsın"
+        },
+        {
+          "purpose": "Ajanın komutlarını yakalayıp rtk üzerinden çalıştıran kanca dosyaları",
+          "example": "Ajan npm test çağırdığında kanca bunu rtk npm test'e çevirir"
+        },
+        {
+          "purpose": "Proje geliştiricilerinin kullandığı Claude skill'leri: PR inceleme, güvenlik, TDD",
+          "example": "pr-review skill'iyle gelen bir PR'ı gözden geçirtirsin"
+        }
+      ]
+    },
+    "en": {
+      "what": "Single-file Rust tool that shortens the command output coding agents read, cutting token use sharply",
+      "when": "When an agent such as Claude Code spends a lot of tokens reading test, git or build output",
+      "contents": [
+        {
+          "purpose": "Installing it and hooking it up to the agent; after that the agent sees commands in their shortened form automatically",
+          "example": "You run brew install rtk, then rtk init -g to connect it to Claude Code"
+        },
+        {
+          "purpose": "A summary screen showing how many tokens you have saved",
+          "example": "You type rtk gain to see your savings so far"
+        },
+        {
+          "purpose": "Ready-made filters that compress the output of common commands such as tests, diffs and logs",
+          "example": "When the agent runs git status, it reads a 3-line summary instead of 40 lines"
+        },
+        {
+          "purpose": "A single-file configuration (pipeline) that defines extra steps",
+          "example": "You add a pipeline that hands the reading of large files to a cheaper model"
+        },
+        {
+          "purpose": "An optional background service that also slims down the agent's traffic to the model provider",
+          "example": "You start the service with rtk claude and open Claude through it"
+        },
+        {
+          "purpose": "Setup routes for agents other than Claude Code",
+          "example": "You find the rtk init option for your agent here"
+        },
+        {
+          "purpose": "The Rust source code; the command filters live here",
+          "example": "You write a new filter for a command you use often"
+        },
+        {
+          "purpose": "Hook files that catch the agent's commands and run them through rtk",
+          "example": "When the agent calls npm test, the hook turns it into rtk npm test"
+        },
+        {
+          "purpose": "Claude skills used by the project's developers: PR review, security, TDD",
+          "example": "You have an incoming PR reviewed with the pr-review skill"
+        }
+      ]
+    },
+    "de": {
+      "what": "Einzelne Rust-Datei als Werkzeug, das Befehlsausgaben für Coding-Agenten kürzt und den Token-Verbrauch stark senkt",
+      "when": "Wenn ein Agent wie Claude Code beim Lesen von Test-, Git- oder Build-Ausgaben zu viele Tokens verbraucht",
+      "contents": [
+        {
+          "purpose": "Installation und Anbindung an den Agenten; danach sieht der Agent Befehle automatisch in gekürzter Form",
+          "example": "Mit brew install rtk und anschließend rtk init -g verbindest du es mit Claude Code"
+        },
+        {
+          "purpose": "Übersicht, die zeigt, wie viele Tokens gespart wurden",
+          "example": "Mit rtk gain siehst du deine bisherige Ersparnis"
+        },
+        {
+          "purpose": "Fertige Filter, die die Ausgabe gängiger Befehle wie Tests, Diffs und Logs komprimieren",
+          "example": "Führt der Agent git status aus, liest er statt 40 Zeilen eine Zusammenfassung mit 3 Zeilen"
+        },
+        {
+          "purpose": "Einzelne Konfigurationsdatei, die zusätzliche Schritte (Pipeline) definiert",
+          "example": "Du fügst eine Pipeline hinzu, die das Lesen großer Dateien an ein günstigeres Modell abgibt"
+        },
+        {
+          "purpose": "Optionaler Hintergrunddienst, der auch den Datenverkehr des Agenten zum Modellanbieter verschlankt",
+          "example": "Mit rtk claude startest du den Dienst und öffnest Claude darüber"
+        },
+        {
+          "purpose": "Installationswege für Agenten außer Claude Code",
+          "example": "Hier findest du die passende rtk-init-Option für deinen Agenten"
+        },
+        {
+          "purpose": "Rust-Quellcode; hier liegen die Befehlsfilter",
+          "example": "Du schreibst einen neuen Filter für einen Befehl, den du oft benutzt"
+        },
+        {
+          "purpose": "Hook-Dateien, die Befehle des Agenten abfangen und über rtk ausführen",
+          "example": "Ruft der Agent npm test auf, macht der Hook daraus rtk npm test"
+        },
+        {
+          "purpose": "Claude-Skills der Projektentwickler: PR-Review, Sicherheit, TDD",
+          "example": "Mit dem Skill pr-review lässt du einen eingehenden PR prüfen"
+        }
+      ]
+    },
+    "es": {
+      "what": "Herramienta de Rust en un solo archivo que acorta la salida de comandos que leen los agentes de programación y reduce mucho el gasto de tokens",
+      "when": "Cuando un agente como Claude Code gasta demasiados tokens al leer la salida de pruebas, git o compilaciones.",
+      "contents": [
+        {
+          "purpose": "Instalación y conexión con el agente; después el agente ve los comandos ya acortados por sí solo",
+          "example": "Con brew install rtk y luego rtk init -g lo conectas a Claude Code"
+        },
+        {
+          "purpose": "Pantalla de resumen que muestra cuántos tokens se han ahorrado",
+          "example": "Escribes rtk gain para ver tu ahorro hasta hoy"
+        },
+        {
+          "purpose": "Filtros ya hechos que comprimen la salida de comandos habituales como pruebas, diff y logs",
+          "example": "Cuando el agente ejecuta git status, lee un resumen de 3 líneas en vez de 40"
+        },
+        {
+          "purpose": "Configuración en un solo archivo que define pasos extra (pipeline)",
+          "example": "Añades un pipeline que deja la lectura de archivos grandes a un modelo más barato"
+        },
+        {
+          "purpose": "Servicio en segundo plano opcional que también simplifica el tráfico del agente hacia el proveedor del modelo",
+          "example": "Con rtk claude inicias el servicio y abres Claude a través de él"
+        },
+        {
+          "purpose": "Formas de instalación para agentes distintos de Claude Code",
+          "example": "Aquí encuentras la opción de rtk init que corresponde al agente que usas"
+        },
+        {
+          "purpose": "Código fuente en Rust; aquí están los filtros de comandos",
+          "example": "Escribes un filtro nuevo para un comando que usas a menudo"
+        },
+        {
+          "purpose": "Archivos de hooks que capturan los comandos del agente y los ejecutan a través de rtk",
+          "example": "Cuando el agente llama a npm test, el hook lo convierte en rtk npm test"
+        },
+        {
+          "purpose": "Skills de Claude que usan quienes desarrollan el proyecto: revisión de PR, seguridad, TDD",
+          "example": "Con la skill pr-review haces que revise un PR que ha llegado"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Outil Rust en un seul fichier qui raccourcit la sortie des commandes lue par les agents de code et réduit fortement la consommation de tokens",
+      "when": "Quand un agent comme Claude Code dépense trop de tokens en lisant des sorties de tests, de git ou de compilation",
+      "contents": [
+        {
+          "purpose": "Installation et branchement à l'agent ; ensuite l'agent voit automatiquement les commandes en version raccourcie",
+          "example": "Avec brew install rtk puis rtk init -g, tu le relies à Claude Code"
+        },
+        {
+          "purpose": "Écran de synthèse qui montre combien de tokens ont été économisés",
+          "example": "Avec rtk gain, tu vois l'économie réalisée jusqu'ici"
+        },
+        {
+          "purpose": "Filtres prêts à l'emploi qui compressent la sortie des commandes courantes (tests, diff, logs)",
+          "example": "Quand l'agent lance git status, il lit un résumé de 3 lignes au lieu de 40"
+        },
+        {
+          "purpose": "Configuration en un seul fichier qui définit des étapes supplémentaires (pipeline)",
+          "example": "Tu ajoutes un pipeline qui confie la lecture des gros fichiers à un modèle moins cher"
+        },
+        {
+          "purpose": "Service d'arrière-plan facultatif qui allège aussi le trafic de l'agent vers le fournisseur de modèle",
+          "example": "Avec rtk claude, tu démarres le service et tu ouvres Claude à travers lui"
+        },
+        {
+          "purpose": "Méthodes d'installation pour les agents autres que Claude Code",
+          "example": "Tu trouves ici l'option rtk init adaptée à ton agent"
+        },
+        {
+          "purpose": "Code source Rust ; les filtres de commandes sont ici",
+          "example": "Tu écris un nouveau filtre pour une commande que tu utilises souvent"
+        },
+        {
+          "purpose": "Fichiers de hooks qui interceptent les commandes de l'agent et les exécutent via rtk",
+          "example": "Quand l'agent appelle npm test, le hook le transforme en rtk npm test"
+        },
+        {
+          "purpose": "Skills Claude utilisés par les développeurs du projet : relecture de PR, sécurité, TDD",
+          "example": "Avec le skill pr-review, tu fais relire une PR entrante"
+        }
+      ]
+    },
+    "ar": {
+      "what": "أداة Rust في ملف واحد تقصّر مخرجات الأوامر التي تقرؤها وكلاء البرمجة فتخفض استهلاك الرموز (tokens) بدرجة كبيرة",
+      "when": "عندما يستهلك وكيل مثل Claude Code رموزًا كثيرة وهو يقرأ مخرجات الاختبارات أو git أو البناء",
+      "contents": [
+        {
+          "purpose": "التثبيت والربط بالوكيل؛ بعدها يرى الوكيل الأوامر مختصرة تلقائيًا",
+          "example": "brew install rtk ثم تربطه بـ Claude Code بالأمر rtk init -g"
+        },
+        {
+          "purpose": "شاشة ملخص تعرض كم وفّرت من الرموز",
+          "example": "تكتب rtk gain لترى ما وفّرته حتى الآن"
+        },
+        {
+          "purpose": "مرشّحات جاهزة تضغط مخرجات الأوامر الشائعة مثل الاختبار وdiff والسجلات",
+          "example": "عندما ينفّذ الوكيل git status يقرأ ملخصًا من 3 أسطر بدل 40"
+        },
+        {
+          "purpose": "إعداد في ملف واحد يحدد خطوات إضافية (pipeline)",
+          "example": "تضيف pipeline يسند قراءة الملفات الكبيرة إلى نموذج أرخص"
+        },
+        {
+          "purpose": "خدمة خلفية اختيارية تبسّط أيضًا حركة الوكيل نحو مزوّد النموذج",
+          "example": "تشغّل الخدمة بالأمر rtk claude وتفتح Claude من خلالها"
+        },
+        {
+          "purpose": "طرق التثبيت للوكلاء غير Claude Code",
+          "example": "تجد هنا خيار rtk init المناسب للوكيل الذي تستخدمه"
+        },
+        {
+          "purpose": "الكود المصدري بـ Rust؛ مرشّحات الأوامر هنا",
+          "example": "تكتب مرشّحًا جديدًا لأمر تستخدمه كثيرًا"
+        },
+        {
+          "purpose": "ملفات الخطافات (hooks) التي تلتقط أوامر الوكيل وتشغّلها عبر rtk",
+          "example": "عندما يستدعي الوكيل npm test يحوّله الخطاف إلى rtk npm test"
+        },
+        {
+          "purpose": "skills لـ Claude يستخدمها مطورو المشروع: مراجعة PR والأمان وTDD",
+          "example": "تجعل skill الـ pr-review يراجع PR وصلك"
+        }
+      ]
+    }
+  }
+}

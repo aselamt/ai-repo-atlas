@@ -1,0 +1,244 @@
+{
+  "repo": "unclecode/crawl4ai",
+  "category": "rag",
+  "parts": [
+    "crawl4ai",
+    "README › Run Crawl4AI yourself",
+    "README › Cloud quickstart",
+    "README › Which one?",
+    "README › Features",
+    "README › Advanced usage examples",
+    "Dockerfile / docker-compose.yml",
+    "docs"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Web sayfalarını yapay zekânın okuyabileceği temiz Markdown'a ve yapılı JSON'a çeviren açık kaynak tarayıcı kütüphanesi",
+      "when": "RAG sistemine ya da bir ajana web sitelerinden temiz metin veya tablo verisi aktarmak istediğinde",
+      "contents": [
+        {
+          "purpose": "Python kütüphanesinin kaynak kodu; tarayıcıyı yönetip sayfayı Markdown'a çevirir",
+          "example": "AsyncWebCrawler ile crawler.arun(url=...) çağırıp result.markdown çıktısını alırsın"
+        },
+        {
+          "purpose": "Kütüphaneyi kendi bilgisayarına kurup çalıştırma",
+          "example": "pip install -U crawl4ai ardından crawl4ai-setup ile tarayıcıyı bir kez kurarsın"
+        },
+        {
+          "purpose": "Tarayıcı çalıştırmadan barındırılan API ile sayfa çekme",
+          "example": "curl ile https://api.crawl4ai.com/scrape adresine URL gönderip Markdown alırsın"
+        },
+        {
+          "purpose": "Bulut, Python kütüphanesi ve kendi Docker sunucun arasındaki farkların tablosu",
+          "example": "Web araması da gerekiyorsa bulutu, ücretsiz çalışmak istiyorsan kütüphaneyi seçersin"
+        },
+        {
+          "purpose": "Özellikler: menü ve altbilgiyi ayıklayan Markdown, CSS/XPath şemalarıyla veri çıkarma, LLM ile çıkarma",
+          "example": "JsonCssExtractionStrategy ile bir ürün sayfasından fiyat ve adları LLM kullanmadan çekersin"
+        },
+        {
+          "purpose": "Daha karmaşık tarama senaryoları için kod örnekleri",
+          "example": "Birden çok sayfayı aynı anda tarayan bir örneği kendi projene uyarlarsın"
+        },
+        {
+          "purpose": "Tarayıcıyı kendi makinende Docker sunucusu olarak çalıştırma",
+          "example": "docker compose up ile kendi tarama sunucunu başlatırsın"
+        },
+        {
+          "purpose": "Ayrıntılı kullanım belgelerinin kaynakları",
+          "example": "Tüm ayar seçeneklerini docs.crawl4ai.com'da okursun"
+        }
+      ]
+    },
+    "en": {
+      "what": "Open-source crawler library that turns web pages into clean Markdown and structured JSON that AI can read",
+      "when": "When you want to feed clean text or table data from websites into a RAG system or an agent",
+      "contents": [
+        {
+          "purpose": "Source code of the Python library; it manages the browser and turns the page into Markdown",
+          "example": "With AsyncWebCrawler you call crawler.arun(url=...) and take result.markdown"
+        },
+        {
+          "purpose": "Installing and running the library on your own computer",
+          "example": "You run pip install -U crawl4ai, then crawl4ai-setup once to install the browser"
+        },
+        {
+          "purpose": "Fetching pages through a hosted API without running a browser",
+          "example": "With curl you send a URL to https://api.crawl4ai.com/scrape and get Markdown back"
+        },
+        {
+          "purpose": "A table of the differences between the cloud, the Python library and your own Docker server",
+          "example": "You pick the cloud if you also need web search, or the library if you want to work for free"
+        },
+        {
+          "purpose": "Features: Markdown that strips menus and footers, extraction with CSS/XPath schemas, extraction with an LLM",
+          "example": "With JsonCssExtractionStrategy you pull prices and names from a product page without using an LLM"
+        },
+        {
+          "purpose": "Code examples for more complex crawling scenarios",
+          "example": "You adapt an example that crawls several pages at once to your own project"
+        },
+        {
+          "purpose": "Running the crawler as a Docker server on your own machine",
+          "example": "You start your own crawl server with docker compose up"
+        },
+        {
+          "purpose": "Sources of the detailed usage documentation",
+          "example": "You read all the settings options at docs.crawl4ai.com"
+        }
+      ]
+    },
+    "de": {
+      "what": "Open-Source-Crawler-Bibliothek, die Webseiten in sauberes, für KI lesbares Markdown und strukturiertes JSON umwandelt",
+      "when": "Wenn du ein RAG-System oder einen Agenten mit sauberem Text oder Tabellendaten von Websites füttern willst",
+      "contents": [
+        {
+          "purpose": "Quellcode der Python-Bibliothek; steuert den Browser und wandelt die Seite in Markdown um",
+          "example": "Mit AsyncWebCrawler rufst du crawler.arun(url=...) auf und erhältst result.markdown"
+        },
+        {
+          "purpose": "Die Bibliothek auf dem eigenen Rechner installieren und ausführen",
+          "example": "Mit pip install -U crawl4ai und danach crawl4ai-setup installierst du den Browser einmalig"
+        },
+        {
+          "purpose": "Seiten über die gehostete API abrufen, ohne selbst einen Browser zu betreiben",
+          "example": "Per curl schickst du eine URL an https://api.crawl4ai.com/scrape und bekommst Markdown"
+        },
+        {
+          "purpose": "Tabelle mit den Unterschieden zwischen Cloud, Python-Bibliothek und eigenem Docker-Server",
+          "example": "Brauchst du auch Websuche, wählst du die Cloud; willst du kostenlos arbeiten, die Bibliothek"
+        },
+        {
+          "purpose": "Funktionen: Markdown ohne Menü und Fußzeile, Datenextraktion mit CSS/XPath-Schemas, Extraktion per LLM",
+          "example": "Mit JsonCssExtractionStrategy holst du Preise und Namen von einer Produktseite ohne LLM"
+        },
+        {
+          "purpose": "Codebeispiele für komplexere Crawling-Szenarien",
+          "example": "Ein Beispiel, das mehrere Seiten gleichzeitig crawlt, passt du an dein Projekt an"
+        },
+        {
+          "purpose": "Den Crawler als Docker-Server auf dem eigenen Rechner betreiben",
+          "example": "Mit docker compose up startest du deinen eigenen Crawl-Server"
+        },
+        {
+          "purpose": "Quellen der ausführlichen Nutzungsdokumentation",
+          "example": "Alle Konfigurationsoptionen liest du auf docs.crawl4ai.com"
+        }
+      ]
+    },
+    "es": {
+      "what": "Biblioteca de rastreo web de código abierto que convierte páginas web en Markdown limpio y JSON estructurado que la IA puede leer",
+      "when": "Cuando quieras pasar a un sistema RAG o a un agente texto limpio o datos de tablas de sitios web.",
+      "contents": [
+        {
+          "purpose": "Código fuente de la biblioteca de Python; controla el navegador y convierte la página en Markdown",
+          "example": "Con AsyncWebCrawler llamas a crawler.arun(url=...) y obtienes result.markdown"
+        },
+        {
+          "purpose": "Instalar y ejecutar la biblioteca en tu propio equipo",
+          "example": "Con pip install -U crawl4ai y luego crawl4ai-setup instalas el navegador una sola vez"
+        },
+        {
+          "purpose": "Descargar páginas con una API alojada, sin ejecutar un navegador",
+          "example": "Con curl envías una URL a https://api.crawl4ai.com/scrape y recibes Markdown"
+        },
+        {
+          "purpose": "Tabla de diferencias entre la nube, la biblioteca de Python y tu propio servidor Docker",
+          "example": "Si también necesitas búsqueda web, eliges la nube; si quieres trabajar gratis, la biblioteca"
+        },
+        {
+          "purpose": "Funciones: Markdown sin menús ni pies de página, extracción con esquemas CSS/XPath, extracción con LLM",
+          "example": "Con JsonCssExtractionStrategy sacas precios y nombres de una página de producto sin usar un LLM"
+        },
+        {
+          "purpose": "Ejemplos de código para escenarios de rastreo más complejos",
+          "example": "Adaptas a tu proyecto un ejemplo que rastrea varias páginas a la vez"
+        },
+        {
+          "purpose": "Ejecutar el navegador como servidor Docker en tu propio equipo",
+          "example": "Con docker compose up inicias tu propio servidor de rastreo"
+        },
+        {
+          "purpose": "Fuentes de la documentación de uso detallada",
+          "example": "Lees todas las opciones de configuración en docs.crawl4ai.com"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Bibliothèque open source de crawling qui convertit les pages web en Markdown propre et en JSON structuré lisibles par l'IA",
+      "when": "Quand tu veux alimenter un système RAG ou un agent avec du texte propre ou des données de tableaux issus de sites web",
+      "contents": [
+        {
+          "purpose": "Code source de la bibliothèque Python ; elle pilote le navigateur et convertit la page en Markdown",
+          "example": "Tu appelles crawler.arun(url=...) avec AsyncWebCrawler et tu récupères result.markdown"
+        },
+        {
+          "purpose": "Installer la bibliothèque sur ton ordinateur et l'exécuter",
+          "example": "Avec pip install -U crawl4ai puis crawl4ai-setup, tu installes le navigateur une fois pour toutes"
+        },
+        {
+          "purpose": "Récupérer des pages avec l'API hébergée, sans lancer de navigateur",
+          "example": "Avec curl, tu envoies une URL à https://api.crawl4ai.com/scrape et tu reçois du Markdown"
+        },
+        {
+          "purpose": "Tableau des différences entre le cloud, la bibliothèque Python et ton propre serveur Docker",
+          "example": "Tu choisis le cloud si tu as aussi besoin de recherche web, la bibliothèque si tu veux travailler gratuitement"
+        },
+        {
+          "purpose": "Fonctions : Markdown sans menu ni pied de page, extraction par schémas CSS/XPath, extraction par LLM",
+          "example": "Avec JsonCssExtractionStrategy, tu récupères prix et noms d'une page produit sans LLM"
+        },
+        {
+          "purpose": "Exemples de code pour des scénarios de crawling plus complexes",
+          "example": "Tu adaptes à ton projet un exemple qui explore plusieurs pages en même temps"
+        },
+        {
+          "purpose": "Exécuter le navigateur comme serveur Docker sur ta propre machine",
+          "example": "Avec docker compose up, tu démarres ton propre serveur de crawling"
+        },
+        {
+          "purpose": "Sources de la documentation détaillée",
+          "example": "Tu lis toutes les options de réglage sur docs.crawl4ai.com"
+        }
+      ]
+    },
+    "ar": {
+      "what": "مكتبة زحف مفتوحة المصدر تحوّل صفحات الويب إلى Markdown نظيف وJSON منظم يقرؤه الذكاء الاصطناعي",
+      "when": "عندما تريد تغذية نظام RAG أو وكيل بنص نظيف أو بيانات جداول من مواقع الويب",
+      "contents": [
+        {
+          "purpose": "الكود المصدري لمكتبة بايثون؛ تدير المتصفح وتحوّل الصفحة إلى Markdown",
+          "example": "باستخدام AsyncWebCrawler تستدعي crawler.arun(url=...) وتأخذ الناتج result.markdown"
+        },
+        {
+          "purpose": "تثبيت المكتبة وتشغيلها على حاسوبك",
+          "example": "pip install -U crawl4ai ثم crawl4ai-setup لتثبيت المتصفح مرة واحدة"
+        },
+        {
+          "purpose": "جلب الصفحات عبر API مستضاف دون تشغيل متصفح",
+          "example": "ترسل بـ curl عنوانًا إلى https://api.crawl4ai.com/scrape وتحصل على Markdown"
+        },
+        {
+          "purpose": "جدول يقارن بين السحابة ومكتبة بايثون وخادم Docker الخاص بك",
+          "example": "تختار السحابة إذا احتجت بحثًا على الويب أيضًا، والمكتبة إذا أردت العمل مجانًا"
+        },
+        {
+          "purpose": "المزايا: Markdown بلا قوائم وتذييلات، واستخراج بيانات بمخططات CSS/XPath، واستخراج بواسطة LLM",
+          "example": "بـ JsonCssExtractionStrategy تسحب الأسعار والأسماء من صفحة منتج دون استخدام LLM"
+        },
+        {
+          "purpose": "أمثلة كود لسيناريوهات زحف أكثر تعقيدًا",
+          "example": "تكيّف مع مشروعك مثالًا يزحف إلى عدة صفحات في وقت واحد"
+        },
+        {
+          "purpose": "تشغيل الزاحف كخادم Docker على جهازك",
+          "example": "تشغّل خادم الزحف الخاص بك بالأمر docker compose up"
+        },
+        {
+          "purpose": "مصادر وثائق الاستخدام المفصلة",
+          "example": "تقرأ كل خيارات الإعداد في docs.crawl4ai.com"
+        }
+      ]
+    }
+  }
+}

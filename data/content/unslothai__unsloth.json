@@ -1,0 +1,244 @@
+{
+  "repo": "unslothai/unsloth",
+  "category": "models",
+  "parts": [
+    "README › Unsloth Desktop",
+    "studio",
+    "unsloth",
+    "unsloth_cli / cli.py",
+    "install.sh / install.ps1",
+    "docker",
+    "README › Free Notebooks",
+    "README › Train & Deploy"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Dil ve görsel modellerini kendi bilgisayarında çalıştırmak ve daha az bellekle eğitmek için masaüstü uygulaması ve Python kütüphanesi",
+      "when": "Qwen, Gemma gibi açık bir modeli kendi verinle ince ayar yapmak ya da tamamen yerelde çalıştırmak istediğinde.",
+      "contents": [
+        {
+          "purpose": "Windows, macOS ve Linux için hazır masaüstü uygulaması; model çalıştırma ve eğitme tek arayüzde",
+          "example": "GitHub Releases'tan Unsloth-Desktop-MacOS.dmg dosyasını indirip kurmak"
+        },
+        {
+          "purpose": "Tarayıcıdan kullanılan web arayüzünün (Unsloth Studio) kodu",
+          "example": "Yerel modeli aynı ağdaki başka bir cihazdan tarayıcıyla kullanmak"
+        },
+        {
+          "purpose": "Kodla ince ayar yapmak için çekirdek Python kütüphanesi (Unsloth Core)",
+          "example": "Bir Llama modelini LoRA ile kendi soru-cevap verinle eğitmek"
+        },
+        {
+          "purpose": "Arayüz açmadan terminalden kullanılan komut satırı aracı",
+          "example": "Eğitimi bir sunucuda terminalden başlatmak"
+        },
+        {
+          "purpose": "macOS, Linux, WSL ve Windows için kurulum betikleri",
+          "example": "Windows'ta install.ps1'i PowerShell'de çalıştırıp kurulumu bitirmek"
+        },
+        {
+          "purpose": "Docker ile kurulum dosyaları",
+          "example": "GPU'lu bir sunucuda Unsloth'u konteyner içinde çalıştırmak"
+        },
+        {
+          "purpose": "Hazır ücretsiz not defterleriyle adım adım eğitim örnekleri",
+          "example": "Bir Gemma not defterini açıp kendi verinle ilk ince ayarını yapmak"
+        },
+        {
+          "purpose": "LoRA, QLoRA, tam ince ayar, GRPO, DPO gibi eğitim yöntemleri ve GGUF gibi biçimlere dışa aktarma",
+          "example": "Eğittiğin modeli GGUF olarak dışa aktarıp yerelde çalıştırmak"
+        }
+      ]
+    },
+    "en": {
+      "what": "Desktop app and Python library for running language and vision models on your own computer and training them with less memory",
+      "when": "When you want to fine-tune an open model such as Qwen or Gemma on your own data, or run it entirely locally.",
+      "contents": [
+        {
+          "purpose": "A ready-made desktop app for Windows, macOS and Linux; running and training models in one interface",
+          "example": "Download and install Unsloth-Desktop-MacOS.dmg from GitHub Releases"
+        },
+        {
+          "purpose": "Code for the web interface used from the browser (Unsloth Studio)",
+          "example": "Use the local model from another device on the same network through a browser"
+        },
+        {
+          "purpose": "The core Python library for fine-tuning with code (Unsloth Core)",
+          "example": "Train a Llama model with LoRA on your own Q&A data"
+        },
+        {
+          "purpose": "A command-line tool used from the terminal without opening an interface",
+          "example": "Start training from the terminal on a server"
+        },
+        {
+          "purpose": "Install scripts for macOS, Linux, WSL and Windows",
+          "example": "On Windows, finish the install by running install.ps1 in PowerShell"
+        },
+        {
+          "purpose": "Files for installing with Docker",
+          "example": "Run Unsloth inside a container on a server with a GPU"
+        },
+        {
+          "purpose": "Step-by-step training examples with ready-made free notebooks",
+          "example": "Open a Gemma notebook and do your first fine-tune on your own data"
+        },
+        {
+          "purpose": "Training methods such as LoRA, QLoRA, full fine-tuning, GRPO and DPO, and exporting to formats like GGUF",
+          "example": "Export your trained model as GGUF and run it locally"
+        }
+      ]
+    },
+    "de": {
+      "what": "Desktop-App und Python-Bibliothek, um Sprach- und Bildmodelle auf dem eigenen Rechner auszuführen und mit weniger Speicher zu trainieren",
+      "when": "Wenn du ein offenes Modell wie Qwen oder Gemma mit deinen eigenen Daten feinabstimmen oder komplett lokal ausführen willst.",
+      "contents": [
+        {
+          "purpose": "Fertige Desktop-App für Windows, macOS und Linux; Modelle ausführen und trainieren in einer Oberfläche",
+          "example": "Die Datei Unsloth-Desktop-MacOS.dmg von GitHub Releases herunterladen und installieren"
+        },
+        {
+          "purpose": "Code der Weboberfläche (Unsloth Studio), die im Browser genutzt wird",
+          "example": "Das lokale Modell von einem anderen Gerät im selben Netzwerk im Browser nutzen"
+        },
+        {
+          "purpose": "Zentrale Python-Bibliothek (Unsloth Core) für das Fine-Tuning per Code",
+          "example": "Ein Llama-Modell mit LoRA auf eigenen Frage-Antwort-Daten trainieren"
+        },
+        {
+          "purpose": "Kommandozeilen-Tool, das im Terminal ohne Oberfläche läuft",
+          "example": "Das Training auf einem Server vom Terminal aus starten"
+        },
+        {
+          "purpose": "Installationsskripte für macOS, Linux, WSL und Windows",
+          "example": "Unter Windows install.ps1 in PowerShell ausführen und die Installation abschließen"
+        },
+        {
+          "purpose": "Dateien für die Installation mit Docker",
+          "example": "Unsloth auf einem Server mit GPU im Container ausführen"
+        },
+        {
+          "purpose": "Trainingsbeispiele Schritt für Schritt mit fertigen kostenlosen Notebooks",
+          "example": "Ein Gemma-Notebook öffnen und das erste Fine-Tuning mit eigenen Daten machen"
+        },
+        {
+          "purpose": "Trainingsmethoden wie LoRA, QLoRA, vollständiges Fine-Tuning, GRPO und DPO sowie Export in Formate wie GGUF",
+          "example": "Das trainierte Modell als GGUF exportieren und lokal ausführen"
+        }
+      ]
+    },
+    "es": {
+      "what": "Aplicación de escritorio y biblioteca de Python para ejecutar modelos de lenguaje y de visión en tu equipo y entrenarlos con menos memoria",
+      "when": "Cuando quieras ajustar con tus propios datos un modelo abierto como Qwen o Gemma, o ejecutarlo todo en local.",
+      "contents": [
+        {
+          "purpose": "Aplicación de escritorio lista para Windows, macOS y Linux; ejecutar y entrenar modelos en una sola interfaz",
+          "example": "Descargar Unsloth-Desktop-MacOS.dmg desde GitHub Releases e instalarlo"
+        },
+        {
+          "purpose": "Código de la interfaz web (Unsloth Studio) que se usa desde el navegador",
+          "example": "Usar el modelo local desde el navegador de otro dispositivo de la misma red"
+        },
+        {
+          "purpose": "Biblioteca principal de Python (Unsloth Core) para el ajuste fino con código",
+          "example": "Entrenar un modelo Llama con LoRA usando tus propios datos de preguntas y respuestas"
+        },
+        {
+          "purpose": "Herramienta de línea de comandos que se usa desde la terminal sin abrir ninguna interfaz",
+          "example": "Iniciar el entrenamiento en un servidor desde la terminal"
+        },
+        {
+          "purpose": "Scripts de instalación para macOS, Linux, WSL y Windows",
+          "example": "En Windows, ejecutar install.ps1 en PowerShell para terminar la instalación"
+        },
+        {
+          "purpose": "Archivos de instalación con Docker",
+          "example": "Ejecutar Unsloth dentro de un contenedor en un servidor con GPU"
+        },
+        {
+          "purpose": "Ejemplos de entrenamiento paso a paso con cuadernos gratuitos ya hechos",
+          "example": "Abrir un cuaderno de Gemma y hacer tu primer ajuste fino con tus datos"
+        },
+        {
+          "purpose": "Métodos de entrenamiento como LoRA, QLoRA, ajuste fino completo, GRPO y DPO, y exportación a formatos como GGUF",
+          "example": "Exportar a GGUF el modelo que entrenaste y ejecutarlo en local"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Application de bureau et bibliothèque Python pour exécuter des modèles de langage et de vision sur ton ordinateur et les entraîner avec moins de mémoire",
+      "when": "Quand tu veux faire le fine-tuning d'un modèle ouvert comme Qwen ou Gemma avec tes données, ou l'exécuter entièrement en local.",
+      "contents": [
+        {
+          "purpose": "Application de bureau prête à l'emploi pour Windows, macOS et Linux ; exécuter et entraîner des modèles dans une seule interface",
+          "example": "Télécharger Unsloth-Desktop-MacOS.dmg depuis GitHub Releases et l'installer"
+        },
+        {
+          "purpose": "Code de l'interface web utilisée depuis le navigateur (Unsloth Studio)",
+          "example": "Utiliser le modèle local depuis un autre appareil du même réseau, via le navigateur"
+        },
+        {
+          "purpose": "Bibliothèque Python centrale pour le fine-tuning par le code (Unsloth Core)",
+          "example": "Entraîner un modèle Llama avec LoRA sur tes propres données de questions-réponses"
+        },
+        {
+          "purpose": "Outil en ligne de commande utilisable depuis le terminal sans interface",
+          "example": "Lancer l'entraînement sur un serveur depuis le terminal"
+        },
+        {
+          "purpose": "Scripts d'installation pour macOS, Linux, WSL et Windows",
+          "example": "Sous Windows, exécuter install.ps1 dans PowerShell pour terminer l'installation"
+        },
+        {
+          "purpose": "Fichiers d'installation avec Docker",
+          "example": "Exécuter Unsloth dans un conteneur sur un serveur équipé d'un GPU"
+        },
+        {
+          "purpose": "Exemples d'entraînement pas à pas avec des notebooks gratuits prêts à l'emploi",
+          "example": "Ouvrir un notebook Gemma et faire ton premier fine-tuning avec tes données"
+        },
+        {
+          "purpose": "Méthodes d'entraînement comme LoRA, QLoRA, fine-tuning complet, GRPO, DPO, et export vers des formats comme GGUF",
+          "example": "Exporter en GGUF le modèle que tu as entraîné et l'exécuter en local"
+        }
+      ]
+    },
+    "ar": {
+      "what": "تطبيق سطح مكتب ومكتبة Python لتشغيل نماذج اللغة والرؤية على حاسوبك وتدريبها بذاكرة أقل",
+      "when": "عندما تريد ضبط نموذج مفتوح مثل Qwen أو Gemma على بياناتك أو تشغيله محليًا بالكامل.",
+      "contents": [
+        {
+          "purpose": "تطبيق سطح مكتب جاهز لأنظمة Windows وmacOS وLinux؛ تشغيل النماذج وتدريبها في واجهة واحدة",
+          "example": "تنزيل ملف Unsloth-Desktop-MacOS.dmg من GitHub Releases وتثبيته"
+        },
+        {
+          "purpose": "كود واجهة الويب (Unsloth Studio) التي تُستخدم من المتصفح",
+          "example": "استخدام النموذج المحلي من جهاز آخر على الشبكة نفسها عبر المتصفح"
+        },
+        {
+          "purpose": "المكتبة الأساسية بـ Python للضبط الدقيق بالكود (Unsloth Core)",
+          "example": "تدريب نموذج Llama بتقنية LoRA على بيانات أسئلة وأجوبة خاصة بك"
+        },
+        {
+          "purpose": "أداة سطر أوامر تُستخدم من الطرفية دون فتح واجهة",
+          "example": "بدء التدريب من الطرفية على خادم"
+        },
+        {
+          "purpose": "سكربتات التثبيت لأنظمة macOS وLinux وWSL وWindows",
+          "example": "تشغيل install.ps1 في PowerShell على Windows لإتمام التثبيت"
+        },
+        {
+          "purpose": "ملفات التثبيت بـ Docker",
+          "example": "تشغيل Unsloth داخل حاوية على خادم فيه GPU"
+        },
+        {
+          "purpose": "أمثلة تدريب خطوة بخطوة بدفاتر مجانية جاهزة",
+          "example": "فتح دفتر Gemma وإجراء أول ضبط دقيق على بياناتك"
+        },
+        {
+          "purpose": "طرق التدريب مثل LoRA وQLoRA والضبط الدقيق الكامل وGRPO وDPO والتصدير إلى صيغ مثل GGUF",
+          "example": "تصدير النموذج الذي دربته بصيغة GGUF وتشغيله محليًا"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "repo": "open-webui/open-webui",
+  "category": "apps",
+  "parts": [
+    "README › Python",
+    "README › Docker / docker-compose.yaml",
+    "src",
+    "backend",
+    "README › Desktop App",
+    "README › Ecosystem",
+    "TROUBLESHOOTING.md / docs"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Ollama ya da OpenAI uyumlu modellerle tarayıcıdan sohbet etmeni sağlayan, kendi sunucunda çalışan ChatGPT benzeri arayüz",
+      "when": "Yerel ya da bulut modellerini tek bir sohbet ekranından, verini dışarı vermeden kullanmak istediğinde",
+      "contents": [
+        {
+          "purpose": "pip ya da uvx ile kurup localhost:8080'de açma",
+          "example": "pip install open-webui && open-webui serve"
+        },
+        {
+          "purpose": "Tek Docker komutuyla kurulum; Ollama'lı, CUDA'lı ve hafif imaj seçenekleri",
+          "example": "Open WebUI'yi Ollama ile aynı paket içinde çalıştırmak"
+        },
+        {
+          "purpose": "Tarayıcıda açılan sohbet arayüzünün kodu (Svelte)",
+          "example": "Arayüzde bir düğmenin nasıl çalıştığını incelemek"
+        },
+        {
+          "purpose": "Python sunucu: kullanıcılar, model bağlantıları, belgeler (RAG) ve araçlar",
+          "example": "Bir PDF yükleyip ona soru sormak"
+        },
+        {
+          "purpose": "macOS, Windows ve Linux için ayrı depodan indirilen masaüstü uygulaması",
+          "example": "Tarayıcı açmadan masaüstünden sohbet etmek"
+        },
+        {
+          "purpose": "Ek projeler: terminal, bilgi bankası eşitleme ve tarayıcıdan bilgisayar erişimi",
+          "example": "Bir klasörü bilgi bankasıyla otomatik eşitlemek"
+        },
+        {
+          "purpose": "Sorun giderme ve kurulum belgeleri",
+          "example": "Docker içinden Ollama'ya bağlanamama sorununu çözmek"
+        }
+      ]
+    },
+    "en": {
+      "what": "A ChatGPT-like interface that runs on your own server and lets you chat in the browser with Ollama or OpenAI-compatible models",
+      "when": "You want to use local or cloud models from a single chat screen without handing your data to others",
+      "contents": [
+        {
+          "purpose": "Installing with pip or uvx and opening it at localhost:8080",
+          "example": "pip install open-webui && open-webui serve"
+        },
+        {
+          "purpose": "Installing with a single Docker command; options with Ollama, with CUDA, and a lightweight image",
+          "example": "Running Open WebUI in the same package as Ollama"
+        },
+        {
+          "purpose": "The code for the chat interface that opens in the browser (Svelte)",
+          "example": "Studying how a button in the interface works"
+        },
+        {
+          "purpose": "The Python server: users, model connections, documents (RAG) and tools",
+          "example": "Uploading a PDF and asking it questions"
+        },
+        {
+          "purpose": "A desktop app for macOS, Windows and Linux, downloaded from a separate repo",
+          "example": "Chatting from the desktop without opening a browser"
+        },
+        {
+          "purpose": "Extra projects: a terminal, knowledge base syncing and computer access from the browser",
+          "example": "Automatically syncing a folder with the knowledge base"
+        },
+        {
+          "purpose": "Troubleshooting and setup docs",
+          "example": "Solving the problem of not being able to reach Ollama from inside Docker"
+        }
+      ]
+    },
+    "de": {
+      "what": "ChatGPT-ähnliche Oberfläche auf dem eigenen Server, mit der du im Browser mit Ollama- oder OpenAI-kompatiblen Modellen chattest",
+      "when": "Wenn du lokale oder Cloud-Modelle in einem einzigen Chatfenster nutzen willst, ohne deine Daten herauszugeben",
+      "contents": [
+        {
+          "purpose": "Per pip oder uvx installieren und unter localhost:8080 öffnen",
+          "example": "pip install open-webui && open-webui serve"
+        },
+        {
+          "purpose": "Installation mit einem einzigen Docker-Befehl; es gibt Images mit Ollama, mit CUDA und eine schlanke Variante",
+          "example": "Open WebUI im selben Paket wie Ollama betreiben"
+        },
+        {
+          "purpose": "Code der Chat-Oberfläche, die im Browser läuft (Svelte)",
+          "example": "Untersuchen, wie eine Schaltfläche in der Oberfläche funktioniert"
+        },
+        {
+          "purpose": "Python-Server: Benutzer, Modellanbindungen, Dokumente (RAG) und Tools",
+          "example": "Ein PDF hochladen und ihm Fragen stellen"
+        },
+        {
+          "purpose": "Desktop-App für macOS, Windows und Linux, die aus einem separaten Repository heruntergeladen wird",
+          "example": "Vom Desktop aus chatten, ohne den Browser zu öffnen"
+        },
+        {
+          "purpose": "Zusätzliche Projekte: Terminal, Abgleich von Wissensdatenbanken und Computerzugriff über den Browser",
+          "example": "Einen Ordner automatisch mit der Wissensdatenbank abgleichen"
+        },
+        {
+          "purpose": "Dokumentation zu Fehlersuche und Installation",
+          "example": "Das Problem lösen, dass aus Docker heraus keine Verbindung zu Ollama klappt"
+        }
+      ]
+    },
+    "es": {
+      "what": "Interfaz tipo ChatGPT que corre en tu propio servidor y te permite chatear desde el navegador con modelos de Ollama o compatibles con OpenAI",
+      "when": "Cuando quieres usar modelos locales o en la nube desde una sola pantalla de chat, sin entregar tus datos a terceros",
+      "contents": [
+        {
+          "purpose": "Instalar con pip o uvx y abrir en localhost:8080",
+          "example": "pip install open-webui && open-webui serve"
+        },
+        {
+          "purpose": "Instalación con un solo comando de Docker; hay imágenes con Ollama, con CUDA y ligeras",
+          "example": "Ejecutar Open WebUI junto con Ollama en el mismo paquete"
+        },
+        {
+          "purpose": "Código de la interfaz de chat que se abre en el navegador (Svelte)",
+          "example": "Examinar cómo funciona un botón de la interfaz"
+        },
+        {
+          "purpose": "Servidor en Python: usuarios, conexiones a modelos, documentos (RAG) y herramientas",
+          "example": "Subir un PDF y hacerle preguntas"
+        },
+        {
+          "purpose": "Aplicación de escritorio para macOS, Windows y Linux que se descarga desde otro repositorio",
+          "example": "Chatear desde el escritorio sin abrir el navegador"
+        },
+        {
+          "purpose": "Proyectos adicionales: terminal, sincronización de la base de conocimiento y acceso al ordenador desde el navegador",
+          "example": "Sincronizar automáticamente una carpeta con la base de conocimiento"
+        },
+        {
+          "purpose": "Documentación de solución de problemas e instalación",
+          "example": "Resolver el problema de no poder conectar con Ollama desde dentro de Docker"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Interface de type ChatGPT, hébergée sur ton serveur, pour discuter dans le navigateur avec des modèles Ollama ou compatibles OpenAI",
+      "when": "Quand tu veux utiliser des modèles locaux ou cloud depuis un seul écran de chat, sans confier tes données à l'extérieur",
+      "contents": [
+        {
+          "purpose": "Installation avec pip ou uvx et ouverture sur localhost:8080",
+          "example": "pip install open-webui && open-webui serve"
+        },
+        {
+          "purpose": "Installation avec une seule commande Docker ; images avec Ollama, avec CUDA ou légères",
+          "example": "Faire tourner Open WebUI avec Ollama dans le même paquet"
+        },
+        {
+          "purpose": "Code de l'interface de chat qui s'ouvre dans le navigateur (Svelte)",
+          "example": "Examiner comment fonctionne un bouton de l'interface"
+        },
+        {
+          "purpose": "Serveur Python : utilisateurs, connexions aux modèles, documents (RAG) et outils",
+          "example": "Charger un PDF et lui poser des questions"
+        },
+        {
+          "purpose": "Application de bureau pour macOS, Windows et Linux, à télécharger depuis un dépôt séparé",
+          "example": "Discuter depuis le bureau sans ouvrir de navigateur"
+        },
+        {
+          "purpose": "Projets annexes : terminal, synchronisation de base de connaissances et accès à l'ordinateur depuis le navigateur",
+          "example": "Synchroniser automatiquement un dossier avec la base de connaissances"
+        },
+        {
+          "purpose": "Documentation de dépannage et d'installation",
+          "example": "Résoudre le problème de connexion à Ollama depuis Docker"
+        }
+      ]
+    },
+    "ar": {
+      "what": "واجهة شبيهة بـ ChatGPT تعمل على خادمك وتتيح لك المحادثة من المتصفح مع نماذج Ollama أو المتوافقة مع OpenAI",
+      "when": "عندما تريد استخدام النماذج المحلية أو السحابية من شاشة محادثة واحدة دون تسريب بياناتك",
+      "contents": [
+        {
+          "purpose": "التثبيت بـ pip أو uvx وفتحه على localhost:8080",
+          "example": "pip install open-webui && open-webui serve"
+        },
+        {
+          "purpose": "التثبيت بأمر Docker واحد؛ مع خيارات تضم Ollama أو CUDA أو صورة خفيفة",
+          "example": "تشغيل Open WebUI مع Ollama في الحزمة نفسها"
+        },
+        {
+          "purpose": "شيفرة واجهة المحادثة التي تُفتح في المتصفح (Svelte)",
+          "example": "فحص كيف يعمل زر في الواجهة"
+        },
+        {
+          "purpose": "خادم Python: المستخدمون وروابط النماذج والمستندات (RAG) والأدوات",
+          "example": "رفع ملف PDF وطرح أسئلة عليه"
+        },
+        {
+          "purpose": "تطبيق سطح المكتب لأنظمة macOS وWindows وLinux، يُنزَّل من مستودع منفصل",
+          "example": "المحادثة من سطح المكتب دون فتح متصفح"
+        },
+        {
+          "purpose": "مشاريع إضافية: طرفية ومزامنة قاعدة المعرفة والوصول إلى الحاسوب من المتصفح",
+          "example": "مزامنة مجلد مع قاعدة المعرفة تلقائيًا"
+        },
+        {
+          "purpose": "وثائق حل المشكلات والتثبيت",
+          "example": "حل مشكلة تعذّر الاتصال بـ Ollama من داخل Docker"
+        }
+      ]
+    }
+  }
+}

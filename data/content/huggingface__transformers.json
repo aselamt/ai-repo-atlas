@@ -1,0 +1,244 @@
+{
+  "repo": "huggingface/transformers",
+  "category": "models",
+  "parts": [
+    "README › Installation",
+    "README › Quickstart",
+    "src",
+    "examples / notebooks",
+    "docs / i18n",
+    "README › When shouldn't I use Transformers?",
+    "MIGRATION_GUIDE_V5.md",
+    "awesome-transformers.md"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Hugging Face'in metin, görüntü, ses ve çok türlü yapay zekâ modellerini kullanmak ve eğitmek için Python kütüphanesi",
+      "when": "Hazır bir yapay zekâ modelini Python'da birkaç satırla indirip çalıştırmak istediğinde",
+      "contents": [
+        {
+          "purpose": "pip ile kurulum",
+          "example": "pip install transformers"
+        },
+        {
+          "purpose": "pipeline ile tek satırda metin üretimi, sohbet, ses ve görüntü görevleri; model ilk seferde indirilip saklanır",
+          "example": "pipeline(task=\"text-generation\", model=\"Qwen/Qwen2.5-1.5B\")"
+        },
+        {
+          "purpose": "Kütüphanenin kaynak kodu ve yüzlerce model tanımı",
+          "example": "Bir modelin katmanlarının nasıl yazıldığını okumak"
+        },
+        {
+          "purpose": "İnce ayar (fine-tuning) ve eğitim örnekleri",
+          "example": "Kendi verinle bir metin sınıflandırma modeli eğitmek"
+        },
+        {
+          "purpose": "Belgeler ve README'nin başka dillere çevirileri",
+          "example": "Bir görevin hangi modelle yapılacağını belgelerden bulmak"
+        },
+        {
+          "purpose": "Kütüphanenin ne için uygun olmadığını açıkça anlatan bölüm",
+          "example": "Genel amaçlı bir sinir ağı kütüphanesi arıyorsan başka araca yönelmek"
+        },
+        {
+          "purpose": "Sürüm 5'e geçiş rehberi",
+          "example": "Eski kodu yeni sürüme uyarlamak"
+        },
+        {
+          "purpose": "Transformers kullanan 100 projenin listesi",
+          "example": "Kütüphaneyle neler yapılabildiğine örnek görmek"
+        }
+      ]
+    },
+    "en": {
+      "what": "Hugging Face's Python library for using and training text, image, audio and multimodal AI models",
+      "when": "You want to download and run a ready-made AI model in Python with a few lines",
+      "contents": [
+        {
+          "purpose": "Install with pip",
+          "example": "pip install transformers"
+        },
+        {
+          "purpose": "Text generation, chat, audio and image tasks in one line with pipeline; the model is downloaded and stored the first time",
+          "example": "pipeline(task=\"text-generation\", model=\"Qwen/Qwen2.5-1.5B\")"
+        },
+        {
+          "purpose": "The library's source code and hundreds of model definitions",
+          "example": "Reading how a model's layers are written"
+        },
+        {
+          "purpose": "Fine-tuning and training examples",
+          "example": "Training a text classification model on your own data"
+        },
+        {
+          "purpose": "Docs and translations of the README into other languages",
+          "example": "Finding which model to use for a task from the docs"
+        },
+        {
+          "purpose": "A section that says plainly what the library is not suited for",
+          "example": "Looking to another tool if you need a general-purpose neural network library"
+        },
+        {
+          "purpose": "A migration guide to version 5",
+          "example": "Adapting old code to the new version"
+        },
+        {
+          "purpose": "A list of 100 projects that use Transformers",
+          "example": "Seeing examples of what you can do with the library"
+        }
+      ]
+    },
+    "de": {
+      "what": "Python-Bibliothek von Hugging Face zum Nutzen und Trainieren von KI-Modellen für Text, Bild, Audio und mehrere Modalitäten",
+      "when": "Wenn du ein fertiges KI-Modell mit wenigen Zeilen Python herunterladen und ausführen willst",
+      "contents": [
+        {
+          "purpose": "Installation per pip",
+          "example": "pip install transformers"
+        },
+        {
+          "purpose": "Mit pipeline Textgenerierung, Chat, Audio- und Bildaufgaben in einer Zeile; das Modell wird beim ersten Mal heruntergeladen und gespeichert",
+          "example": "pipeline(task=\"text-generation\", model=\"Qwen/Qwen2.5-1.5B\")"
+        },
+        {
+          "purpose": "Quellcode der Bibliothek und hunderte Modelldefinitionen",
+          "example": "Nachlesen, wie die Schichten eines Modells geschrieben sind"
+        },
+        {
+          "purpose": "Beispiele für Feinabstimmung (Fine-Tuning) und Training",
+          "example": "Mit deinen eigenen Daten ein Textklassifikationsmodell trainieren"
+        },
+        {
+          "purpose": "Dokumentation und Übersetzungen der README in andere Sprachen",
+          "example": "In der Dokumentation herausfinden, mit welchem Modell sich eine Aufgabe lösen lässt"
+        },
+        {
+          "purpose": "Abschnitt, der klar sagt, wofür die Bibliothek nicht geeignet ist",
+          "example": "Zu einem anderen Tool greifen, wenn du eine allgemeine Bibliothek für neuronale Netze suchst"
+        },
+        {
+          "purpose": "Migrationsleitfaden auf Version 5",
+          "example": "Älteren Code an die neue Version anpassen"
+        },
+        {
+          "purpose": "Liste von 100 Projekten, die Transformers nutzen",
+          "example": "Beispiele sehen, was sich mit der Bibliothek machen lässt"
+        }
+      ]
+    },
+    "es": {
+      "what": "Biblioteca de Python de Hugging Face para usar y entrenar modelos de IA de texto, imagen, audio y multimodales",
+      "when": "Cuando quieres descargar y ejecutar un modelo de IA ya hecho en Python con unas pocas líneas",
+      "contents": [
+        {
+          "purpose": "Instalación con pip",
+          "example": "pip install transformers"
+        },
+        {
+          "purpose": "Con pipeline, generación de texto, chat y tareas de audio e imagen en una sola línea; el modelo se descarga y se guarda la primera vez",
+          "example": "pipeline(task=\"text-generation\", model=\"Qwen/Qwen2.5-1.5B\")"
+        },
+        {
+          "purpose": "Código fuente de la biblioteca y cientos de definiciones de modelos",
+          "example": "Leer cómo están escritas las capas de un modelo"
+        },
+        {
+          "purpose": "Ejemplos de ajuste fino (fine-tuning) y de entrenamiento",
+          "example": "Entrenar con tus propios datos un modelo de clasificación de texto"
+        },
+        {
+          "purpose": "Documentación y traducciones del README a otros idiomas",
+          "example": "Encontrar en la documentación qué modelo usar para una tarea"
+        },
+        {
+          "purpose": "Sección que explica claramente para qué no es adecuada la biblioteca",
+          "example": "Buscar otra herramienta si necesitas una biblioteca de redes neuronales de uso general"
+        },
+        {
+          "purpose": "Guía de migración a la versión 5",
+          "example": "Adaptar código antiguo a la nueva versión"
+        },
+        {
+          "purpose": "Lista de 100 proyectos que usan Transformers",
+          "example": "Ver ejemplos de lo que se puede hacer con la biblioteca"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Bibliothèque Python de Hugging Face pour utiliser et entraîner des modèles d'IA de texte, d'image, de son et multimodaux",
+      "when": "Quand tu veux télécharger et exécuter un modèle d'IA existant en Python en quelques lignes",
+      "contents": [
+        {
+          "purpose": "Installation avec pip",
+          "example": "pip install transformers"
+        },
+        {
+          "purpose": "Avec pipeline, génération de texte, chat, tâches audio et image en une ligne ; le modèle est téléchargé et conservé la première fois",
+          "example": "pipeline(task=\"text-generation\", model=\"Qwen/Qwen2.5-1.5B\")"
+        },
+        {
+          "purpose": "Code source de la bibliothèque et centaines de définitions de modèles",
+          "example": "Lire comment les couches d'un modèle sont écrites"
+        },
+        {
+          "purpose": "Exemples de fine-tuning (ajustement) et d'entraînement",
+          "example": "Entraîner avec tes données un modèle de classification de texte"
+        },
+        {
+          "purpose": "Documentation et traductions du README dans d'autres langues",
+          "example": "Trouver dans la documentation quel modèle utiliser pour une tâche"
+        },
+        {
+          "purpose": "Section qui dit clairement à quoi la bibliothèque ne convient pas",
+          "example": "Se tourner vers un autre outil si tu cherches une bibliothèque de réseaux de neurones généraliste"
+        },
+        {
+          "purpose": "Guide de migration vers la version 5",
+          "example": "Adapter un ancien code à la nouvelle version"
+        },
+        {
+          "purpose": "Liste de 100 projets qui utilisent Transformers",
+          "example": "Voir des exemples de ce qu'on peut faire avec la bibliothèque"
+        }
+      ]
+    },
+    "ar": {
+      "what": "مكتبة Python من Hugging Face لاستخدام نماذج الذكاء الاصطناعي للنص والصورة والصوت والوسائط المتعددة وتدريبها",
+      "when": "عندما تريد تنزيل نموذج ذكاء اصطناعي جاهز وتشغيله في Python ببضعة أسطر",
+      "contents": [
+        {
+          "purpose": "التثبيت عبر pip",
+          "example": "pip install transformers"
+        },
+        {
+          "purpose": "مهام توليد النص والمحادثة والصوت والصورة بسطر واحد عبر pipeline؛ ويُنزَّل النموذج ويُحفظ عند أول مرة",
+          "example": "pipeline(task=\"text-generation\", model=\"Qwen/Qwen2.5-1.5B\")"
+        },
+        {
+          "purpose": "الشيفرة المصدرية للمكتبة ومئات تعريفات النماذج",
+          "example": "قراءة كيف كُتبت طبقات نموذج ما"
+        },
+        {
+          "purpose": "أمثلة الضبط الدقيق (fine-tuning) والتدريب",
+          "example": "تدريب نموذج تصنيف نصوص ببياناتك"
+        },
+        {
+          "purpose": "الوثائق وترجمات README إلى لغات أخرى",
+          "example": "معرفة أي نموذج يناسب مهمة ما من الوثائق"
+        },
+        {
+          "purpose": "قسم يوضح بصراحة ما لا تناسبه المكتبة",
+          "example": "التوجه إلى أداة أخرى إن كنت تبحث عن مكتبة شبكات عصبية عامة الغرض"
+        },
+        {
+          "purpose": "دليل الانتقال إلى الإصدار 5",
+          "example": "تكييف شيفرة قديمة مع الإصدار الجديد"
+        },
+        {
+          "purpose": "قائمة بـ 100 مشروع يستخدم Transformers",
+          "example": "رؤية أمثلة على ما يمكن فعله بالمكتبة"
+        }
+      ]
+    }
+  }
+}

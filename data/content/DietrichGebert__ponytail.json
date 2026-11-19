@@ -1,0 +1,269 @@
+{
+  "repo": "DietrichGebert/ponytail",
+  "category": "skills",
+  "parts": [
+    "ponytail",
+    "ponytail-review",
+    "ponytail-audit",
+    "ponytail-debt",
+    "ponytail-gain",
+    "ponytail-help",
+    "README › New in 5.3: the band",
+    "commands / hooks",
+    "benchmarks"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Ajanın “en iyi kod hiç yazılmayan koddur” diyen kıdemli bir yazılımcı gibi en küçük yeterli değişikliği yapmasını sağlayan skill paketi",
+      "when": "Ajanın basit bir iş için gereksiz kütüphane kurmasını ya da yüzlerce satır kod yazmasını önlemek istediğinde",
+      "contents": [
+        {
+          "purpose": "Ana skill: önce var olanı kullan, işi tam çözen en küçük değişikliği yap; doğrulama, hata yönetimi ve güvenlikten kısma",
+          "example": "Tarih seçici için kütüphane kurmak yerine tarayıcının kendi tarih alanını kullandırmak"
+        },
+        {
+          "purpose": "Değişikliği hata, güvenlik, gerçek yük, eksik test, hız ve silinebilecek kod açısından inceler",
+          "example": "/ponytail-review ile bir PR'ı birleştirmeden önce gözden geçirmek"
+        },
+        {
+          "purpose": "Aynı kontrolleri tüm depoda yapar ve bulguları önem sırasına koyar",
+          "example": "/ponytail-audit ile şişmiş bir projede neyin önce düzeltileceğini bulmak"
+        },
+        {
+          "purpose": "Kodda bırakılan “shortcut:” notlarını tek bir teknik borç listesinde toplar",
+          "example": "Ertelenen işlerin unutulmamasını sağlamak"
+        },
+        {
+          "purpose": "Ölçüm sonuçlarını skor tablosu olarak gösterir: daha az kod, maliyet ve süre",
+          "example": "Skill'in ne kazandırdığını görmek"
+        },
+        {
+          "purpose": "Modların, skill'lerin ve komutların kısa başvuru listesi",
+          "example": "Hangi komutun ne yaptığını hatırlamak"
+        },
+        {
+          "purpose": "Claude Code'da istem kutusunun üstünde görevin maliyetini, jeton ve süre kullanımını, test durumunu gösteren şerit",
+          "example": "/ponytail band ile şeridi gizleyip yeniden açmak"
+        },
+        {
+          "purpose": "Hazır komutlar ve kancalar; Claude Code, Cursor, Gemini, OpenCode gibi ajanlar için kurulum dosyaları da var",
+          "example": "Skill'i kullandığın ajana kurmak"
+        },
+        {
+          "purpose": "Skill'li ve skill'siz ajan karşılaştırmasının yöntemi ve sonuçları",
+          "example": "Kod ve maliyet azalması iddialarının nasıl ölçüldüğünü kontrol etmek"
+        }
+      ]
+    },
+    "en": {
+      "what": "A skill pack that makes an agent act like a senior developer who says \"the best code is the code you never write\" and make the smallest sufficient change",
+      "when": "You want to stop the agent from installing an unnecessary library or writing hundreds of lines of code for a simple job",
+      "contents": [
+        {
+          "purpose": "The main skill: use what already exists first, make the smallest change that fully solves the job, and don't cut corners on validation, error handling or security",
+          "example": "Using the browser's own date field instead of installing a date picker library"
+        },
+        {
+          "purpose": "Reviews a change for bugs, security, real load, missing tests, speed and code that could be deleted",
+          "example": "Reviewing a PR with /ponytail-review before merging it"
+        },
+        {
+          "purpose": "Runs the same checks across the whole repo and ranks the findings by importance",
+          "example": "Using /ponytail-audit to find what to fix first in a bloated project"
+        },
+        {
+          "purpose": "Gathers the \"shortcut:\" notes left in the code into a single technical debt list",
+          "example": "Making sure postponed work isn't forgotten"
+        },
+        {
+          "purpose": "Shows measurement results as a scoreboard: less code, cost and time",
+          "example": "Seeing what the skill gains you"
+        },
+        {
+          "purpose": "A short reference list of modes, skills and commands",
+          "example": "Remembering what each command does"
+        },
+        {
+          "purpose": "In Claude Code, a strip above the prompt box showing the task's cost, token and time use, and test status",
+          "example": "Hiding and re-showing the strip with /ponytail band"
+        },
+        {
+          "purpose": "Ready-made commands and hooks; there are also install files for agents like Claude Code, Cursor, Gemini and OpenCode",
+          "example": "Installing the skill into the agent you use"
+        },
+        {
+          "purpose": "The method and results of comparing the agent with and without the skill",
+          "example": "Checking how the claims about less code and lower cost were measured"
+        }
+      ]
+    },
+    "de": {
+      "what": "Skill-Paket, mit dem der Agent wie ein erfahrener Entwickler nach dem Motto „Der beste Code ist der, der nie geschrieben wird“ nur die kleinste ausreichende Änderung macht",
+      "when": "Wenn du verhindern willst, dass der Agent für eine einfache Aufgabe unnötige Bibliotheken installiert oder hunderte Zeilen Code schreibt",
+      "contents": [
+        {
+          "purpose": "Haupt-Skill: erst Vorhandenes nutzen, die kleinste Änderung machen, die die Aufgabe ganz löst; bei Validierung, Fehlerbehandlung und Sicherheit nicht sparen",
+          "example": "Für eine Datumsauswahl das Datumsfeld des Browsers nutzen, statt eine Bibliothek zu installieren"
+        },
+        {
+          "purpose": "Prüft eine Änderung auf Fehler, Sicherheit, echte Last, fehlende Tests, Tempo und löschbaren Code",
+          "example": "Mit /ponytail-review einen PR prüfen, bevor du ihn mergst"
+        },
+        {
+          "purpose": "Führt dieselben Prüfungen über das ganze Repository aus und ordnet die Funde nach Wichtigkeit",
+          "example": "Mit /ponytail-audit in einem aufgeblähten Projekt herausfinden, was zuerst repariert werden sollte"
+        },
+        {
+          "purpose": "Sammelt im Code hinterlassene „shortcut:“-Notizen in einer einzigen Liste technischer Schulden",
+          "example": "Dafür sorgen, dass aufgeschobene Arbeiten nicht vergessen werden"
+        },
+        {
+          "purpose": "Zeigt Messergebnisse als Punktetabelle: weniger Code, Kosten und Zeit",
+          "example": "Sehen, was der Skill bringt"
+        },
+        {
+          "purpose": "Kurze Nachschlageliste der Modi, Skills und Befehle",
+          "example": "Sich erinnern, welcher Befehl was macht"
+        },
+        {
+          "purpose": "Leiste über dem Eingabefeld in Claude Code, die Kosten, Token- und Zeitverbrauch der Aufgabe sowie den Teststatus zeigt",
+          "example": "Mit /ponytail band die Leiste aus- und wieder einblenden"
+        },
+        {
+          "purpose": "Fertige Befehle und Hooks; es gibt auch Installationsdateien für Agenten wie Claude Code, Cursor, Gemini und OpenCode",
+          "example": "Den Skill in dem Agenten installieren, den du nutzt"
+        },
+        {
+          "purpose": "Methode und Ergebnisse des Vergleichs zwischen Agent mit und ohne Skill",
+          "example": "Nachprüfen, wie die Aussagen zur Code- und Kostenersparnis gemessen wurden"
+        }
+      ]
+    },
+    "es": {
+      "what": "Paquete de skills que hace que el agente haga el cambio mínimo suficiente, como un programador veterano que piensa que el mejor código es el que no se escribe",
+      "when": "Cuando quieres evitar que el agente instale bibliotecas innecesarias o escriba cientos de líneas de código para una tarea sencilla",
+      "contents": [
+        {
+          "purpose": "Skill principal: usa primero lo que ya existe y haz el cambio más pequeño que resuelva el problema por completo; sin recortar en validación, manejo de errores ni seguridad",
+          "example": "Usar el campo de fecha propio del navegador en lugar de instalar una biblioteca para el selector de fechas"
+        },
+        {
+          "purpose": "Revisa el cambio en busca de errores, seguridad, carga real, pruebas que faltan, velocidad y código que se podría borrar",
+          "example": "Revisar un PR con /ponytail-review antes de fusionarlo"
+        },
+        {
+          "purpose": "Hace las mismas comprobaciones en todo el repositorio y ordena los hallazgos por importancia",
+          "example": "Averiguar con /ponytail-audit qué arreglar primero en un proyecto hinchado"
+        },
+        {
+          "purpose": "Reúne en una sola lista de deuda técnica las notas «shortcut:» que quedaron en el código",
+          "example": "Evitar que se olviden las tareas aplazadas"
+        },
+        {
+          "purpose": "Muestra los resultados de medición como tabla de puntuación: menos código, coste y tiempo",
+          "example": "Ver qué aporta el skill"
+        },
+        {
+          "purpose": "Lista breve de referencia de modos, skills y comandos",
+          "example": "Recordar qué hace cada comando"
+        },
+        {
+          "purpose": "En Claude Code, una franja sobre el cuadro de entrada que muestra el coste de la tarea, el uso de tokens y tiempo, y el estado de las pruebas",
+          "example": "Ocultar y volver a mostrar la franja con /ponytail band"
+        },
+        {
+          "purpose": "Comandos y hooks listos; también hay archivos de instalación para agentes como Claude Code, Cursor, Gemini y OpenCode",
+          "example": "Instalar el skill en el agente que usas"
+        },
+        {
+          "purpose": "Método y resultados de la comparación entre el agente con skill y sin él",
+          "example": "Comprobar cómo se midió la reducción de código y de coste"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Ensemble de skills qui pousse l'agent à faire le plus petit changement suffisant, comme un développeur senior pour qui le meilleur code est celui qu'on n'écrit pas",
+      "when": "Quand tu veux éviter que l'agent installe une bibliothèque inutile ou écrive des centaines de lignes pour une tâche simple",
+      "contents": [
+        {
+          "purpose": "Skill principal : utiliser d'abord l'existant, faire le plus petit changement qui règle vraiment le problème, sans rogner sur la validation, la gestion d'erreurs ni la sécurité",
+          "example": "Faire utiliser le champ date natif du navigateur plutôt que d'installer une bibliothèque de sélecteur de date"
+        },
+        {
+          "purpose": "Examine la modification sous l'angle des bugs, de la sécurité, de la charge réelle, des tests manquants, de la vitesse et du code supprimable",
+          "example": "Relire une PR avec /ponytail-review avant de la fusionner"
+        },
+        {
+          "purpose": "Fait les mêmes contrôles sur tout le dépôt et classe les constats par ordre d'importance",
+          "example": "Trouver avec /ponytail-audit ce qu'il faut corriger en premier dans un projet gonflé"
+        },
+        {
+          "purpose": "Rassemble dans une seule liste de dette technique les notes « shortcut: » laissées dans le code",
+          "example": "Éviter d'oublier les tâches repoussées"
+        },
+        {
+          "purpose": "Affiche les résultats de mesure sous forme de tableau de scores : moins de code, coût et durée",
+          "example": "Voir ce que le skill apporte"
+        },
+        {
+          "purpose": "Liste de référence courte des modes, skills et commandes",
+          "example": "Se rappeler ce que fait chaque commande"
+        },
+        {
+          "purpose": "Dans Claude Code, bandeau au-dessus de la zone de saisie qui montre le coût de la tâche, l'usage de jetons et de temps, et l'état des tests",
+          "example": "Masquer puis réafficher le bandeau avec /ponytail band"
+        },
+        {
+          "purpose": "Commandes et hooks prêts à l'emploi ; il y a aussi des fichiers d'installation pour des agents comme Claude Code, Cursor, Gemini et OpenCode",
+          "example": "Installer le skill sur l'agent que tu utilises"
+        },
+        {
+          "purpose": "Méthode et résultats de la comparaison entre agent avec et sans le skill",
+          "example": "Vérifier comment ont été mesurées les réductions de code et de coût annoncées"
+        }
+      ]
+    },
+    "ar": {
+      "what": "حزمة skills تجعل الوكيل يُجري أصغر تغيير كافٍ كمبرمج خبير يرى أن «أفضل شيفرة هي التي لم تُكتب»",
+      "when": "عندما تريد منع الوكيل من تثبيت مكتبة غير لازمة أو كتابة مئات الأسطر لعمل بسيط",
+      "contents": [
+        {
+          "purpose": "الـ skill الرئيسي: استخدم الموجود أولًا، وأجرِ أصغر تغيير يحل العمل تمامًا، ولا تتساهل في التحقق ومعالجة الأخطاء والأمان",
+          "example": "استخدام حقل التاريخ في المتصفح بدل تثبيت مكتبة لاختيار التاريخ"
+        },
+        {
+          "purpose": "يراجع التغيير من حيث الأخطاء والأمان والحمل الحقيقي والاختبارات الناقصة والسرعة والشيفرة القابلة للحذف",
+          "example": "مراجعة PR بالأمر /ponytail-review قبل دمجه"
+        },
+        {
+          "purpose": "يجري الفحوص نفسها على المستودع كله ويرتب النتائج حسب الأهمية",
+          "example": "معرفة ما يجب إصلاحه أولًا في مشروع متضخم بالأمر /ponytail-audit"
+        },
+        {
+          "purpose": "يجمع ملاحظات «shortcut:» المتروكة في الشيفرة في قائمة ديون تقنية واحدة",
+          "example": "ضمان ألا تُنسى الأعمال المؤجلة"
+        },
+        {
+          "purpose": "يعرض نتائج القياس كلوحة نقاط: شيفرة أقل وتكلفة ووقت",
+          "example": "رؤية ما يوفره الـ skill"
+        },
+        {
+          "purpose": "قائمة مرجعية موجزة بالأوضاع والـ skills والأوامر",
+          "example": "تذكّر ما يفعله كل أمر"
+        },
+        {
+          "purpose": "شريط فوق مربع الإدخال في Claude Code يعرض تكلفة المهمة واستهلاك الرموز والوقت وحالة الاختبارات",
+          "example": "إخفاء الشريط وإظهاره مجددًا بالأمر /ponytail band"
+        },
+        {
+          "purpose": "أوامر وخطافات جاهزة؛ وفيها ملفات تثبيت لوكلاء مثل Claude Code وCursor وGemini وOpenCode",
+          "example": "تثبيت الـ skill للوكيل الذي تستخدمه"
+        },
+        {
+          "purpose": "منهج مقارنة الوكيل مع الـ skill وبدونه ونتائجها",
+          "example": "التحقق من كيفية قياس ادعاءات تقليل الشيفرة والتكلفة"
+        }
+      ]
+    }
+  }
+}

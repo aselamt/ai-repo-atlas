@@ -1,0 +1,169 @@
+{
+  "repo": "langchain-ai/langchain",
+  "category": "agents",
+  "parts": [
+    "libs",
+    "README › Quickstart",
+    "README › LangChain ecosystem",
+    "README › Why use LangChain?",
+    "README › Resources"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Ajanları ve büyük dil modeli uygulamalarını hazır bileşenler ve model bağlantılarıyla kurmaya yarayan Python çatısı",
+      "when": "Kendi yapay zekâ uygulamanı, modeli sonradan kolayca değiştirebilecek şekilde kurmak istediğinde",
+      "contents": [
+        {
+          "purpose": "Tüm paketler: ana langchain kütüphanesi, çekirdek parçalar ve model sağlayıcı paketleri",
+          "example": "Anthropic paketiyle Claude'u bir uygulamaya bağlamak"
+        },
+        {
+          "purpose": "Kurulum ve ilk model çağrısı",
+          "example": "uv add langchain, ardından init_chat_model ile modele soru sormak"
+        },
+        {
+          "purpose": "Kardeş araçlar: Deep Agents, LangGraph, LangSmith",
+          "example": "LangSmith ile ajanın adımlarını izleyip hata ayıklamak"
+        },
+        {
+          "purpose": "Neden kullanıldığı: veri kaynaklarına bağlanma, model değiştirme, hızlı deneme",
+          "example": "Aynı kodla OpenAI'den Claude'a geçmek"
+        },
+        {
+          "purpose": "Belgeler ve öğrenme kaynakları bağlantıları",
+          "example": "Kavramları belgelerden öğrenmek"
+        }
+      ]
+    },
+    "en": {
+      "what": "A Python framework for building agents and large language model apps from ready-made components and model connections",
+      "when": "You want to build your own AI app so that you can easily swap the model later",
+      "contents": [
+        {
+          "purpose": "All the packages: the main langchain library, the core pieces and the model provider packages",
+          "example": "Connecting Claude to an app with the Anthropic package"
+        },
+        {
+          "purpose": "Installing it and making your first model call",
+          "example": "uv add langchain, then asking the model a question with init_chat_model"
+        },
+        {
+          "purpose": "Sibling tools: Deep Agents, LangGraph, LangSmith",
+          "example": "Tracing the agent's steps and debugging with LangSmith"
+        },
+        {
+          "purpose": "Why people use it: connecting to data sources, swapping models, quick experiments",
+          "example": "Moving from OpenAI to Claude with the same code"
+        },
+        {
+          "purpose": "Links to the docs and learning resources",
+          "example": "Learning the concepts from the docs"
+        }
+      ]
+    },
+    "de": {
+      "what": "Python-Framework, mit dem sich Agenten und Anwendungen auf Basis großer Sprachmodelle aus fertigen Bausteinen und Modellanbindungen bauen lassen",
+      "when": "Wenn du deine eigene KI-Anwendung so bauen willst, dass sich das Modell später leicht austauschen lässt",
+      "contents": [
+        {
+          "purpose": "Alle Pakete: die Hauptbibliothek langchain, die Kernbausteine und die Pakete der Modellanbieter",
+          "example": "Claude über das Anthropic-Paket in eine Anwendung einbinden"
+        },
+        {
+          "purpose": "Installation und erster Modellaufruf",
+          "example": "uv add langchain, danach mit init_chat_model dem Modell eine Frage stellen"
+        },
+        {
+          "purpose": "Schwesterwerkzeuge: Deep Agents, LangGraph, LangSmith",
+          "example": "Mit LangSmith die Schritte eines Agenten verfolgen und Fehler suchen"
+        },
+        {
+          "purpose": "Warum man es nutzt: Anbindung an Datenquellen, Modellwechsel, schnelles Ausprobieren",
+          "example": "Mit demselben Code von OpenAI zu Claude wechseln"
+        },
+        {
+          "purpose": "Links zu Dokumentation und Lernmaterial",
+          "example": "Konzepte in der Dokumentation nachlernen"
+        }
+      ]
+    },
+    "es": {
+      "what": "Framework de Python para construir agentes y aplicaciones con modelos de lenguaje a partir de componentes ya hechos y conexiones con modelos",
+      "when": "Cuando quieres crear tu propia aplicación de IA de modo que luego puedas cambiar de modelo con facilidad",
+      "contents": [
+        {
+          "purpose": "Todos los paquetes: la biblioteca principal langchain, las piezas básicas y los paquetes de proveedores de modelos",
+          "example": "Conectar Claude a una aplicación con el paquete de Anthropic"
+        },
+        {
+          "purpose": "Instalación y primera llamada a un modelo",
+          "example": "uv add langchain y luego preguntarle al modelo con init_chat_model"
+        },
+        {
+          "purpose": "Herramientas hermanas: Deep Agents, LangGraph, LangSmith",
+          "example": "Seguir los pasos de un agente y depurarlo con LangSmith"
+        },
+        {
+          "purpose": "Por qué se usa: conectar con fuentes de datos, cambiar de modelo, probar rápido",
+          "example": "Pasar de OpenAI a Claude con el mismo código"
+        },
+        {
+          "purpose": "Enlaces a la documentación y a recursos para aprender",
+          "example": "Aprender los conceptos en la documentación"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Framework Python pour construire des agents et des applications de grands modèles de langage avec des composants et des connexions de modèles prêts à l'emploi",
+      "when": "Quand tu veux construire ta propre application d'IA en pouvant changer de modèle facilement plus tard",
+      "contents": [
+        {
+          "purpose": "Tous les paquets : la bibliothèque principale langchain, les briques de base et les paquets de fournisseurs de modèles",
+          "example": "Connecter Claude à une application avec le paquet Anthropic"
+        },
+        {
+          "purpose": "Installation et premier appel à un modèle",
+          "example": "uv add langchain, puis interroger le modèle avec init_chat_model"
+        },
+        {
+          "purpose": "Outils frères : Deep Agents, LangGraph, LangSmith",
+          "example": "Suivre et déboguer les étapes d'un agent avec LangSmith"
+        },
+        {
+          "purpose": "Pourquoi l'utiliser : se connecter à des sources de données, changer de modèle, tester vite",
+          "example": "Passer d'OpenAI à Claude avec le même code"
+        },
+        {
+          "purpose": "Liens vers la documentation et des ressources d'apprentissage",
+          "example": "Apprendre les concepts dans la documentation"
+        }
+      ]
+    },
+    "ar": {
+      "what": "إطار Python لبناء الوكلاء وتطبيقات النماذج اللغوية الكبيرة بمكونات جاهزة وروابط للنماذج",
+      "when": "عندما تريد بناء تطبيق ذكاء اصطناعي بحيث يسهل تبديل النموذج لاحقًا",
+      "contents": [
+        {
+          "purpose": "كل الحزم: مكتبة langchain الرئيسية والأجزاء الأساسية وحزم مزوّدي النماذج",
+          "example": "ربط Claude بتطبيق عبر حزمة Anthropic"
+        },
+        {
+          "purpose": "التثبيت وأول استدعاء لنموذج",
+          "example": "uv add langchain ثم طرح سؤال على النموذج بـ init_chat_model"
+        },
+        {
+          "purpose": "الأدوات الشقيقة: Deep Agents وLangGraph وLangSmith",
+          "example": "تتبّع خطوات الوكيل وتصحيح أخطائه بـ LangSmith"
+        },
+        {
+          "purpose": "أسباب استخدامه: الاتصال بمصادر البيانات وتبديل النماذج والتجربة السريعة",
+          "example": "الانتقال من OpenAI إلى Claude بالشيفرة نفسها"
+        },
+        {
+          "purpose": "روابط الوثائق ومصادر التعلّم",
+          "example": "تعلّم المفاهيم من الوثائق"
+        }
+      ]
+    }
+  }
+}

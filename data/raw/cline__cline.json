@@ -1,0 +1,122 @@
+{
+  "full_name": "cline/cline",
+  "owner": "cline",
+  "name": "cline",
+  "url": "https://github.com/cline/cline",
+  "description": "Autonomous coding agent as an SDK, IDE extension, or CLI assistant.",
+  "stars": 71760,
+  "language": "TypeScript",
+  "topics": [],
+  "pushed_at": "2026-11-19T00:42:41Z",
+  "updated_at": "2026-11-19T06:00:10Z",
+  "default_branch": "main",
+  "homepage": "https://cline.bot",
+  "license": "Apache-2.0",
+  "fork": false,
+  "archived": false,
+  "top_level_dirs": [
+    ".agents",
+    ".claude",
+    ".cline",
+    ".clinerules",
+    ".codex",
+    ".github",
+    ".greptile",
+    ".husky",
+    ".kanban",
+    ".vscode",
+    "apps",
+    "assets",
+    "docs",
+    "evals",
+    "patches",
+    "sdk"
+  ],
+  "top_level_files": [
+    ".gitattributes",
+    ".gitignore",
+    ".gitleaks.toml",
+    ".gitmodules",
+    ".nvmrc",
+    ".tool-versions",
+    ".worktreeinclude",
+    "AGENTS.md",
+    "CHANGELOG.md",
+    "CODE_OF_CONDUCT.md",
+    "CONTRIBUTING.md",
+    "LICENSE",
+    "README.md",
+    "SECURITY.md",
+    "biome.json",
+    "bun.lock",
+    "package.json",
+    "vitest.config.ts"
+  ],
+  "readme_headings": [
+    "CLI",
+    "Desktop App",
+    "VS Code Extension",
+    "JetBrains Plugin",
+    "SDK",
+    "Index",
+    "Edits Code Across Your Project",
+    "Runs Bash Commands",
+    "Plan and Act",
+    "Rules and Skills",
+    "Works With Every Model",
+    "Extend With Plugins or MCP Servers",
+    "Multi-Agent Teams",
+    "Scheduled Agents",
+    "Connect to Slack, Telegram, Discord, and More",
+    "Headless CLI for CI/CD",
+    "Contributing",
+    "License",
+    "Cline"
+  ],
+  "readme": "<p align=\"center\">\n  <img src=\"assets/icons/icon.png\" width=\"80\" alt=\"Cline\" />\n</p>\n\n<h1 align=\"center\">Cline</h1>\n\n<p align=\"center\">\nThe open source coding agent in your IDE, terminal, & desktop!\n</p>\n\n<div align=\"center\">\n\n<div align=\"center\">\n<table>\n<tbody>\n<td align=\"center\">\n<a href=\"https://docs.cline.bot\" target=\"_blank\"><strong>Docs</strong></a>\n</td>\n<td align=\"center\">\n<a href=\"https://discord.gg/cline\" target=\"_blank\"><strong>Discord</strong></a>\n</td>\n<td align=\"center\">\n<a href=\"https://www.reddit.com/r/cline/\" target=\"_blank\"><strong>r/cline</strong></a>\n</td>\n<td align=\"center\">\n<a href=\"https://github.com/cline/cline/discussions/categories/feature-requests?discussions_q=is%3Aopen+category%3A%22Feature+Requests%22+sort%3Atop\" target=\"_blank\"><strong>Feature Requests</strong></a>\n</td>\n<td align=\"center\">\n<a href=\"https://cline.bot/join-us\" target=\"_blank\"><strong>Join us!</strong></a>\n</td>\n</tbody>\n</table>\n</div>\n\n</div>\n\n<br>\n\n<div align=\"center\">\n<table>\n<tr>\n<td align=\"center\" width=\"50%\">\n\n### CLI\n\nRun Cline in your terminal.\nInteractive chat or fully headless \nfor CI/CD and scripting.\n\n```\nnpm i -g cline\n```\n\n<a href=\"./apps/cli/README.md\">Learn more</a>\n<br><br>\n\n</td>\n<td align=\"center\" width=\"50%\">\n\n### Desktop App\n\nCline as a native app for macOS and Windows.\nRun agent sessions in any folder, schedule\nroutines, and manage models, plugins, and MCP servers.\n\n<a href=\"https://cline.bot/desktop\">Download for macOS and Windows</a>\n<br><br>\n\n</td>\n</tr>\n<tr>\n<td align=\"center\" width=\"50%\">\n\n### VS Code Extension\n\nAI coding assistant in your editor.\nCreate files, run commands, browse the web,\nand use tools with human-in-the-loop approval.\n\n<a href=\"https://marketplace.visualstudio.com/items?itemName=saoudrizwan.claude-dev\">Install from VS Marketplace</a>\n<br><br>\n\n</td>\n<td align=\"center\" width=\"50%\">\n\n### JetBrains Plugin\n\nThe same Cline experience in IntelliJ IDEA,\nPyCharm, WebStorm, GoLand, and the rest of\nthe JetBrains family.\n\n<a href=\"https://plugins.jetbrains.com/plugin/28247-cline\">Install from JetBrains Marketplace</a>\n<br><br>\n\n</td>\n</tr>\n</table>\n</div>\n\n<div align=\"center\">\n<table>\n<tr>\n<td align=\"center\">\n\n### SDK\n\nBuild your own AI agents and integrations powered by the same engine that runs the CLI, desktop app, VS Code extension, and JetBrains plugin. Custom tools, multi-agent teams, connectors, scheduled automations, and more.\n\n```\nnpm install @cline/sdk\n```\n\n<a href=\"https://docs.cline.bot/cline-sdk/overview\">Documentation</a>\n<br><br>\n\n</td>\n</tr>\n</table>\n</div>\n\n---\n\n## Index\n\n| Product | Description | Location | CHANGELOG |\n|---------|------------|--------------|--------------|\n| **SDK** | Node.js programmatic agent API and extension exports. | [`sdk/`](https://github.com/cline/cline/tree/main/sdk) | [CHANGELOG.md](https://github.com/cline/cline/blob/main/sdk/CHANGELOG.md) |\n| **CLI** | Terminal UI, headless mode, shell commands, and CLI-specific flows. | [`apps/cli/`](https://github.com/cline/cline/tree/main/apps/cli) | [CHANGELOG.md](https://github.com/cline/cline/blob/main/apps/cli/CHANGELOG.md) |\n| **VS Code Extension** | The Marketplace extension and extension host integration. | [`apps/vscode/`](https://github.com/cline/cline/tree/main/apps/vscode) | [CHANGELOG.md](https://github.com/cline/cline/blob/main/CHANGELOG.md) |\n| **Desktop App** | Native macOS and Windows app (Tauri shell, Bun sidecar, Next.js UI). | [`apps/examples/desktop-app/`](https://github.com/cline/cline/tree/main/apps/examples/desktop-app) | [CHANGELOG.md](https://github.com/cline/cline/blob/main/apps/examples/desktop-app/CHANGELOG.md) |\n| **JetBrains Plugin** | JetBrains-hosted client that talks to the shared agent core. | Currently we are not open-sourcing JetBrains plugins | - |\n| **Docs site** | Public documentation pages. | [`docs/`](https://docs.cline.bot/) | - |\n\n## Edits Code Across Your Project\n\nCline reads your project structure, understands the relationships between files, and makes coordinated changes across your codebase. It monitors linter and compiler errors as it works, fixing issues like missing imports, type mismatches, and syntax errors before you even see them. In VS Code and JetBrains, every edit shows up as a diff you can review, modify, or revert. All changes are tracked with checkpoints, so you can easily undo the agent's work.\n\n## Runs Bash Commands\n\nCline executes commands directly in your terminal and watches the output in real time. Install packages, run build scripts, execute tests, deploy applications, manage databases. For long-running processes like dev servers, Cline continues working in the background and reacts to new output as it appears, catching compile errors, test failures, and server crashes as they happen.\n\n## Plan and Act\n\nToggle between Plan mode and Act mode. In Plan mode, Cline explores your codebase, asks clarifying questions, and lays out a strategy. Once you're aligned, switch to Act mode and Cline executes the plan. Every file edit and terminal command requires your approval, so you stay in control of what actually changes. Or toggle auto-approve and let Cline run autonomously.\n\n## Rules and Skills\n\nDefine project-specific rules in `.clinerules` files that guide how Cline works in your codebase: coding standards, architecture conventions, deployment procedures, testing requirements. Rules are picked up automatically by the CLI, VS Code extension, and JetBrains plugin. Use skills to let the model load specific rules when needed.\n\n## Works With Every Model\n\nCline is not locked to a single AI provider. Use whichever model fits your workflow:\n\n| Provider | Models |\n|----------|--------|\n| Anthropic | Claude Opus, Sonnet, Haiku |\n| OpenAI | GPT series models |\n| Google | Gemini series models |\n| OpenRouter | 200+ models from any provider |\n| Vercel AI Gateway | Route to many providers through one gateway |\n| AWS Bedrock | Claude, Llama, and more |\n| Azure / GCP Vertex | All hosted models |\n| Cerebras / Groq | Fast inference models |\n| Ollama / LM Studio | Run local models on your machine |\n| Any OpenAI-compatible API | Self-hosted or third-party endpoints |\n\n## Extend With Plugins or MCP Servers\n\nExtend Cline's capabilities with plugins. Using the SDK, register tools and lifecycle hooks programmatically through the plugin system for logging, auditing, policy enforcement, or adding domain-specific capabilities. Simple plugin example below.\n\n```typescript\nimport { Agent, createTool } from \"@cline/sdk\"\n\nconst deployTool = createTool({\n  name: \"deploy\",\n  description: \"Deploy the current branch to staging.\",\n  inputSchema: { type: \"object\", properties: { env: { type: \"string\" } }, required: [\"env\"] },\n  execute: async (input) => {\n    // your deployment logic\n  },\n})\n\nconst agent = new Agent({ tools: [deployTool], /* ... */ })\n```\n...or use [MCPs](https://github.com/modelcontextprotocol) to connect to databases, query APIs, manage cloud infrastructure, and interact with external systems. Use [community-built servers](https://github.com/modelcontextprotocol/servers) or ask Cline to create custom tools on the fly. In the CLI, manage servers with `cline mcp`.\n\n## Multi-Agent Teams\n\nCoordinate multiple agents working together on complex tasks. A coordinator agent breaks the work into subtasks and delegates to specialist agents, each with their own tools and context. Team state persists across sessions so you can pick up where you left off.\n\n```bash\ncline --team-name auth-sprint \"Plan and implement user authentication with tests\"\n```\n\n## Scheduled Agents\n\nRun agents on cron schedules for recurring automations. Daily PR summaries, weekly dependency checks, codebase health reports. Schedules persist across restarts and run independently of any terminal session.\n\n```bash\ncline schedule create \"PR summary\" \\\n  --cron \"0 9 * * MON-FRI\" \\\n  --prompt \"List all open PRs and their review status\" \\\n  --workspace /path/to/repo\n```\n\n## Connect to Slack, Telegram, Discord, and More\n\nChat with your agent from any messaging platform: Telegram, Slack, Discord, Google Chat, WhatsApp, and Linear. Each conversation thread maps to an agent session with full context. Set up access control to restrict who can interact with your agent.\n\n```bash\n# Connect to Telegram\ncline connect telegram -k $BOT_TOKEN\n# Connect to Slack through webhook\ncline connect slack --bot-token $SLACK_TOKEN --signing-secret $SECRET --base-url $URL\n# Connect to Slack using socket mode\ncline connect slack --bot-token $SLACK_TOKEN --app-token $SLACK_APP_TOKEN\n```\n\n## Headless CLI for CI/CD\n\nRun Cline with zero interaction for scripting and automation. Pipe input, get JSON output, chain commands, integrate into CI/CD pipelines.\n\n```bash\ncline \"Run tests and fix any failures\"\ngit diff origin/main | cline \"Review these changes for issues\"\ncline --json \"List all TODO comments\" | jq -r 'select(.type == \"agent_event\" and .event.text) | .event.text'\n```\n\n## Contributing\n\nStart with the [Contributing Guide](CONTRIBUTING.md). Join our [Discord](https://discord.gg/cline) and head to the `#contributors` channel to connect with other contributors. Check our [careers page](https://cline.bot/join-us) for full-time roles.\n\n## License\n\n[Apache 2.0 © 2026 Cline Bot Inc.](./LICENSE)\n",
+  "skills": [
+    {
+      "path": ".agents/skills/cline-sdk/SKILL.md",
+      "name": "cline-sdk",
+      "description": "Comprehensive Cline SDK skill for building AI agents. Covers the Agent runtime, ClineCore sessions, custom tools, plugins, events, LLM providers, scheduling, multi-agent teams, and production deployment. Use for any task involving @cline/sdk or its sub-packages."
+    },
+    {
+      "path": ".agents/skills/create-pull-request/SKILL.md",
+      "name": "create-pull-request",
+      "description": "Create a GitHub pull request following project conventions. Use when the user asks to create a PR, submit changes for review, or open a pull request. Handles commit analysis, branch management, PR template usage, and PR creation using the gh CLI tool."
+    },
+    {
+      "path": ".agents/skills/opentui/SKILL.md",
+      "name": "opentui",
+      "description": "Comprehensive OpenTUI skill for building terminal user interfaces. Covers the core imperative API, React reconciler, and Solid reconciler. Use for any TUI development task including components, layout, keyboard handling, animations, and testing."
+    },
+    {
+      "path": ".cline/skills/desktop-whats-new/SKILL.md",
+      "name": "desktop-whats-new",
+      "description": "Use when the team wants to catch desktop app users up on recent features with a one-time \"What's new\" dialog (apps/examples/desktop-app). Guides deciding whether a catch-up is warranted, picking the highlights from the changelog, writing tight copy, adding the entry to webview/lib/whats-new-content.ts, and previewing it from Settings → About. Not for individual releases — those only appear on the "
+    },
+    {
+      "path": ".cline/skills/publish-cli/SKILL.md",
+      "name": "publish-cli",
+      "description": "Use when preparing, tagging, and publishing an apps/cli npm release. Guides changelog drafting, apps/cli/package.json version bumps, cli-vX.Y.Z tags, local npm publishing, and the publish-cli GitHub workflow."
+    },
+    {
+      "path": ".cline/skills/publish-desktop/SKILL.md",
+      "name": "publish-desktop",
+      "description": "Use when preparing, tagging, and publishing a Cline desktop app (apps/examples/desktop-app) release — stable (desktop-vX.Y.Z from main), beta (desktop-vX.Y.Z-beta.N from desktop-experimental, shipped as the side-by-side \"Cline Beta\" app), or nightly (artifact-only test build of main's HEAD, tagged desktop-nightly-<stamp> after it builds). Guides changelog drafting, version bumps in package.json + "
+    },
+    {
+      "path": ".cline/skills/publish-extension/SKILL.md",
+      "name": "publish-extension",
+      "description": "Use when releasing the Cline VS Code extension — stable (standalone SDK build of main via ext-vscode-publish), nightly (ext-vscode-publish-nightly, manual dispatch), or an emergency legacy-branch hotfix (ext-vscode-publish-legacy). Guides version selection, changelog, workflow dispatch, environment approvals, tagging, post-publish verification, and the remaining retirement of the finished A/B roll"
+    },
+    {
+      "path": ".cline/skills/tuistory/SKILL.md",
+      "name": "tuistory",
+      "description": "|"
+    }
+  ],
+  "hash_readme": "6640ce1ef463f641",
+  "hash_tree": "108f6022b13991ca",
+  "fetched_at": "2026-11-19T06:22:30Z"
+}

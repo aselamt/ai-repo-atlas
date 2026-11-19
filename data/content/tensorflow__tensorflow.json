@@ -1,0 +1,219 @@
+{
+  "repo": "tensorflow/tensorflow",
+  "category": "models",
+  "parts": [
+    "README › Install",
+    "README › Try your first TensorFlow program",
+    "tensorflow",
+    "configure.py / .bazelrc / WORKSPACE",
+    "ci / tools",
+    "README › Resources / Courses",
+    "CONTRIBUTING.md / RELEASE.md"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Google'ın geliştirdiği, model eğitmek ve çalıştırmak için açık kaynak makine öğrenmesi kütüphanesi",
+      "when": "Kendi verinle bir yapay zekâ modeli eğitmek ya da eğitilmiş bir modeli çalıştırmak istediğinde",
+      "contents": [
+        {
+          "purpose": "pip ile kurulum; yalnızca işlemci (CPU) kullanan küçük paket ve deneme amaçlı gece sürümleri de var",
+          "example": "pip install tensorflow"
+        },
+        {
+          "purpose": "Kurulumdan sonra ilk küçük programı çalıştırma örneği",
+          "example": "Python'da tf.add(1, 2).numpy() yazıp 3 sonucunu görmek"
+        },
+        {
+          "purpose": "Kütüphanenin bütün kaynak kodu: Python arayüzü ve C++ çekirdeği",
+          "example": "Bir işlemin arka planda nasıl hesaplandığını incelemek"
+        },
+        {
+          "purpose": "Kaynaktan derleme ayarları (Bazel derleme aracıyla)",
+          "example": "TensorFlow'u kendi makinene özel derlemek"
+        },
+        {
+          "purpose": "Derleme ve sürekli test araçları",
+          "example": "Kendi değişikliğini göndermeden önce testleri çalıştırmak"
+        },
+        {
+          "purpose": "Resmi eğitimler, kurslar ve kaynak listesi",
+          "example": "Makine öğrenmesine sıfırdan başlamak için bir kurs seçmek"
+        },
+        {
+          "purpose": "Katkı kuralları ve sürüm notları",
+          "example": "Yeni sürümde neyin değiştiğini görmek"
+        }
+      ]
+    },
+    "en": {
+      "what": "Google's open-source machine learning library for training and running models",
+      "when": "You want to train an AI model on your own data or run a model that's already trained",
+      "contents": [
+        {
+          "purpose": "Install with pip; there is also a small CPU-only package and nightly builds for testing",
+          "example": "pip install tensorflow"
+        },
+        {
+          "purpose": "An example of running your first small program after installing",
+          "example": "Typing tf.add(1, 2).numpy() in Python and seeing the result 3"
+        },
+        {
+          "purpose": "All of the library's source code: the Python interface and the C++ core",
+          "example": "Looking at how an operation is computed behind the scenes"
+        },
+        {
+          "purpose": "Settings for building from source (with the Bazel build tool)",
+          "example": "Building TensorFlow specifically for your own machine"
+        },
+        {
+          "purpose": "Build and continuous testing tools",
+          "example": "Running the tests before sending your own change"
+        },
+        {
+          "purpose": "Official tutorials, courses and a resource list",
+          "example": "Picking a course to start machine learning from scratch"
+        },
+        {
+          "purpose": "Contribution rules and release notes",
+          "example": "Seeing what changed in the new release"
+        }
+      ]
+    },
+    "de": {
+      "what": "Von Google entwickelte quelloffene Bibliothek für maschinelles Lernen, mit der man Modelle trainiert und ausführt",
+      "when": "Wenn du ein KI-Modell mit deinen eigenen Daten trainieren oder ein trainiertes Modell ausführen willst",
+      "contents": [
+        {
+          "purpose": "Installation per pip; es gibt auch ein kleines Paket, das nur die CPU nutzt, und Nightly-Versionen zum Testen",
+          "example": "pip install tensorflow"
+        },
+        {
+          "purpose": "Beispiel, wie man nach der Installation das erste kleine Programm ausführt",
+          "example": "In Python tf.add(1, 2).numpy() eingeben und das Ergebnis 3 sehen"
+        },
+        {
+          "purpose": "Der gesamte Quellcode der Bibliothek: die Python-Schnittstelle und der C++-Kern",
+          "example": "Untersuchen, wie eine Operation im Hintergrund berechnet wird"
+        },
+        {
+          "purpose": "Einstellungen zum Bauen aus dem Quellcode (mit dem Build-Tool Bazel)",
+          "example": "TensorFlow speziell für deinen eigenen Rechner kompilieren"
+        },
+        {
+          "purpose": "Werkzeuge für Build und kontinuierliche Tests",
+          "example": "Vor dem Einreichen deiner Änderung die Tests laufen lassen"
+        },
+        {
+          "purpose": "Offizielle Tutorials, Kurse und Quellenliste",
+          "example": "Einen Kurs wählen, um maschinelles Lernen von null zu beginnen"
+        },
+        {
+          "purpose": "Beitragsregeln und Versionshinweise",
+          "example": "Sehen, was sich in der neuen Version geändert hat"
+        }
+      ]
+    },
+    "es": {
+      "what": "Biblioteca de aprendizaje automático de código abierto, desarrollada por Google, para entrenar y ejecutar modelos",
+      "when": "Cuando quieres entrenar un modelo de IA con tus propios datos o ejecutar un modelo ya entrenado",
+      "contents": [
+        {
+          "purpose": "Instalación con pip; también hay un paquete pequeño solo para CPU y versiones nocturnas de prueba",
+          "example": "pip install tensorflow"
+        },
+        {
+          "purpose": "Ejemplo para ejecutar el primer programita tras la instalación",
+          "example": "Escribir tf.add(1, 2).numpy() en Python y ver el resultado 3"
+        },
+        {
+          "purpose": "Todo el código fuente de la biblioteca: la interfaz de Python y el núcleo en C++",
+          "example": "Examinar cómo se calcula una operación por dentro"
+        },
+        {
+          "purpose": "Ajustes para compilar desde el código fuente (con la herramienta de compilación Bazel)",
+          "example": "Compilar TensorFlow a medida para tu propio equipo"
+        },
+        {
+          "purpose": "Herramientas de compilación y pruebas continuas",
+          "example": "Ejecutar las pruebas antes de enviar tu propio cambio"
+        },
+        {
+          "purpose": "Lista de tutoriales oficiales, cursos y recursos",
+          "example": "Elegir un curso para empezar el aprendizaje automático desde cero"
+        },
+        {
+          "purpose": "Normas de contribución y notas de versión",
+          "example": "Ver qué ha cambiado en la versión nueva"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Bibliothèque open source de machine learning développée par Google, pour entraîner et exécuter des modèles",
+      "when": "Quand tu veux entraîner un modèle d'IA avec tes propres données ou exécuter un modèle déjà entraîné",
+      "contents": [
+        {
+          "purpose": "Installation avec pip ; il existe aussi un petit paquet pour processeur (CPU) seul et des versions nightly pour les tests",
+          "example": "pip install tensorflow"
+        },
+        {
+          "purpose": "Exemple de premier petit programme à lancer après l'installation",
+          "example": "Écrire tf.add(1, 2).numpy() en Python et obtenir 3"
+        },
+        {
+          "purpose": "Tout le code source de la bibliothèque : interface Python et noyau C++",
+          "example": "Examiner comment une opération est calculée en coulisses"
+        },
+        {
+          "purpose": "Réglages de compilation depuis les sources (avec l'outil de build Bazel)",
+          "example": "Compiler TensorFlow spécialement pour ta machine"
+        },
+        {
+          "purpose": "Outils de compilation et de tests continus",
+          "example": "Lancer les tests avant d'envoyer ta propre modification"
+        },
+        {
+          "purpose": "Liste de tutoriels, cours et ressources officiels",
+          "example": "Choisir un cours pour débuter le machine learning de zéro"
+        },
+        {
+          "purpose": "Règles de contribution et notes de version",
+          "example": "Voir ce qui a changé dans la nouvelle version"
+        }
+      ]
+    },
+    "ar": {
+      "what": "مكتبة تعلّم آلي مفتوحة المصدر من Google لتدريب النماذج وتشغيلها",
+      "when": "عندما تريد تدريب نموذج ذكاء اصطناعي ببياناتك أو تشغيل نموذج مدرَّب",
+      "contents": [
+        {
+          "purpose": "التثبيت عبر pip؛ وتوجد حزمة صغيرة تستخدم المعالج (CPU) فقط وإصدارات ليلية للتجربة",
+          "example": "pip install tensorflow"
+        },
+        {
+          "purpose": "مثال لتشغيل أول برنامج صغير بعد التثبيت",
+          "example": "كتابة tf.add(1, 2).numpy() في Python ورؤية النتيجة 3"
+        },
+        {
+          "purpose": "كامل الشيفرة المصدرية للمكتبة: واجهة Python ونواة C++",
+          "example": "فحص كيف تُحسب عملية ما في الخلفية"
+        },
+        {
+          "purpose": "إعدادات البناء من المصدر (بأداة البناء Bazel)",
+          "example": "بناء TensorFlow خصيصًا لجهازك"
+        },
+        {
+          "purpose": "أدوات البناء والاختبار المستمر",
+          "example": "تشغيل الاختبارات قبل إرسال تغييرك"
+        },
+        {
+          "purpose": "دروس ودورات رسمية وقائمة مصادر",
+          "example": "اختيار دورة للبدء بالتعلّم الآلي من الصفر"
+        },
+        {
+          "purpose": "قواعد المساهمة وملاحظات الإصدارات",
+          "example": "معرفة ما تغيّر في الإصدار الجديد"
+        }
+      ]
+    }
+  }
+}

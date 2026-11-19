@@ -1,0 +1,269 @@
+{
+  "repo": "rasbt/LLMs-from-scratch",
+  "category": "learning",
+  "parts": [
+    "ch02",
+    "ch03",
+    "ch04",
+    "ch05",
+    "ch06 / ch07",
+    "appendix-A",
+    "appendix-E",
+    "setup",
+    "README › Hardware Requirements"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "PyTorch ile ChatGPT benzeri küçük bir dil modelini adım adım sıfırdan yazdıran kitabın resmi kodları",
+      "when": "Büyük dil modellerinin içeride nasıl çalıştığını kod yazarak öğrenmek istediğinde.",
+      "contents": [
+        {
+          "purpose": "Metin verisiyle çalışma: metni parçalara (token) bölme ve BPE tokenizer.",
+          "example": "BPE tokenizer'ı sıfırdan yazmak"
+        },
+        {
+          "purpose": "Dikkat (attention) mekanizmasını kodlama.",
+          "example": "Kendi self-attention katmanını yazmak"
+        },
+        {
+          "purpose": "GPT modelini sıfırdan kurma.",
+          "example": "Katmanları birleştirip ilk metni ürettirmek"
+        },
+        {
+          "purpose": "Etiketsiz veriyle ön eğitim.",
+          "example": "Küçük bir metinle modeli eğitip kaybın düşüşünü izlemek"
+        },
+        {
+          "purpose": "İnce ayar: metin sınıflandırma ve talimatlara uyan sohbet modeli.",
+          "example": "Modeli spam tespiti için ince ayarlamak"
+        },
+        {
+          "purpose": "PyTorch'a kısa giriş; çoklu GPU eğitim (DDP) örneği de içerir.",
+          "example": "`DDP-script.py` ile birden çok GPU'da eğitmek"
+        },
+        {
+          "purpose": "LoRA ile az parametreyle ince ayar.",
+          "example": "Tüm modeli eğitmeden LoRA katmanları eklemek"
+        },
+        {
+          "purpose": "Python ve paket kurulum ipuçları, isteğe bağlı Docker ortamı.",
+          "example": "Kitaptaki kütüphaneleri doğru sürümleriyle kurmak"
+        },
+        {
+          "purpose": "Ana bölümler sıradan bir dizüstünde çalışır; GPU varsa otomatik kullanılır.",
+          "example": "Kodları GPU'suz bir bilgisayarda denemek"
+        }
+      ]
+    },
+    "en": {
+      "what": "The official code for the book that walks you through building a small ChatGPT-like language model from scratch in PyTorch, step by step",
+      "when": "You want to learn how large language models work inside by writing the code",
+      "contents": [
+        {
+          "purpose": "Working with text data: splitting text into pieces (tokens) and the BPE tokenizer",
+          "example": "Writing a BPE tokenizer from scratch"
+        },
+        {
+          "purpose": "Coding the attention mechanism",
+          "example": "Writing your own self-attention layer"
+        },
+        {
+          "purpose": "Building a GPT model from scratch",
+          "example": "Putting the layers together and generating your first text"
+        },
+        {
+          "purpose": "Pretraining on unlabeled data",
+          "example": "Training the model on a small text and watching the loss fall"
+        },
+        {
+          "purpose": "Fine-tuning: text classification and a chat model that follows instructions",
+          "example": "Fine-tuning the model for spam detection"
+        },
+        {
+          "purpose": "A short introduction to PyTorch; it also includes a multi-GPU training (DDP) example",
+          "example": "Training on several GPUs with `DDP-script.py`"
+        },
+        {
+          "purpose": "Fine-tuning with few parameters using LoRA",
+          "example": "Adding LoRA layers without training the whole model"
+        },
+        {
+          "purpose": "Tips for installing Python and packages, and an optional Docker environment",
+          "example": "Installing the book's libraries at the right versions"
+        },
+        {
+          "purpose": "The main chapters run on an ordinary laptop; a GPU is used automatically if there is one",
+          "example": "Trying the code on a computer without a GPU"
+        }
+      ]
+    },
+    "de": {
+      "what": "Der offizielle Code zum Buch, in dem du ein kleines ChatGPT-ähnliches Sprachmodell mit PyTorch Schritt für Schritt von Grund auf schreibst",
+      "when": "Wenn du lernen willst, wie große Sprachmodelle innen funktionieren, indem du den Code selbst schreibst.",
+      "contents": [
+        {
+          "purpose": "Arbeit mit Textdaten: Text in Teile (Token) zerlegen und der BPE-Tokenizer.",
+          "example": "Den BPE-Tokenizer von Grund auf schreiben"
+        },
+        {
+          "purpose": "Den Aufmerksamkeitsmechanismus (Attention) programmieren.",
+          "example": "Deine eigene Self-Attention-Schicht schreiben"
+        },
+        {
+          "purpose": "Ein GPT-Modell von Grund auf aufbauen.",
+          "example": "Die Schichten zusammensetzen und den ersten Text erzeugen lassen"
+        },
+        {
+          "purpose": "Vortraining mit unbeschrifteten Daten.",
+          "example": "Das Modell mit einem kleinen Text trainieren und beobachten, wie der Verlust sinkt"
+        },
+        {
+          "purpose": "Feinabstimmung: Textklassifikation und ein Chat-Modell, das Anweisungen befolgt.",
+          "example": "Das Modell für die Spam-Erkennung feinabstimmen"
+        },
+        {
+          "purpose": "Kurze Einführung in PyTorch; enthält auch ein Beispiel für Training auf mehreren GPUs (DDP).",
+          "example": "Mit `DDP-script.py` auf mehreren GPUs trainieren"
+        },
+        {
+          "purpose": "Feinabstimmung mit wenigen Parametern per LoRA.",
+          "example": "LoRA-Schichten hinzufügen, ohne das ganze Modell zu trainieren"
+        },
+        {
+          "purpose": "Tipps zur Installation von Python und Paketen, optionale Docker-Umgebung.",
+          "example": "Die Bibliotheken des Buches in den richtigen Versionen installieren"
+        },
+        {
+          "purpose": "Die Hauptkapitel laufen auf einem normalen Laptop; eine GPU wird automatisch genutzt, falls vorhanden.",
+          "example": "Den Code auf einem Rechner ohne GPU ausprobieren"
+        }
+      ]
+    },
+    "es": {
+      "what": "Código oficial del libro que enseña a escribir paso a paso, desde cero y con PyTorch, un pequeño modelo de lenguaje parecido a ChatGPT",
+      "when": "Cuando quieres aprender escribiendo código cómo funcionan por dentro los grandes modelos de lenguaje.",
+      "contents": [
+        {
+          "purpose": "Trabajo con datos de texto: dividir el texto en fragmentos (tokens) y el tokenizador BPE.",
+          "example": "Escribir el tokenizador BPE desde cero"
+        },
+        {
+          "purpose": "Programar el mecanismo de atención (attention).",
+          "example": "Escribir tu propia capa de self-attention"
+        },
+        {
+          "purpose": "Construir el modelo GPT desde cero.",
+          "example": "Unir las capas y hacer que genere el primer texto"
+        },
+        {
+          "purpose": "Preentrenamiento con datos sin etiquetar.",
+          "example": "Entrenar el modelo con un texto pequeño y ver cómo baja la pérdida"
+        },
+        {
+          "purpose": "Ajuste fino: clasificación de texto y un modelo de chat que sigue instrucciones.",
+          "example": "Ajustar el modelo para detectar spam"
+        },
+        {
+          "purpose": "Breve introducción a PyTorch; incluye también un ejemplo de entrenamiento con varias GPU (DDP).",
+          "example": "Entrenar con varias GPU usando `DDP-script.py`"
+        },
+        {
+          "purpose": "Ajuste fino con pocos parámetros mediante LoRA.",
+          "example": "Añadir capas LoRA sin entrenar todo el modelo"
+        },
+        {
+          "purpose": "Consejos de instalación de Python y de paquetes, y un entorno Docker opcional.",
+          "example": "Instalar las bibliotecas del libro con las versiones correctas"
+        },
+        {
+          "purpose": "Los capítulos principales funcionan en un portátil normal; si hay GPU, se usa automáticamente.",
+          "example": "Probar el código en un ordenador sin GPU"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Code officiel du livre qui fait écrire pas à pas, depuis zéro avec PyTorch, un petit modèle de langage de type ChatGPT",
+      "when": "Quand tu veux apprendre en codant comment fonctionnent les grands modèles de langage de l'intérieur.",
+      "contents": [
+        {
+          "purpose": "Travail sur les données textuelles : découpage du texte en morceaux (tokens) et tokenizer BPE.",
+          "example": "Écrire un tokenizer BPE de zéro"
+        },
+        {
+          "purpose": "Coder le mécanisme d'attention (attention).",
+          "example": "Écrire ta propre couche de self-attention"
+        },
+        {
+          "purpose": "Construire un modèle GPT de zéro.",
+          "example": "Assembler les couches et générer un premier texte"
+        },
+        {
+          "purpose": "Préentraînement avec des données sans étiquettes.",
+          "example": "Entraîner le modèle sur un petit texte et suivre la baisse de la perte"
+        },
+        {
+          "purpose": "Fine-tuning : classification de texte et modèle de chat qui suit des instructions.",
+          "example": "Affiner le modèle pour la détection de spam"
+        },
+        {
+          "purpose": "Courte introduction à PyTorch ; comprend aussi un exemple d'entraînement multi-GPU (DDP).",
+          "example": "Entraîner sur plusieurs GPU avec `DDP-script.py`"
+        },
+        {
+          "purpose": "Fine-tuning avec peu de paramètres grâce à LoRA.",
+          "example": "Ajouter des couches LoRA sans entraîner tout le modèle"
+        },
+        {
+          "purpose": "Conseils d'installation de Python et des paquets, environnement Docker optionnel.",
+          "example": "Installer les bibliothèques du livre dans les bonnes versions"
+        },
+        {
+          "purpose": "Les chapitres principaux tournent sur un portable ordinaire ; un GPU est utilisé automatiquement s'il y en a un.",
+          "example": "Essayer le code sur un ordinateur sans GPU"
+        }
+      ]
+    },
+    "ar": {
+      "what": "الشيفرات الرسمية لكتاب يبني خطوة بخطوة من الصفر نموذج لغة صغيرًا شبيهًا بـ ChatGPT بـ PyTorch",
+      "when": "عندما تريد تعلّم كيف تعمل النماذج اللغوية الكبيرة من الداخل بكتابة الشيفرة",
+      "contents": [
+        {
+          "purpose": "العمل مع بيانات النص: تقسيم النص إلى رموز (tokens) ومُرمِّز BPE",
+          "example": "كتابة مُرمِّز BPE من الصفر"
+        },
+        {
+          "purpose": "برمجة آلية الانتباه (attention)",
+          "example": "كتابة طبقة self-attention الخاصة بك"
+        },
+        {
+          "purpose": "بناء نموذج GPT من الصفر",
+          "example": "جمع الطبقات وتوليد أول نص"
+        },
+        {
+          "purpose": "التدريب المسبق ببيانات غير موسومة",
+          "example": "تدريب النموذج على نص صغير ومراقبة هبوط الخسارة"
+        },
+        {
+          "purpose": "الضبط الدقيق: تصنيف النصوص ونموذج محادثة يتبع التعليمات",
+          "example": "ضبط النموذج لاكتشاف الرسائل المزعجة"
+        },
+        {
+          "purpose": "مقدمة موجزة إلى PyTorch؛ وفيها مثال تدريب على عدة GPU (DDP)",
+          "example": "التدريب على عدة GPU بـ DDP-script.py"
+        },
+        {
+          "purpose": "الضبط الدقيق بمعاملات قليلة بـ LoRA",
+          "example": "إضافة طبقات LoRA دون تدريب النموذج كله"
+        },
+        {
+          "purpose": "نصائح تثبيت Python والحزم وبيئة Docker اختيارية",
+          "example": "تثبيت مكتبات الكتاب بإصداراتها الصحيحة"
+        },
+        {
+          "purpose": "الفصول الرئيسية تعمل على حاسوب محمول عادي؛ وتُستخدم GPU تلقائيًا إن وُجدت",
+          "example": "تجربة الشيفرات على حاسوب بلا GPU"
+        }
+      ]
+    }
+  }
+}

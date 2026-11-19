@@ -1,0 +1,545 @@
+{
+  "full_name": "nexu-io/open-design",
+  "owner": "nexu-io",
+  "name": "open-design",
+  "url": "https://github.com/nexu-io/open-design",
+  "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
+  "stars": 108381,
+  "language": "TypeScript",
+  "topics": [
+    "agent-skills",
+    "ai-design",
+    "byok",
+    "claude-code-for-design",
+    "claude-design",
+    "codex-design",
+    "cursor-design",
+    "deepseek",
+    "deepseek-harness",
+    "design-systems",
+    "desktop-app",
+    "desktop-apps",
+    "dsh",
+    "dsh-plugin",
+    "figma-alternative",
+    "hermes-agent",
+    "local-first",
+    "prototyping",
+    "ui-generator",
+    "vibe-coding"
+  ],
+  "pushed_at": "2026-11-19T01:09:09Z",
+  "updated_at": "2026-11-19T06:10:23Z",
+  "default_branch": "main",
+  "homepage": "https://open-design.ai",
+  "license": "Apache-2.0",
+  "fork": false,
+  "archived": false,
+  "skills_total": 562,
+  "top_level_dirs": [
+    ".claude",
+    ".claude-plugin",
+    ".github",
+    ".looper-attachments",
+    ".vaunt",
+    "apps",
+    "assets",
+    "charts",
+    "clipper",
+    "craft",
+    "data",
+    "deploy",
+    "design-systems",
+    "design-templates",
+    "docs",
+    "e2e",
+    "figma-plugin",
+    "mocks",
+    "packages",
+    "plugins",
+    "prompt-templates",
+    "scripts",
+    "shells",
+    "skills",
+    "specs",
+    "story",
+    "templates",
+    "tools",
+    "ui-audit"
+  ],
+  "top_level_files": [
+    ".dockerignore",
+    ".gitattributes",
+    ".gitignore",
+    ".ignore",
+    ".node-version",
+    "AGENTS.md",
+    "CHANGELOG.md",
+    "CLAUDE.md",
+    "CONTEXT.md",
+    "CONTRIBUTING.md",
+    "LICENSE",
+    "MAINTAINERS.md",
+    "PRIVACY.md",
+    "QUICKSTART.md",
+    "README.md",
+    "RELEASE-NOTES-0.10.0.md",
+    "TRANSLATIONS.md",
+    "design-browser-task-handoff.md",
+    "mise.toml",
+    "package.json",
+    "pnpm-lock.yaml",
+    "pnpm-workspace.yaml",
+    "vercel.json"
+  ],
+  "readme_headings": [
+    "What is OpenDesign",
+    "Product tour",
+    "Core pages",
+    "Studio — create and refine in one project",
+    "Product videos with OpenMotion",
+    "Platform Compatibility",
+    "Demo",
+    "1 · Prototypes — web · desktop · mobile",
+    "2 · Live artifacts & dashboards",
+    "3 · Decks — magazine decks, weekly updates, pitches",
+    "4 · Images — gpt-image-2, ImageRouter, custom API",
+    "5 · Video & HyperFrames — agent-native motion graphics",
+    "Why OpenDesign",
+    "Quick start",
+    "🖥️ Download the desktop app (recommended — zero config)",
+    "🤖 Install into your coding agent (no UI)",
+    "🐳 Run with Docker",
+    "🚀 Deploy on Sealos",
+    "🧑‍💻 Run from source",
+    "A full workflow — from brief to artifact",
+    "Use OpenDesign from your coding agent",
+    "Skills and design templates",
+    "Design Systems",
+    "Plugins",
+    "What plugins can do",
+    "Using plugins",
+    "Building a plugin",
+    "Contributing a plugin",
+    "Architecture",
+    "Roadmap",
+    "Community",
+    "Contributing",
+    "🎯 Where to start (max leverage, min change)",
+    "🤖 Contributing as an agent",
+    "🏅 OpenDesign Fellow program",
+    "Maintainers",
+    "Contributors",
+    "Repository activity",
+    "Star us",
+    "References & lineage",
+    "License",
+    "OpenDesign: The 1st Collaborative AI Design Agent Workspace"
+  ],
+  "readme": "<h1 align=\"center\">OpenDesign: The 1st Collaborative AI Design Agent Workspace</h1>\n\n> ✨ **[Celebrating 100K GitHub stars with OpenDesign Go](https://open-design.ai/pricing/)** — Go credits are doubled: **$8 for your first month, with up to $120 in monthly credits for eligible Design Plan models**. Use them across 10+ models, including GPT-6 Luna, DeepSeek V4.1 Flash, GLM-5.3 Flash-X, and MiMo V2.6 Flash. All personal plans include API access for Codex, Claude Code, DSH, OpenCode, and more.\n\n<p align=\"center\">\n  <img src=\"docs/assets/readme-hero-design-agent.webp\" alt=\"OpenDesign: The 1st Collaborative AI Design Agent Workspace\" width=\"100%\" />\n</p>\n\n<p align=\"center\">\n  <a href=\"https://open-design.ai/?utm_source=github&utm_medium=referral&utm_content=readme_website\">Website</a> ·\n  <a href=\"https://open-design.ai/?utm_source=github&utm_medium=referral&utm_content=readme_download\">Download</a> ·\n  <a href=\"https://open-design.ai/cloud/?utm_source=github&utm_medium=referral&utm_content=readme_cloud\">OpenDesign Cloud</a> ·\n  <a href=\"https://discord.gg/mHAjSMV6gz\">Discord</a> ·\n  <a href=\"https://x.com/OpenDesignHQ\">Follow @OpenDesignHQ</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/nexu-io/open-design/releases\"><img alt=\"release\" src=\"https://img.shields.io/github/v/release/nexu-io/open-design?style=flat&color=blueviolet&label=release&include_prereleases&display_name=tag\" /></a>\n  <a href=\"LICENSE\"><img alt=\"license\" src=\"https://img.shields.io/badge/license-Apache%202.0-blue.svg?style=flat\" /></a>\n  <a href=\"https://discord.gg/mHAjSMV6gz\"><img alt=\"discord\" src=\"https://img.shields.io/discord/1479002485040480266?style=flat&logo=discord&logoColor=white&label=discord&color=5865F2&cacheSeconds=3600\" /></a>\n  <a href=\"QUICKSTART.md\"><img alt=\"quickstart\" src=\"https://img.shields.io/badge/quickstart-3%20commands-green?style=flat\" /></a>\n</p>\n\n<p align=\"center\"><b>English</b> · <a href=\"docs/i18n/README.es.md\">Español</a> · <a href=\"docs/i18n/README.pt-BR.md\">Português</a> · <a href=\"docs/i18n/README.de.md\">Deutsch</a> · <a href=\"docs/i18n/README.fr.md\">Français</a> · <a href=\"docs/i18n/README.zh-CN.md\">简体中文</a> · <a href=\"docs/i18n/README.zh-TW.md\">繁體中文</a> · <a href=\"docs/i18n/README.ko.md\">한국어</a> · <a href=\"docs/i18n/README.ja-JP.md\">日本語</a> · <a href=\"docs/i18n/README.ar.md\">العربية</a> · <a href=\"docs/i18n/README.ru.md\">Русский</a> · <a href=\"docs/i18n/README.uk.md\">Українська</a> · <a href=\"docs/i18n/README.tr.md\">Türkçe</a> · <a href=\"docs/i18n/README.th.md\">ภาษาไทย</a></p>\n\n---\n\n## What is OpenDesign\n\nOpenDesign is **the 1st collaborative AI design agent workspace**. Start with a brief, then use your coding agent or OpenDesign Cloud to create a prototype that follows your design system. Share it with your team for feedback, and let your agent refine it in the same project.\n\nThat workflow is open and extensible. OpenDesign is licensed under Apache 2.0 and gives teams skills, design templates, design systems, and plugins they can inspect and adapt to their own process.\n\n\n---\n\n## Product tour\n\n### Core pages\n\n<table>\n<tr>\n<td width=\"50%\" valign=\"top\">\n<a href=\"docs/screenshots/product-tour/home-workspace-2026-09-30-220844.png\"><img src=\"docs/screenshots/product-tour/home-workspace-2026-09-30-220844.png\" alt=\"OpenDesign Home page with the prototype composer and example prompts\" width=\"500\" /></a><br/>\n<sub><b>Home</b> — start with a brief or an example.</sub>\n</td>\n<td width=\"50%\" valign=\"top\">\n<a href=\"docs/screenshots/product-tour/all-projects-2026-09-30-220900.webp\"><img src=\"docs/screenshots/product-tour/all-projects-2026-09-30-220900.webp\" alt=\"OpenDesign All projects page showing recent design systems, media, and prototypes\" width=\"500\" /></a><br/>\n<sub><b>All projects</b> — revisit design systems, media, and prototypes.</sub>\n</td>\n</tr>\n<tr>\n<td width=\"50%\" valign=\"top\">\n<a href=\"docs/screenshots/product-tour/design-systems-stripe-2026-09-30-220910.png\"><img src=\"docs/screenshots/product-tour/design-systems-stripe-2026-09-30-220910.png\" alt=\"OpenDesign Design systems page showing the Stripe brand identity, logo, and typography\" width=\"500\" /></a><br/>\n<sub><b>Design Systems</b> — inspect brand assets and refine them with an agent.</sub>\n</td>\n<td width=\"50%\" valign=\"top\">\n<a href=\"docs/screenshots/product-tour/plugins-skills-2026-09-30-220917.png\"><img src=\"docs/screenshots/product-tour/plugins-skills-2026-09-30-220917.png\" alt=\"OpenDesign Plugins page showing official skills, categories, and search\" width=\"500\" /></a><br/>\n<sub><b>Plugins</b> — find skills and launch them with <code>Try it</code>.</sub>\n</td>\n</tr>\n</table>\n\n### Studio — create and refine in one project\n\n<table>\n<tr>\n<td width=\"50%\" valign=\"top\">\n<img src=\"docs/screenshots/product-tour/studio-prototype-2026.webp\" alt=\"Website prototype with live preview and agent conversation in OpenDesign Studio\" /><br/>\n<sub><b>Prototype</b> — build and refine interactive web experiences with your agent and live preview.</sub>\n</td>\n<td width=\"50%\" valign=\"top\">\n<img src=\"docs/screenshots/product-tour/studio-slides-2026.png\" alt=\"Swiss Grid presentation in OpenDesign Studio with slide thumbnails and speaker notes\" /><br/>\n<sub><b>Slides</b> — create decks, review slides and speaker notes, and export when ready.</sub>\n</td>\n</tr>\n<tr>\n<td width=\"50%\" valign=\"top\">\n<img src=\"docs/screenshots/product-tour/studio-image-2026.webp\" alt=\"Generated fashion portrait preview in OpenDesign Studio\" /><br/>\n<sub><b>Image</b> — generate visual assets from the conversation, inspect the result, then download or open it.</sub>\n</td>\n<td width=\"50%\" valign=\"top\">\n<a href=\"docs/screenshots/product-tour/studio-hyperframes-2026.mp4\"><img src=\"docs/screenshots/product-tour/studio-hyperframes-poster-2026.png\" alt=\"OpenDesign HyperFrames editor showing the One brief, Every deliverable motion graphic\" /></a><br/>\n<sub><b>HyperFrames</b> — create motion graphics with your agent and export to MP4. <a href=\"docs/screenshots/product-tour/studio-hyperframes-2026.mp4\">Watch the video</a>.</sub>\n</td>\n</tr>\n</table>\n\n---\n\n<!-- motion-template-library:start -->\n## Product videos with OpenMotion\n\nFind a visual starting point for a product launch, feature demo, brand story, or milestone. Browse selected motion references and adaptation guides, copy a brief into your agent, and bring your own message, brand, and assets.\n\nReview and refine the generated project, then reuse it for your next release, campaign, or update.\n\n[Explore motion references and start creating →](docs/motion-templates/README.md)\n<!-- motion-template-library:end -->\n\n---\n\n## Platform Compatibility\n\n> OpenDesign connects to mainstream coding agents in two ways: **skills, CLI, and MCP** for agents that consume OD, plus **native runtime adapters** for agents that OD launches directly. DeepSeek Harness is a first-class native runtime through the official `dsh` CLI, with structured streaming, model discovery, cancellation, and session resume.\n\n| Coding agent / platform &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Status &nbsp;&nbsp; | Quick setup &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |\n|---|:---:|---|\n| [Claude Code](https://docs.anthropic.com/en/docs/claude-code) | ✅ Supported | `od mcp install claude` |\n| [Claude Desktop](https://claude.ai/download) | ✅ Supported¹ | `od mcp install claude-desktop` |\n| [Codex CLI](https://github.com/openai/codex) | ✅ Supported | `od mcp install codex` |\n| [DeepSeek Reasonix](https://github.com/esengine/DeepSeek-Reasonix) | ✅ Supported | `od mcp install reasonix` |\n| [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) | ✅ Native runtime | `od agent setup deepseek-harness` |\n| [Raven](https://github.com/EverMind-AI/Raven) | ✅ Supported | `od mcp install raven` |\n| [Cursor](https://www.cursor.com/cli) | ✅ Supported | `od mcp install cursor` |\n| [VS Code + GitHub Copilot](https://github.com/features/copilot) | ✅ Supported | `od mcp install copilot` |\n| [GitHub Copilot CLI](https://github.com/features/copilot/cli) | ✅ Supported | `od mcp install copilot` |\n| [OpenCode](https://opencode.ai/) | ✅ Supported | `od mcp install opencode` |\n| [OpenClaw](https://github.com/openclaw/openclaw) | ✅ Supported | `od mcp install openclaw` |\n| [Antigravity](https://antigravity.google) | ✅ Supported | `od mcp install antigravity` |\n| [Cline](https://github.com/cline/cline) | ✅ Supported | `od mcp install cline` |\n| [Trae](https://www.trae.ai/) | ✅ Supported | `od mcp install trae` |\n| [Kimi CLI](https://github.com/MoonshotAI/kimi-cli) | ✅ Supported | `od mcp install kimi` |\n| [Kiro](https://kiro.dev) | ✅ Supported | `od mcp install kiro` |\n| [Pi Agent](https://github.com/badlogic/pi-mono) | ✅ Supported | `od mcp install pi` |\n| [Mistral Vibe CLI](https://github.com/mistralai/mistral-vibe) | ✅ Supported | `od mcp install vibe` |\n| [Hermes Agent](https://github.com/nousresearch/hermes-agent) | ✅ Supported | `od mcp install hermes` |\n\nFor DeepSeek Harness, install the official `dsh` CLI first, then select it in OpenDesign or run `od agent setup deepseek-harness` to install/repair OD's connection component. For MCP integrations: `od mcp install <agent> --print` for a dry-run preview · `--uninstall` to remove · full list with `od mcp install --help`.\n\n¹ Automatic MCP configuration for Claude Desktop is currently supported on macOS and Windows only.\n\n<p align=\"center\">\n  <img src=\"https://repo-assets.open-design.ai/resources/images/coding-agents.png\" alt=\"The 26 coding-agent CLIs OpenDesign supports — DeepSeek Harness · Claude Code · Codex · OpenCode · Hermes · Antigravity · Vela · Grok Build · Kimi · Cursor Agent · Qwen · Qoder · GitHub Copilot · Pi · Kiro · Kilo · Mistral Vibe · DeepSeek · Reasonix · Aider · Amp · CodeBuddy · Mimo · AtomCode · Devin · Trae\" width=\"100%\" />\n</p>\n\n**No CLI installed?** The BYOK proxy at `POST /api/proxy/{anthropic,openai,azure,google,ollama,senseaudio}/stream` gives you the same loop (no process spawn) — paste `baseUrl` + `apiKey` + `model`, with presets for OpenAI, Atlas Cloud, Anthropic, Azure OpenAI, Google Gemini, Ollama, LM Studio, vLLM, or any OpenAI-compatible endpoint. Atlas Cloud uses `https://api.atlascloud.ai/v1` with your own key and OpenAI-compatible model ids such as `qwen/qwen3.5-flash`. Per-target SSRF protection blocks internal IPs / link-local / CGNAT at the daemon edge.\n\nRuntime definitions live in [`apps/daemon/src/runtimes/defs/`](apps/daemon/src/runtimes/defs/), with registration and shared stream handling under [`apps/daemon/src/runtimes/`](apps/daemon/src/runtimes/). See [`docs/agent-adapters.md`](docs/agent-adapters.md) for the adapter contract.\n\n---\n\n## Demo\n\nFour core product categories, all rendered by a coding agent running on your laptop. Click a thumbnail to see the real example.\n\n### 1 · Prototypes — web · desktop · mobile\n\nThe default output surface. Single-page HTML artifacts that read your `DESIGN.md` and render in a sandboxed iframe.\n\n<table>\n<tr>\n<td width=\"50%\" valign=\"top\">\n<img src=\"docs/screenshots/skills/dating-web.png\" alt=\"Web prototype dating-web\" /><br/>\n<sub><b>Web prototype</b> — an editorial dashboard with scrollbars, KPIs, and charts. Rendered straight from <code>design-templates/dating-web/</code>.</sub>\n</td>\n<td width=\"50%\" valign=\"top\">\n<img src=\"docs/screenshots/skills/gamified-app.png\" alt=\"Gamified app\" /><br/>\n<sub><b>Mobile app prototype</b> — a three-screen gamified flow with XP ribbons and quest detail. Hand off straight to Cursor / Codex / Claude Code to turn into React/Next/Vue.</sub>\n</td>\n</tr>\n</table>\n\n### 2 · Live artifacts & dashboards\n\nLive dashboards, decision rooms, KPI walls — single-page artifacts that pull data through a tweaks panel and stay editable in place.\n\n<table>\n<tr>\n<td width=\"50%\" valign=\"top\">\n<img src=\"docs/screenshots/skills/live-dashboard.png\" alt=\"Live dashboard\" /><br/>\n<sub><b>Live dashboard</b> — an editable KPI wall whose tweaks panel surfaces the parameters worth nudging. The agent emits a manifest, and the iframe re-renders without a reload.</sub>\n</td>\n<td width=\"50%\" valign=\"top\">\n<img src=\"docs/screenshots/skills/research-decision-room.png\" alt=\"Decision room\" /><br/>\n<sub><b>Decision room</b> — a multi-source briefing artifact for product / research / ops meetings.</sub>\n</td>\n</tr>\n<tr>\n<td width=\"50%\" valign=\"top\">\n<img src=\"docs/screenshots/skills/github-dashboard.png\" alt=\"GitHub dashboard\" /><br/>\n<sub><b>GitHub-style dashboard</b> — repo metrics presented as a live artifact.</sub>\n</td>\n<td width=\"50%\" valign=\"top\">\n<img src=\"docs/screenshots/skills/flowai-live-dashboard-template.png\" alt=\"Flow live dashboard\" /><br/>\n<sub><b>Flow live-dashboard template</b> — a domain-specific KPI template, branded through the active <code>DESIGN.md</code>.</sub>\n</td>\n</tr>\n</table>\n\n### 3 · Decks — magazine decks, weekly updates, pitches\n\n<table>\n<tr>\n<td width=\"50%\" valign=\"top\">\n<img src=\"docs/screenshots/07-magazine-deck.png\" alt=\"Magazine deck (guizang-ppt)\" /><br/>\n<sub><b>Deck mode (guizang-ppt)</b> — magazine layouts, WebGL hero, P0/P1/P2 checklists. Bundled verbatim from <a href=\"https://github.com/op7418/guizang-ppt-skill\"><code>op7418/guizang-ppt-skill</code></a> with its original license preserved.</sub>\n</td>\n<td width=\"50%\" valign=\"top\">\n<img src=\"docs/screenshots/skills/deck-swiss-international.png\" alt=\"Swiss deck\" /><br/>\n<sub><b>Swiss International-style deck</b> — grid-anchored, monochrome accents. One of <b>15 deck templates</b> and <b>36 themes</b> under <code>design-templates/html-ppt-*/</code>.</sub>\n</td>\n</tr>\n</table>\n\nEvery deck exports to **HTML** (single file, inlined assets), **PDF** (browser print, deck-aware), **PPTX** (agent-driven skill), **ZIP** (archive), or **Markdown**.\n\n### 4 · Images — `gpt-image-2`, ImageRouter, custom API\n\n<table>\n<tr>\n<td width=\"20%\" valign=\"top\"><img src=\"https://cms-assets.youmind.com/media/1776662673014_nf0taw_HGRMNDybsAAGG88.jpg\" alt=\"Illustrated city food map\" /><br/><sub><b>Illustrated city food map</b><br/>Hand-drawn editorial travel poster</sub></td>\n<td width=\"20%\" valign=\"top\"><img src=\"https://cms-assets.youmind.com/media/1777453149026_gd2k50_HHCSvymboAAVscc.jpg\" alt=\"Cinematic elevator scene\" /><br/><sub><b>Cinematic elevator scene</b><br/>Single-frame editorial still</sub></td>\n<td width=\"20%\" valign=\"top\"><img src=\"https://cms-assets.youmind.com/media/1777453164993_mt5b69_HHDoWfeaUAEA6Vt.jpg\" alt=\"Cyberpunk anime portrait\" /><br/><sub><b>Cyberpunk portrait</b><br/>Profile avatar — neon face text</sub></td>\n<td width=\"20%\" valign=\"top\"><img src=\"https://cms-assets.youmind.com/media/1776661968404_8a5flm_HGQc_KOaMAA2vt0.jpg\" alt=\"3D stone staircase evolution\" /><br/><sub><b>3D stone staircase</b><br/>Hewn-stone infographic</sub></td>\n<td width=\"20%\" valign=\"top\"><img src=\"https://cms-assets.youmind.com/media/1777453184257_vb9hvl_HG9tAkOa4AAuRrn.jpg\" alt=\"Glamorous portrait\" /><br/><sub><b>Glamorous portrait</b><br/>Editorial studio shot</sub></td>\n</tr>\n</table>\n\n**93 ready-to-replicate prompts** live in [`prompt-templates/`](prompt-templates/) — preview thumbnails, full prompt body, target model, aspect ratio, and source attribution. One click drops a brief into the composer.\n\n### 5 · Video & HyperFrames — agent-native motion graphics\n\n**[HyperFrames][hyperframes]** is HeyGen's open-source, agent-native video framework, integrated as a first-class citizen in OpenDesign. The agent writes HTML + CSS + GSAP, and HyperFrames renders it to a deterministic MP4 via headless Chrome + FFmpeg. Pair it with **Seedance 2.0** for cinematic t2v / i2v, **Veo 3 / Sora 2 / Kling 2** for routed model variants, and **Suno v5 / Lyria 2** for the audio layer.\n\n<table>\n<tr>\n<td width=\"25%\" valign=\"top\"><a href=\"prompt-templates/video/hyperframes-saas-product-promo-30s.json\"><img src=\"https://static.heygen.ai/hyperframes-oss/docs/images/catalog/blocks/app-showcase.png\" alt=\"SaaS promo\" /></a><br/><sub><b>30s SaaS product promo</b> · 16:9 · UI 3D reveals</sub></td>\n<td width=\"25%\" valign=\"top\"><a href=\"prompt-templates/video/hyperframes-tiktok-karaoke-talking-head.json\"><img src=\"https://static.heygen.ai/hyperframes-oss/docs/images/catalog/blocks/tiktok-follow.png\" alt=\"TikTok karaoke\" /></a><br/><sub><b>TikTok karaoke talking-head</b> · 9:16 · TTS + word-synced captions</sub></td>\n<td width=\"25%\" valign=\"top\"><a href=\"prompt-templates/video/hyperframes-brand-sizzle-reel.json\"><img src=\"https://static.heygen.ai/hyperframes-oss/docs/images/catalog/blocks/logo-outro.png\" alt=\"Brand sizzle reel\" /></a><br/><sub><b>30s brand sizzle reel</b> · 16:9 · audio-reactive kinetic type</sub></td>\n<td width=\"25%\" valign=\"top\"><a href=\"prompt-templates/video/hyperframes-data-bar-chart-race.json\"><img src=\"https://static.heygen.ai/hyperframes-oss/docs/images/catalog/blocks/data-chart.png\" alt=\"Bar chart race\" /></a><br/><sub><b>Bar chart race</b> · 16:9 · NYT-style data infographic</sub></td>\n</tr>\n<tr>\n<td width=\"25%\" valign=\"top\"><a href=\"prompt-templates/video/hyperframes-flight-map-route.json\"><img src=\"https://static.heygen.ai/hyperframes-oss/docs/images/catalog/blocks/nyc-paris-flight.png\" alt=\"Flight map\" /></a><br/><sub><b>Flight map</b> · 16:9 · Apple-style route reveal</sub></td>\n<td width=\"25%\" valign=\"top\"><a href=\"prompt-templates/video/hyperframes-logo-outro-cinematic.json\"><img src=\"https://static.heygen.ai/hyperframes-oss/docs/images/catalog/blocks/logo-outro.png\" alt=\"Logo outro\" /></a><br/><sub><b>4s cinematic logo outro</b> · 16:9 · piece-by-piece assembly + bloom</sub></td>\n<td width=\"25%\" valign=\"top\"><a href=\"prompt-templates/video/hyperframes-money-counter-hype.json\"><img src=\"https://static.heygen.ai/hyperframes-oss/docs/images/catalog/blocks/apple-money-count.png\" alt=\"Money counter\" /></a><br/><sub><b>$0 → $10K money counter</b> · 9:16 · Apple-style hype</sub></td>\n<td width=\"25%\" valign=\"top\"><a href=\"prompt-templates/video/hyperframes-website-to-video-promo.json\"><img src=\"https://static.heygen.ai/hyperframes-oss/docs/images/catalog/blocks/instagram-follow.png\" alt=\"Website to video\" /></a><br/><sub><b>Website-to-video</b> · 16:9 · captures the site at 3 viewports</sub></td>\n</tr>\n</table>\n\n11 HyperFrames templates + 39 Seedance prompts ship with the repo. Catalog thumbnails © HeyGen; the framework is Apache-2.0. The OD-specific render workflow (composition cache, sandbox-exec workaround, MP4-as-chip) is detailed in [`design-templates/hyperframes/`](design-templates/hyperframes/).\n\n[hyperframes]: https://github.com/heygen-com/hyperframes\n\n---\n\n## Why OpenDesign\n\n- 🤖 **Agent-native, model-agnostic.** We don't ship an agent. The `claude` / `codex` / `cursor-agent` / `copilot` / `hermes` / `kimi` already on your `PATH` are the design engine. Swap with one click.\n- 🧠 **Brand-grade by default.** Every render reads the active package's `DESIGN.md` as the core brand contract. 151 design-system packages ship with the repo; legacy packages may be `DESIGN.md`-only, while newer packages can add `manifest.json`, `tokens.css`, components, assets, and provenance. Drop a folder in, the picker finds it.\n- 🖥️ **Local-first, BYOK at every layer.** Native desktop apps for macOS (Apple Silicon + Intel) and Windows (x64). Linux desktop users can currently run OpenDesign [from source](#-run-from-source); the latest official release does not include a prebuilt Linux artifact. Product analytics and session replay are consent-gated; scrubbed safety and reliability telemetry is always on. Before describing daemon data paths, contributors and operators MUST read `AGENTS.md` → **Daemon data directory contract**. This README MUST NOT restate it.\n- 🌍 **Composable on four planes.** **Plugins** carry runnable workflows · functional **skills** carry agent behavior · **design templates** carry rendering blueprints · **design systems** carry the brand. All four use portable, versionable directories that anyone can author and publish.\n- 🔁 **Refresh an existing codebase.** Hand a `git` repo + `DESIGN.md` to the agent and it refactors your real components to the brand spec.\n- 🔒 **Privacy by conviction.** Projects can run locally or in your own deployment. Cloud model and OpenDesi",
+  "skills": [
+    {
+      "path": ".claude/skills/od-contribute/SKILL.md",
+      "name": "od-contribute",
+      "description": "One-click contribution flow for OpenDesign (nexu-io/open-design) — even for non-coders. Pick one of four cards (ship a Skill or Design System you made with OD; translate docs; fix a typo / write a blog; report a bug), the agent validates and opens a PR (or issue) for you. Trigger words contribute to open design, ship my OD skill, ship my OD design system, translate OD docs, report an OD bug, od-co"
+    },
+    {
+      "path": "apps/daemon/tests/fixtures/plugin-fixtures/sample-plugin/SKILL.md",
+      "name": "sample-plugin",
+      "description": "Phase 1 sample plugin synthesizing a SKILL.md frontmatter for backwards-compat tests."
+    },
+    {
+      "path": "design-templates/aster-atelier/SKILL.md",
+      "name": "aster-atelier",
+      "description": "Use this template when the user wants an artistic creative-studio website with classical imagery, cobalt skies, elegant serif typography and cinematic scrolling."
+    },
+    {
+      "path": "design-templates/audio-jingle/SKILL.md",
+      "name": "audio-jingle",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/blog-post/SKILL.md",
+      "name": "blog-post",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/clinical-case-report/SKILL.md",
+      "name": "clinical-case-report",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/contact-widget/SKILL.md",
+      "name": "contact-widget",
+      "description": "Self-contained floating chat widget with welcome screen, social links, meeting button, and message input. Single HTML file, zero dependencies."
+    },
+    {
+      "path": "design-templates/critique/SKILL.md",
+      "name": "critique",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/dashboard/SKILL.md",
+      "name": "dashboard",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/dating-web/SKILL.md",
+      "name": "dating-web",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/dcf-valuation/SKILL.md",
+      "name": "dcf-valuation",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/digital-eguide/SKILL.md",
+      "name": "digital-eguide",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/docs-page/SKILL.md",
+      "name": "docs-page",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/email-marketing/SKILL.md",
+      "name": "email-marketing",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/eng-runbook/SKILL.md",
+      "name": "eng-runbook",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/finance-report/SKILL.md",
+      "name": "finance-report",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/flowai-live-dashboard-template/SKILL.md",
+      "name": "flowai-live-dashboard-template",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/gamified-app/SKILL.md",
+      "name": "gamified-app",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/github-dashboard/SKILL.md",
+      "name": "github-dashboard",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/guizang-ppt/SKILL.md",
+      "name": "magazine-web-ppt",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/hr-onboarding/SKILL.md",
+      "name": "hr-onboarding",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/html-ppt-course-module/SKILL.md",
+      "name": "html-ppt-course-module",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/html-ppt-graphify-dark-graph/SKILL.md",
+      "name": "html-ppt-graphify-dark-graph",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/html-ppt-hermes-cyber-terminal/SKILL.md",
+      "name": "html-ppt-hermes-cyber-terminal",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/html-ppt-knowledge-arch-blueprint/SKILL.md",
+      "name": "html-ppt-knowledge-arch-blueprint",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/html-ppt-obsidian-claude-gradient/SKILL.md",
+      "name": "html-ppt-obsidian-claude-gradient",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/html-ppt-pitch-deck/SKILL.md",
+      "name": "html-ppt-pitch-deck",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/html-ppt-presenter-mode-reveal/SKILL.md",
+      "name": "html-ppt-presenter-mode",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/html-ppt-product-launch/SKILL.md",
+      "name": "html-ppt-product-launch",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/html-ppt-taste-brutalist/SKILL.md",
+      "name": "html-ppt-taste-brutalist",
+      "description": "16:9 HTML deck in tactical-telemetry / CRT-terminal taste. Deactivated-CRT charcoal slides, white-phosphor monospace, hazard-red accent, scanline overlay, ASCII syntax, density over decoration. Distilled from Leonxlnx/taste-skill `brutalist-skill` (Tactical Telemetry mode)."
+    },
+    {
+      "path": "design-templates/html-ppt-taste-editorial/SKILL.md",
+      "name": "html-ppt-taste-editorial",
+      "description": "16:9 HTML deck in editorial-minimalist taste. Warm cream slides, serif display + grotesque body, hairline rules, monospace meta, generous macro-whitespace, one accent. Distilled from Leonxlnx/taste-skill `minimalist-skill`."
+    },
+    {
+      "path": "design-templates/html-ppt-tech-sharing/SKILL.md",
+      "name": "html-ppt-tech-sharing",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/html-ppt-testing-safety-alert/SKILL.md",
+      "name": "html-ppt-testing-safety-alert",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/html-ppt-weekly-report/SKILL.md",
+      "name": "html-ppt-weekly-report",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/html-ppt-xhs-pastel-card/SKILL.md",
+      "name": "html-ppt-xhs-pastel-card",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/html-ppt-xhs-white-editorial/SKILL.md",
+      "name": "html-ppt-xhs-white-editorial",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/html-ppt-zhangzara-8-bit-orbit/SKILL.md",
+      "name": "html-ppt-zhangzara-8-bit-orbit",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/html-ppt-zhangzara-biennale-yellow/SKILL.md",
+      "name": "html-ppt-zhangzara-biennale-yellow",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/html-ppt-zhangzara-block-frame/SKILL.md",
+      "name": "html-ppt-zhangzara-block-frame",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/html-ppt-zhangzara-blue-professional/SKILL.md",
+      "name": "html-ppt-zhangzara-blue-professional",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/html-ppt-zhangzara-bold-poster/SKILL.md",
+      "name": "html-ppt-zhangzara-bold-poster",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/html-ppt-zhangzara-broadside/SKILL.md",
+      "name": "html-ppt-zhangzara-broadside",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/html-ppt-zhangzara-capsule/SKILL.md",
+      "name": "html-ppt-zhangzara-capsule",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/html-ppt-zhangzara-cartesian/SKILL.md",
+      "name": "html-ppt-zhangzara-cartesian",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/html-ppt-zhangzara-cobalt-grid/SKILL.md",
+      "name": "html-ppt-zhangzara-cobalt-grid",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/html-ppt-zhangzara-coral/SKILL.md",
+      "name": "html-ppt-zhangzara-coral",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/html-ppt-zhangzara-creative-mode/SKILL.md",
+      "name": "html-ppt-zhangzara-creative-mode",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/html-ppt-zhangzara-daisy-days/SKILL.md",
+      "name": "html-ppt-zhangzara-daisy-days",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/html-ppt-zhangzara-editorial-tri-tone/SKILL.md",
+      "name": "html-ppt-zhangzara-editorial-tri-tone",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/html-ppt-zhangzara-grove/SKILL.md",
+      "name": "html-ppt-zhangzara-grove",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/html-ppt-zhangzara-long-table/SKILL.md",
+      "name": "html-ppt-zhangzara-long-table",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/html-ppt-zhangzara-mat/SKILL.md",
+      "name": "html-ppt-zhangzara-mat",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/html-ppt-zhangzara-monochrome/SKILL.md",
+      "name": "html-ppt-zhangzara-monochrome",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/html-ppt-zhangzara-neo-grid-bold/SKILL.md",
+      "name": "html-ppt-zhangzara-neo-grid-bold",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/html-ppt-zhangzara-peoples-platform/SKILL.md",
+      "name": "html-ppt-zhangzara-peoples-platform",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/html-ppt-zhangzara-pin-and-paper/SKILL.md",
+      "name": "html-ppt-zhangzara-pin-and-paper",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/html-ppt-zhangzara-pink-script/SKILL.md",
+      "name": "html-ppt-zhangzara-pink-script",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/html-ppt-zhangzara-playful/SKILL.md",
+      "name": "html-ppt-zhangzara-playful",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/html-ppt-zhangzara-raw-grid/SKILL.md",
+      "name": "html-ppt-zhangzara-raw-grid",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/html-ppt-zhangzara-retro-windows/SKILL.md",
+      "name": "html-ppt-zhangzara-retro-windows",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/html-ppt-zhangzara-retro-zine/SKILL.md",
+      "name": "html-ppt-zhangzara-retro-zine",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/html-ppt-zhangzara-sakura-chroma/SKILL.md",
+      "name": "html-ppt-zhangzara-sakura-chroma",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/html-ppt-zhangzara-scatterbrain/SKILL.md",
+      "name": "html-ppt-zhangzara-scatterbrain",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/html-ppt-zhangzara-signal/SKILL.md",
+      "name": "html-ppt-zhangzara-signal",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/html-ppt-zhangzara-soft-editorial/SKILL.md",
+      "name": "html-ppt-zhangzara-soft-editorial",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/html-ppt-zhangzara-stencil-tablet/SKILL.md",
+      "name": "html-ppt-zhangzara-stencil-tablet",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/html-ppt-zhangzara-studio/SKILL.md",
+      "name": "html-ppt-zhangzara-studio",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/html-ppt-zhangzara-vellum/SKILL.md",
+      "name": "html-ppt-zhangzara-vellum",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/html-ppt/SKILL.md",
+      "name": "html-ppt",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/hyperframes/SKILL.md",
+      "name": "hyperframes",
+      "description": "Create video compositions, animations, title cards, overlays, captions, voiceovers, audio-reactive visuals, and scene transitions in HyperFrames HTML. Use when asked to build any HTML-based video content, add captions or subtitles synced to audio, generate text-to-speech narration, create audio-reactive animation (beat sync, glow, pulse driven by music), add animated text highlighting (marker swee"
+    },
+    {
+      "path": "design-templates/ib-pitch-book/SKILL.md",
+      "name": "ib-pitch-book",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/image-poster/SKILL.md",
+      "name": "image-poster",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/invoice/SKILL.md",
+      "name": "invoice",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/kami-deck/SKILL.md",
+      "name": "kami-deck",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/kami-landing/SKILL.md",
+      "name": "kami-landing",
+      "description": ">"
+    },
+    {
+      "path": "design-templates/kanban-board/SKILL.md",
+      "name": "kanban-board",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/last30days/SKILL.md",
+      "name": "last30days",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/live-artifact/SKILL.md",
+      "name": "live-artifact",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/live-dashboard/SKILL.md",
+      "name": "live-dashboard",
+      "description": "|"
+    },
+    {
+      "path": "design-templates/magazine-poster/SKILL.md",
+      "name": "magazine-poster",
+      "description": "|"
+    }
+  ],
+  "hash_readme": "5d524a3413820fe2",
+  "hash_tree": "05a3b1e7c4e6d756",
+  "fetched_at": "2026-11-19T06:21:49Z"
+}

@@ -1,0 +1,244 @@
+{
+  "repo": "microsoft/markitdown",
+  "category": "rag",
+  "parts": [
+    "README › Command-Line",
+    "README › Python API",
+    "packages",
+    "README › Optional Dependencies",
+    "README › Plugins / markitdown-ocr Plugin",
+    "README › Azure Document Intelligence",
+    "Dockerfile",
+    "README › Security Considerations"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "PDF, Word, Excel, PowerPoint, resim, ses ve HTML gibi dosyaları yapay zekâ için Markdown'a çeviren Python aracı",
+      "when": "Bir belgeyi yapay zekâya vermeden önce başlık ve tablolarını koruyarak düz metne dönüştürmek istediğinde",
+      "contents": [
+        {
+          "purpose": "Komut satırından tek dosyayı Markdown'a çevirme",
+          "example": "markitdown dosya.pdf -o dosya.md"
+        },
+        {
+          "purpose": "Python kodundan dönüştürme",
+          "example": "MarkItDown().convert(\"rapor.xlsx\") ile tabloyu metne çevirmek"
+        },
+        {
+          "purpose": "Ana araç, MCP sunucusu (markitdown-mcp) ve örnek eklenti paketleri",
+          "example": "Claude'un bir Word dosyasını MCP üzerinden okuması"
+        },
+        {
+          "purpose": "Yalnızca ihtiyacın olan dosya türleri için ek paket kurma",
+          "example": "pip install 'markitdown[pdf, docx]'"
+        },
+        {
+          "purpose": "Ek dönüştürücüler; OCR eklentisi PDF ve Office dosyalarındaki resimlerden yazıyı çıkarır",
+          "example": "Taranmış bir PDF'teki yazıyı metne dökmek"
+        },
+        {
+          "purpose": "Zor belgeler için Microsoft'un bulut belge okuma hizmetini kullanma",
+          "example": "Karışık düzenli faturalardan daha doğru metin almak"
+        },
+        {
+          "purpose": "Python kurmadan Docker ile çalıştırma",
+          "example": "docker run --rm -i markitdown:latest < dosya.pdf > dosya.md"
+        },
+        {
+          "purpose": "Güvenilmeyen dosya ve adreslerle çalışırken dikkat edilecekler",
+          "example": "Dışarıdan yüklenen dosyaları dönüştüren bir servis kurmadan önce okumak"
+        }
+      ]
+    },
+    "en": {
+      "what": "A Python tool that converts files such as PDF, Word, Excel, PowerPoint, images, audio and HTML into Markdown for AI",
+      "when": "You want to turn a document into plain text that keeps its headings and tables before giving it to an AI",
+      "contents": [
+        {
+          "purpose": "Converting a single file to Markdown from the command line",
+          "example": "markitdown dosya.pdf -o dosya.md"
+        },
+        {
+          "purpose": "Converting from Python code",
+          "example": "Turning a spreadsheet into text with MarkItDown().convert(\"rapor.xlsx\")"
+        },
+        {
+          "purpose": "The main tool, the MCP server (markitdown-mcp) and sample plugin packages",
+          "example": "Having Claude read a Word file over MCP"
+        },
+        {
+          "purpose": "Installing extra packages only for the file types you need",
+          "example": "pip install 'markitdown[pdf, docx]'"
+        },
+        {
+          "purpose": "Extra converters; the OCR plugin pulls text out of images inside PDF and Office files",
+          "example": "Turning the text of a scanned PDF into plain text"
+        },
+        {
+          "purpose": "Using Microsoft's cloud document reading service for difficult documents",
+          "example": "Getting more accurate text from invoices with messy layouts"
+        },
+        {
+          "purpose": "Running it with Docker without installing Python",
+          "example": "docker run --rm -i markitdown:latest < dosya.pdf > dosya.md"
+        },
+        {
+          "purpose": "Things to watch out for when working with untrusted files and addresses",
+          "example": "Reading it before building a service that converts files uploaded from outside"
+        }
+      ]
+    },
+    "de": {
+      "what": "Python-Tool, das Dateien wie PDF, Word, Excel, PowerPoint, Bilder, Audio und HTML für KI in Markdown umwandelt",
+      "when": "Wenn du ein Dokument vor der Übergabe an eine KI in Klartext umwandeln willst und dabei Überschriften und Tabellen erhalten bleiben sollen",
+      "contents": [
+        {
+          "purpose": "Eine einzelne Datei über die Kommandozeile in Markdown umwandeln",
+          "example": "markitdown dokument.pdf -o dokument.md"
+        },
+        {
+          "purpose": "Umwandlung aus Python-Code",
+          "example": "Mit MarkItDown().convert(\"bericht.xlsx\") eine Tabelle in Text umwandeln"
+        },
+        {
+          "purpose": "Hauptwerkzeug, MCP-Server (markitdown-mcp) und Beispiel-Plugin-Pakete",
+          "example": "Claude eine Word-Datei über MCP lesen lassen"
+        },
+        {
+          "purpose": "Zusatzpakete nur für die Dateitypen installieren, die du brauchst",
+          "example": "pip install 'markitdown[pdf, docx]'"
+        },
+        {
+          "purpose": "Zusätzliche Konverter; das OCR-Plugin liest Text aus Bildern in PDF- und Office-Dateien aus",
+          "example": "Den Text aus einem eingescannten PDF in Text umwandeln"
+        },
+        {
+          "purpose": "Den Cloud-Dienst von Microsoft zum Lesen schwieriger Dokumente nutzen",
+          "example": "Aus Rechnungen mit unübersichtlichem Layout genaueren Text erhalten"
+        },
+        {
+          "purpose": "Ausführung mit Docker, ohne Python zu installieren",
+          "example": "docker run --rm -i markitdown:latest < dokument.pdf > dokument.md"
+        },
+        {
+          "purpose": "Hinweise zum Umgang mit nicht vertrauenswürdigen Dateien und Adressen",
+          "example": "Vorher lesen, bevor du einen Dienst aufsetzt, der hochgeladene Dateien von außen umwandelt"
+        }
+      ]
+    },
+    "es": {
+      "what": "Herramienta de Python que convierte a Markdown, para la IA, archivos como PDF, Word, Excel, PowerPoint, imágenes, audio y HTML",
+      "when": "Cuando quieres pasar un documento a texto plano conservando títulos y tablas antes de dárselo a una IA",
+      "contents": [
+        {
+          "purpose": "Convertir un archivo a Markdown desde la línea de comandos",
+          "example": "markitdown dosya.pdf -o dosya.md"
+        },
+        {
+          "purpose": "Convertir desde código Python",
+          "example": "Pasar una tabla a texto con MarkItDown().convert(\"rapor.xlsx\")"
+        },
+        {
+          "purpose": "Herramienta principal, servidor MCP (markitdown-mcp) y paquetes de extensiones de ejemplo",
+          "example": "Que Claude lea un archivo de Word a través de MCP"
+        },
+        {
+          "purpose": "Instalar paquetes extra solo para los tipos de archivo que necesitas",
+          "example": "pip install 'markitdown[pdf, docx]'"
+        },
+        {
+          "purpose": "Conversores adicionales; la extensión de OCR extrae el texto de las imágenes dentro de PDF y archivos de Office",
+          "example": "Pasar a texto lo escrito en un PDF escaneado"
+        },
+        {
+          "purpose": "Usar el servicio de lectura de documentos en la nube de Microsoft para documentos difíciles",
+          "example": "Obtener texto más preciso de facturas con un diseño complicado"
+        },
+        {
+          "purpose": "Ejecutar con Docker sin instalar Python",
+          "example": "docker run --rm -i markitdown:latest < dosya.pdf > dosya.md"
+        },
+        {
+          "purpose": "Precauciones al trabajar con archivos y direcciones en los que no confías",
+          "example": "Leerlo antes de montar un servicio que convierta archivos subidos desde fuera"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Outil Python qui convertit en Markdown, pour l'IA, des fichiers comme PDF, Word, Excel, PowerPoint, images, audio et HTML",
+      "when": "Quand tu veux transformer un document en texte brut, en gardant ses titres et ses tableaux, avant de le donner à une IA",
+      "contents": [
+        {
+          "purpose": "Convertir un seul fichier en Markdown depuis la ligne de commande",
+          "example": "markitdown fichier.pdf -o fichier.md"
+        },
+        {
+          "purpose": "Convertir depuis du code Python",
+          "example": "Transformer un tableau en texte avec MarkItDown().convert(\"rapport.xlsx\")"
+        },
+        {
+          "purpose": "Outil principal, serveur MCP (markitdown-mcp) et paquets de plugins d'exemple",
+          "example": "Laisser Claude lire un fichier Word via MCP"
+        },
+        {
+          "purpose": "Installer des paquets supplémentaires uniquement pour les types de fichiers dont tu as besoin",
+          "example": "pip install 'markitdown[pdf, docx]'"
+        },
+        {
+          "purpose": "Convertisseurs supplémentaires ; le plugin OCR extrait le texte des images dans les PDF et fichiers Office",
+          "example": "Transcrire en texte un PDF scanné"
+        },
+        {
+          "purpose": "Utiliser le service cloud de lecture de documents de Microsoft pour les documents difficiles",
+          "example": "Obtenir un texte plus fidèle à partir de factures à la mise en page complexe"
+        },
+        {
+          "purpose": "Exécution avec Docker, sans installer Python",
+          "example": "docker run --rm -i markitdown:latest < fichier.pdf > fichier.md"
+        },
+        {
+          "purpose": "Précautions à prendre avec des fichiers et des adresses non fiables",
+          "example": "À lire avant de monter un service qui convertit des fichiers envoyés de l'extérieur"
+        }
+      ]
+    },
+    "ar": {
+      "what": "أداة Python تحوّل ملفات مثل PDF وWord وExcel وPowerPoint والصور والصوت وHTML إلى Markdown للذكاء الاصطناعي",
+      "when": "عندما تريد تحويل مستند إلى نص بسيط يحافظ على العناوين والجداول قبل تمريره إلى الذكاء الاصطناعي",
+      "contents": [
+        {
+          "purpose": "تحويل ملف واحد إلى Markdown من سطر الأوامر",
+          "example": "markitdown dosya.pdf -o dosya.md"
+        },
+        {
+          "purpose": "التحويل من شيفرة Python",
+          "example": "تحويل جدول إلى نص بـ MarkItDown().convert(\"rapor.xlsx\")"
+        },
+        {
+          "purpose": "الأداة الرئيسية وخادم MCP (markitdown-mcp) وحزم إضافات نموذجية",
+          "example": "أن يقرأ Claude ملف Word عبر MCP"
+        },
+        {
+          "purpose": "تثبيت حزم إضافية لأنواع الملفات التي تحتاجها فقط",
+          "example": "pip install 'markitdown[pdf, docx]'"
+        },
+        {
+          "purpose": "محوّلات إضافية؛ وإضافة OCR تستخرج النص من الصور داخل ملفات PDF وOffice",
+          "example": "تحويل نص ملف PDF ممسوح ضوئيًا إلى نص"
+        },
+        {
+          "purpose": "استخدام خدمة قراءة المستندات السحابية من Microsoft للمستندات الصعبة",
+          "example": "الحصول على نص أدق من فواتير ذات تخطيط معقّد"
+        },
+        {
+          "purpose": "التشغيل عبر Docker دون تثبيت Python",
+          "example": "docker run --rm -i markitdown:latest < dosya.pdf > dosya.md"
+        },
+        {
+          "purpose": "ما يجب الانتباه إليه عند التعامل مع ملفات وعناوين غير موثوقة",
+          "example": "قراءته قبل إنشاء خدمة تحوّل ملفات مرفوعة من الخارج"
+        }
+      ]
+    }
+  }
+}

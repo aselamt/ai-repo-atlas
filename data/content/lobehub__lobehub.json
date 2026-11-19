@@ -1,0 +1,244 @@
+{
+  "repo": "lobehub/lobehub",
+  "category": "agents",
+  "parts": [
+    "README › From new hire to one of the team",
+    "README › Marketplace",
+    "README › Docker Compose (recommended)",
+    "README › One-click deploy",
+    "README › Local Development",
+    "docker-compose",
+    "src",
+    ".agents/skills"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Ekibinin kullandığı sohbet uygulamalarına katılıp işleri kendi üstlenen ve zamanla öğrenen yapay zekâ ajanları platformu",
+      "when": "Discord ya da Slack gibi ekip sohbetinde gelen istekleri bir ajanın sahiplenip yapmasını istediğinde",
+      "contents": [
+        {
+          "purpose": "Ajanın ekibe katılıp ilk günden itibaren nasıl iş aldığını ve geliştiğini anlatan bölüm",
+          "example": "Discord'da kimsenin almadığı bir özellik isteğini ajan üstlenir, sen yalnızca sonucu onaylarsın"
+        },
+        {
+          "purpose": "lobehub.com'daki hazır ajanlar, MCP sunucuları ve skill'ler",
+          "example": "Yazı yazma için hazır bir ajanı çalışma alanına ekleyip kendine göre ayarlarsın"
+        },
+        {
+          "purpose": "PostgreSQL, Redis, dosya depolama ve arama servisiyle birlikte kendi sunucunda kurulum",
+          "example": "Bir Linux sunucuda Docker Compose ile tüm sistemi ayağa kaldırırsın"
+        },
+        {
+          "purpose": "Vercel'e tek tıkla kurulum; veritabanı ve depolama ayarı gerektirir",
+          "example": "PostgreSQL ve S3 uyumlu depolama hazırlayıp Vercel'e kurarsın"
+        },
+        {
+          "purpose": "Kodu indirip geliştirme sunucusunu başlatma",
+          "example": "pnpm install ardından bun run dev"
+        },
+        {
+          "purpose": "Kendi sunucunda barındırma için Docker Compose dosyaları",
+          "example": "Bağlantı noktası ve alan adı ayarlarını buradaki dosyalarda değiştirirsin"
+        },
+        {
+          "purpose": "Uygulamanın ana kaynak kodu",
+          "example": "Arayüze yeni bir ayar eklemek için bu klasörde çalışırsın"
+        },
+        {
+          "purpose": "Projeyi geliştiren ajanlar için skill'ler: yeni model sağlayıcı ekleme, veritabanı geçişi, çeviri",
+          "example": "add-model-provider skill'iyle uygulamaya yeni bir model sağlayıcısı ekletirsin"
+        }
+      ]
+    },
+    "en": {
+      "what": "Platform for AI agents that join the chat apps your team already uses, take on tasks on their own and learn over time",
+      "when": "When you want an agent to pick up and handle requests that come in through team chat such as Discord or Slack",
+      "contents": [
+        {
+          "purpose": "A section describing how an agent joins the team, takes on work from day one and improves",
+          "example": "In Discord, the agent takes a feature request nobody picked up, and you only approve the result"
+        },
+        {
+          "purpose": "Ready-made agents, MCP servers and skills on lobehub.com",
+          "example": "You add a ready-made writing agent to your workspace and tune it to your needs"
+        },
+        {
+          "purpose": "Self-hosted setup with PostgreSQL, Redis, file storage and a search service",
+          "example": "You bring up the whole system on a Linux server with Docker Compose"
+        },
+        {
+          "purpose": "One-click deploy to Vercel; requires a database and storage setup",
+          "example": "You prepare PostgreSQL and S3-compatible storage and deploy to Vercel"
+        },
+        {
+          "purpose": "Download the code and start the development server",
+          "example": "pnpm install, then bun run dev"
+        },
+        {
+          "purpose": "Docker Compose files for self-hosting",
+          "example": "You change the port and domain settings in the files here"
+        },
+        {
+          "purpose": "The main source code of the app",
+          "example": "You work in this folder to add a new setting to the interface"
+        },
+        {
+          "purpose": "Skills for agents that develop the project: adding a new model provider, database migration, translation",
+          "example": "With the add-model-provider skill you have the agent add a new model provider to the app"
+        }
+      ]
+    },
+    "de": {
+      "what": "Plattform für KI-Agenten, die den Chat-Apps deines Teams beitreten, Aufgaben selbst übernehmen und mit der Zeit dazulernen",
+      "when": "Wenn ein Agent Anfragen aus dem Team-Chat wie Discord oder Slack übernehmen und erledigen soll",
+      "contents": [
+        {
+          "purpose": "Abschnitt dazu, wie ein Agent dem Team beitritt und ab dem ersten Tag Aufgaben annimmt und sich verbessert",
+          "example": "Eine Feature-Anfrage, die auf Discord niemand übernimmt, erledigt der Agent, und du bestätigst nur das Ergebnis"
+        },
+        {
+          "purpose": "Fertige Agenten, MCP-Server und Skills auf lobehub.com",
+          "example": "Du fügst einen fertigen Schreib-Agenten zum Arbeitsbereich hinzu und passt ihn an"
+        },
+        {
+          "purpose": "Installation auf dem eigenen Server mit PostgreSQL, Redis, Dateispeicher und Suchdienst",
+          "example": "Auf einem Linux-Server startest du das ganze System mit Docker Compose"
+        },
+        {
+          "purpose": "Installation auf Vercel mit einem Klick; erfordert Einstellungen für Datenbank und Speicher",
+          "example": "Du richtest PostgreSQL und S3-kompatiblen Speicher ein und installierst auf Vercel"
+        },
+        {
+          "purpose": "Den Code herunterladen und den Entwicklungsserver starten",
+          "example": "pnpm install, danach bun run dev"
+        },
+        {
+          "purpose": "Docker-Compose-Dateien für das Self-Hosting",
+          "example": "Port- und Domain-Einstellungen änderst du in diesen Dateien"
+        },
+        {
+          "purpose": "Der Hauptquellcode der Anwendung",
+          "example": "Um der Oberfläche eine neue Einstellung hinzuzufügen, arbeitest du in diesem Ordner"
+        },
+        {
+          "purpose": "Skills für Agenten, die am Projekt mitentwickeln: neuen Modellanbieter hinzufügen, Datenbankmigration, Übersetzung",
+          "example": "Mit dem Skill add-model-provider lässt du der App einen neuen Modellanbieter hinzufügen"
+        }
+      ]
+    },
+    "es": {
+      "what": "Plataforma de agentes de IA que se unen a las aplicaciones de chat de tu equipo, se encargan de las tareas y aprenden con el tiempo",
+      "when": "Cuando quieras que un agente asuma y haga las peticiones que llegan al chat del equipo, como Discord o Slack.",
+      "contents": [
+        {
+          "purpose": "Sección que cuenta cómo el agente se une al equipo, cómo recibe trabajo desde el primer día y cómo mejora",
+          "example": "En Discord, el agente se encarga de una petición de función que nadie había tomado y tú solo apruebas el resultado"
+        },
+        {
+          "purpose": "Agentes, servidores MCP y skills ya hechos en lobehub.com",
+          "example": "Añades a tu espacio de trabajo un agente listo para escribir textos y lo ajustas a tu gusto"
+        },
+        {
+          "purpose": "Instalación en tu propio servidor con PostgreSQL, Redis, almacenamiento de archivos y servicio de búsqueda",
+          "example": "Levantas todo el sistema en un servidor Linux con Docker Compose"
+        },
+        {
+          "purpose": "Despliegue en Vercel con un clic; requiere configurar base de datos y almacenamiento",
+          "example": "Preparas PostgreSQL y almacenamiento compatible con S3 y despliegas en Vercel"
+        },
+        {
+          "purpose": "Descargar el código e iniciar el servidor de desarrollo",
+          "example": "pnpm install y luego bun run dev"
+        },
+        {
+          "purpose": "Archivos de Docker Compose para alojarlo en tu propio servidor",
+          "example": "Cambias aquí los ajustes de puertos y de nombre de dominio"
+        },
+        {
+          "purpose": "Código fuente principal de la aplicación",
+          "example": "Trabajas en esta carpeta para añadir un ajuste nuevo a la interfaz"
+        },
+        {
+          "purpose": "Skills para los agentes que desarrollan el proyecto: añadir un proveedor de modelos, migración de base de datos, traducción",
+          "example": "Con la skill add-model-provider haces que el agente añada un proveedor de modelos nuevo a la aplicación"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Plateforme d'agents IA qui rejoignent les applications de chat de ton équipe, prennent des tâches en charge et apprennent avec le temps",
+      "when": "Quand tu veux qu'un agent prenne en charge les demandes qui arrivent dans le chat d'équipe, comme Discord ou Slack",
+      "contents": [
+        {
+          "purpose": "Section qui explique comment l'agent rejoint l'équipe, prend du travail dès le premier jour et progresse",
+          "example": "Sur Discord, l'agent prend en charge une demande de fonctionnalité que personne n'a prise, et toi tu valides seulement le résultat"
+        },
+        {
+          "purpose": "Agents, serveurs MCP et skills prêts à l'emploi sur lobehub.com",
+          "example": "Tu ajoutes à ton espace de travail un agent d'écriture déjà prêt et tu le règles à ton goût"
+        },
+        {
+          "purpose": "Installation sur ton propre serveur avec PostgreSQL, Redis, stockage de fichiers et service de recherche",
+          "example": "Tu montes tout le système sur un serveur Linux avec Docker Compose"
+        },
+        {
+          "purpose": "Déploiement sur Vercel en un clic ; demande de configurer la base de données et le stockage",
+          "example": "Tu prépares PostgreSQL et un stockage compatible S3 puis tu déploies sur Vercel"
+        },
+        {
+          "purpose": "Télécharger le code et démarrer le serveur de développement",
+          "example": "pnpm install puis bun run dev"
+        },
+        {
+          "purpose": "Fichiers Docker Compose pour l'auto-hébergement",
+          "example": "Tu modifies le port et le nom de domaine dans les fichiers de ce dossier"
+        },
+        {
+          "purpose": "Code source principal de l'application",
+          "example": "Tu travailles dans ce dossier pour ajouter un nouveau réglage à l'interface"
+        },
+        {
+          "purpose": "Skills pour les agents qui développent le projet : ajout d'un fournisseur de modèles, migration de base de données, traduction",
+          "example": "Avec le skill add-model-provider, tu fais ajouter un nouveau fournisseur de modèles à l'application"
+        }
+      ]
+    },
+    "ar": {
+      "what": "منصة وكلاء ذكاء اصطناعي تنضم إلى تطبيقات الدردشة التي يستخدمها فريقك، وتتولى الأعمال بنفسها وتتعلم مع الوقت",
+      "when": "عندما تريد أن يتبنى وكيل الطلبات الواردة في دردشة الفريق مثل Discord أو Slack وينفذها",
+      "contents": [
+        {
+          "purpose": "قسم يشرح كيف ينضم الوكيل إلى الفريق ويتلقى المهام ويتطور منذ اليوم الأول",
+          "example": "في Discord يتولى الوكيل طلب ميزة لم يأخذه أحد، وتكتفي أنت بالموافقة على النتيجة"
+        },
+        {
+          "purpose": "وكلاء وخوادم MCP وskills جاهزة على lobehub.com",
+          "example": "تضيف وكيلًا جاهزًا للكتابة إلى مساحة عملك وتضبطه كما تريد"
+        },
+        {
+          "purpose": "التثبيت على خادمك مع PostgreSQL وRedis وتخزين الملفات وخدمة البحث",
+          "example": "على خادم Linux تشغّل النظام كله بـ Docker Compose"
+        },
+        {
+          "purpose": "نشر بنقرة واحدة على Vercel؛ يتطلب إعداد قاعدة بيانات وتخزين",
+          "example": "تجهّز PostgreSQL وتخزينًا متوافقًا مع S3 ثم تنشر على Vercel"
+        },
+        {
+          "purpose": "تنزيل الكود وتشغيل خادم التطوير",
+          "example": "pnpm install ثم bun run dev"
+        },
+        {
+          "purpose": "ملفات Docker Compose للاستضافة على خادمك",
+          "example": "تغيّر إعدادات المنفذ واسم النطاق في الملفات الموجودة هنا"
+        },
+        {
+          "purpose": "الكود المصدري الرئيسي للتطبيق",
+          "example": "تعمل في هذا المجلد لإضافة إعداد جديد إلى الواجهة"
+        },
+        {
+          "purpose": "skills للوكلاء الذين يطورون المشروع: إضافة مزوّد نموذج جديد، وترحيل قاعدة البيانات، والترجمة",
+          "example": "بـ skill الـ add-model-provider تجعل الوكيل يضيف مزوّد نموذج جديدًا إلى التطبيق"
+        }
+      ]
+    }
+  }
+}

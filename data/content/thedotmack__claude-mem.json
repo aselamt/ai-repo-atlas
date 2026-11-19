@@ -1,0 +1,219 @@
+{
+  "repo": "thedotmack/claude-mem",
+  "category": "skills",
+  "parts": [
+    "README › Quick Start",
+    "plugin",
+    "mem-search",
+    "README › MCP Search Tools",
+    "README › Configuration",
+    "src",
+    "README › Troubleshooting"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Kodlama ajanının oturumlarda yaptıklarını not alıp özetler, sonraki oturumda gereken bağlamı geri getirir",
+      "when": "Claude Code ya da Codex her yeni oturumda projeyi baştan öğrenmesin, eski kararları ve çözülmüş hataları hatırlasın istediğinde.",
+      "contents": [
+        {
+          "purpose": "Tek komutla kurulum: bilgisayardaki ajanları bulur, hangilerine kurulacağını sorar. İsteğe bağlı bulut gözlemci hesabı da sunar.",
+          "example": "`npx claude-mem install`"
+        },
+        {
+          "purpose": "Claude Code eklentisi: oturumu izleyen kancalar ve handoff, babysit, do gibi hazır skill'ler.",
+          "example": "`/plugin marketplace add thedotmack/claude-mem` ardından `/plugin install claude-mem`"
+        },
+        {
+          "purpose": "Geçmiş oturumların hafızasında arama yapan skill.",
+          "example": "“Geçen hafta giriş hatasını nasıl çözmüştük?” diye sormak"
+        },
+        {
+          "purpose": "Hafızayı MCP araçlarıyla aranabilir kılar; oturumu kaydedilmeyen Copilot CLI, Zed gibi ajanlar da arama yapabilir.",
+          "example": "Zed içinden eski bir projeye ait notu aratmak"
+        },
+        {
+          "purpose": "Ayarlar. Hafıza bilgisayarda `~/.claude-mem` klasöründe durur, bulut eşitleme isteğe bağlıdır.",
+          "example": "`npx claude-mem telemetry disable` ile anonim kullanım verisini kapatmak"
+        },
+        {
+          "purpose": "Not alma, sıkıştırma ve bağlamı yeni oturuma ekleme işlerini yapan TypeScript kaynak kodu.",
+          "example": "Not tutan yan ajanın nasıl çalıştığını incelemek"
+        },
+        {
+          "purpose": "Kurulum ve çalışma sırasında çıkan sorunların çözümleri.",
+          "example": "Yeni oturumda eski bağlam görünmüyorsa bakılacak yer"
+        }
+      ]
+    },
+    "en": {
+      "what": "It takes notes on what a coding agent does in sessions, summarizes them, and brings the needed context back in the next session",
+      "when": "You want Claude Code or Codex to remember old decisions and solved bugs instead of learning the project from scratch every new session",
+      "contents": [
+        {
+          "purpose": "One-command install: it finds the agents on your computer and asks which to install into; an optional cloud observer account is also offered",
+          "example": "`npx claude-mem install`"
+        },
+        {
+          "purpose": "The Claude Code plugin: hooks that watch the session and ready-made skills such as handoff, babysit and do",
+          "example": "`/plugin marketplace add thedotmack/claude-mem` then `/plugin install claude-mem`"
+        },
+        {
+          "purpose": "A skill that searches the memory of past sessions",
+          "example": "Asking \"How did we fix the login bug last week?\""
+        },
+        {
+          "purpose": "Makes the memory searchable through MCP tools; agents whose sessions aren't recorded, like Copilot CLI and Zed, can search too",
+          "example": "Searching for a note from an old project from inside Zed"
+        },
+        {
+          "purpose": "Settings. The memory is stored on your computer in the `~/.claude-mem` folder, and cloud sync is optional",
+          "example": "Turning off anonymous usage data with `npx claude-mem telemetry disable`"
+        },
+        {
+          "purpose": "The TypeScript source that takes notes, compresses them and adds context to a new session",
+          "example": "Studying how the note-taking side agent works"
+        },
+        {
+          "purpose": "Fixes for problems that come up during install and use",
+          "example": "Where to look if old context doesn't show up in a new session"
+        }
+      ]
+    },
+    "de": {
+      "what": "Notiert und fasst zusammen, was der Coding-Agent in Sitzungen getan hat, und holt in der nächsten Sitzung den nötigen Kontext zurück",
+      "when": "Wenn Claude Code oder Codex nicht in jeder neuen Sitzung das Projekt von vorn lernen, sondern sich an frühere Entscheidungen und gelöste Fehler erinnern soll.",
+      "contents": [
+        {
+          "purpose": "Installation mit einem Befehl: findet die Agenten auf dem Rechner und fragt, auf welchen installiert werden soll. Ein optionales Cloud-Beobachter-Konto wird ebenfalls angeboten.",
+          "example": "`npx claude-mem install`"
+        },
+        {
+          "purpose": "Claude-Code-Plugin: Hooks, die die Sitzung beobachten, und fertige Skills wie handoff, babysit und do.",
+          "example": "`/plugin marketplace add thedotmack/claude-mem`, danach `/plugin install claude-mem`"
+        },
+        {
+          "purpose": "Skill, der das Gedächtnis früherer Sitzungen durchsucht.",
+          "example": "Fragen: „Wie haben wir letzte Woche den Anmeldefehler gelöst?“"
+        },
+        {
+          "purpose": "Macht das Gedächtnis über MCP-Tools durchsuchbar; auch Agenten wie Copilot CLI oder Zed, deren Sitzungen nicht aufgezeichnet werden, können suchen.",
+          "example": "Aus Zed heraus nach einer Notiz zu einem alten Projekt suchen"
+        },
+        {
+          "purpose": "Einstellungen. Das Gedächtnis liegt auf dem Rechner im Ordner `~/.claude-mem`, der Cloud-Abgleich ist optional.",
+          "example": "Mit `npx claude-mem telemetry disable` die anonyme Nutzungsdatenerfassung abschalten"
+        },
+        {
+          "purpose": "TypeScript-Quellcode für das Notieren, Komprimieren und Einfügen des Kontexts in die neue Sitzung.",
+          "example": "Untersuchen, wie der Hilfsagent arbeitet, der die Notizen führt"
+        },
+        {
+          "purpose": "Lösungen für Probleme bei Installation und Betrieb.",
+          "example": "Wo du nachsehen kannst, wenn in einer neuen Sitzung der alte Kontext nicht auftaucht"
+        }
+      ]
+    },
+    "es": {
+      "what": "Anota y resume lo que hace el agente de programación en las sesiones y recupera el contexto necesario en la siguiente",
+      "when": "Cuando quieres que Claude Code o Codex no tengan que aprender el proyecto desde cero en cada sesión nueva y recuerden decisiones antiguas y errores ya resueltos.",
+      "contents": [
+        {
+          "purpose": "Instalación con un solo comando: encuentra los agentes de tu ordenador y te pregunta en cuáles instalarlo. También ofrece una cuenta opcional de observador en la nube.",
+          "example": "`npx claude-mem install`"
+        },
+        {
+          "purpose": "Plugin de Claude Code: hooks que siguen la sesión y skills ya hechos como handoff, babysit o do.",
+          "example": "`/plugin marketplace add thedotmack/claude-mem` y luego `/plugin install claude-mem`"
+        },
+        {
+          "purpose": "Skill que busca en la memoria de las sesiones anteriores.",
+          "example": "Preguntar «¿cómo resolvimos la semana pasada el error de inicio de sesión?»"
+        },
+        {
+          "purpose": "Hace la memoria consultable con herramientas MCP; también pueden buscar agentes cuya sesión no se registra, como Copilot CLI o Zed.",
+          "example": "Buscar desde Zed una nota de un proyecto antiguo"
+        },
+        {
+          "purpose": "Ajustes. La memoria se guarda en tu ordenador, en la carpeta `~/.claude-mem`; la sincronización en la nube es opcional.",
+          "example": "Desactivar los datos de uso anónimos con `npx claude-mem telemetry disable`"
+        },
+        {
+          "purpose": "Código fuente en TypeScript que se encarga de tomar notas, comprimir y añadir contexto a la nueva sesión.",
+          "example": "Examinar cómo funciona el agente auxiliar que toma las notas"
+        },
+        {
+          "purpose": "Soluciones a los problemas que aparecen durante la instalación y el uso.",
+          "example": "Dónde mirar si en una sesión nueva no aparece el contexto antiguo"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Outil qui note et résume ce que l'agent de code fait pendant les sessions, puis restitue le contexte utile à la session suivante",
+      "when": "Quand tu veux que Claude Code ou Codex n'apprenne pas le projet de zéro à chaque session et se souvienne des décisions passées et des bugs résolus.",
+      "contents": [
+        {
+          "purpose": "Installation en une commande : trouve les agents présents sur l'ordinateur et demande lesquels équiper. Un compte d'observateur cloud est proposé en option.",
+          "example": "`npx claude-mem install`"
+        },
+        {
+          "purpose": "Plugin Claude Code : hooks qui suivent la session et skills prêts à l'emploi comme handoff, babysit, do.",
+          "example": "`/plugin marketplace add thedotmack/claude-mem` puis `/plugin install claude-mem`"
+        },
+        {
+          "purpose": "Skill qui cherche dans la mémoire des sessions passées.",
+          "example": "Demander « comment avions-nous résolu le bug de connexion la semaine dernière ? »"
+        },
+        {
+          "purpose": "Rend la mémoire consultable via des outils MCP ; des agents dont les sessions ne sont pas enregistrées, comme Copilot CLI ou Zed, peuvent aussi chercher.",
+          "example": "Retrouver depuis Zed une note d'un ancien projet"
+        },
+        {
+          "purpose": "Réglages. La mémoire est stockée sur l'ordinateur dans le dossier `~/.claude-mem` ; la synchronisation cloud est optionnelle.",
+          "example": "Désactiver les données d'usage anonymes avec `npx claude-mem telemetry disable`"
+        },
+        {
+          "purpose": "Code source TypeScript qui prend les notes, les compresse et ajoute le contexte à la nouvelle session.",
+          "example": "Examiner comment fonctionne l'agent auxiliaire qui prend les notes"
+        },
+        {
+          "purpose": "Solutions aux problèmes rencontrés à l'installation et à l'exécution.",
+          "example": "Où regarder quand l'ancien contexte n'apparaît pas dans une nouvelle session"
+        }
+      ]
+    },
+    "ar": {
+      "what": "أداة تدوّن ما يفعله وكيل البرمجة في الجلسات وتلخصه وتعيد السياق اللازم في الجلسة التالية",
+      "when": "عندما تريد ألا يتعلم Claude Code أو Codex المشروع من جديد في كل جلسة، بل يتذكر القرارات القديمة والأخطاء المحلولة",
+      "contents": [
+        {
+          "purpose": "تثبيت بأمر واحد: يجد الوكلاء على حاسوبك ويسألك أيها يثبّت عليه؛ وهناك حساب مراقب سحابي اختياري",
+          "example": "npx claude-mem install"
+        },
+        {
+          "purpose": "إضافة Claude Code: خطافات تراقب الجلسة وskills جاهزة مثل handoff وbabysit وdo",
+          "example": "/plugin marketplace add thedotmack/claude-mem ثم /plugin install claude-mem"
+        },
+        {
+          "purpose": "skill يبحث في ذاكرة الجلسات السابقة",
+          "example": "أن تسأل: «كيف حللنا خطأ تسجيل الدخول الأسبوع الماضي؟»"
+        },
+        {
+          "purpose": "يجعل الذاكرة قابلة للبحث بأدوات MCP؛ ويمكن للوكلاء الذين لا تُسجَّل جلساتهم مثل Copilot CLI وZed البحث أيضًا",
+          "example": "البحث عن ملاحظة تخص مشروعًا قديمًا من داخل Zed"
+        },
+        {
+          "purpose": "الإعدادات. تُحفظ الذاكرة على حاسوبك في المجلد ~/.claude-mem، والمزامنة السحابية اختيارية",
+          "example": "إيقاف بيانات الاستخدام المجهولة بـ npx claude-mem telemetry disable"
+        },
+        {
+          "purpose": "شيفرة TypeScript المصدرية التي تدوّن الملاحظات وتضغطها وتضيف السياق إلى الجلسة الجديدة",
+          "example": "فحص كيف يعمل الوكيل الجانبي الذي يدوّن الملاحظات"
+        },
+        {
+          "purpose": "حلول المشكلات التي تظهر أثناء التثبيت والعمل",
+          "example": "أين تنظر إن لم يظهر السياق القديم في جلسة جديدة"
+        }
+      ]
+    }
+  }
+}

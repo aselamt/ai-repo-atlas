@@ -1,0 +1,244 @@
+{
+  "repo": "infiniflow/ragflow",
+  "category": "rag",
+  "parts": [
+    "README › Docker Deployment",
+    "docker",
+    "README › Template-based chunking",
+    "README › Knowledge Compilation",
+    "README › Agentic Retrieval",
+    "README › Grounded citations with reduced hallucinations",
+    "web",
+    "sdk"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Karmaşık belgeleri anlayıp kaynak gösteren yanıtlar üreten açık kaynak RAG motoru ve ajan bağlam altyapısı",
+      "when": "Şirket belgelerin üzerinde kaynak gösteren bir soru-cevap ya da ajan sistemi kurmak istediğinde.",
+      "contents": [
+        {
+          "purpose": "Docker ile yerel kurulum ve sunucuyu başlatma.",
+          "example": "`docker compose -f docker-compose.yml up -d`"
+        },
+        {
+          "purpose": "Docker Compose dosyaları ve ayarlar (`docker/.env`).",
+          "example": "Kullanılacak veritabanı ve portları ayarlamak"
+        },
+        {
+          "purpose": "Belgeleri şablonlara göre açıklanabilir parçalara bölme.",
+          "example": "Bir sözleşmeyi madde madde parçalara ayırmak"
+        },
+        {
+          "purpose": "Belge ve veri setlerinden wiki, grafik, zihin haritası, zaman çizelgesi ve skill üretme.",
+          "example": "Bir ürün belgesinden zihin haritası çıkarmak"
+        },
+        {
+          "purpose": "Düşükten Ultra'ya düşünme modlarıyla ajan tabanlı arama.",
+          "example": "Zor bir soruda yüksek düşünme modunu seçmek"
+        },
+        {
+          "purpose": "Yanıtlarda kaynağa dayalı atıflar; uydurma azaltılır.",
+          "example": "Yanıttaki bir bilginin hangi belgeden geldiğini görmek"
+        },
+        {
+          "purpose": "Web arayüzü kodu.",
+          "example": "Bilgi tabanı oluşturma ekranını özelleştirmek"
+        },
+        {
+          "purpose": "RAGFlow'u programdan kullanmak için SDK.",
+          "example": "Kendi uygulamandan bir bilgi tabanına soru sormak"
+        }
+      ]
+    },
+    "en": {
+      "what": "Open-source RAG engine and agent context layer that understands complex documents and gives answers with citations",
+      "when": "When you want to build a question-answering or agent system over your company documents that cites its sources.",
+      "contents": [
+        {
+          "purpose": "Local installation with Docker and starting the server.",
+          "example": "`docker compose -f docker-compose.yml up -d`"
+        },
+        {
+          "purpose": "Docker Compose files and settings (`docker/.env`).",
+          "example": "Set which database and ports to use"
+        },
+        {
+          "purpose": "Split documents into explainable chunks using templates.",
+          "example": "Break a contract into chunks clause by clause"
+        },
+        {
+          "purpose": "Generate wikis, graphs, mind maps, timelines and skills from documents and datasets.",
+          "example": "Make a mind map from a product document"
+        },
+        {
+          "purpose": "Agent-based search with thinking modes from Low to Ultra.",
+          "example": "Choose a high thinking mode for a hard question"
+        },
+        {
+          "purpose": "Source-grounded citations in answers, which reduces made-up content.",
+          "example": "See which document a fact in the answer came from"
+        },
+        {
+          "purpose": "Web interface code.",
+          "example": "Customize the screen for creating a knowledge base"
+        },
+        {
+          "purpose": "SDK for using RAGFlow from code.",
+          "example": "Query a knowledge base from your own application"
+        }
+      ]
+    },
+    "de": {
+      "what": "Open-Source-RAG-Engine und Kontext-Infrastruktur für Agenten, die komplexe Dokumente versteht und Antworten mit Quellenangaben liefert",
+      "when": "Wenn du auf deinen Firmendokumenten ein Frage-Antwort- oder Agentensystem mit Quellenangaben aufbauen willst.",
+      "contents": [
+        {
+          "purpose": "Lokale Installation mit Docker und Start des Servers.",
+          "example": "`docker compose -f docker-compose.yml up -d`"
+        },
+        {
+          "purpose": "Docker-Compose-Dateien und Einstellungen (`docker/.env`).",
+          "example": "Die zu verwendende Datenbank und die Ports festlegen"
+        },
+        {
+          "purpose": "Dokumente anhand von Vorlagen in nachvollziehbare Abschnitte zerlegen.",
+          "example": "Einen Vertrag Klausel für Klausel in Abschnitte teilen"
+        },
+        {
+          "purpose": "Aus Dokumenten und Datensätzen Wikis, Graphen, Mindmaps, Zeitleisten und Skills erzeugen.",
+          "example": "Aus einem Produktdokument eine Mindmap erstellen"
+        },
+        {
+          "purpose": "Agentenbasierte Suche mit Denkmodi von niedrig bis Ultra.",
+          "example": "Bei einer schwierigen Frage den hohen Denkmodus wählen"
+        },
+        {
+          "purpose": "Quellenbasierte Belege in den Antworten; Erfindungen werden reduziert.",
+          "example": "Sehen, aus welchem Dokument eine Angabe in der Antwort stammt"
+        },
+        {
+          "purpose": "Code der Weboberfläche.",
+          "example": "Den Bildschirm zum Anlegen einer Wissensbasis anpassen"
+        },
+        {
+          "purpose": "SDK, um RAGFlow per Programm zu nutzen.",
+          "example": "Aus der eigenen Anwendung heraus eine Wissensbasis abfragen"
+        }
+      ]
+    },
+    "es": {
+      "what": "Motor RAG de código abierto que entiende documentos complejos y responde citando las fuentes, además de infraestructura de contexto para agentes",
+      "when": "Cuando quieras montar un sistema de preguntas y respuestas o de agentes con citas de fuentes sobre los documentos de tu empresa.",
+      "contents": [
+        {
+          "purpose": "Instalación local con Docker y arranque del servidor.",
+          "example": "`docker compose -f docker-compose.yml up -d`"
+        },
+        {
+          "purpose": "Archivos de Docker Compose y ajustes (`docker/.env`).",
+          "example": "Configurar la base de datos y los puertos que se usarán"
+        },
+        {
+          "purpose": "Dividir los documentos en fragmentos explicables según plantillas.",
+          "example": "Separar un contrato en fragmentos por cláusula"
+        },
+        {
+          "purpose": "Generar wikis, grafos, mapas mentales, líneas de tiempo y skills a partir de documentos y conjuntos de datos.",
+          "example": "Sacar un mapa mental de un documento de producto"
+        },
+        {
+          "purpose": "Búsqueda basada en agentes con modos de razonamiento de Bajo a Ultra.",
+          "example": "Elegir el modo de razonamiento alto para una pregunta difícil"
+        },
+        {
+          "purpose": "Citas basadas en la fuente en las respuestas; se reducen las invenciones.",
+          "example": "Ver de qué documento viene un dato de la respuesta"
+        },
+        {
+          "purpose": "Código de la interfaz web.",
+          "example": "Personalizar la pantalla de creación de bases de conocimiento"
+        },
+        {
+          "purpose": "SDK para usar RAGFlow desde código.",
+          "example": "Consultar una base de conocimiento desde tu propia aplicación"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Moteur RAG open source qui comprend les documents complexes et donne des réponses avec sources, ainsi qu'une infrastructure de contexte pour agents",
+      "when": "Quand tu veux monter un système de questions-réponses ou d'agents qui cite ses sources sur les documents de ton entreprise.",
+      "contents": [
+        {
+          "purpose": "Installation locale avec Docker et démarrage du serveur.",
+          "example": "`docker compose -f docker-compose.yml up -d`"
+        },
+        {
+          "purpose": "Fichiers Docker Compose et réglages (`docker/.env`).",
+          "example": "Régler la base de données et les ports à utiliser"
+        },
+        {
+          "purpose": "Découpage des documents en morceaux explicables selon des modèles.",
+          "example": "Découper un contrat clause par clause"
+        },
+        {
+          "purpose": "Génération de wikis, graphes, cartes mentales, chronologies et skills à partir de documents et de jeux de données.",
+          "example": "Tirer une carte mentale d'un document produit"
+        },
+        {
+          "purpose": "Recherche pilotée par agent avec des modes de réflexion de Faible à Ultra.",
+          "example": "Choisir le mode de réflexion élevé pour une question difficile"
+        },
+        {
+          "purpose": "Citations fondées sur les sources dans les réponses ; les inventions sont réduites.",
+          "example": "Voir de quel document vient une information de la réponse"
+        },
+        {
+          "purpose": "Code de l'interface web.",
+          "example": "Personnaliser l'écran de création de base de connaissances"
+        },
+        {
+          "purpose": "SDK pour utiliser RAGFlow depuis un programme.",
+          "example": "Interroger une base de connaissances depuis ta propre application"
+        }
+      ]
+    },
+    "ar": {
+      "what": "محرك RAG مفتوح المصدر وبنية سياق للوكلاء، يفهم المستندات المعقدة ويقدّم إجابات تذكر مصادرها",
+      "when": "عندما تريد بناء نظام أسئلة وأجوبة أو وكيل يذكر المصادر فوق مستندات شركتك.",
+      "contents": [
+        {
+          "purpose": "تثبيت محلي بـ Docker وتشغيل الخادم.",
+          "example": "`docker compose -f docker-compose.yml up -d`"
+        },
+        {
+          "purpose": "ملفات Docker Compose والإعدادات (`docker/.env`).",
+          "example": "ضبط قاعدة البيانات والمنافذ المستخدمة"
+        },
+        {
+          "purpose": "تقسيم المستندات إلى أجزاء قابلة للتفسير وفق قوالب.",
+          "example": "تقسيم عقد إلى أجزاء بند بند"
+        },
+        {
+          "purpose": "توليد ويكي ورسوم ومخططات ذهنية وجداول زمنية وskills من المستندات ومجموعات البيانات.",
+          "example": "استخراج خريطة ذهنية من مستند منتج"
+        },
+        {
+          "purpose": "بحث قائم على الوكلاء بأوضاع تفكير من المنخفض إلى Ultra.",
+          "example": "اختيار وضع التفكير العالي لسؤال صعب"
+        },
+        {
+          "purpose": "إحالات إلى المصادر داخل الإجابات للحد من الاختلاق.",
+          "example": "معرفة المستند الذي جاءت منه معلومة في الإجابة"
+        },
+        {
+          "purpose": "كود واجهة الويب.",
+          "example": "تخصيص شاشة إنشاء قاعدة المعرفة"
+        },
+        {
+          "purpose": "SDK لاستخدام RAGFlow برمجيًا.",
+          "example": "طرح سؤال على قاعدة معرفة من تطبيقك"
+        }
+      ]
+    }
+  }
+}

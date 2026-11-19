@@ -1,0 +1,244 @@
+{
+  "repo": "ruvnet/ruflo",
+  "category": "agents",
+  "parts": [
+    "README › Get started in one command",
+    "README › Path A — Claude Code Plugins",
+    "README › MCP Server",
+    "README › Memory & Knowledge",
+    "README › Agent Federation — Slack for Agents",
+    "plugins",
+    ".agents/skills",
+    "docs"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Claude Code ve Codex için çok ajanlı ekipler (swarm), kalıcı hafıza ve MCP sunucusu ekleyen ajan yönetim altyapısı",
+      "when": "Claude Code'da birden çok ajanı birlikte çalıştırıp bir işi bölüşturmek ve oturumlar arasında hafıza tutmak istediğinde",
+      "contents": [
+        {
+          "purpose": "Proje klasörüne ajanları, kancaları, hafızayı ve MCP sunucusunu tek komutla ekleme",
+          "example": "npx ruflo@latest init ardından Claude Code'a \"ruflo swarm ile bu depoyu incele\" dersin"
+        },
+        {
+          "purpose": "Projeye dosya eklemeden yalnızca Claude Code eklentileriyle kurulum",
+          "example": "/plugin install ruflo-core@ruflo"
+        },
+        {
+          "purpose": "Codex ya da başka MCP istemcilerinden ruflo araçlarını kullanma",
+          "example": "İstemcine npx -y ruflo@latest mcp start komutunu tanımlarsın"
+        },
+        {
+          "purpose": "Ajanların oturumlar arasında hatırladıkları hafıza ve vektör araması",
+          "example": "Geçen hafta çözülen bir hatanın notunu ajan yeni oturumda kendisi bulur"
+        },
+        {
+          "purpose": "Farklı makinelerdeki ajanların birbiriyle haberleşmesi",
+          "example": "İki bilgisayardaki ajanlar aynı görev üzerinde mesajlaşarak çalışır"
+        },
+        {
+          "purpose": "Ayrı kurulabilen eklentiler: swarm yönetimi, konsol, ek modlar",
+          "example": "ruflo-swarm eklentisiyle birden çok ajanı koordine edersin"
+        },
+        {
+          "purpose": "Kod inceleme, mimari, test, GitHub PR yönetimi gibi işler için çok sayıda ajan skill'i",
+          "example": "agent-code-review-swarm ile kodu birkaç ajana paralel inceletirsin"
+        },
+        {
+          "purpose": "Kullanıcı rehberi ve adım adım ilk görev anlatımı",
+          "example": "docs/USERGUIDE.md ile terminal arayüzünü (npx ruflo tui) öğrenirsin"
+        }
+      ]
+    },
+    "en": {
+      "what": "Agent orchestration infrastructure that adds multi-agent teams (swarms), persistent memory and an MCP server to Claude Code and Codex",
+      "when": "When you want to run several agents together in Claude Code, split up a job among them and keep memory across sessions",
+      "contents": [
+        {
+          "purpose": "Add agents, hooks, memory and an MCP server to a project folder with one command",
+          "example": "You run npx ruflo@latest init, then tell Claude Code \"review this repo with a ruflo swarm\""
+        },
+        {
+          "purpose": "Install with Claude Code plugins only, without adding files to the project",
+          "example": "/plugin install ruflo-core@ruflo"
+        },
+        {
+          "purpose": "Use ruflo tools from Codex or other MCP clients",
+          "example": "You define the command npx -y ruflo@latest mcp start in your client"
+        },
+        {
+          "purpose": "Memory and vector search that agents use to remember across sessions",
+          "example": "In a new session the agent finds last week's note on a bug fix by itself"
+        },
+        {
+          "purpose": "Agents on different machines talking to each other",
+          "example": "Agents on two computers work on the same task by messaging each other"
+        },
+        {
+          "purpose": "Separately installable plugins: swarm management, a console, extra modes",
+          "example": "You coordinate several agents with the ruflo-swarm plugin"
+        },
+        {
+          "purpose": "Many agent skills for code review, architecture, testing and GitHub PR management",
+          "example": "With agent-code-review-swarm you have several agents review the code in parallel"
+        },
+        {
+          "purpose": "A user guide and a step-by-step walkthrough of your first task",
+          "example": "You learn the terminal interface (npx ruflo tui) with docs/USERGUIDE.md"
+        }
+      ]
+    },
+    "de": {
+      "what": "Agenten-Management-Infrastruktur, die Claude Code und Codex um Multi-Agenten-Teams (Swarms), dauerhaftes Gedächtnis und einen MCP-Server erweitert",
+      "when": "Wenn du in Claude Code mehrere Agenten zusammenarbeiten lassen, eine Aufgabe aufteilen und über Sitzungen hinweg ein Gedächtnis behalten willst",
+      "contents": [
+        {
+          "purpose": "Agenten, Hooks, Gedächtnis und MCP-Server mit einem Befehl zum Projektordner hinzufügen",
+          "example": "Nach npx ruflo@latest init sagst du Claude Code: „Untersuche dieses Repo mit ruflo swarm“"
+        },
+        {
+          "purpose": "Installation nur über Claude-Code-Plugins, ohne Dateien zum Projekt hinzuzufügen",
+          "example": "/plugin install ruflo-core@ruflo"
+        },
+        {
+          "purpose": "Ruflo-Tools aus Codex oder anderen MCP-Clients nutzen",
+          "example": "Du trägst in deinem Client den Befehl npx -y ruflo@latest mcp start ein"
+        },
+        {
+          "purpose": "Gedächtnis und Vektorsuche, an die sich die Agenten über Sitzungen hinweg erinnern",
+          "example": "Die Notiz zu einem Fehler, der letzte Woche gelöst wurde, findet der Agent in einer neuen Sitzung selbst"
+        },
+        {
+          "purpose": "Kommunikation von Agenten auf verschiedenen Rechnern untereinander",
+          "example": "Agenten auf zwei Computern arbeiten durch Nachrichten an derselben Aufgabe"
+        },
+        {
+          "purpose": "Einzeln installierbare Plugins: Swarm-Verwaltung, Konsole, zusätzliche Modi",
+          "example": "Mit dem Plugin ruflo-swarm koordinierst du mehrere Agenten"
+        },
+        {
+          "purpose": "Viele Agent-Skills für Aufgaben wie Code-Review, Architektur, Tests und GitHub-PR-Verwaltung",
+          "example": "Mit agent-code-review-swarm lässt du den Code von mehreren Agenten parallel prüfen"
+        },
+        {
+          "purpose": "Benutzerhandbuch und Schritt-für-Schritt-Erklärung der ersten Aufgabe",
+          "example": "Mit docs/USERGUIDE.md lernst du die Terminal-Oberfläche kennen (npx ruflo tui)"
+        }
+      ]
+    },
+    "es": {
+      "what": "Infraestructura de gestión de agentes que añade a Claude Code y Codex equipos de varios agentes (swarm), memoria persistente y un servidor MCP",
+      "when": "Cuando quieras que varios agentes trabajen juntos en Claude Code para repartirse una tarea y conservar memoria entre sesiones.",
+      "contents": [
+        {
+          "purpose": "Añadir a la carpeta del proyecto los agentes, los hooks, la memoria y el servidor MCP con un solo comando",
+          "example": "Con npx ruflo@latest init y luego le dices a Claude Code «examina este repositorio con ruflo swarm»"
+        },
+        {
+          "purpose": "Instalación solo con plugins de Claude Code, sin añadir archivos al proyecto",
+          "example": "/plugin install ruflo-core@ruflo"
+        },
+        {
+          "purpose": "Usar las herramientas de ruflo desde Codex u otros clientes MCP",
+          "example": "Defines en tu cliente el comando npx -y ruflo@latest mcp start"
+        },
+        {
+          "purpose": "Memoria que los agentes recuerdan entre sesiones y búsqueda vectorial",
+          "example": "En una sesión nueva, el agente encuentra solo la nota de un error que se resolvió la semana pasada"
+        },
+        {
+          "purpose": "Comunicación entre agentes que están en máquinas distintas",
+          "example": "Los agentes de dos ordenadores trabajan en la misma tarea intercambiando mensajes"
+        },
+        {
+          "purpose": "Plugins que se instalan por separado: gestión de swarm, consola, modos adicionales",
+          "example": "Con el plugin ruflo-swarm coordinas a varios agentes"
+        },
+        {
+          "purpose": "Muchas skills de agente para tareas como revisión de código, arquitectura, pruebas y gestión de PR de GitHub",
+          "example": "Con agent-code-review-swarm haces que varios agentes revisen el código en paralelo"
+        },
+        {
+          "purpose": "Guía de usuario y recorrido paso a paso de la primera tarea",
+          "example": "Con docs/USERGUIDE.md aprendes la interfaz de terminal (npx ruflo tui)"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Infrastructure de gestion d'agents qui ajoute à Claude Code et Codex des équipes multi-agents (swarm), une mémoire persistante et un serveur MCP",
+      "when": "Quand tu veux faire travailler plusieurs agents ensemble dans Claude Code pour se partager une tâche, et garder une mémoire entre les sessions",
+      "contents": [
+        {
+          "purpose": "Ajouter au dossier du projet les agents, les hooks, la mémoire et le serveur MCP avec une seule commande",
+          "example": "Avec npx ruflo@latest init, puis tu dis à Claude Code « examine ce dépôt avec un swarm ruflo »"
+        },
+        {
+          "purpose": "Installation uniquement via les plugins de Claude Code, sans ajouter de fichiers au projet",
+          "example": "/plugin install ruflo-core@ruflo"
+        },
+        {
+          "purpose": "Utiliser les outils ruflo depuis Codex ou d'autres clients MCP",
+          "example": "Tu déclares dans ton client la commande npx -y ruflo@latest mcp start"
+        },
+        {
+          "purpose": "Mémoire que les agents conservent entre les sessions et recherche vectorielle",
+          "example": "Dans une nouvelle session, l'agent retrouve lui-même la note d'un bug résolu la semaine dernière"
+        },
+        {
+          "purpose": "Communication entre des agents situés sur des machines différentes",
+          "example": "Des agents sur deux ordinateurs travaillent sur la même tâche en échangeant des messages"
+        },
+        {
+          "purpose": "Plugins installables séparément : gestion de swarm, console, modes supplémentaires",
+          "example": "Avec le plugin ruflo-swarm, tu coordonnes plusieurs agents"
+        },
+        {
+          "purpose": "De nombreux skills d'agents pour la relecture de code, l'architecture, les tests, la gestion des PR GitHub, etc.",
+          "example": "Avec agent-code-review-swarm, tu fais relire le code en parallèle par plusieurs agents"
+        },
+        {
+          "purpose": "Guide utilisateur et présentation pas à pas d'une première tâche",
+          "example": "Avec docs/USERGUIDE.md, tu apprends l'interface du terminal (npx ruflo tui)"
+        }
+      ]
+    },
+    "ar": {
+      "what": "بنية لإدارة الوكلاء تضيف إلى Claude Code وCodex فرقًا متعددة الوكلاء (swarm) وذاكرة دائمة وخادم MCP",
+      "when": "عندما تريد تشغيل عدة وكلاء معًا في Claude Code لتقاسم عمل واحد والاحتفاظ بالذاكرة بين الجلسات",
+      "contents": [
+        {
+          "purpose": "إضافة الوكلاء والخطافات والذاكرة وخادم MCP إلى مجلد المشروع بأمر واحد",
+          "example": "npx ruflo@latest init ثم تقول لـ Claude Code «افحص هذا المستودع بـ ruflo swarm»"
+        },
+        {
+          "purpose": "التثبيت بإضافات Claude Code فقط دون إضافة ملفات إلى المشروع",
+          "example": "/plugin install ruflo-core@ruflo"
+        },
+        {
+          "purpose": "استخدام أدوات ruflo من Codex أو من عملاء MCP الآخرين",
+          "example": "تعرّف في عميلك الأمر npx -y ruflo@latest mcp start"
+        },
+        {
+          "purpose": "ذاكرة تتذكرها الوكلاء بين الجلسات وبحث متجهي",
+          "example": "يجد الوكيل بنفسه في جلسة جديدة ملاحظة خطأ حُلّ الأسبوع الماضي"
+        },
+        {
+          "purpose": "تواصل الوكلاء الموجودين على أجهزة مختلفة مع بعضهم",
+          "example": "وكيلان على حاسوبين يعملان على المهمة نفسها بتبادل الرسائل"
+        },
+        {
+          "purpose": "إضافات تُثبَّت منفصلة: إدارة swarm ولوحة تحكم وأوضاع إضافية",
+          "example": "بإضافة ruflo-swarm تنسّق عدة وكلاء"
+        },
+        {
+          "purpose": "عدد كبير من skills الوكلاء لأعمال مثل مراجعة الكود والبنية والاختبار وإدارة PR على GitHub",
+          "example": "بـ agent-code-review-swarm تجعل عدة وكلاء يراجعون الكود بالتوازي"
+        },
+        {
+          "purpose": "دليل المستخدم وشرح أول مهمة خطوة بخطوة",
+          "example": "من docs/USERGUIDE.md تتعلم واجهة الطرفية (npx ruflo tui)"
+        }
+      ]
+    }
+  }
+}

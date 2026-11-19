@@ -1,0 +1,219 @@
+{
+  "repo": "anomalyco/opencode",
+  "category": "coding-agents",
+  "parts": [
+    "README › Installation",
+    "README › Agents",
+    "README › Desktop App",
+    "packages",
+    "sdks",
+    ".opencode",
+    "README.tr.md"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Terminalde ve masaüstünde çalışan, farklı modellerle kullanılabilen açık kaynak kodlama ajanı",
+      "when": "Claude Code benzeri bir kodlama ajanını açık kaynak olarak ve istediğin modelle kullanmak istediğinde",
+      "contents": [
+        {
+          "purpose": "Kurulum betiği, npm, Homebrew, Arch, mise ve Nix ile kurulum seçenekleri",
+          "example": "brew install anomalyco/tap/opencode-v2"
+        },
+        {
+          "purpose": "Tab tuşuyla geçilen iki hazır ajan: tam yetkili build ve yalnızca okuyan plan; ayrıca @general alt ajanı",
+          "example": "Tanımadığın bir projeyi önce plan ajanıyla dosya değiştirmeden incelemek"
+        },
+        {
+          "purpose": "macOS, Windows ve Linux için deneme aşamasındaki masaüstü uygulaması",
+          "example": "brew install --cask opencode-desktop"
+        },
+        {
+          "purpose": "Ajanın asıl kodunun bulunduğu paketler",
+          "example": "Ajanın bir özelliğinin nasıl çalıştığını kaynağından okumak"
+        },
+        {
+          "purpose": "Ajanı başka programlardan kullanmak için yazılım kitleri",
+          "example": "Kendi aracına kodlama ajanı eklemek"
+        },
+        {
+          "purpose": "Projenin kendi opencode ayarları; kendi projen için örnek olarak bakılabilir",
+          "example": "Kendi deponda ajan ayarlarını nasıl tutacağını görmek"
+        },
+        {
+          "purpose": "README'nin Türkçe çevirisi (20'den fazla dilde çevirisi var)",
+          "example": "Kurulum adımlarını Türkçe okumak"
+        }
+      ]
+    },
+    "en": {
+      "what": "An open-source coding agent for the terminal and desktop that works with different models",
+      "when": "You want a Claude Code-style coding agent that is open source and works with the model you choose",
+      "contents": [
+        {
+          "purpose": "Install script, plus npm, Homebrew, Arch, mise and Nix install options",
+          "example": "brew install anomalyco/tap/opencode-v2"
+        },
+        {
+          "purpose": "Two built-in agents you switch between with the Tab key: build with full permissions and plan that only reads; plus an @general sub-agent",
+          "example": "Exploring an unfamiliar project with the plan agent first, without changing any files"
+        },
+        {
+          "purpose": "A desktop app for macOS, Windows and Linux, still in beta",
+          "example": "brew install --cask opencode-desktop"
+        },
+        {
+          "purpose": "The packages that hold the agent's core code",
+          "example": "Reading how one of the agent's features works from its source"
+        },
+        {
+          "purpose": "SDKs for using the agent from other programs",
+          "example": "Adding a coding agent to your own tool"
+        },
+        {
+          "purpose": "The project's own opencode settings; you can use them as an example for your own project",
+          "example": "Seeing how to keep agent settings in your own repo"
+        },
+        {
+          "purpose": "A translation of the README (it has translations in more than 20 languages)",
+          "example": "Reading the install steps in your own language"
+        }
+      ]
+    },
+    "de": {
+      "what": "Quelloffener Coding-Agent für Terminal und Desktop, der mit verschiedenen Modellen genutzt werden kann",
+      "when": "Wenn du einen Coding-Agenten wie Claude Code quelloffen und mit einem Modell deiner Wahl nutzen willst",
+      "contents": [
+        {
+          "purpose": "Installation per Skript, npm, Homebrew, Arch, mise und Nix",
+          "example": "brew install anomalyco/tap/opencode-v2"
+        },
+        {
+          "purpose": "Zwei fertige Agenten, zwischen denen du mit der Tab-Taste wechselst: build mit vollen Rechten und plan, der nur liest; dazu der Subagent @general",
+          "example": "Ein unbekanntes Projekt zuerst mit dem plan-Agenten untersuchen, ohne Dateien zu ändern"
+        },
+        {
+          "purpose": "Desktop-App für macOS, Windows und Linux, noch in der Testphase",
+          "example": "brew install --cask opencode-desktop"
+        },
+        {
+          "purpose": "Pakete mit dem eigentlichen Code des Agenten",
+          "example": "Im Quellcode nachlesen, wie eine Funktion des Agenten funktioniert"
+        },
+        {
+          "purpose": "Software-Kits, um den Agenten aus anderen Programmen zu nutzen",
+          "example": "Einen Coding-Agenten in dein eigenes Tool einbauen"
+        },
+        {
+          "purpose": "Die eigenen opencode-Einstellungen des Projekts; als Beispiel für dein eigenes Projekt nutzbar",
+          "example": "Sehen, wie du Agenten-Einstellungen in deinem eigenen Repository ablegen kannst"
+        },
+        {
+          "purpose": "Türkische Übersetzung der README (es gibt Übersetzungen in über 20 Sprachen)",
+          "example": "Die Installationsschritte auf Türkisch lesen"
+        }
+      ]
+    },
+    "es": {
+      "what": "Agente de programación de código abierto que funciona en la terminal y en el escritorio y se puede usar con distintos modelos",
+      "when": "Cuando quieres usar un agente de programación parecido a Claude Code, de código abierto y con el modelo que prefieras",
+      "contents": [
+        {
+          "purpose": "Opciones de instalación: script, npm, Homebrew, Arch, mise y Nix",
+          "example": "brew install anomalyco/tap/opencode-v2"
+        },
+        {
+          "purpose": "Dos agentes listos que se alternan con la tecla Tab: build, con permisos completos, y plan, que solo lee; además del subagente @general",
+          "example": "Examinar primero un proyecto desconocido con el agente plan, sin modificar archivos"
+        },
+        {
+          "purpose": "Aplicación de escritorio en fase de prueba para macOS, Windows y Linux",
+          "example": "brew install --cask opencode-desktop"
+        },
+        {
+          "purpose": "Paquetes donde está el código principal del agente",
+          "example": "Leer en el código fuente cómo funciona una característica del agente"
+        },
+        {
+          "purpose": "Kits de desarrollo para usar el agente desde otros programas",
+          "example": "Añadir un agente de programación a tu propia herramienta"
+        },
+        {
+          "purpose": "Configuración propia de opencode del proyecto; sirve como ejemplo para tu proyecto",
+          "example": "Ver cómo mantener la configuración del agente en tu repositorio"
+        },
+        {
+          "purpose": "Traducción del README al turco (hay traducciones a más de 20 idiomas)",
+          "example": "Leer los pasos de instalación en turco"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Agent de code open source qui tourne dans le terminal et sur le bureau, utilisable avec différents modèles",
+      "when": "Quand tu veux un agent de code comparable à Claude Code, en open source et avec le modèle de ton choix",
+      "contents": [
+        {
+          "purpose": "Options d'installation : script, npm, Homebrew, Arch, mise et Nix",
+          "example": "brew install anomalyco/tap/opencode-v2"
+        },
+        {
+          "purpose": "Deux agents prêts à l'emploi, entre lesquels on bascule avec Tab : build, avec tous les droits, et plan, en lecture seule ; plus le sous-agent @general",
+          "example": "Examiner d'abord un projet inconnu avec l'agent plan, sans modifier de fichiers"
+        },
+        {
+          "purpose": "Application de bureau en phase de test pour macOS, Windows et Linux",
+          "example": "brew install --cask opencode-desktop"
+        },
+        {
+          "purpose": "Paquets contenant le code principal de l'agent",
+          "example": "Lire dans les sources comment fonctionne une fonctionnalité de l'agent"
+        },
+        {
+          "purpose": "Kits de développement pour utiliser l'agent depuis d'autres programmes",
+          "example": "Ajouter un agent de code à ton propre outil"
+        },
+        {
+          "purpose": "Réglages opencode du projet lui-même ; on peut s'en inspirer pour son propre projet",
+          "example": "Voir comment organiser les réglages de l'agent dans ton dépôt"
+        },
+        {
+          "purpose": "Traduction du README en turc (traduit dans plus de 20 langues)",
+          "example": "Lire les étapes d'installation en turc"
+        }
+      ]
+    },
+    "ar": {
+      "what": "وكيل برمجة مفتوح المصدر يعمل في الطرفية وعلى سطح المكتب ويمكن استخدامه مع نماذج مختلفة",
+      "when": "عندما تريد وكيل برمجة شبيهًا بـ Claude Code لكنه مفتوح المصدر وبالنموذج الذي تختاره",
+      "contents": [
+        {
+          "purpose": "خيارات التثبيت: سكربت وnpm وHomebrew وArch وmise وNix",
+          "example": "brew install anomalyco/tap/opencode-v2"
+        },
+        {
+          "purpose": "وكيلان جاهزان تنتقل بينهما بمفتاح Tab: build كامل الصلاحيات وplan للقراءة فقط؛ وهناك أيضًا الوكيل الفرعي @general",
+          "example": "فحص مشروع لا تعرفه أولًا بوكيل plan دون تعديل أي ملف"
+        },
+        {
+          "purpose": "تطبيق سطح المكتب التجريبي لـ macOS وWindows وLinux",
+          "example": "brew install --cask opencode-desktop"
+        },
+        {
+          "purpose": "الحزم التي تحوي شيفرة الوكيل الأساسية",
+          "example": "قراءة طريقة عمل ميزة في الوكيل من مصدرها"
+        },
+        {
+          "purpose": "حزم تطوير لاستخدام الوكيل من برامج أخرى",
+          "example": "إضافة وكيل برمجة إلى أداتك الخاصة"
+        },
+        {
+          "purpose": "إعدادات opencode الخاصة بالمشروع نفسه؛ يمكن النظر إليها كمثال لمشروعك",
+          "example": "معرفة كيف تحتفظ بإعدادات الوكيل في مستودعك"
+        },
+        {
+          "purpose": "ترجمة README إلى التركية (وله ترجمات بأكثر من 20 لغة)",
+          "example": "قراءة خطوات التثبيت بالتركية"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "repo": "microsoft/ai-agents-for-beginners",
+  "category": "learning",
+  "parts": [
+    "00-course-setup",
+    "01-intro-to-ai-agents",
+    "03-agentic-design-patterns / 04-tool-use",
+    "05-agentic-rag",
+    "08-multi-agent",
+    "11-agentic-protocols / 13-agent-memory",
+    "17-creating-local-ai-agents",
+    "18-securing-ai-agents",
+    "translations"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Microsoft'un yapay zekâ ajanı geliştirmeyi sıfırdan anlatan 18 derslik ücretsiz kursu; her derste metin, video ve Python kodu var",
+      "when": "Ajan geliştirmeye yeni başlıyorsan ve tasarım kalıplarından güvenliğe kadar düzenli bir ders sırası arıyorsan",
+      "contents": [
+        {
+          "purpose": "Kurs için ortam kurulumu ve gerekli hesaplar",
+          "example": "Depoyu çatallayıp Python ortamını ve Microsoft Foundry bağlantısını hazırlarsın"
+        },
+        {
+          "purpose": "Ajan nedir ve nerelerde kullanılır",
+          "example": "İlk dersi okuyup kısa videoyu izleyerek ajan kavramını öğrenirsin"
+        },
+        {
+          "purpose": "Ajan tasarım kalıpları ve araç kullanımı",
+          "example": "Ajana hava durumu sorgulayan bir araç tanımlarsın"
+        },
+        {
+          "purpose": "Ajanın belgelerden bilgi bulup kullanması (RAG)",
+          "example": "Şirket belgelerinden yanıt veren bir ajan kurarsın"
+        },
+        {
+          "purpose": "Birden çok ajanın birlikte çalışması",
+          "example": "Bir ajan planlarken diğerinin uygulamasını sağlarsın"
+        },
+        {
+          "purpose": "MCP gibi ajan protokolleri ve ajan hafızası",
+          "example": "Ajanını bir MCP sunucusuna bağlayıp kullanıcı tercihlerini hatırlatırsın"
+        },
+        {
+          "purpose": "Bulut yerine kendi bilgisayarında çalışan ajanlar",
+          "example": "Foundry Local ile internete çıkmayan bir ajan çalıştırırsın"
+        },
+        {
+          "purpose": "Ajanları güvenli hâle getirme",
+          "example": "Ajanın zararlı istemlere karşı nasıl korunacağını öğrenirsin"
+        },
+        {
+          "purpose": "Kursun Türkçe dahil onlarca dile çevirisi",
+          "example": "Dersleri kendi dilinde okumak için translations klasörünü açarsın"
+        }
+      ]
+    },
+    "en": {
+      "what": "Microsoft's free 18-lesson course on building AI agents from scratch; each lesson has text, video and Python code",
+      "when": "If you are just starting out with agent development and want an organized lesson order from design patterns to security",
+      "contents": [
+        {
+          "purpose": "Environment setup and the accounts needed for the course",
+          "example": "You fork the repo and prepare the Python environment and the Microsoft Foundry connection"
+        },
+        {
+          "purpose": "What an agent is and where it is used",
+          "example": "You read the first lesson and watch the short video to learn the concept of an agent"
+        },
+        {
+          "purpose": "Agent design patterns and tool use",
+          "example": "You define a tool for the agent that looks up the weather"
+        },
+        {
+          "purpose": "Agents finding and using information from documents (RAG)",
+          "example": "You build an agent that answers from company documents"
+        },
+        {
+          "purpose": "Several agents working together",
+          "example": "One agent plans while another carries it out"
+        },
+        {
+          "purpose": "Agent protocols such as MCP, and agent memory",
+          "example": "You connect your agent to an MCP server and have it remember user preferences"
+        },
+        {
+          "purpose": "Agents that run on your own computer instead of the cloud",
+          "example": "You run an agent that stays offline with Foundry Local"
+        },
+        {
+          "purpose": "Making agents safe",
+          "example": "You learn how to protect an agent against harmful prompts"
+        },
+        {
+          "purpose": "Translations of the course into dozens of languages, including Turkish",
+          "example": "You open the translations folder to read the lessons in your own language"
+        }
+      ]
+    },
+    "de": {
+      "what": "Microsofts kostenloser Kurs mit 18 Lektionen, der die Entwicklung von KI-Agenten von Grund auf erklärt; jede Lektion hat Text, Video und Python-Code",
+      "when": "Wenn du gerade erst mit der Agentenentwicklung anfängst und eine geordnete Lektionsfolge von Entwurfsmustern bis Sicherheit suchst",
+      "contents": [
+        {
+          "purpose": "Einrichtung der Umgebung für den Kurs und benötigte Konten",
+          "example": "Du forkst das Repository und richtest die Python-Umgebung und die Verbindung zu Microsoft Foundry ein"
+        },
+        {
+          "purpose": "Was ein Agent ist und wo er eingesetzt wird",
+          "example": "Du liest die erste Lektion, schaust das kurze Video und lernst das Konzept des Agenten kennen"
+        },
+        {
+          "purpose": "Entwurfsmuster für Agenten und Tool-Nutzung",
+          "example": "Du definierst für den Agenten ein Tool, das das Wetter abfragt"
+        },
+        {
+          "purpose": "Der Agent findet Informationen in Dokumenten und nutzt sie (RAG)",
+          "example": "Du baust einen Agenten, der aus Firmendokumenten antwortet"
+        },
+        {
+          "purpose": "Mehrere Agenten arbeiten zusammen",
+          "example": "Ein Agent plant, ein anderer setzt um"
+        },
+        {
+          "purpose": "Agenten-Protokolle wie MCP und Agentengedächtnis",
+          "example": "Du verbindest deinen Agenten mit einem MCP-Server und lässt ihn Nutzervorlieben behalten"
+        },
+        {
+          "purpose": "Agenten, die statt in der Cloud auf dem eigenen Rechner laufen",
+          "example": "Mit Foundry Local lässt du einen Agenten ohne Internetzugang laufen"
+        },
+        {
+          "purpose": "Agenten absichern",
+          "example": "Du lernst, wie der Agent vor schädlichen Prompts geschützt wird"
+        },
+        {
+          "purpose": "Übersetzungen des Kurses in Dutzende Sprachen, darunter Türkisch",
+          "example": "Um die Lektionen in deiner Sprache zu lesen, öffnest du den Ordner translations"
+        }
+      ]
+    },
+    "es": {
+      "what": "Curso gratuito de Microsoft de 18 lecciones que enseña desde cero a desarrollar agentes de IA; cada lección tiene texto, vídeo y código en Python",
+      "when": "Cuando empiezas a desarrollar agentes y buscas una secuencia ordenada de lecciones, de los patrones de diseño a la seguridad.",
+      "contents": [
+        {
+          "purpose": "Preparación del entorno del curso y cuentas necesarias",
+          "example": "Haces un fork del repositorio y preparas el entorno de Python y la conexión con Microsoft Foundry"
+        },
+        {
+          "purpose": "Qué es un agente y dónde se usa",
+          "example": "Lees la primera lección y ves el vídeo corto para entender el concepto de agente"
+        },
+        {
+          "purpose": "Patrones de diseño de agentes y uso de herramientas",
+          "example": "Defines para el agente una herramienta que consulta el clima"
+        },
+        {
+          "purpose": "Que el agente busque y use información de documentos (RAG)",
+          "example": "Montas un agente que responde con documentos de la empresa"
+        },
+        {
+          "purpose": "Varios agentes que trabajan juntos",
+          "example": "Haces que un agente planifique y otro ejecute"
+        },
+        {
+          "purpose": "Protocolos de agentes como MCP y memoria del agente",
+          "example": "Conectas tu agente a un servidor MCP y haces que recuerde las preferencias del usuario"
+        },
+        {
+          "purpose": "Agentes que se ejecutan en tu propio equipo en lugar de la nube",
+          "example": "Con Foundry Local ejecutas un agente que no sale a internet"
+        },
+        {
+          "purpose": "Cómo hacer más seguros los agentes",
+          "example": "Aprendes cómo proteger al agente frente a prompts dañinos"
+        },
+        {
+          "purpose": "Traducciones del curso a decenas de idiomas, incluido el turco",
+          "example": "Abres la carpeta translations para leer las lecciones en tu idioma"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Cours gratuit de Microsoft en 18 leçons pour apprendre à développer des agents IA depuis zéro ; chaque leçon propose du texte, de la vidéo et du code Python",
+      "when": "Quand tu débutes dans le développement d'agents et cherches une suite de leçons ordonnée, des modèles de conception à la sécurité",
+      "contents": [
+        {
+          "purpose": "Mise en place de l'environnement du cours et comptes nécessaires",
+          "example": "Tu forkes le dépôt et tu prépares l'environnement Python et la connexion à Microsoft Foundry"
+        },
+        {
+          "purpose": "Ce qu'est un agent et où on l'utilise",
+          "example": "Tu lis la première leçon et tu regardes la courte vidéo pour comprendre la notion d'agent"
+        },
+        {
+          "purpose": "Modèles de conception d'agents et utilisation d'outils",
+          "example": "Tu définis pour l'agent un outil qui interroge la météo"
+        },
+        {
+          "purpose": "L'agent qui retrouve et utilise des informations dans des documents (RAG)",
+          "example": "Tu montes un agent qui répond à partir des documents de l'entreprise"
+        },
+        {
+          "purpose": "Plusieurs agents qui travaillent ensemble",
+          "example": "Tu fais planifier un agent pendant qu'un autre exécute"
+        },
+        {
+          "purpose": "Protocoles d'agents comme MCP et mémoire de l'agent",
+          "example": "Tu relies ton agent à un serveur MCP et tu lui fais retenir les préférences de l'utilisateur"
+        },
+        {
+          "purpose": "Agents qui tournent sur ton ordinateur plutôt que dans le cloud",
+          "example": "Avec Foundry Local, tu fais tourner un agent sans accès à Internet"
+        },
+        {
+          "purpose": "Sécuriser les agents",
+          "example": "Tu apprends comment protéger l'agent contre les prompts malveillants"
+        },
+        {
+          "purpose": "Traductions du cours dans des dizaines de langues, dont le turc",
+          "example": "Tu ouvres le dossier translations pour lire les leçons dans ta langue"
+        }
+      ]
+    },
+    "ar": {
+      "what": "دورة Microsoft المجانية من 18 درسًا لتعلّم تطوير وكلاء الذكاء الاصطناعي من الصفر، وفي كل درس نص وفيديو وكود Python",
+      "when": "عندما تبدأ للتو في تطوير الوكلاء وتبحث عن تسلسل دروس منظم من أنماط التصميم إلى الأمان",
+      "contents": [
+        {
+          "purpose": "إعداد البيئة والحسابات المطلوبة للدورة",
+          "example": "تنسخ المستودع (fork) وتجهّز بيئة Python والاتصال بـ Microsoft Foundry"
+        },
+        {
+          "purpose": "ما هو الوكيل وأين يُستخدم",
+          "example": "تقرأ الدرس الأول وتشاهد الفيديو القصير لتتعلم مفهوم الوكيل"
+        },
+        {
+          "purpose": "أنماط تصميم الوكلاء واستخدام الأدوات",
+          "example": "تعرّف للوكيل أداة تستعلم عن حالة الطقس"
+        },
+        {
+          "purpose": "اعتماد الوكيل على المستندات لإيجاد المعلومات واستخدامها (RAG)",
+          "example": "تبني وكيلًا يجيب من مستندات الشركة"
+        },
+        {
+          "purpose": "عمل عدة وكلاء معًا",
+          "example": "يخطط وكيل بينما ينفّذ آخر"
+        },
+        {
+          "purpose": "بروتوكولات الوكلاء مثل MCP وذاكرة الوكيل",
+          "example": "تربط وكيلك بخادم MCP وتجعله يتذكر تفضيلات المستخدم"
+        },
+        {
+          "purpose": "وكلاء تعمل على حاسوبك بدل السحابة",
+          "example": "تشغّل بـ Foundry Local وكيلًا لا يتصل بالإنترنت"
+        },
+        {
+          "purpose": "جعل الوكلاء آمنين",
+          "example": "تتعلم كيف تحمي الوكيل من الأوامر الضارة"
+        },
+        {
+          "purpose": "ترجمات الدورة إلى عشرات اللغات منها التركية",
+          "example": "تفتح مجلد translations لتقرأ الدروس بلغتك"
+        }
+      ]
+    }
+  }
+}

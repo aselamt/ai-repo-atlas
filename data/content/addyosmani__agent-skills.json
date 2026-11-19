@@ -1,0 +1,244 @@
+{
+  "repo": "addyosmani/agent-skills",
+  "category": "skills",
+  "parts": [
+    "README › Quick Start",
+    "README › Commands",
+    "skills",
+    "spec-driven-development / planning-and-task-breakdown",
+    "test-driven-development / debugging-and-error-recovery",
+    "code-review-and-quality / security-and-hardening",
+    "agents",
+    "references"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Kodlama ajanlarına kıdemli mühendislerin iş akışlarını ve kalite kontrollerini öğreten 26 skill'lik paket",
+      "when": "Ajanın fikirden yayına kadar her adımda planlı, test edilmiş ve gözden geçirilmiş kod yazmasını istediğinde",
+      "contents": [
+        {
+          "purpose": "Paketi Claude Code, Codex ve diğer ajanlara kurma",
+          "example": "Claude Code'a eklenti olarak kurmak"
+        },
+        {
+          "purpose": "Geliştirme döngüsüne karşılık gelen 10 komut: /spec, /plan, /build, /test, /review, /ship ve diğerleri",
+          "example": "/spec ile kod yazmadan önce şartname çıkarmak"
+        },
+        {
+          "purpose": "26 skill: tanımlama, planlama, yazma, doğrulama, inceleme ve yayına alma aşamaları için",
+          "example": "Bir API tasarlarken api-and-interface-design skill'inin devreye girmesi"
+        },
+        {
+          "purpose": "Önce şartname yazma ve işi küçük görevlere bölme",
+          "example": "Büyük bir özelliği adım adım görevlere ayırmak"
+        },
+        {
+          "purpose": "Önce test yazma ve hataları sistemli çözme",
+          "example": "Bir hatayı önce testle yakalayıp sonra düzeltmek"
+        },
+        {
+          "purpose": "Kod incelemesi ve güvenlik sıkılaştırma",
+          "example": "Birleştirmeden önce kodu güvenlik açısından taratmak"
+        },
+        {
+          "purpose": "Uzman roller: kod inceleyici, test mühendisi, güvenlik denetçisi, performans ve erişilebilirlik denetçisi",
+          "example": "security-auditor ile tehdit değerlendirmesi yaptırmak"
+        },
+        {
+          "purpose": "Skill'lerin gerektiğinde kullandığı kontrol listeleri",
+          "example": "\"Bitti\" sayılmanın koşullarına bakmak"
+        }
+      ]
+    },
+    "en": {
+      "what": "A pack of 26 skills that teach coding agents senior engineers' workflows and quality checks",
+      "when": "You want the agent to write planned, tested and reviewed code at every step from idea to release",
+      "contents": [
+        {
+          "purpose": "Installing the pack into Claude Code, Codex and other agents",
+          "example": "Installing it into Claude Code as a plugin"
+        },
+        {
+          "purpose": "10 commands that map to the development cycle: /spec, /plan, /build, /test, /review, /ship and others",
+          "example": "Writing a spec before any code with /spec"
+        },
+        {
+          "purpose": "26 skills for the stages of defining, planning, writing, verifying, reviewing and releasing",
+          "example": "The api-and-interface-design skill kicking in when you design an API"
+        },
+        {
+          "purpose": "Writing the spec first and splitting the job into small tasks",
+          "example": "Breaking a big feature into step-by-step tasks"
+        },
+        {
+          "purpose": "Writing tests first and fixing bugs systematically",
+          "example": "Catching a bug with a test first and then fixing it"
+        },
+        {
+          "purpose": "Code review and security hardening",
+          "example": "Scanning the code for security issues before merging"
+        },
+        {
+          "purpose": "Specialist roles: code reviewer, test engineer, security auditor, performance and accessibility auditors",
+          "example": "Getting a threat assessment from the security-auditor"
+        },
+        {
+          "purpose": "Checklists the skills use when needed",
+          "example": "Looking at what counts as \"done\""
+        }
+      ]
+    },
+    "de": {
+      "what": "Paket aus 26 Skills, das Coding-Agenten die Arbeitsabläufe und Qualitätsprüfungen erfahrener Ingenieure beibringt",
+      "when": "Wenn der Agent von der Idee bis zur Veröffentlichung in jedem Schritt geplanten, getesteten und geprüften Code schreiben soll",
+      "contents": [
+        {
+          "purpose": "Das Paket in Claude Code, Codex und anderen Agenten installieren",
+          "example": "Als Plugin in Claude Code installieren"
+        },
+        {
+          "purpose": "10 Befehle passend zum Entwicklungszyklus: /spec, /plan, /build, /test, /review, /ship und weitere",
+          "example": "Mit /spec vor dem Programmieren eine Spezifikation erstellen"
+        },
+        {
+          "purpose": "26 Skills für die Phasen Definieren, Planen, Schreiben, Prüfen, Review und Veröffentlichen",
+          "example": "Beim Entwerfen einer API greift der Skill api-and-interface-design ein"
+        },
+        {
+          "purpose": "Zuerst die Spezifikation schreiben und die Arbeit in kleine Aufgaben zerlegen",
+          "example": "Eine große Funktion Schritt für Schritt in Aufgaben aufteilen"
+        },
+        {
+          "purpose": "Zuerst Tests schreiben und Fehler systematisch beheben",
+          "example": "Einen Fehler zuerst mit einem Test einfangen und dann beheben"
+        },
+        {
+          "purpose": "Code-Review und Sicherheitshärtung",
+          "example": "Den Code vor dem Mergen auf Sicherheit prüfen lassen"
+        },
+        {
+          "purpose": "Spezialrollen: Code-Reviewer, Test-Ingenieur, Sicherheitsprüfer, Prüfer für Performance und Barrierefreiheit",
+          "example": "Mit security-auditor eine Bedrohungsanalyse durchführen lassen"
+        },
+        {
+          "purpose": "Checklisten, die die Skills bei Bedarf nutzen",
+          "example": "Nachsehen, wann etwas als „fertig“ gilt"
+        }
+      ]
+    },
+    "es": {
+      "what": "Paquete de 26 skills que enseña a los agentes de programación los flujos de trabajo y los controles de calidad de los ingenieros sénior",
+      "when": "Cuando quieres que el agente escriba, desde la idea hasta la publicación, código planificado, probado y revisado en cada paso",
+      "contents": [
+        {
+          "purpose": "Instalar el paquete en Claude Code, Codex y otros agentes",
+          "example": "Instalarlo como plugin en Claude Code"
+        },
+        {
+          "purpose": "10 comandos que corresponden al ciclo de desarrollo: /spec, /plan, /build, /test, /review, /ship y otros",
+          "example": "Sacar una especificación con /spec antes de escribir código"
+        },
+        {
+          "purpose": "26 skills para las fases de definición, planificación, escritura, verificación, revisión y publicación",
+          "example": "Que entre en juego el skill api-and-interface-design al diseñar una API"
+        },
+        {
+          "purpose": "Escribir primero la especificación y dividir el trabajo en tareas pequeñas",
+          "example": "Dividir una función grande en tareas paso a paso"
+        },
+        {
+          "purpose": "Escribir primero las pruebas y resolver los errores de forma sistemática",
+          "example": "Detectar primero un error con una prueba y luego corregirlo"
+        },
+        {
+          "purpose": "Revisión de código y refuerzo de la seguridad",
+          "example": "Hacer que se analice la seguridad del código antes de fusionarlo"
+        },
+        {
+          "purpose": "Roles de especialista: revisor de código, ingeniero de pruebas, auditor de seguridad, auditor de rendimiento y de accesibilidad",
+          "example": "Pedir una evaluación de amenazas al security-auditor"
+        },
+        {
+          "purpose": "Listas de comprobación que los skills usan cuando hace falta",
+          "example": "Consultar las condiciones para dar algo por «terminado»"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Pack de 26 skills qui enseigne aux agents de code les méthodes de travail et les contrôles qualité des ingénieurs seniors",
+      "when": "Quand tu veux que l'agent écrive du code planifié, testé et relu à chaque étape, de l'idée à la mise en production",
+      "contents": [
+        {
+          "purpose": "Installer le pack sur Claude Code, Codex et d'autres agents",
+          "example": "L'installer comme plugin dans Claude Code"
+        },
+        {
+          "purpose": "10 commandes qui suivent le cycle de développement : /spec, /plan, /build, /test, /review, /ship et d'autres",
+          "example": "Produire une spécification avec /spec avant d'écrire du code"
+        },
+        {
+          "purpose": "26 skills pour les étapes de définition, planification, écriture, vérification, revue et mise en production",
+          "example": "Voir le skill api-and-interface-design se déclencher quand tu conçois une API"
+        },
+        {
+          "purpose": "Écrire d'abord la spécification et découper le travail en petites tâches",
+          "example": "Découper une grosse fonctionnalité en tâches successives"
+        },
+        {
+          "purpose": "Écrire d'abord les tests et résoudre les bugs de façon méthodique",
+          "example": "Capturer d'abord un bug avec un test, puis le corriger"
+        },
+        {
+          "purpose": "Revue de code et durcissement de la sécurité",
+          "example": "Faire analyser la sécurité du code avant de fusionner"
+        },
+        {
+          "purpose": "Rôles d'experts : relecteur de code, ingénieur test, auditeur de sécurité, auditeur de performance et d'accessibilité",
+          "example": "Faire réaliser une évaluation des menaces par security-auditor"
+        },
+        {
+          "purpose": "Listes de contrôle que les skills utilisent au besoin",
+          "example": "Consulter les conditions pour considérer un travail comme « terminé »"
+        }
+      ]
+    },
+    "ar": {
+      "what": "حزمة من 26 skill تعلّم وكلاء البرمجة سير عمل المهندسين الكبار وفحوص الجودة",
+      "when": "عندما تريد أن يكتب الوكيل شيفرة مخططة ومختبرة ومراجعة في كل خطوة من الفكرة حتى النشر",
+      "contents": [
+        {
+          "purpose": "تثبيت الحزمة في Claude Code وCodex ووكلاء آخرين",
+          "example": "تثبيتها كإضافة في Claude Code"
+        },
+        {
+          "purpose": "10 أوامر تقابل دورة التطوير: /spec و/plan و/build و/test و/review و/ship وغيرها",
+          "example": "استخراج المواصفة قبل كتابة الشيفرة بـ /spec"
+        },
+        {
+          "purpose": "26 skill لمراحل التعريف والتخطيط والكتابة والتحقق والمراجعة والنشر",
+          "example": "تفعيل skill ‏api-and-interface-design عند تصميم API"
+        },
+        {
+          "purpose": "كتابة المواصفة أولًا وتقسيم العمل إلى مهام صغيرة",
+          "example": "تقسيم ميزة كبيرة إلى مهام خطوة بخطوة"
+        },
+        {
+          "purpose": "كتابة الاختبار أولًا وحل الأخطاء بمنهجية",
+          "example": "التقاط خطأ باختبار أولًا ثم إصلاحه"
+        },
+        {
+          "purpose": "مراجعة الشيفرة وتقوية الأمان",
+          "example": "فحص الشيفرة أمنيًا قبل الدمج"
+        },
+        {
+          "purpose": "أدوار متخصصة: مراجع الشيفرة ومهندس الاختبار ومدقق الأمان ومدقق الأداء وإمكانية الوصول",
+          "example": "إجراء تقييم تهديدات بـ security-auditor"
+        },
+        {
+          "purpose": "قوائم تحقق تستخدمها الـ skills عند الحاجة",
+          "example": "الاطلاع على شروط اعتبار العمل «منتهيًا»"
+        }
+      ]
+    }
+  }
+}

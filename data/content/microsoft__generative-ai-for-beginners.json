@@ -1,0 +1,244 @@
+{
+  "repo": "microsoft/generative-ai-for-beginners",
+  "category": "learning",
+  "parts": [
+    "00-course-setup",
+    "01-introduction-to-genai / 02-exploring-and-comparing-different-llms / 03-using-generative-ai-responsibly",
+    "04-prompt-engineering-fundamentals / 05-advanced-prompts",
+    "06-text-generation-apps / 07-building-chat-applications / 08-building-search-applications / 09-building-image-applications",
+    "11-integrating-with-function-calling / 13-securing-ai-applications",
+    "15-rag-and-vector-databases",
+    "16-open-source-models / 17-ai-agents / 18-fine-tuning",
+    "translations"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Microsoft'un video, yazılı ders ve Python/TypeScript örnekleriyle 21 derslik üretken yapay zekâ başlangıç kursu",
+      "when": "Yapay zekâ uygulaması geliştirmeyi sıfırdan, sırayla öğrenmek istediğinde",
+      "contents": [
+        {
+          "purpose": "Geliştirme ortamını hazırlama dersi",
+          "example": "Kodları çalıştırmak için ortamını kurmak"
+        },
+        {
+          "purpose": "Giriş, modelleri karşılaştırma ve sorumlu kullanım",
+          "example": "Hangi modelin hangi işe uygun olduğunu öğrenmek"
+        },
+        {
+          "purpose": "İstem yazmanın temelleri ve ileri teknikler",
+          "example": "Daha iyi cevap almak için istem yazmak"
+        },
+        {
+          "purpose": "Metin, sohbet, arama ve görsel uygulamaları geliştirme",
+          "example": "Kendi sohbet uygulamanı yazmak"
+        },
+        {
+          "purpose": "Modele dış fonksiyon çağırtma ve uygulamayı güvenli hale getirme",
+          "example": "Modelin bir hava durumu API'sini çağırmasını sağlamak"
+        },
+        {
+          "purpose": "Belgelerden cevap veren sistemler (RAG) ve vektör veritabanları",
+          "example": "Kendi belgelerinden cevap veren bir sistem kurmak"
+        },
+        {
+          "purpose": "Açık modeller, ajanlar ve modele ince ayar",
+          "example": "İlk yapay zekâ ajanını yazmak"
+        },
+        {
+          "purpose": "Kursun başka dillere çevirileri",
+          "example": "Dersleri kendi dilinde okumak"
+        }
+      ]
+    },
+    "en": {
+      "what": "Microsoft's 21-lesson beginner course on generative AI, with videos, written lessons and Python/TypeScript examples",
+      "when": "You want to learn to build AI apps from scratch, in order",
+      "contents": [
+        {
+          "purpose": "A lesson on setting up your development environment",
+          "example": "Setting up your environment to run the code"
+        },
+        {
+          "purpose": "Introduction, comparing models and responsible use",
+          "example": "Learning which model suits which job"
+        },
+        {
+          "purpose": "The basics of writing prompts and advanced techniques",
+          "example": "Writing a prompt to get a better answer"
+        },
+        {
+          "purpose": "Building text, chat, search and image apps",
+          "example": "Writing your own chat app"
+        },
+        {
+          "purpose": "Having the model call outside functions, and making the app secure",
+          "example": "Getting the model to call a weather API"
+        },
+        {
+          "purpose": "Systems that answer from documents (RAG) and vector databases",
+          "example": "Building a system that answers from your own documents"
+        },
+        {
+          "purpose": "Open models, agents and fine-tuning a model",
+          "example": "Writing your first AI agent"
+        },
+        {
+          "purpose": "Translations of the course into other languages",
+          "example": "Reading the lessons in your own language"
+        }
+      ]
+    },
+    "de": {
+      "what": "Einsteigerkurs von Microsoft zu generativer KI mit 21 Lektionen aus Videos, Texten sowie Python- und TypeScript-Beispielen",
+      "when": "Wenn du das Entwickeln von KI-Anwendungen von Grund auf und der Reihe nach lernen willst",
+      "contents": [
+        {
+          "purpose": "Lektion zur Einrichtung der Entwicklungsumgebung",
+          "example": "Deine Umgebung einrichten, um den Code auszuführen"
+        },
+        {
+          "purpose": "Einführung, Vergleich von Modellen und verantwortungsvolle Nutzung",
+          "example": "Lernen, welches Modell für welche Aufgabe passt"
+        },
+        {
+          "purpose": "Grundlagen des Prompt-Schreibens und fortgeschrittene Techniken",
+          "example": "Prompts schreiben, um bessere Antworten zu bekommen"
+        },
+        {
+          "purpose": "Anwendungen für Text, Chat, Suche und Bilder entwickeln",
+          "example": "Deine eigene Chat-Anwendung schreiben"
+        },
+        {
+          "purpose": "Das Modell externe Funktionen aufrufen lassen und die Anwendung absichern",
+          "example": "Das Modell eine Wetter-API aufrufen lassen"
+        },
+        {
+          "purpose": "Systeme, die aus Dokumenten antworten (RAG), und Vektordatenbanken",
+          "example": "Ein System bauen, das aus deinen eigenen Dokumenten antwortet"
+        },
+        {
+          "purpose": "Offene Modelle, Agenten und Feinabstimmung von Modellen",
+          "example": "Deinen ersten KI-Agenten schreiben"
+        },
+        {
+          "purpose": "Übersetzungen des Kurses in andere Sprachen",
+          "example": "Die Lektionen in deiner eigenen Sprache lesen"
+        }
+      ]
+    },
+    "es": {
+      "what": "Curso de Microsoft para empezar con la IA generativa, con 21 lecciones en vídeo, texto y ejemplos en Python/TypeScript",
+      "when": "Cuando quieres aprender desde cero y en orden a desarrollar aplicaciones de IA",
+      "contents": [
+        {
+          "purpose": "Lección para preparar el entorno de desarrollo",
+          "example": "Configurar tu entorno para ejecutar el código"
+        },
+        {
+          "purpose": "Introducción, comparación de modelos y uso responsable",
+          "example": "Aprender qué modelo sirve para qué tarea"
+        },
+        {
+          "purpose": "Fundamentos de la escritura de prompts y técnicas avanzadas",
+          "example": "Escribir prompts para obtener mejores respuestas"
+        },
+        {
+          "purpose": "Desarrollo de aplicaciones de texto, chat, búsqueda e imagen",
+          "example": "Escribir tu propia aplicación de chat"
+        },
+        {
+          "purpose": "Hacer que el modelo llame a funciones externas y proteger la aplicación",
+          "example": "Conseguir que el modelo llame a una API del tiempo"
+        },
+        {
+          "purpose": "Sistemas que responden a partir de documentos (RAG) y bases de datos vectoriales",
+          "example": "Montar un sistema que responda con tus propios documentos"
+        },
+        {
+          "purpose": "Modelos abiertos, agentes y ajuste fino del modelo",
+          "example": "Escribir tu primer agente de IA"
+        },
+        {
+          "purpose": "Traducciones del curso a otros idiomas",
+          "example": "Leer las lecciones en tu idioma"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Cours d'initiation à l'IA générative de Microsoft en 21 leçons, avec vidéos, cours écrits et exemples Python/TypeScript",
+      "when": "Quand tu veux apprendre à développer une application d'IA depuis zéro, dans l'ordre",
+      "contents": [
+        {
+          "purpose": "Leçon de préparation de l'environnement de développement",
+          "example": "Installer ton environnement pour exécuter le code"
+        },
+        {
+          "purpose": "Introduction, comparaison des modèles et usage responsable",
+          "example": "Savoir quel modèle convient à quelle tâche"
+        },
+        {
+          "purpose": "Bases de l'écriture de prompts et techniques avancées",
+          "example": "Écrire des prompts pour obtenir de meilleures réponses"
+        },
+        {
+          "purpose": "Développer des applications de texte, de chat, de recherche et d'images",
+          "example": "Écrire ta propre application de chat"
+        },
+        {
+          "purpose": "Faire appeler des fonctions externes par le modèle et sécuriser l'application",
+          "example": "Faire appeler une API météo par le modèle"
+        },
+        {
+          "purpose": "Systèmes qui répondent à partir de documents (RAG) et bases de données vectorielles",
+          "example": "Construire un système qui répond à partir de tes propres documents"
+        },
+        {
+          "purpose": "Modèles ouverts, agents et fine-tuning de modèle",
+          "example": "Écrire ton premier agent IA"
+        },
+        {
+          "purpose": "Traductions du cours dans d'autres langues",
+          "example": "Lire les leçons dans ta langue"
+        }
+      ]
+    },
+    "ar": {
+      "what": "دورة Microsoft للمبتدئين في الذكاء الاصطناعي التوليدي من 21 درسًا بفيديو ودروس مكتوبة وأمثلة Python/TypeScript",
+      "when": "عندما تريد تعلّم تطوير تطبيقات الذكاء الاصطناعي من الصفر بالترتيب",
+      "contents": [
+        {
+          "purpose": "درس تجهيز بيئة التطوير",
+          "example": "تجهيز بيئتك لتشغيل الشيفرات"
+        },
+        {
+          "purpose": "مقدمة ومقارنة النماذج والاستخدام المسؤول",
+          "example": "معرفة أي نموذج يناسب أي عمل"
+        },
+        {
+          "purpose": "أساسيات كتابة الموجّهات والتقنيات المتقدمة",
+          "example": "كتابة موجّه للحصول على إجابة أفضل"
+        },
+        {
+          "purpose": "تطوير تطبيقات النص والمحادثة والبحث والصور",
+          "example": "كتابة تطبيق المحادثة الخاص بك"
+        },
+        {
+          "purpose": "جعل النموذج يستدعي دوال خارجية وتأمين التطبيق",
+          "example": "جعل النموذج يستدعي API للطقس"
+        },
+        {
+          "purpose": "أنظمة تجيب من المستندات (RAG) وقواعد البيانات المتجهية",
+          "example": "بناء نظام يجيب من مستنداتك"
+        },
+        {
+          "purpose": "النماذج المفتوحة والوكلاء والضبط الدقيق للنموذج",
+          "example": "كتابة أول وكيل ذكاء اصطناعي لك"
+        },
+        {
+          "purpose": "ترجمات الدورة إلى لغات أخرى",
+          "example": "قراءة الدروس بلغتك"
+        }
+      ]
+    }
+  }
+}

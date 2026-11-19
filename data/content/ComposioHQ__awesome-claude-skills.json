@@ -1,0 +1,219 @@
+{
+  "repo": "ComposioHQ/awesome-claude-skills",
+  "category": "skills",
+  "parts": [
+    "connect-apps-plugin",
+    "composio-skills (800+)",
+    "skill-creator",
+    "mcp-builder",
+    "webapp-testing",
+    "README › Skills",
+    "README › Creating Skills"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Claude ve diğer kodlama ajanları için derlenmiş skill listesi; içinde Composio tabanlı yüzlerce hazır uygulama otomasyonu skill'i de var",
+      "when": "Claude Code ya da Codex'e yeni bir yetenek eklemek için hazır bir skill ararken ya da ajanın Slack, Gmail gibi uygulamalarda gerçek işlem yapmasını istediğinde.",
+      "contents": [
+        {
+          "purpose": "Claude'u Composio üzerinden 1000'den fazla uygulamaya bağlayan Claude Code eklentisi; e-posta gönderme, issue açma gibi işleri ve giriş adımlarını halleder",
+          "example": "`claude --plugin-dir ./connect-apps-plugin` ile yükleyip `/connect-apps:setup` çalıştırmak"
+        },
+        {
+          "purpose": "Ahrefs, Algolia, ActiveCampaign gibi tek tek servisler için hazır otomasyon skill'leri",
+          "example": "ahrefs-automation skill'iyle bir sitenin SEO verisini çektirmek"
+        },
+        {
+          "purpose": "Etkili bir Claude skill'i yazmak için yol gösteren skill",
+          "example": "Sık yaptığın bir iş akışını yeni bir skill'e dönüştürmek"
+        },
+        {
+          "purpose": "Dış API'leri bağlamak için Python ya da TypeScript ile MCP sunucusu yazmayı anlatan skill",
+          "example": "Şirket içi bir API için MCP sunucusu taslağı çıkarmak"
+        },
+        {
+          "purpose": "Yerel web uygulamalarını Playwright ile test edip ekran görüntüsü alan skill",
+          "example": "localhost'taki bir formun doğru çalıştığını kontrol ettirmek"
+        },
+        {
+          "purpose": "Belge işleme, geliştirme, veri, pazarlama, yazı gibi başlıklara ayrılmış skill listesi; çoğu başka depolara bağlantı verir",
+          "example": "Data & Analysis başlığında CSV dosyası özetleyen bir skill bulmak"
+        },
+        {
+          "purpose": "Skill klasör yapısını, temel şablonu ve iyi uygulamaları anlatan bölüm",
+          "example": "template-skill klasörünü kopyalayıp SKILL.md dosyasını kendi işine göre doldurmak"
+        }
+      ]
+    },
+    "en": {
+      "what": "Curated list of skills for Claude and other coding agents, including hundreds of ready-made Composio-based app automation skills",
+      "when": "When you are looking for a ready-made skill to add a new ability to Claude Code or Codex, or want your agent to take real actions in apps like Slack and Gmail.",
+      "contents": [
+        {
+          "purpose": "A Claude Code plugin that connects Claude to more than 1,000 apps through Composio; it handles things like sending email and opening issues, plus the sign-in steps",
+          "example": "Load it with `claude --plugin-dir ./connect-apps-plugin` and run `/connect-apps:setup`"
+        },
+        {
+          "purpose": "Ready-made automation skills for individual services such as Ahrefs, Algolia and ActiveCampaign",
+          "example": "Pull a site's SEO data with the ahrefs-automation skill"
+        },
+        {
+          "purpose": "A skill that guides you in writing an effective Claude skill",
+          "example": "Turn a workflow you do often into a new skill"
+        },
+        {
+          "purpose": "A skill on writing an MCP server in Python or TypeScript to connect external APIs",
+          "example": "Draft an MCP server for an internal company API"
+        },
+        {
+          "purpose": "A skill that tests local web apps with Playwright and takes screenshots",
+          "example": "Have it check that a form on localhost works correctly"
+        },
+        {
+          "purpose": "A skill list split into headings such as document handling, development, data, marketing and writing; most link to other repos",
+          "example": "Find a skill that summarizes CSV files under Data & Analysis"
+        },
+        {
+          "purpose": "A section on skill folder structure, the basic template and good practices",
+          "example": "Copy the template-skill folder and fill in SKILL.md for your own task"
+        }
+      ]
+    },
+    "de": {
+      "what": "Kuratierte Skill-Liste für Claude und andere Coding-Agenten; enthält auch Hunderte fertige App-Automatisierungs-Skills auf Basis von Composio",
+      "when": "Wenn du einen fertigen Skill suchst, um Claude Code oder Codex eine neue Fähigkeit zu geben, oder der Agent in Apps wie Slack und Gmail echte Aktionen ausführen soll.",
+      "contents": [
+        {
+          "purpose": "Claude-Code-Plugin, das Claude über Composio mit über 1000 Apps verbindet; erledigt Aufgaben wie E-Mails senden oder Issues anlegen samt Anmeldeschritten",
+          "example": "Mit `claude --plugin-dir ./connect-apps-plugin` laden und `/connect-apps:setup` ausführen"
+        },
+        {
+          "purpose": "Fertige Automatisierungs-Skills für einzelne Dienste wie Ahrefs, Algolia und ActiveCampaign",
+          "example": "Mit dem Skill ahrefs-automation die SEO-Daten einer Website abrufen lassen"
+        },
+        {
+          "purpose": "Skill, der beim Schreiben eines wirksamen Claude-Skills hilft",
+          "example": "Einen häufigen Arbeitsablauf in einen neuen Skill verwandeln"
+        },
+        {
+          "purpose": "Skill, der erklärt, wie man mit Python oder TypeScript einen MCP-Server schreibt, um externe APIs anzubinden",
+          "example": "Den Entwurf eines MCP-Servers für eine interne Firmen-API erstellen"
+        },
+        {
+          "purpose": "Skill, der lokale Web-Apps mit Playwright testet und Screenshots macht",
+          "example": "Prüfen lassen, ob ein Formular auf localhost richtig funktioniert"
+        },
+        {
+          "purpose": "Nach Themen wie Dokumentenverarbeitung, Entwicklung, Daten, Marketing und Schreiben gegliederte Skill-Liste; die meisten verweisen auf andere Repositories",
+          "example": "Unter Data & Analysis einen Skill finden, der CSV-Dateien zusammenfasst"
+        },
+        {
+          "purpose": "Abschnitt zur Skill-Ordnerstruktur, zur Basisvorlage und zu bewährten Vorgehensweisen",
+          "example": "Den Ordner template-skill kopieren und die Datei SKILL.md für die eigene Aufgabe ausfüllen"
+        }
+      ]
+    },
+    "es": {
+      "what": "Lista recopilada de skills para Claude y otros agentes de programación; incluye cientos de skills de automatización de aplicaciones basadas en Composio",
+      "when": "Cuando busques una skill ya hecha para dar una capacidad nueva a Claude Code o Codex, o quieras que el agente haga acciones reales en apps como Slack o Gmail.",
+      "contents": [
+        {
+          "purpose": "Plugin de Claude Code que conecta a Claude con más de 1000 aplicaciones; se encarga de tareas como enviar correos y abrir issues, y de los pasos de inicio de sesión",
+          "example": "Cargarlo con `claude --plugin-dir ./connect-apps-plugin` y ejecutar `/connect-apps:setup`"
+        },
+        {
+          "purpose": "Skills de automatización ya hechas para servicios concretos como Ahrefs, Algolia y ActiveCampaign",
+          "example": "Con la skill ahrefs-automation obtener los datos de SEO de un sitio"
+        },
+        {
+          "purpose": "Skill que guía para escribir una skill de Claude eficaz",
+          "example": "Convertir en una skill nueva un flujo de trabajo que haces a menudo"
+        },
+        {
+          "purpose": "Skill que explica cómo escribir un servidor MCP en Python o TypeScript para conectar APIs externas",
+          "example": "Sacar el borrador de un servidor MCP para una API interna de la empresa"
+        },
+        {
+          "purpose": "Skill que prueba aplicaciones web locales con Playwright y toma capturas de pantalla",
+          "example": "Comprobar que un formulario en localhost funciona bien"
+        },
+        {
+          "purpose": "Lista de skills organizada por temas como procesamiento de documentos, desarrollo, datos, marketing y escritura; la mayoría enlaza a otros repositorios",
+          "example": "Encontrar en Data & Analysis una skill que resuma un archivo CSV"
+        },
+        {
+          "purpose": "Sección sobre la estructura de carpetas de una skill, la plantilla base y las buenas prácticas",
+          "example": "Copiar la carpeta template-skill y rellenar SKILL.md según tu trabajo"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Liste de skills sélectionnés pour Claude et d'autres agents de code, avec des centaines de skills d'automatisation d'applications basés sur Composio",
+      "when": "Quand tu cherches un skill prêt à l'emploi pour ajouter une capacité à Claude Code ou Codex, ou que tu veux que l'agent agisse vraiment dans des applications comme Slack ou Gmail.",
+      "contents": [
+        {
+          "purpose": "Plugin Claude Code qui relie Claude à plus de 1000 applications via Composio ; il gère l'envoi d'e-mails, l'ouverture d'issues et les étapes de connexion",
+          "example": "Le charger avec `claude --plugin-dir ./connect-apps-plugin` puis lancer `/connect-apps:setup`"
+        },
+        {
+          "purpose": "Skills d'automatisation prêts à l'emploi pour des services comme Ahrefs, Algolia, ActiveCampaign",
+          "example": "Faire récupérer les données SEO d'un site avec le skill ahrefs-automation"
+        },
+        {
+          "purpose": "Skill qui guide l'écriture d'un skill Claude efficace",
+          "example": "Transformer un flux de travail que tu fais souvent en nouveau skill"
+        },
+        {
+          "purpose": "Skill qui explique comment écrire un serveur MCP en Python ou TypeScript pour connecter des API externes",
+          "example": "Esquisser un serveur MCP pour une API interne à l'entreprise"
+        },
+        {
+          "purpose": "Skill qui teste des applications web locales avec Playwright et prend des captures d'écran",
+          "example": "Faire vérifier qu'un formulaire sur localhost fonctionne correctement"
+        },
+        {
+          "purpose": "Liste de skills classés par thème (traitement de documents, développement, données, marketing, écriture, etc.) ; la plupart renvoient vers d'autres dépôts",
+          "example": "Trouver dans la rubrique Data & Analysis un skill qui résume un fichier CSV"
+        },
+        {
+          "purpose": "Partie qui explique la structure des dossiers de skill, le modèle de base et les bonnes pratiques",
+          "example": "Copier le dossier template-skill et remplir SKILL.md selon ton besoin"
+        }
+      ]
+    },
+    "ar": {
+      "what": "قائمة skills منتقاة لـ Claude ووكلاء البرمجة الآخرين، وفيها مئات skills جاهزة لأتمتة التطبيقات مبنية على Composio",
+      "when": "عندما تبحث عن skill جاهز لإضافة قدرة جديدة إلى Claude Code أو Codex، أو تريد أن ينفّذ الوكيل عمليات حقيقية في تطبيقات مثل Slack وGmail.",
+      "contents": [
+        {
+          "purpose": "إضافة Claude Code تربط Claude بأكثر من 1000 تطبيق عبر Composio؛ تتولى أعمالًا مثل إرسال البريد وفتح issues وخطوات تسجيل الدخول",
+          "example": "تحمّلها بـ `claude --plugin-dir ./connect-apps-plugin` ثم تشغّل `/connect-apps:setup`"
+        },
+        {
+          "purpose": "skills أتمتة جاهزة لخدمات فردية مثل Ahrefs وAlgolia وActiveCampaign",
+          "example": "جلب بيانات SEO لموقع بـ skill الـ ahrefs-automation"
+        },
+        {
+          "purpose": "skill يرشدك إلى كتابة skill فعّال لـ Claude",
+          "example": "تحويل سير عمل تكرره كثيرًا إلى skill جديد"
+        },
+        {
+          "purpose": "skill يشرح كتابة خادم MCP بـ Python أو TypeScript لربط واجهات API خارجية",
+          "example": "إعداد مسودة خادم MCP لواجهة API داخل الشركة"
+        },
+        {
+          "purpose": "skill يختبر تطبيقات الويب المحلية بـ Playwright ويلتقط لقطات شاشة",
+          "example": "التحقق من أن نموذجًا على localhost يعمل بشكل صحيح"
+        },
+        {
+          "purpose": "قائمة skills مقسمة إلى أقسام مثل معالجة المستندات والتطوير والبيانات والتسويق والكتابة؛ ومعظمها يحيل إلى مستودعات أخرى",
+          "example": "إيجاد skill يلخّص ملف CSV تحت قسم Data & Analysis"
+        },
+        {
+          "purpose": "قسم يشرح بنية مجلد الـ skill والقالب الأساسي وأفضل الممارسات",
+          "example": "نسخ مجلد template-skill وملء ملف SKILL.md بحسب عملك"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,10 @@
+# Üçüncü taraf tasarım skill'leri (uipro init ile kurulur, depoya girmez)
+/.claude/skills/*
+!/.claude/skills/guncelle/
+/.claude/settings.local.json
+
+# Çeviri ara dosyaları
+/data/content/_parts/
+
+.DS_Store
+__pycache__/

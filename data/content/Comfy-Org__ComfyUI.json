@@ -1,0 +1,244 @@
+{
+  "repo": "Comfy-Org/ComfyUI",
+  "category": "media",
+  "parts": [
+    "comfy / comfy_extras",
+    "custom_nodes",
+    "models",
+    "extra_model_paths.yaml.example",
+    "blueprints / script_examples",
+    "input / output",
+    "README › Shortcuts",
+    "README › Installing"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Düğümleri (kutucukları) birbirine bağlayarak görsel, video, ses ve 3B üreten modüler arayüz ve yerel motor",
+      "when": "Görsel ya da video üretim adımlarını kendin birleştirip her adımı ince ayarlamak istediğinde",
+      "contents": [
+        {
+          "purpose": "Çekirdek kod ve yerleşik düğümler: model yükleme, örnekleme, görüntü işleme",
+          "example": "Yazıdan görsel üreten temel akışı kurmak"
+        },
+        {
+          "purpose": "Topluluk düğümlerini koyduğun klasör",
+          "example": "Yeni bir video ya da yüz düzeltme düğümü eklemek"
+        },
+        {
+          "purpose": "Model dosyalarının konduğu klasörler: checkpoint, LoRA, VAE, ControlNet ve diğerleri",
+          "example": "İndirdiğin bir LoRA dosyasını doğru klasöre koymak"
+        },
+        {
+          "purpose": "Modelleri başka bir klasörden ya da başka bir arayüzle ortak kullanma ayarı",
+          "example": "Başka bir arayüzün model klasörünü ComfyUI'a tanıtmak"
+        },
+        {
+          "purpose": "Hazır akış şablonları ve API'den çalıştırma örnekleri",
+          "example": "Bir akışı Python betiğinden tetiklemek"
+        },
+        {
+          "purpose": "Girdi görselleri ve üretilen sonuçların klasörleri",
+          "example": "Üretilen görselleri bulmak"
+        },
+        {
+          "purpose": "Klavye kısayolları",
+          "example": "Akışı kısayolla sıraya almak"
+        },
+        {
+          "purpose": "Windows, Mac ve Linux kurulumu, farklı ekran kartları için notlar",
+          "example": "Apple Silicon Mac'e kurmak"
+        }
+      ]
+    },
+    "en": {
+      "what": "A modular interface and local engine that generates images, video, audio and 3D by connecting nodes (boxes) together",
+      "when": "You want to assemble image or video generation steps yourself and fine-tune each one",
+      "contents": [
+        {
+          "purpose": "The core code and built-in nodes: loading models, sampling, image processing",
+          "example": "Building the basic flow that generates an image from text"
+        },
+        {
+          "purpose": "The folder where you put community nodes",
+          "example": "Adding a new video or face-restoration node"
+        },
+        {
+          "purpose": "The folders where model files go: checkpoint, LoRA, VAE, ControlNet and others",
+          "example": "Putting a downloaded LoRA file in the right folder"
+        },
+        {
+          "purpose": "A setting for sharing models with another folder or another interface",
+          "example": "Pointing ComfyUI at another interface's model folder"
+        },
+        {
+          "purpose": "Ready-made flow templates and examples of running through the API",
+          "example": "Triggering a flow from a Python script"
+        },
+        {
+          "purpose": "The folders for input images and generated results",
+          "example": "Finding the images you generated"
+        },
+        {
+          "purpose": "Keyboard shortcuts",
+          "example": "Queueing a flow with a shortcut"
+        },
+        {
+          "purpose": "Install for Windows, Mac and Linux, with notes for different graphics cards",
+          "example": "Installing it on an Apple Silicon Mac"
+        }
+      ]
+    },
+    "de": {
+      "what": "Modulare Oberfläche und lokale Engine, die Bilder, Videos, Audio und 3D erzeugt, indem du Knoten (Kästchen) miteinander verbindest",
+      "when": "Wenn du die Schritte der Bild- oder Videoerzeugung selbst zusammensetzen und jeden Schritt fein einstellen willst",
+      "contents": [
+        {
+          "purpose": "Kerncode und eingebaute Knoten: Modelle laden, Sampling, Bildverarbeitung",
+          "example": "Den grundlegenden Ablauf bauen, der aus Text ein Bild erzeugt"
+        },
+        {
+          "purpose": "Ordner, in den du Community-Knoten legst",
+          "example": "Einen neuen Video- oder Gesichtskorrektur-Knoten hinzufügen"
+        },
+        {
+          "purpose": "Ordner für Modelldateien: Checkpoint, LoRA, VAE, ControlNet und weitere",
+          "example": "Eine heruntergeladene LoRA-Datei in den richtigen Ordner legen"
+        },
+        {
+          "purpose": "Einstellung, um Modelle aus einem anderen Ordner oder mit einer anderen Oberfläche gemeinsam zu nutzen",
+          "example": "ComfyUI den Modellordner einer anderen Oberfläche bekannt machen"
+        },
+        {
+          "purpose": "Fertige Ablaufvorlagen und Beispiele zum Ausführen über die API",
+          "example": "Einen Ablauf aus einem Python-Skript auslösen"
+        },
+        {
+          "purpose": "Ordner für Eingabebilder und erzeugte Ergebnisse",
+          "example": "Die erzeugten Bilder finden"
+        },
+        {
+          "purpose": "Tastenkürzel",
+          "example": "Einen Ablauf per Tastenkürzel in die Warteschlange stellen"
+        },
+        {
+          "purpose": "Installation für Windows, Mac und Linux, Hinweise für verschiedene Grafikkarten",
+          "example": "Auf einem Apple-Silicon-Mac installieren"
+        }
+      ]
+    },
+    "es": {
+      "what": "Interfaz modular y motor local que genera imágenes, vídeo, audio y 3D conectando nodos (cajitas) entre sí",
+      "when": "Cuando quieres combinar tú mismo los pasos de generación de imágenes o vídeo y ajustar cada paso al detalle",
+      "contents": [
+        {
+          "purpose": "Código principal y nodos integrados: carga de modelos, muestreo, procesamiento de imágenes",
+          "example": "Montar el flujo básico que genera una imagen a partir de texto"
+        },
+        {
+          "purpose": "Carpeta donde pones los nodos de la comunidad",
+          "example": "Añadir un nodo nuevo de vídeo o de corrección de rostros"
+        },
+        {
+          "purpose": "Carpetas donde van los archivos de modelo: checkpoint, LoRA, VAE, ControlNet y otros",
+          "example": "Poner en la carpeta correcta un archivo LoRA que descargaste"
+        },
+        {
+          "purpose": "Ajuste para compartir modelos desde otra carpeta o con otra interfaz",
+          "example": "Indicar a ComfyUI la carpeta de modelos de otra interfaz"
+        },
+        {
+          "purpose": "Plantillas de flujos ya hechas y ejemplos de ejecución desde la API",
+          "example": "Lanzar un flujo desde un script de Python"
+        },
+        {
+          "purpose": "Carpetas de las imágenes de entrada y de los resultados generados",
+          "example": "Encontrar las imágenes generadas"
+        },
+        {
+          "purpose": "Atajos de teclado",
+          "example": "Poner el flujo en la cola con un atajo"
+        },
+        {
+          "purpose": "Instalación en Windows, Mac y Linux, con notas para distintas tarjetas gráficas",
+          "example": "Instalarlo en un Mac con Apple Silicon"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Interface modulaire et moteur local qui génère images, vidéo, audio et 3D en reliant des nœuds (des petits blocs)",
+      "when": "Quand tu veux assembler toi-même les étapes de génération d'images ou de vidéo et régler chacune finement",
+      "contents": [
+        {
+          "purpose": "Code principal et nœuds intégrés : chargement de modèles, échantillonnage, traitement d'images",
+          "example": "Construire le flux de base qui génère une image à partir de texte"
+        },
+        {
+          "purpose": "Dossier où tu places les nœuds de la communauté",
+          "example": "Ajouter un nouveau nœud de vidéo ou de correction de visages"
+        },
+        {
+          "purpose": "Dossiers où vont les fichiers de modèles : checkpoint, LoRA, VAE, ControlNet et autres",
+          "example": "Mettre un fichier LoRA téléchargé dans le bon dossier"
+        },
+        {
+          "purpose": "Réglage pour partager les modèles avec un autre dossier ou une autre interface",
+          "example": "Faire connaître à ComfyUI le dossier de modèles d'une autre interface"
+        },
+        {
+          "purpose": "Modèles de flux prêts à l'emploi et exemples d'exécution via l'API",
+          "example": "Déclencher un flux depuis un script Python"
+        },
+        {
+          "purpose": "Dossiers des images d'entrée et des résultats générés",
+          "example": "Retrouver les images générées"
+        },
+        {
+          "purpose": "Raccourcis clavier",
+          "example": "Mettre le flux en file d'attente avec un raccourci"
+        },
+        {
+          "purpose": "Installation sur Windows, Mac et Linux, avec des notes pour différentes cartes graphiques",
+          "example": "L'installer sur un Mac Apple Silicon"
+        }
+      ]
+    },
+    "ar": {
+      "what": "واجهة معيارية ومحرك محلي يولّدان الصور والفيديو والصوت والمجسمات بوصل العُقد (الصناديق) ببعضها",
+      "when": "عندما تريد تركيب خطوات توليد الصور أو الفيديو بنفسك وضبط كل خطوة بدقة",
+      "contents": [
+        {
+          "purpose": "الشيفرة الأساسية والعُقد المدمجة: تحميل النماذج وأخذ العينات (sampling) ومعالجة الصور",
+          "example": "بناء التدفق الأساسي الذي يولّد صورة من نص"
+        },
+        {
+          "purpose": "المجلد الذي تضع فيه عُقد المجتمع",
+          "example": "إضافة عقدة جديدة للفيديو أو إصلاح الوجوه"
+        },
+        {
+          "purpose": "مجلدات ملفات النماذج: checkpoint وLoRA وVAE وControlNet وغيرها",
+          "example": "وضع ملف LoRA الذي نزّلته في المجلد الصحيح"
+        },
+        {
+          "purpose": "إعداد مشاركة النماذج من مجلد آخر أو مع واجهة أخرى",
+          "example": "تعريف ComfyUI بمجلد نماذج واجهة أخرى"
+        },
+        {
+          "purpose": "قوالب تدفق جاهزة وأمثلة للتشغيل من API",
+          "example": "تشغيل تدفق من سكربت Python"
+        },
+        {
+          "purpose": "مجلدات صور الإدخال والنتائج المولّدة",
+          "example": "العثور على الصور المولّدة"
+        },
+        {
+          "purpose": "اختصارات لوحة المفاتيح",
+          "example": "وضع تدفق في الطابور باختصار"
+        },
+        {
+          "purpose": "التثبيت على Windows وMac وLinux وملاحظات لبطاقات الرسوميات المختلفة",
+          "example": "التثبيت على Mac بشريحة Apple Silicon"
+        }
+      ]
+    }
+  }
+}

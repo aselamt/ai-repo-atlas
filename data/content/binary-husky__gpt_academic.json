@@ -1,0 +1,244 @@
+{
+  "repo": "binary-husky/gpt_academic",
+  "category": "apps",
+  "parts": [
+    "crazy_functions",
+    "core_functional.py",
+    "request_llms",
+    "config.py",
+    "main.py",
+    "Dockerfile / docker-compose.yml",
+    "themes",
+    "multi_language.py"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "GPT, GLM, Qwen gibi modellerle makale okuma, düzeltme, çeviri ve özetlemeye odaklı web arayüzü",
+      "when": "PDF ya da LaTeX bir makaleyi çevirmek, özetlemek veya dilini düzeltmek istediğinde.",
+      "contents": [
+        {
+          "purpose": "Fonksiyon eklentileri: PDF ve LaTeX makale çevirisi, özetleme, kod projesi analizi",
+          "example": "Bir PDF makaleyi yükleyip tam çevirisini almak"
+        },
+        {
+          "purpose": "Arayüzdeki hazır kısayol düğmeleri (ör. akademik düzeltme); yeni düğme burada tanımlanır",
+          "example": "'Akademik dille düzelt' gibi kendi düğmeni eklemek"
+        },
+        {
+          "purpose": "OpenAI, Qwen, GLM ve yerel modeller gibi farklı sağlayıcılara bağlanan modüller",
+          "example": "Aynı soruyu birkaç modele birden sorup yanıtları karşılaştırmak"
+        },
+        {
+          "purpose": "API anahtarı, model ve vekil sunucu ayarları",
+          "example": "`API_KEY` alanına birden çok anahtarı virgülle yazmak"
+        },
+        {
+          "purpose": "Uygulamayı başlatan dosya",
+          "example": "`python main.py` ile arayüzü tarayıcıda açmak"
+        },
+        {
+          "purpose": "Docker ile kurulum dosyaları",
+          "example": "Uygulamayı bir sunucuda konteyner olarak çalıştırmak"
+        },
+        {
+          "purpose": "Arayüz temaları",
+          "example": "Farklı bir renk teması seçmek"
+        },
+        {
+          "purpose": "Projenin arayüzünü GPT ile başka dillere çeviren deneysel betik",
+          "example": "Arayüzü kendi dilinde kullanmak için çeviri üretmek"
+        }
+      ]
+    },
+    "en": {
+      "what": "Web interface focused on reading, proofreading, translating and summarizing papers with models such as GPT, GLM and Qwen",
+      "when": "When you want to translate, summarize or polish the language of a PDF or LaTeX paper.",
+      "contents": [
+        {
+          "purpose": "Function plugins: PDF and LaTeX paper translation, summarizing, code project analysis",
+          "example": "Upload a PDF paper and get a full translation"
+        },
+        {
+          "purpose": "Ready-made shortcut buttons in the interface (for example academic polishing); new buttons are defined here",
+          "example": "Add your own button such as \"Polish in academic style\""
+        },
+        {
+          "purpose": "Modules that connect to different providers such as OpenAI, Qwen, GLM and local models",
+          "example": "Ask the same question to several models at once and compare the answers"
+        },
+        {
+          "purpose": "API key, model and proxy server settings",
+          "example": "Write several keys in the `API_KEY` field separated by commas"
+        },
+        {
+          "purpose": "The file that starts the application",
+          "example": "Open the interface in the browser with `python main.py`"
+        },
+        {
+          "purpose": "Files for installing with Docker",
+          "example": "Run the app as a container on a server"
+        },
+        {
+          "purpose": "Interface themes",
+          "example": "Pick a different color theme"
+        },
+        {
+          "purpose": "An experimental script that translates the project's interface into other languages with GPT",
+          "example": "Generate a translation so you can use the interface in your own language"
+        }
+      ]
+    },
+    "de": {
+      "what": "Weboberfläche, die mit Modellen wie GPT, GLM und Qwen auf das Lesen, Korrigieren, Übersetzen und Zusammenfassen wissenschaftlicher Artikel ausgerichtet ist",
+      "when": "Wenn du einen Artikel als PDF oder LaTeX übersetzen, zusammenfassen oder sprachlich überarbeiten willst.",
+      "contents": [
+        {
+          "purpose": "Funktions-Plugins: Übersetzung von PDF- und LaTeX-Artikeln, Zusammenfassung, Analyse von Code-Projekten",
+          "example": "Einen PDF-Artikel hochladen und die vollständige Übersetzung bekommen"
+        },
+        {
+          "purpose": "Fertige Schnellzugriffs-Schaltflächen der Oberfläche (z. B. akademisches Lektorat); hier werden neue Schaltflächen definiert",
+          "example": "Eine eigene Schaltfläche wie „In akademischer Sprache überarbeiten“ hinzufügen"
+        },
+        {
+          "purpose": "Module, die sich mit verschiedenen Anbietern wie OpenAI, Qwen, GLM und lokalen Modellen verbinden",
+          "example": "Dieselbe Frage gleichzeitig mehreren Modellen stellen und die Antworten vergleichen"
+        },
+        {
+          "purpose": "Einstellungen für API-Schlüssel, Modell und Proxy-Server",
+          "example": "Im Feld `API_KEY` mehrere Schlüssel durch Komma getrennt eintragen"
+        },
+        {
+          "purpose": "Datei, die die Anwendung startet",
+          "example": "Mit `python main.py` die Oberfläche im Browser öffnen"
+        },
+        {
+          "purpose": "Dateien für die Installation mit Docker",
+          "example": "Die Anwendung auf einem Server als Container betreiben"
+        },
+        {
+          "purpose": "Themes der Oberfläche",
+          "example": "Ein anderes Farbschema wählen"
+        },
+        {
+          "purpose": "Experimentelles Skript, das die Oberfläche des Projekts mit GPT in andere Sprachen übersetzt",
+          "example": "Eine Übersetzung erzeugen, um die Oberfläche in der eigenen Sprache zu nutzen"
+        }
+      ]
+    },
+    "es": {
+      "what": "Interfaz web centrada en leer, corregir, traducir y resumir artículos con modelos como GPT, GLM y Qwen",
+      "when": "Cuando quieras traducir, resumir o corregir el lenguaje de un artículo en PDF o LaTeX.",
+      "contents": [
+        {
+          "purpose": "Plugins de funciones: traducción de artículos en PDF y LaTeX, resúmenes, análisis de proyectos de código",
+          "example": "Subir un artículo en PDF y obtener su traducción completa"
+        },
+        {
+          "purpose": "Botones de atajo ya hechos en la interfaz (por ejemplo, corrección académica); aquí se definen los botones nuevos",
+          "example": "Añadir tu propio botón, como «Corregir con lenguaje académico»"
+        },
+        {
+          "purpose": "Módulos que se conectan a distintos proveedores como OpenAI, Qwen, GLM y modelos locales",
+          "example": "Hacer la misma pregunta a varios modelos a la vez y comparar las respuestas"
+        },
+        {
+          "purpose": "Ajustes de clave de API, modelo y servidor proxy",
+          "example": "Escribir varias claves separadas por comas en el campo `API_KEY`"
+        },
+        {
+          "purpose": "Archivo que inicia la aplicación",
+          "example": "Abrir la interfaz en el navegador con `python main.py`"
+        },
+        {
+          "purpose": "Archivos de instalación con Docker",
+          "example": "Ejecutar la aplicación como contenedor en un servidor"
+        },
+        {
+          "purpose": "Temas de la interfaz",
+          "example": "Elegir un tema de color distinto"
+        },
+        {
+          "purpose": "Script experimental que traduce con GPT la interfaz del proyecto a otros idiomas",
+          "example": "Generar una traducción para usar la interfaz en tu idioma"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Interface web centrée sur la lecture, la correction, la traduction et le résumé d'articles avec des modèles comme GPT, GLM, Qwen",
+      "when": "Quand tu veux traduire, résumer ou corriger la langue d'un article en PDF ou LaTeX.",
+      "contents": [
+        {
+          "purpose": "Plugins de fonctions : traduction d'articles PDF et LaTeX, résumé, analyse de projets de code",
+          "example": "Importer un article PDF et obtenir sa traduction complète"
+        },
+        {
+          "purpose": "Boutons de raccourci de l'interface (par ex. correction académique) ; les nouveaux boutons se définissent ici",
+          "example": "Ajouter ton propre bouton comme « Corriger en langage académique »"
+        },
+        {
+          "purpose": "Modules qui se connectent à différents fournisseurs comme OpenAI, Qwen, GLM et des modèles locaux",
+          "example": "Poser la même question à plusieurs modèles à la fois et comparer les réponses"
+        },
+        {
+          "purpose": "Réglages de clé d'API, de modèle et de serveur proxy",
+          "example": "Écrire plusieurs clés séparées par des virgules dans le champ `API_KEY`"
+        },
+        {
+          "purpose": "Fichier qui démarre l'application",
+          "example": "Ouvrir l'interface dans le navigateur avec `python main.py`"
+        },
+        {
+          "purpose": "Fichiers d'installation avec Docker",
+          "example": "Exécuter l'application comme conteneur sur un serveur"
+        },
+        {
+          "purpose": "Thèmes de l'interface",
+          "example": "Choisir un autre thème de couleurs"
+        },
+        {
+          "purpose": "Script expérimental qui traduit l'interface du projet dans d'autres langues avec GPT",
+          "example": "Générer une traduction pour utiliser l'interface dans ta langue"
+        }
+      ]
+    },
+    "ar": {
+      "what": "واجهة ويب تركّز على قراءة الأبحاث وتصحيحها وترجمتها وتلخيصها بنماذج مثل GPT وGLM وQwen",
+      "when": "عندما تريد ترجمة بحث بصيغة PDF أو LaTeX أو تلخيصه أو تصحيح لغته.",
+      "contents": [
+        {
+          "purpose": "إضافات الوظائف: ترجمة أبحاث PDF وLaTeX وتلخيصها وتحليل مشاريع الكود",
+          "example": "رفع بحث PDF والحصول على ترجمته الكاملة"
+        },
+        {
+          "purpose": "أزرار اختصار جاهزة في الواجهة (مثل التصحيح الأكاديمي)؛ تُعرَّف الأزرار الجديدة هنا",
+          "example": "إضافة زرك الخاص مثل «صحّح بلغة أكاديمية»"
+        },
+        {
+          "purpose": "وحدات تربط بمزوّدين مختلفين مثل OpenAI وQwen وGLM والنماذج المحلية",
+          "example": "طرح السؤال نفسه على عدة نماذج معًا ومقارنة الإجابات"
+        },
+        {
+          "purpose": "إعدادات مفتاح API والنموذج والخادم الوسيط",
+          "example": "كتابة عدة مفاتيح في حقل `API_KEY` مفصولة بفواصل"
+        },
+        {
+          "purpose": "الملف الذي يشغّل التطبيق",
+          "example": "فتح الواجهة في المتصفح بالأمر `python main.py`"
+        },
+        {
+          "purpose": "ملفات التثبيت بـ Docker",
+          "example": "تشغيل التطبيق كحاوية على خادم"
+        },
+        {
+          "purpose": "سمات الواجهة",
+          "example": "اختيار سمة ألوان مختلفة"
+        },
+        {
+          "purpose": "سكربت تجريبي يترجم واجهة المشروع إلى لغات أخرى بـ GPT",
+          "example": "توليد ترجمة لاستخدام الواجهة بلغتك"
+        }
+      ]
+    }
+  }
+}

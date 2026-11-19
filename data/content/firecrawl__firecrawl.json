@@ -1,0 +1,244 @@
+{
+  "repo": "firecrawl/firecrawl",
+  "category": "rag",
+  "parts": [
+    "README › Search / Scrape / Interact",
+    "README › Crawl / Map / Batch Scrape",
+    "README › Alexandria",
+    "README › MCP / Skill",
+    "firecrawl-cli",
+    "skills",
+    "README › SDKs",
+    "apps / SELF_HOST.md / docker-compose.yaml"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Ajanlar için web araması, sayfa kazıma ve 550'den fazla veri sağlayıcıyı tek API'de toplayan veri altyapısı",
+      "when": "Bir web sitesini yapay zekânın okuyabileceği temiz Markdown'a ya da yapılandırılmış veriye çevirmek istediğinde",
+      "contents": [
+        {
+          "purpose": "Ana işlevler: web'de arama, bir sayfayı Markdown/JSON olarak alma ve sayfada tıklama-yazma gibi işlemler yapma",
+          "example": "Bir ürün sayfasını kazıyıp arama kutusuna yazı yazdırmak"
+        },
+        {
+          "purpose": "Bir sitenin tüm sayfalarını gezme, sayfa listesini çıkarma ve toplu kazıma",
+          "example": "Bir belge sitesinin tamamını Markdown olarak indirmek"
+        },
+        {
+          "purpose": "550'den fazla veri sağlayıcıdan (şirketler, kişiler, makaleler…) yapılandırılmış veriyi tek API, MCP ya da CLI ile alma",
+          "example": "Bir şirketin bilgilerini düzenli veri olarak almak"
+        },
+        {
+          "purpose": "Firecrawl'ı tek komutla bir ajana skill olarak ya da MCP sunucusu olarak bağlama",
+          "example": "npx -y firecrawl-cli@latest init --all --browser"
+        },
+        {
+          "purpose": "Komut satırı aracı",
+          "example": "Terminalden bir sayfayı Markdown'a çevirmek"
+        },
+        {
+          "purpose": "Firecrawl'ı kendi uygulama koduna eklemeyi anlatan skill'ler: arama, kazıma, etkileşim ve API anahtarı kurulumu",
+          "example": "Kendi uygulamana web araması özelliği eklemek"
+        },
+        {
+          "purpose": "Python, Node.js, Go, Java, Rust, Ruby, .NET, PHP ve Elixir için yazılım kitleri",
+          "example": "Python'dan app.scrape(url) ile sayfa almak"
+        },
+        {
+          "purpose": "Servisin kaynak kodu ve kendi sunucunda çalıştırma rehberi",
+          "example": "Bulut hizmeti yerine Firecrawl'ı kendi sunucunda kurmak"
+        }
+      ]
+    },
+    "en": {
+      "what": "A data infrastructure that brings web search, page scraping and more than 550 data providers together in a single API for agents",
+      "when": "You want to turn a website into clean Markdown or structured data that an AI can read",
+      "contents": [
+        {
+          "purpose": "Core functions: searching the web, fetching a page as Markdown/JSON, and interacting with a page by clicking and typing",
+          "example": "Scraping a product page and typing into its search box"
+        },
+        {
+          "purpose": "Crawling all the pages of a site, listing its pages, and scraping in bulk",
+          "example": "Downloading an entire docs site as Markdown"
+        },
+        {
+          "purpose": "Getting structured data from more than 550 providers (companies, people, articles...) through one API, MCP or CLI",
+          "example": "Getting a company's details as tidy data"
+        },
+        {
+          "purpose": "Connecting Firecrawl to an agent as a skill or as an MCP server in one command",
+          "example": "npx -y firecrawl-cli@latest init --all --browser"
+        },
+        {
+          "purpose": "The command-line tool",
+          "example": "Turning a page into Markdown from the terminal"
+        },
+        {
+          "purpose": "Skills that explain adding Firecrawl to your own app code: search, scraping, interaction and API key setup",
+          "example": "Adding web search to your own app"
+        },
+        {
+          "purpose": "SDKs for Python, Node.js, Go, Java, Rust, Ruby, .NET, PHP and Elixir",
+          "example": "Fetching a page from Python with app.scrape(url)"
+        },
+        {
+          "purpose": "The service's source code and a guide to running it on your own server",
+          "example": "Setting up Firecrawl on your own server instead of using the cloud service"
+        }
+      ]
+    },
+    "de": {
+      "what": "Dateninfrastruktur für Agenten, die Websuche, Seiten-Scraping und über 550 Datenanbieter in einer einzigen API bündelt",
+      "when": "Wenn du eine Website in sauberes Markdown oder strukturierte Daten verwandeln willst, die eine KI lesen kann",
+      "contents": [
+        {
+          "purpose": "Hauptfunktionen: im Web suchen, eine Seite als Markdown/JSON abrufen und Aktionen wie Klicken und Tippen auf der Seite ausführen",
+          "example": "Eine Produktseite scrapen und Text in ein Suchfeld eintippen lassen"
+        },
+        {
+          "purpose": "Alle Seiten einer Website durchlaufen, die Seitenliste erstellen und in großen Mengen scrapen",
+          "example": "Eine ganze Dokumentationsseite als Markdown herunterladen"
+        },
+        {
+          "purpose": "Strukturierte Daten von über 550 Datenanbietern (Unternehmen, Personen, Artikel …) über eine API, MCP oder CLI abrufen",
+          "example": "Die Angaben zu einem Unternehmen als geordnete Daten abrufen"
+        },
+        {
+          "purpose": "Firecrawl mit einem Befehl als Skill oder MCP-Server an einen Agenten anbinden",
+          "example": "npx -y firecrawl-cli@latest init --all --browser"
+        },
+        {
+          "purpose": "Kommandozeilentool",
+          "example": "Eine Seite im Terminal in Markdown umwandeln"
+        },
+        {
+          "purpose": "Skills, die erklären, wie du Firecrawl in den Code deiner eigenen Anwendung einbaust: Suche, Scraping, Interaktion und Einrichtung des API-Schlüssels",
+          "example": "Deiner Anwendung eine Websuche hinzufügen"
+        },
+        {
+          "purpose": "Software-Kits für Python, Node.js, Go, Java, Rust, Ruby, .NET, PHP und Elixir",
+          "example": "Mit app.scrape(url) in Python eine Seite abrufen"
+        },
+        {
+          "purpose": "Quellcode des Dienstes und Anleitung zum Betrieb auf dem eigenen Server",
+          "example": "Firecrawl statt des Cloud-Dienstes auf dem eigenen Server aufsetzen"
+        }
+      ]
+    },
+    "es": {
+      "what": "Infraestructura de datos para agentes que reúne en una sola API la búsqueda web, la extracción de páginas y más de 550 proveedores de datos",
+      "when": "Cuando quieres convertir un sitio web en Markdown limpio o en datos estructurados que una IA pueda leer",
+      "contents": [
+        {
+          "purpose": "Funciones principales: buscar en la web, obtener una página como Markdown/JSON y hacer acciones en la página como hacer clic o escribir",
+          "example": "Extraer una página de producto y hacer que escriba texto en el cuadro de búsqueda"
+        },
+        {
+          "purpose": "Recorrer todas las páginas de un sitio, sacar la lista de páginas y extraer en masa",
+          "example": "Descargar como Markdown todo un sitio de documentación"
+        },
+        {
+          "purpose": "Obtener datos estructurados de más de 550 proveedores (empresas, personas, artículos…) con una sola API, MCP o CLI",
+          "example": "Obtener la información de una empresa como datos ordenados"
+        },
+        {
+          "purpose": "Conectar Firecrawl a un agente con un solo comando, como skill o como servidor MCP",
+          "example": "npx -y firecrawl-cli@latest init --all --browser"
+        },
+        {
+          "purpose": "Herramienta de línea de comandos",
+          "example": "Convertir una página a Markdown desde la terminal"
+        },
+        {
+          "purpose": "Skills que explican cómo añadir Firecrawl al código de tu aplicación: búsqueda, extracción, interacción y configuración de la clave de API",
+          "example": "Añadir búsqueda web a tu propia aplicación"
+        },
+        {
+          "purpose": "Kits de desarrollo para Python, Node.js, Go, Java, Rust, Ruby, .NET, PHP y Elixir",
+          "example": "Obtener una página desde Python con app.scrape(url)"
+        },
+        {
+          "purpose": "Código fuente del servicio y guía para ejecutarlo en tu propio servidor",
+          "example": "Montar Firecrawl en tu servidor en lugar de usar el servicio en la nube"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Infrastructure de données qui réunit dans une seule API la recherche web, l'extraction de pages et plus de 550 fournisseurs de données, pour les agents",
+      "when": "Quand tu veux transformer un site web en Markdown propre ou en données structurées que l'IA peut lire",
+      "contents": [
+        {
+          "purpose": "Fonctions principales : chercher sur le web, récupérer une page en Markdown/JSON et agir sur la page (cliquer, saisir…)",
+          "example": "Extraire une page produit et faire saisir du texte dans la barre de recherche"
+        },
+        {
+          "purpose": "Parcourir toutes les pages d'un site, extraire la liste des pages et extraire en masse",
+          "example": "Télécharger tout un site de documentation en Markdown"
+        },
+        {
+          "purpose": "Récupérer des données structurées auprès de plus de 550 fournisseurs (entreprises, personnes, articles…) via une API, un MCP ou une CLI",
+          "example": "Obtenir les informations d'une entreprise sous forme de données propres"
+        },
+        {
+          "purpose": "Brancher Firecrawl à un agent en une commande, comme skill ou comme serveur MCP",
+          "example": "npx -y firecrawl-cli@latest init --all --browser"
+        },
+        {
+          "purpose": "Outil en ligne de commande",
+          "example": "Convertir une page en Markdown depuis le terminal"
+        },
+        {
+          "purpose": "Skills qui expliquent comment intégrer Firecrawl dans le code de ton application : recherche, extraction, interaction et configuration de la clé API",
+          "example": "Ajouter une fonction de recherche web à ton application"
+        },
+        {
+          "purpose": "Kits de développement pour Python, Node.js, Go, Java, Rust, Ruby, .NET, PHP et Elixir",
+          "example": "Récupérer une page depuis Python avec app.scrape(url)"
+        },
+        {
+          "purpose": "Code source du service et guide pour le faire tourner sur ton propre serveur",
+          "example": "Installer Firecrawl sur ton serveur plutôt que d'utiliser le service cloud"
+        }
+      ]
+    },
+    "ar": {
+      "what": "بنية بيانات للوكلاء تجمع البحث في الويب وكشط الصفحات وأكثر من 550 مزوّد بيانات في API واحد",
+      "when": "عندما تريد تحويل موقع ويب إلى Markdown نظيف أو بيانات منظّمة يستطيع الذكاء الاصطناعي قراءتها",
+      "contents": [
+        {
+          "purpose": "الوظائف الرئيسية: البحث في الويب وجلب صفحة بصيغة Markdown/JSON والتفاعل معها بالنقر والكتابة",
+          "example": "كشط صفحة منتج وكتابة نص في مربع البحث"
+        },
+        {
+          "purpose": "تصفّح كل صفحات موقع واستخراج قائمة الصفحات والكشط الدفعي",
+          "example": "تنزيل موقع وثائق كاملًا بصيغة Markdown"
+        },
+        {
+          "purpose": "جلب بيانات منظّمة من أكثر من 550 مزوّد بيانات (شركات وأشخاص ومقالات…) عبر API واحد أو MCP أو CLI",
+          "example": "الحصول على معلومات شركة كبيانات مرتبة"
+        },
+        {
+          "purpose": "ربط Firecrawl بوكيل بأمر واحد كـ skill أو كخادم MCP",
+          "example": "npx -y firecrawl-cli@latest init --all --browser"
+        },
+        {
+          "purpose": "أداة سطر الأوامر",
+          "example": "تحويل صفحة إلى Markdown من الطرفية"
+        },
+        {
+          "purpose": "skills تشرح إضافة Firecrawl إلى شيفرة تطبيقك: البحث والكشط والتفاعل وإعداد مفتاح API",
+          "example": "إضافة ميزة البحث في الويب إلى تطبيقك"
+        },
+        {
+          "purpose": "حزم تطوير لـ Python وNode.js وGo وJava وRust وRuby و.NET وPHP وElixir",
+          "example": "جلب صفحة من Python بالأمر app.scrape(url)"
+        },
+        {
+          "purpose": "الشيفرة المصدرية للخدمة ودليل تشغيلها على خادمك",
+          "example": "تثبيت Firecrawl على خادمك بدل الخدمة السحابية"
+        }
+      ]
+    }
+  }
+}

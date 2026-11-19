@@ -1,0 +1,219 @@
+{
+  "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "category": "skills",
+  "parts": [
+    "ui-ux-pro-max",
+    "src",
+    "cli",
+    "README › Design System Command",
+    "design-system / slides / banner-design / brand",
+    "README › Supported Stacks",
+    "gallery / screenshots"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Kodlama ajanlarına stil, renk paleti, yazı tipi ve UX kuralları veritabanıyla profesyonel arayüz tasarlatan skill",
+      "when": "Ajanın yaptığı web ya da mobil arayüzlerin sıradan görünmesinden kurtulmak istediğinde",
+      "contents": [
+        {
+          "purpose": "Ana skill: projeye uygun stil, palet, yazı tipi ve UX kurallarını arayıp önerir",
+          "example": "Bir spa sitesi için uygun palet ve yazı tipi seçtirmek"
+        },
+        {
+          "purpose": "Skill'in verileri: 80 stil, 194 renk paleti, 74 yazı tipi eşleşmesi, 130 UX kuralı",
+          "example": "styles.csv dosyasından stil listesine bakmak"
+        },
+        {
+          "purpose": "Skill'i farklı ajanlara kuran uipro komut satırı aracı",
+          "example": "uipro init --ai claude ile Claude Code'a kurmak"
+        },
+        {
+          "purpose": "Projeye özel tam bir tasarım sistemi üreten gelişmiş komut",
+          "example": "Sitene renk, yazı tipi ve bölüm düzeniyle tutarlı bir tasarım sistemi çıkarmak"
+        },
+        {
+          "purpose": "Ek skill'ler: tasarım sistemi, sunum, afiş ve marka tasarımı",
+          "example": "Bir ürün için afiş tasarlatmak"
+        },
+        {
+          "purpose": "Desteklenen 22 teknoloji: React, Next.js, Vue, SwiftUI, Flutter, Tailwind ve diğerleri",
+          "example": "Flutter uygulamasına uygun bileşen önerisi almak"
+        },
+        {
+          "purpose": "Stil galerisi ve örnek ekran görüntüleri",
+          "example": "Skill'in ne tür sonuç verdiğini görmek"
+        }
+      ]
+    },
+    "en": {
+      "what": "A skill that lets coding agents design professional interfaces using a database of styles, color palettes, fonts and UX rules",
+      "when": "You want to stop the web or mobile interfaces your agent builds from looking ordinary",
+      "contents": [
+        {
+          "purpose": "The main skill: searches for and suggests a style, palette, fonts and UX rules that fit the project",
+          "example": "Having it pick a suitable palette and font for a spa site"
+        },
+        {
+          "purpose": "The skill's data: 80 styles, 194 color palettes, 74 font pairings, 130 UX rules",
+          "example": "Looking through the style list in styles.csv"
+        },
+        {
+          "purpose": "The uipro command-line tool that installs the skill for different agents",
+          "example": "Installing it for Claude Code with uipro init --ai claude"
+        },
+        {
+          "purpose": "An advanced command that produces a full design system for your project",
+          "example": "Getting a design system for your site with consistent colors, fonts and section layout"
+        },
+        {
+          "purpose": "Extra skills: design systems, slides, banners and brand design",
+          "example": "Having a poster designed for a product"
+        },
+        {
+          "purpose": "22 supported technologies: React, Next.js, Vue, SwiftUI, Flutter, Tailwind and others",
+          "example": "Getting component suggestions that fit a Flutter app"
+        },
+        {
+          "purpose": "A style gallery and sample screenshots",
+          "example": "Seeing the kind of results the skill gives"
+        }
+      ]
+    },
+    "de": {
+      "what": "Skill, mit dem Coding-Agenten dank einer Datenbank aus Stilen, Farbpaletten, Schriften und UX-Regeln professionelle Oberflächen entwerfen",
+      "when": "Wenn die vom Agenten gebauten Web- oder Mobiloberflächen nicht mehr durchschnittlich aussehen sollen",
+      "contents": [
+        {
+          "purpose": "Haupt-Skill: sucht passende Stile, Paletten, Schriften und UX-Regeln für das Projekt und schlägt sie vor",
+          "example": "Für eine Spa-Website eine passende Palette und Schrift auswählen lassen"
+        },
+        {
+          "purpose": "Daten des Skills: 80 Stile, 194 Farbpaletten, 74 Schriftkombinationen, 130 UX-Regeln",
+          "example": "In der Datei styles.csv die Liste der Stile ansehen"
+        },
+        {
+          "purpose": "Kommandozeilentool uipro, das den Skill für verschiedene Agenten installiert",
+          "example": "Mit uipro init --ai claude in Claude Code installieren"
+        },
+        {
+          "purpose": "Erweiterter Befehl, der ein vollständiges, projektspezifisches Designsystem erzeugt",
+          "example": "Für deine Website ein Designsystem mit stimmigen Farben, Schriften und Abschnittslayout erstellen"
+        },
+        {
+          "purpose": "Zusätzliche Skills: Designsystem, Präsentation, Banner und Markendesign",
+          "example": "Ein Banner für ein Produkt gestalten lassen"
+        },
+        {
+          "purpose": "22 unterstützte Technologien: React, Next.js, Vue, SwiftUI, Flutter, Tailwind und weitere",
+          "example": "Passende Komponentenvorschläge für eine Flutter-App erhalten"
+        },
+        {
+          "purpose": "Stilgalerie und Beispiel-Screenshots",
+          "example": "Sehen, welche Art von Ergebnissen der Skill liefert"
+        }
+      ]
+    },
+    "es": {
+      "what": "Skill que hace que los agentes de programación diseñen interfaces profesionales usando una base de datos de estilos, paletas de colores, tipografías y reglas de UX",
+      "when": "Cuando quieres que las interfaces web o móviles que hace el agente dejen de verse genéricas",
+      "contents": [
+        {
+          "purpose": "Skill principal: busca y propone el estilo, la paleta, la tipografía y las reglas de UX adecuadas para el proyecto",
+          "example": "Pedir que elija una paleta y una tipografía adecuadas para un sitio de spa"
+        },
+        {
+          "purpose": "Datos del skill: 80 estilos, 194 paletas de colores, 74 combinaciones de tipografías y 130 reglas de UX",
+          "example": "Consultar la lista de estilos en el archivo styles.csv"
+        },
+        {
+          "purpose": "Herramienta de línea de comandos uipro que instala el skill en distintos agentes",
+          "example": "Instalarlo en Claude Code con uipro init --ai claude"
+        },
+        {
+          "purpose": "Comando avanzado que genera un sistema de diseño completo para el proyecto",
+          "example": "Sacar para tu sitio un sistema de diseño coherente en colores, tipografías y estructura de secciones"
+        },
+        {
+          "purpose": "Skills adicionales: sistema de diseño, presentaciones, carteles y diseño de marca",
+          "example": "Pedir el diseño de un cartel para un producto"
+        },
+        {
+          "purpose": "22 tecnologías compatibles: React, Next.js, Vue, SwiftUI, Flutter, Tailwind y otras",
+          "example": "Recibir una recomendación de componentes adecuada para una aplicación Flutter"
+        },
+        {
+          "purpose": "Galería de estilos y capturas de pantalla de ejemplo",
+          "example": "Ver qué tipo de resultado da el skill"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Skill qui permet aux agents de code de concevoir des interfaces professionnelles grâce à une base de styles, palettes, polices et règles d'UX",
+      "when": "Quand tu veux que les interfaces web ou mobiles de ton agent cessent d'avoir l'air banales",
+      "contents": [
+        {
+          "purpose": "Skill principal : cherche et propose le style, la palette, la police et les règles d'UX adaptés au projet",
+          "example": "Faire choisir une palette et une police pour un site de spa"
+        },
+        {
+          "purpose": "Données du skill : 80 styles, 194 palettes de couleurs, 74 associations de polices, 130 règles d'UX",
+          "example": "Consulter la liste des styles dans styles.csv"
+        },
+        {
+          "purpose": "Outil en ligne de commande uipro qui installe le skill sur différents agents",
+          "example": "L'installer sur Claude Code avec uipro init --ai claude"
+        },
+        {
+          "purpose": "Commande avancée qui produit un système de design complet propre au projet",
+          "example": "Obtenir pour ton site un système de design cohérent en couleurs, polices et structure de sections"
+        },
+        {
+          "purpose": "Skills supplémentaires : système de design, présentations, affiches et design de marque",
+          "example": "Faire concevoir l'affiche d'un produit"
+        },
+        {
+          "purpose": "22 technologies prises en charge : React, Next.js, Vue, SwiftUI, Flutter, Tailwind et d'autres",
+          "example": "Obtenir des suggestions de composants adaptées à une application Flutter"
+        },
+        {
+          "purpose": "Galerie de styles et captures d'écran d'exemple",
+          "example": "Voir le genre de résultats que donne le skill"
+        }
+      ]
+    },
+    "ar": {
+      "what": "skill يجعل وكلاء البرمجة يصمّمون واجهات احترافية بقاعدة بيانات للأنماط وألوان اللوحات والخطوط وقواعد تجربة المستخدم",
+      "when": "عندما تريد أن تتخلص واجهات الويب أو الجوال التي يصنعها الوكيل من مظهرها العادي",
+      "contents": [
+        {
+          "purpose": "الـ skill الرئيسي: يبحث عن النمط ولوحة الألوان والخط وقواعد UX المناسبة للمشروع ويقترحها",
+          "example": "اختيار لوحة ألوان وخط مناسبين لموقع سبا"
+        },
+        {
+          "purpose": "بيانات الـ skill: 80 نمطًا و194 لوحة ألوان و74 تركيبة خطوط و130 قاعدة UX",
+          "example": "الاطلاع على قائمة الأنماط من ملف styles.csv"
+        },
+        {
+          "purpose": "أداة سطر الأوامر uipro التي تثبّت الـ skill لوكلاء مختلفين",
+          "example": "التثبيت لـ Claude Code بـ uipro init --ai claude"
+        },
+        {
+          "purpose": "أمر متقدم يولّد نظام تصميم كاملًا خاصًا بالمشروع",
+          "example": "استخراج نظام تصميم متسق لموقعك بالألوان والخطوط وتخطيط الأقسام"
+        },
+        {
+          "purpose": "skills إضافية: نظام التصميم والعروض والملصقات وتصميم العلامة التجارية",
+          "example": "تصميم ملصق لمنتج"
+        },
+        {
+          "purpose": "التقنيات الـ 22 المدعومة: React وNext.js وVue وSwiftUI وFlutter وTailwind وغيرها",
+          "example": "الحصول على اقتراح مكوّن مناسب لتطبيق Flutter"
+        },
+        {
+          "purpose": "معرض الأنماط ولقطات الشاشة النموذجية",
+          "example": "رؤية نوع النتائج التي يعطيها الـ skill"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,570 @@
+{
+  "full_name": "NousResearch/hermes-agent",
+  "owner": "NousResearch",
+  "name": "hermes-agent",
+  "url": "https://github.com/NousResearch/hermes-agent",
+  "description": "The agent that grows with you",
+  "stars": 264557,
+  "language": "Python",
+  "topics": [
+    "ai",
+    "ai-agent",
+    "ai-agents",
+    "anthropic",
+    "chatgpt",
+    "claude",
+    "claude-code",
+    "codex",
+    "hermes",
+    "hermes-agent",
+    "llm",
+    "nous-research",
+    "openai"
+  ],
+  "pushed_at": "2026-11-19T06:09:00Z",
+  "updated_at": "2026-11-19T06:13:49Z",
+  "default_branch": "main",
+  "homepage": "https://hermes-agent.nousresearch.com",
+  "license": "MIT",
+  "fork": false,
+  "archived": false,
+  "skills_total": 186,
+  "top_level_dirs": [
+    ".github",
+    "acp_adapter",
+    "agent",
+    "apps",
+    "assets",
+    "contributors",
+    "cron",
+    "docker",
+    "evals",
+    "gateway",
+    "hermes_agent",
+    "hermes_cli",
+    "hermes_platform",
+    "locales",
+    "nix",
+    "optional-mcps",
+    "optional-skills",
+    "persistence",
+    "plugin-catalog",
+    "plugins",
+    "pm",
+    "providers",
+    "scripts",
+    "session_rules",
+    "skills",
+    "tests",
+    "tests-js",
+    "tools",
+    "tui_gateway",
+    "ui-tui",
+    "utils",
+    "web",
+    "website"
+  ],
+  "top_level_files": [
+    ".coderabbit.yaml",
+    ".dockerignore",
+    ".env.example",
+    ".envrc",
+    ".gitattributes",
+    ".gitignore",
+    ".hadolint.yaml",
+    ".mailmap",
+    ".npmrc",
+    ".nvmrc",
+    ".prettierignore",
+    ".prettierrc",
+    ".python-version",
+    "AGENTS.md",
+    "CONTRIBUTING.es.md",
+    "CONTRIBUTING.md",
+    "Dockerfile",
+    "LICENSE",
+    "README.es.md",
+    "README.md",
+    "README.ur-pk.md",
+    "README.zh-CN.md",
+    "SECURITY.es.md",
+    "SECURITY.md",
+    "SOUL.md",
+    "activate",
+    "activate.fish",
+    "activate.ps1",
+    "batch_runner.py",
+    "cli-config.yaml.example",
+    "cli.py",
+    "docker-compose.windows.yml",
+    "docker-compose.yml",
+    "eslint.config.shared.mjs",
+    "flake.lock",
+    "flake.nix",
+    "hermes",
+    "hermes_bootstrap.py",
+    "hermes_constants.py",
+    "hermes_constants_scratch.py",
+    "hermes_constants_scratch_detach.py",
+    "hermes_constants_scratch_stuck.py",
+    "hermes_dir_acl.py",
+    "hermes_logging.py",
+    "hermes_scope.py",
+    "hermes_startup_watchdog.py",
+    "hermes_state.py",
+    "hermes_state_common.py",
+    "hermes_state_loop_guard.py",
+    "hermes_state_registry.py",
+    "hermes_time.py",
+    "hermes_yaml.py",
+    "justfile",
+    "lefthook.yml",
+    "lineage_adoption.py",
+    "model_tools.py",
+    "package.json",
+    "persistence_assembly.py",
+    "pnpm-lock.yaml",
+    "pnpm-workspace.yaml",
+    "process_identity.py",
+    "pyproject.toml",
+    "registration_lifecycle.py",
+    "ruff.toml",
+    "run_agent.py",
+    "session_keys.py",
+    "session_rescue.py",
+    "session_retention.py",
+    "setup-hermes.ps1",
+    "setup-hermes.sh",
+    "setup.py",
+    "sqlite_support.py",
+    "storage_errors.py",
+    "storage_limits.py",
+    "storage_user_copy.py",
+    "toolset_distributions.py",
+    "toolsets.py",
+    "trajectory_compressor.py",
+    "uv.lock"
+  ],
+  "readme_headings": [
+    "Hermes Agent ☤",
+    "Quick Install",
+    "Linux, macOS, WSL2",
+    "Windows (native, PowerShell)",
+    "Troubleshooting",
+    "Windows Defender or antivirus flags uv.exe as malware",
+    "Getting Started",
+    "Skip the API-key collection — Nous Portal",
+    "CLI vs Messaging Quick Reference",
+    "Documentation",
+    "Migrating from OpenClaw or another agent",
+    "Contributing",
+    "Community",
+    "License"
+  ],
+  "readme": "<p align=\"center\">\n  <img src=\"assets/banner.png\" alt=\"Hermes Agent\" width=\"100%\">\n</p>\n\n# Hermes Agent ☤\n<p align=\"center\">\n  <a href=\"https://hermes-agent.nousresearch.com/\">Hermes Agent</a> | <a href=\"https://hermes-agent.nousresearch.com/\">Hermes Desktop</a>\n</p>\n<p align=\"center\">\n  <a href=\"https://hermes-agent.nousresearch.com/docs/\"><img src=\"https://img.shields.io/badge/Docs-hermes--agent.nousresearch.com-FFD700?style=for-the-badge\" alt=\"Documentation\"></a>\n  <a href=\"https://discord.gg/NousResearch\"><img src=\"https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white\" alt=\"Discord\"></a>\n  <a href=\"https://github.com/NousResearch/hermes-agent/blob/main/LICENSE\"><img src=\"https://img.shields.io/badge/License-MIT-green?style=for-the-badge\" alt=\"License: MIT\"></a>\n  <a href=\"https://nousresearch.com\"><img src=\"https://img.shields.io/badge/Built%20by-Nous%20Research-blueviolet?style=for-the-badge\" alt=\"Built by Nous Research\"></a>\n  <a href=\"README.zh-CN.md\"><img src=\"https://img.shields.io/badge/Lang-中文-red?style=for-the-badge\" alt=\"中文\"></a>\n  <a href=\"README.ur-pk.md\"><img src=\"https://img.shields.io/badge/Lang-اردو-green?style=for-the-badge\" alt=\"اردو\"></a>\n  <a href=\"README.es.md\"><img src=\"https://img.shields.io/badge/Lang-Español-orange?style=for-the-badge\" alt=\"Español\"></a>\n</p>\n\n**The self-improving AI agent built by [Nous Research](https://nousresearch.com).** It's the only agent with a built-in learning loop — it creates skills from experience, improves them during use, nudges itself to persist knowledge, searches its own past conversations, and builds a deepening model of who you are across sessions. Run it on a $5 VPS, a GPU cluster, or serverless infrastructure that costs nearly nothing when idle. It's not tied to your laptop — talk to it from Telegram while it works on a cloud VM.\n\nUse any model you want — [Nous Portal](https://portal.nousresearch.com), OpenRouter, OpenAI, your own endpoint, and [many others](https://hermes-agent.nousresearch.com/docs/integrations/providers). Switch with `hermes model` — no code changes, no lock-in.\n\n<table>\n<tr><td><b>A real terminal interface</b></td><td>Full TUI with multiline editing, slash-command autocomplete, conversation history, interrupt-and-redirect, and streaming tool output.</td></tr>\n<tr><td><b>Lives where you do</b></td><td>Telegram, Discord, Slack, WhatsApp, Signal, and CLI — all from a single gateway process. Voice memo transcription, cross-platform conversation continuity.</td></tr>\n<tr><td><b>A closed learning loop</b></td><td>Agent-curated memory with periodic nudges. Autonomous skill creation after complex tasks. Skills self-improve during use. FTS5 session search with LLM summarization for cross-session recall. <a href=\"https://github.com/plastic-labs/honcho\">Honcho</a> dialectic user modeling. Compatible with the <a href=\"https://agentskills.io\">agentskills.io</a> open standard.</td></tr>\n<tr><td><b>Scheduled automations</b></td><td>Built-in cron scheduler with delivery to any platform. Daily reports, nightly backups, weekly audits — all in natural language, running unattended.</td></tr>\n<tr><td><b>Delegates and parallelizes</b></td><td>Spawn isolated subagents for parallel workstreams. In Desktop, choose their provider, model, and limits under Settings → Model → Subagents, then Apply the complete route. Write Python scripts that call tools via RPC, collapsing multi-step pipelines into zero-context-cost turns.</td></tr>\n<tr><td><b>Runs anywhere, not just your laptop</b></td><td>Six built-in terminal backends — local, Docker, SSH, Modal, Daytona, and Vercel Sandbox — plus plugin backends such as Singularity/Apptainer. Daytona and Modal offer serverless persistence — your agent's environment hibernates when idle and wakes on demand, costing nearly nothing between sessions. Run it on a $5 VPS or a GPU cluster.</td></tr>\n<tr><td><b>Research-ready</b></td><td>Batch trajectory generation, trajectory compression for training the next generation of tool-calling models.</td></tr>\n</table>\n\n---\n\n## Quick Install\n\n### Linux, macOS, WSL2\n\n```bash\ncurl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash\n```\n\n### Windows (native, PowerShell)\n\n> **Heads up:** Native Windows runs Hermes without WSL — CLI, gateway, TUI, and tools all work natively. If you'd rather use WSL2, the Linux/macOS one-liner above works there too. Found a bug? Please [file issues](https://github.com/NousResearch/hermes-agent/issues).\n\nRun this in PowerShell:\n\n```powershell\niex (irm https://hermes-agent.nousresearch.com/install.ps1)\n```\n\nThe source installer delegates Python 3.14, Node.js, npm, pnpm, ripgrep, FFmpeg,\nand Python dependencies to PM. If Git is absent, it stages the verified Git\nfor Windows archive in Hermes' tool store. It does not replace your system Git.\nSee [installation methods](https://hermes-agent.nousresearch.com/docs/getting-started/installation)\nfor the separate MSIX/App Installer package and its update ownership.\n\n> **Android / Termux:** A signed APT repository is available for aarch64 devices, with a `stable` channel (tagged releases) and a prerelease `canary` channel. The package includes Python, Node.js, and the TUI. Use the [Termux guide](https://hermes-agent.nousresearch.com/docs/getting-started/termux), not the desktop/server installer script.\n>\n> **Windows:** Native Windows is fully supported — the PowerShell one-liner above installs everything. If you'd rather use WSL2, the Linux command works there too. Native Windows install lives under `%LOCALAPPDATA%\\hermes`; WSL2 installs under `~/.hermes` as on Linux.\n\nAfter installation:\n\n```bash\nsource ~/.bashrc    # reload shell (or: source ~/.zshrc)\nhermes              # start chatting!\n```\n\n### Troubleshooting\n\n#### Windows Defender or antivirus flags `uv.exe` as malware\n\nIf your antivirus (Bitdefender, Windows Defender, etc.) quarantines `uv.exe` from the Hermes `bin` folder (`%LOCALAPPDATA%\\hermes\\bin\\uv.exe`), this is a **false positive**. The file is Astral's `uv` — the Rust Python package manager Hermes bundles to manage its Python environment. ML-based antivirus engines commonly flag unsigned Rust binaries that download and install packages.\n\n**To verify your copy is authentic:**\n\n```powershell\n# Install GitHub CLI if needed\nwinget install --id GitHub.cli\n\n# Login to GitHub\ngh auth login\n\n# Run verification\n$uv = \"$env:LOCALAPPDATA\\hermes\\bin\\uv.exe\"\n$ver = (& $uv --version).Split(' ')[1]\n[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12\n$zip = \"$env:TEMP\\uv.zip\"\nInvoke-WebRequest \"https://github.com/astral-sh/uv/releases/download/$ver/uv-x86_64-pc-windows-msvc.zip\" -OutFile $zip -UseBasicParsing\ngh attestation verify $zip --repo astral-sh/uv\nExpand-Archive $zip \"$env:TEMP\\uv_x\" -Force\n(Get-FileHash \"$env:TEMP\\uv_x\\uv.exe\").Hash -eq (Get-FileHash $uv).Hash\n```\n\nIf attestation says \"Verification succeeded\" and the last line prints `True`, you're good.\n\n**To whitelist Hermes:**\n- **Windows Defender:** Run PowerShell as Admin → `Add-MpPreference -ExclusionPath \"$env:LOCALAPPDATA\\hermes\\bin\"`\n- **Bitdefender:** Add an exception in the Bitdefender console (Protection > Antivirus > Settings > Manage Exceptions)\n- Whitelist the **folder**, not the file hash — Hermes updates `uv` and the hash changes every version\n\nFor more context, see the upstream Astral reports: [astral-sh/uv#13553](https://github.com/astral-sh/uv/issues/13553), [astral-sh/uv#15011](https://github.com/astral-sh/uv/issues/15011), [astral-sh/uv#10079](https://github.com/astral-sh/uv/issues/10079).\n\n---\n\n## Getting Started\n\n```bash\nhermes              # Interactive CLI — start a conversation\nhermes model        # Choose your LLM provider and model\nhermes tools        # Configure which tools are enabled\nhermes config set   # Set individual config values\nhermes config get   # Print individual config values\nhermes gateway      # Start the messaging gateway (Telegram, Discord, etc.)\nhermes setup        # Run the full setup wizard (configures everything at once)\nhermes update       # Update to the latest version\nhermes doctor       # Diagnose any issues\n```\n\n📖 **[Full documentation →](https://hermes-agent.nousresearch.com/docs/)**\n\n---\n\n## Skip the API-key collection — Nous Portal\n\nHermes works with whatever provider you want — that's not changing. But if you'd rather not collect five separate API keys for the model, web search, image generation, TTS, and a cloud browser, **[Nous Portal](https://portal.nousresearch.com)** covers all of them under one subscription:\n\n- **300+ models** — pick any of them with `/model <name>`\n- **Tool Gateway** — web search, image generation (FAL), text-to-speech (OpenAI), cloud browser (Browser Use), all routed through your sub. No extra accounts.\n\nOne command from a fresh install:\n\n```bash\nhermes setup --portal\n```\n\nThat logs you in via OAuth, sets Nous as your provider, and turns on the Tool Gateway. Check what's wired up any time with `hermes portal info`. Full details on the [Tool Gateway docs page](https://hermes-agent.nousresearch.com/docs/user-guide/features/tool-gateway).\n\nYou can still bring your own keys per-tool whenever you want — the gateway is per-backend, not all-or-nothing.\n\n---\n\n## CLI vs Messaging Quick Reference\n\nHermes has two entry points: start the terminal UI with `hermes`, or run the gateway and talk to it from Telegram, Discord, Slack, WhatsApp, Signal, or Email. Once you're in a conversation, many slash commands are shared across both interfaces.\n\n| Action                         | CLI                                           | Messaging platforms                                                              |\n| ------------------------------ | --------------------------------------------- | -------------------------------------------------------------------------------- |\n| Start chatting                 | `hermes`                                      | Run `hermes gateway setup` + `hermes gateway start`, then send the bot a message |\n| Start fresh conversation       | `/new` or `/reset`                            | `/new` or `/reset`                                                               |\n| Change model                   | `/model [provider:model]`                     | `/model [provider:model]`                                                        |\n| Set a personality              | `/personality [name]`                         | `/personality [name]`                                                            |\n| Retry or undo the last turn    | `/retry`, `/undo`                             | `/retry`, `/undo`                                                                |\n| Compress context / check usage | `/compress`, `/usage`, `/insights [--days N]` | `/compress`, `/usage`, `/insights [days]`                                        |\n| Browse skills                  | `/skills` or `/<skill-name>`                  | `/<skill-name>`                                                                  |\n| Interrupt current work         | `Ctrl+C` or send a new message                | `/stop` or send a new message                                                    |\n| Platform-specific status       | `/platforms`                                  | `/status`, `/sethome`                                                            |\n\nFor the full command lists, see the [CLI guide](https://hermes-agent.nousresearch.com/docs/user-guide/cli) and the [Messaging Gateway guide](https://hermes-agent.nousresearch.com/docs/user-guide/messaging).\n\n---\n\n## Documentation\n\nAll documentation lives at **[hermes-agent.nousresearch.com/docs](https://hermes-agent.nousresearch.com/docs/)**:\n\n| Section                                                                                             | What's Covered                                             |\n| --------------------------------------------------------------------------------------------------- | ---------------------------------------------------------- |\n| [Quickstart](https://hermes-agent.nousresearch.com/docs/getting-started/quickstart)                 | Install → setup → first conversation in 2 minutes          |\n| [CLI Usage](https://hermes-agent.nousresearch.com/docs/user-guide/cli)                              | Commands, keybindings, personalities, sessions             |\n| [Configuration](https://hermes-agent.nousresearch.com/docs/user-guide/configuration)                | Config file, providers, models, all options                |\n| [Messaging Gateway](https://hermes-agent.nousresearch.com/docs/user-guide/messaging)                | Telegram, Discord, Slack, WhatsApp, Signal, Home Assistant |\n| [Security](https://hermes-agent.nousresearch.com/docs/user-guide/security)                          | Command approval, DM pairing, container isolation          |\n| [Tools & Toolsets](https://hermes-agent.nousresearch.com/docs/user-guide/features/tools)            | 40+ tools, toolset system, terminal backends               |\n| [Skills System](https://hermes-agent.nousresearch.com/docs/user-guide/features/skills)              | Procedural memory, Skills Hub, creating skills             |\n| [Memory](https://hermes-agent.nousresearch.com/docs/user-guide/features/memory)                     | Persistent memory, user profiles, best practices           |\n| [MCP Integration](https://hermes-agent.nousresearch.com/docs/user-guide/features/mcp)               | Connect any MCP server for extended capabilities           |\n| [Cron Scheduling](https://hermes-agent.nousresearch.com/docs/user-guide/features/cron)              | Scheduled tasks with platform delivery                     |\n| [Context Files](https://hermes-agent.nousresearch.com/docs/user-guide/features/context-files)       | Project context that shapes every conversation             |\n| [Architecture](https://hermes-agent.nousresearch.com/docs/developer-guide/architecture)             | Project structure, agent loop, key classes                 |\n| [Contributing](https://hermes-agent.nousresearch.com/docs/developer-guide/contributing)             | Development setup, PR process, code style                  |\n| [CLI Reference](https://hermes-agent.nousresearch.com/docs/reference/cli-commands)                  | All commands and flags                                     |\n| [Environment Variables](https://hermes-agent.nousresearch.com/docs/reference/environment-variables) | Complete env var reference                                 |\n\n---\n\n## Migrating from OpenClaw or another agent\n\nIf you're coming from OpenClaw, Claude Code, Codex CLI or Cursor, Hermes can import your settings, memories and skills (and, for OpenClaw, API keys when you ask for them).\n\n**During setup:** `hermes setup` asks whether to import from another agent, pre-selects the ones it finds (`~/.openclaw`, `~/.claude`, `~/.codex`, `~/.cursor`), installs the official `agent-importers` plugin and runs the import with a preview first.\n\n**Anytime after install:**\n\n```bash\nhermes plugins install agent-importers          # once per profile\nhermes import-agent openclaw                    # interactive migration (full preset)\nhermes import-agent openclaw --dry-run          # preview what would be migrated\nhermes import-agent openclaw --migrate-secrets  # also bring allowlisted API keys\nhermes import-agent claude-code                 # or codex / cursor\n```\n\nWhat gets imported from OpenClaw:\n\n- **SOUL.md** — persona file\n- **Memories** — MEMORY.md and USER.md entries\n- **Skills** — user-created skills → `~/.hermes/skills/openclaw-imports/`\n- **Command allowlist** — approval patterns\n- **Messaging settings** — platform configs, allowed users, working directory\n- **API keys** — allowlisted secrets (Telegram, OpenRouter, OpenAI, Anthropic, ElevenLabs), only with `--migrate-secrets`\n- **TTS assets** — workspace audio files\n- **Workspace instructions** — AGENTS.md (with `--workspace-target`)\n\n`hermes claw migrate` still works as the older spelling. See the [OpenClaw migration guide](https://hermes-agent.nousresearch.com/docs/guides/migrate-from-openclaw) and [Import from Other Agents](https://hermes-agent.nousresearch.com/docs/user-guide/import-from-other-agents).\n\n---\n\n## Contributing\n\nWe welcome contributions! See the [Contributing Guide](https://hermes-agent.nousresearch.com/docs/developer-guide/contributing) for development setup, code style, and PR process.\n\nStart with the [PM developer workflow](website/docs/reference/package-management.md#developer-workflow)\nfor activation, daily use, dependency changes, and leaving the environment.\n[Development Setup](CONTRIBUTING.md#development-setup) covers the separate test environment and verification commands.\n\n---\n\n## Community\n\n- 💬 [Discord](https://discord.gg/NousResearch)\n- 📚 [Skills Hub](https://agentskills.io)\n- 🐛 [Issues](https://github.com/NousResearch/hermes-agent/issues)\n- 🔌 [computer-use-linux](https://github.com/avifenesh/computer-use-linux) — Linux desktop-control MCP server for Hermes and other MCP hosts, with AT-SPI accessibility trees, Wayland/X11 input, screenshots, and compositor window targeting.\n- 🔌 [HermesClaw](https://github.com/AaronWong1999/hermesclaw) — Community WeChat bridge: Run Hermes Agent and OpenClaw on the same WeChat account.\n\n---\n\n## License\n\nMIT — see [LICENSE](LICENSE).\n\nBuilt by [Nous Research](https://nousresearch.com).\n",
+  "skills": [
+    {
+      "path": "optional-skills/autonomous-ai-agents/agent-merge-conflict-arbiter/SKILL.md",
+      "name": "agent-merge-conflict-arbiter",
+      "description": "Neutral arbiter for merge conflicts between two agents."
+    },
+    {
+      "path": "optional-skills/autonomous-ai-agents/antigravity-cli/SKILL.md",
+      "name": "antigravity-cli",
+      "description": "Operate the Antigravity CLI (agy): plugins, auth, sandbox."
+    },
+    {
+      "path": "optional-skills/autonomous-ai-agents/blackbox/SKILL.md",
+      "name": "blackbox",
+      "description": "Delegate coding tasks to the Blackbox AI multi-model CLI."
+    },
+    {
+      "path": "optional-skills/autonomous-ai-agents/dynamic-workflow/SKILL.md",
+      "name": "dynamic-workflow",
+      "description": "Plan-in-code fan-outs, adversarial verification, waves."
+    },
+    {
+      "path": "optional-skills/autonomous-ai-agents/grok/SKILL.md",
+      "name": "grok",
+      "description": "Delegate coding to xAI Grok Build CLI (features, PRs)."
+    },
+    {
+      "path": "optional-skills/autonomous-ai-agents/opencode/SKILL.md",
+      "name": "opencode",
+      "description": "Delegate coding to OpenCode CLI (features, PR review)."
+    },
+    {
+      "path": "optional-skills/autonomous-ai-agents/openhands/SKILL.md",
+      "name": "openhands",
+      "description": "Delegate coding to OpenHands CLI (model-agnostic, LiteLLM)."
+    },
+    {
+      "path": "optional-skills/blockchain/evm/SKILL.md",
+      "name": "evm",
+      "description": "Read-only EVM client: wallets, tokens, gas across 8 chains."
+    },
+    {
+      "path": "optional-skills/blockchain/hyperliquid/SKILL.md",
+      "name": "hyperliquid",
+      "description": "Hyperliquid market data, account history, trade review."
+    },
+    {
+      "path": "optional-skills/blockchain/solana/SKILL.md",
+      "name": "solana",
+      "description": "Query Solana wallets, tokens, txs, and NFTs in USD."
+    },
+    {
+      "path": "optional-skills/communication/one-three-one-rule/SKILL.md",
+      "name": "one-three-one-rule",
+      "description": "1-3-1 decision briefs: problem, three options, one pick."
+    },
+    {
+      "path": "optional-skills/creative/ai-presenter-video/SKILL.md",
+      "name": "ai-presenter-video",
+      "description": "Make a verified AI presenter video from script + image."
+    },
+    {
+      "path": "optional-skills/creative/anatomy/SKILL.md",
+      "name": "anatomy",
+      "description": "Explain an idea as an interactive isometric machine figure."
+    },
+    {
+      "path": "optional-skills/creative/archify/SKILL.md",
+      "name": "archify",
+      "description": "Validated interactive HTML diagrams, upstream-maintained."
+    },
+    {
+      "path": "optional-skills/creative/ascii-art/SKILL.md",
+      "name": "ascii-art",
+      "description": "ASCII art: pyfiglet, cowsay, boxes, image-to-ascii."
+    },
+    {
+      "path": "optional-skills/creative/auteur/SKILL.md",
+      "name": "auteur",
+      "description": "Design and build cinematic, award-level web pages."
+    },
+    {
+      "path": "optional-skills/creative/baoyu-article-illustrator/SKILL.md",
+      "name": "baoyu-article-illustrator",
+      "description": "Article illustrations: type × style × palette consistency."
+    },
+    {
+      "path": "optional-skills/creative/baoyu-comic/SKILL.md",
+      "name": "baoyu-comic",
+      "description": "Knowledge comics (知识漫画): educational, biography, tutorial."
+    },
+    {
+      "path": "optional-skills/creative/brag-slim/SKILL.md",
+      "name": "brag-slim",
+      "description": "Launch video from a project or URL, upstream-maintained."
+    },
+    {
+      "path": "optional-skills/creative/brag/SKILL.md",
+      "name": "brag",
+      "description": "Project launch video via Hyperframes, upstream-maintained."
+    },
+    {
+      "path": "optional-skills/creative/comfyui/SKILL.md",
+      "name": "comfyui",
+      "description": "Generate images, video, and audio via diffusion workflows."
+    },
+    {
+      "path": "optional-skills/creative/concept-diagrams/SKILL.md",
+      "name": "concept-diagrams",
+      "description": "Generate flat, minimal educational SVG visuals as HTML."
+    },
+    {
+      "path": "optional-skills/creative/creative-ideation/SKILL.md",
+      "name": "creative-ideation",
+      "description": "Generate ideas via named methods from creative practice."
+    },
+    {
+      "path": "optional-skills/creative/design-md/SKILL.md",
+      "name": "design-md",
+      "description": "Author/validate/export Google's DESIGN.md token spec files."
+    },
+    {
+      "path": "optional-skills/creative/draw-your-font/SKILL.md",
+      "name": "draw-your-font",
+      "description": "Turn a handwriting photo into an installable TTF font."
+    },
+    {
+      "path": "optional-skills/creative/dream-loop/SKILL.md",
+      "name": "dream-loop",
+      "description": "Build stunning 3D scenes via a concept-art fidelity loop."
+    },
+    {
+      "path": "optional-skills/creative/excalidraw/SKILL.md",
+      "name": "excalidraw",
+      "description": "Hand-drawn Excalidraw JSON diagrams (arch, flow, seq)."
+    },
+    {
+      "path": "optional-skills/creative/heartmula/SKILL.md",
+      "name": "heartmula",
+      "description": "HeartMuLa: Suno-like song generation from lyrics + tags."
+    },
+    {
+      "path": "optional-skills/creative/hyperframes/SKILL.md",
+      "name": "hyperframes",
+      "description": "Render MP4/WebM videos from HTML compositions."
+    },
+    {
+      "path": "optional-skills/creative/impeccable/SKILL.md",
+      "name": "impeccable",
+      "description": "Frontend design guidance, upstream-maintained (impeccable)."
+    },
+    {
+      "path": "optional-skills/creative/ip-as-logo/SKILL.md",
+      "name": "ip-as-logo",
+      "description": "Design minimal cute IP mascot marks readable at 32px."
+    },
+    {
+      "path": "optional-skills/creative/kanban-video-orchestrator/SKILL.md",
+      "name": "kanban-video-orchestrator",
+      "description": "Plan and run multi-agent video production pipelines."
+    },
+    {
+      "path": "optional-skills/creative/meme-generation/SKILL.md",
+      "name": "meme-generation",
+      "description": "Create meme PNGs from templates with Pillow text overlay."
+    },
+    {
+      "path": "optional-skills/creative/mono-color/SKILL.md",
+      "name": "mono-color",
+      "description": "Generate one- or two-ink editorial print poster images."
+    },
+    {
+      "path": "optional-skills/creative/pixel-art/SKILL.md",
+      "name": "pixel-art",
+      "description": "Pixel art w/ era palettes (NES, Game Boy, PICO-8)."
+    },
+    {
+      "path": "optional-skills/creative/pretext/SKILL.md",
+      "name": "pretext",
+      "description": "Build creative browser demos with DOM-free text layout."
+    },
+    {
+      "path": "optional-skills/creative/simple-english/SKILL.md",
+      "name": "simple-english",
+      "description": "Rewrite text to ASD-STE100 Simplified Technical English."
+    },
+    {
+      "path": "optional-skills/creative/sketch/SKILL.md",
+      "name": "sketch",
+      "description": "Throwaway HTML mockups: 2-3 design variants to compare."
+    },
+    {
+      "path": "optional-skills/creative/social-media-content-calendar/SKILL.md",
+      "name": "social-media-content-calendar",
+      "description": "Plan multi-platform social campaigns: briefs to posting."
+    },
+    {
+      "path": "optional-skills/creative/system-atlas/SKILL.md",
+      "name": "system-atlas",
+      "description": "Build explorable isometric architecture atlases as HTML."
+    },
+    {
+      "path": "optional-skills/creative/tldraw-offline/SKILL.md",
+      "name": "tldraw-offline",
+      "description": "Drive and script tldraw offline canvases with an agent."
+    },
+    {
+      "path": "optional-skills/creative/unreal-mcp/SKILL.md",
+      "name": "unreal-mcp",
+      "description": "Automate Unreal Engine editor scenes, actors, and renders."
+    },
+    {
+      "path": "optional-skills/data-science/jupyter-notebook/SKILL.md",
+      "name": "jupyter-notebook",
+      "description": "Iterative Python via live Jupyter kernel (hamelnb)."
+    },
+    {
+      "path": "optional-skills/devops/actual-setup/SKILL.md",
+      "name": "actual-setup",
+      "description": "Set up Actual Computer (actual.inc) inference in Hermes."
+    },
+    {
+      "path": "optional-skills/devops/docker-management/SKILL.md",
+      "name": "docker-management",
+      "description": "Manage Docker containers, images, volumes, and Compose."
+    },
+    {
+      "path": "optional-skills/devops/hermes-s6-container-supervision/SKILL.md",
+      "name": "hermes-s6-container-supervision",
+      "description": "Modify or debug s6 services in the Hermes Docker image."
+    },
+    {
+      "path": "optional-skills/devops/inference-sh-cli/SKILL.md",
+      "name": "inference-sh-cli",
+      "description": "Run 150+ AI apps (image, video, LLM) via inference.sh CLI."
+    },
+    {
+      "path": "optional-skills/devops/pinggy-tunnel/SKILL.md",
+      "name": "pinggy-tunnel",
+      "description": "Zero-install localhost tunnels over SSH via Pinggy."
+    },
+    {
+      "path": "optional-skills/devops/setup-wizard-generator/SKILL.md",
+      "name": "setup-wizard-generator",
+      "description": "Generate a bash wizard guiding a human through manual setup."
+    },
+    {
+      "path": "optional-skills/devops/watchers/SKILL.md",
+      "name": "watchers",
+      "description": "Poll RSS, JSON APIs, and GitHub with watermark dedup."
+    },
+    {
+      "path": "optional-skills/dogfood/adversarial-ux-test/SKILL.md",
+      "name": "adversarial-ux-test",
+      "description": "Roleplay a hostile user to find and triage UX pain points."
+    },
+    {
+      "path": "optional-skills/email/agentmail/SKILL.md",
+      "name": "agentmail",
+      "description": "Use when an agent needs AgentMail CLI email inboxes."
+    },
+    {
+      "path": "optional-skills/finance/3-statement-model/SKILL.md",
+      "name": "3-statement-model",
+      "description": "Build integrated IS/BS/CF financial workbooks in Excel."
+    },
+    {
+      "path": "optional-skills/finance/comps-analysis/SKILL.md",
+      "name": "comps-analysis",
+      "description": "Build comparable-company valuation workbooks in Excel."
+    },
+    {
+      "path": "optional-skills/finance/dcf-model/SKILL.md",
+      "name": "dcf-model",
+      "description": "Build discounted cash flow valuation workbooks in Excel."
+    },
+    {
+      "path": "optional-skills/finance/excel-author/SKILL.md",
+      "name": "excel-author",
+      "description": "Build auditable financial workbooks headless via openpyxl."
+    },
+    {
+      "path": "optional-skills/finance/lbo-model/SKILL.md",
+      "name": "lbo-model",
+      "description": "Build leveraged buyout workbooks with IRR/MOIC in Excel."
+    },
+    {
+      "path": "optional-skills/finance/merger-model/SKILL.md",
+      "name": "merger-model",
+      "description": "Build M&A accretion/dilution workbooks in Excel."
+    },
+    {
+      "path": "optional-skills/finance/polymarket/SKILL.md",
+      "name": "polymarket",
+      "description": "Query Polymarket: markets, prices, orderbooks, history."
+    },
+    {
+      "path": "optional-skills/finance/pptx-author/SKILL.md",
+      "name": "pptx-author",
+      "description": "Build PowerPoint decks headless with python-pptx."
+    },
+    {
+      "path": "optional-skills/finance/stocks/SKILL.md",
+      "name": "stocks",
+      "description": "Stock quotes, history, search, compare, crypto via Yahoo."
+    },
+    {
+      "path": "optional-skills/gaming/minecraft-modpack-server/SKILL.md",
+      "name": "minecraft-modpack-server",
+      "description": "Host modded Minecraft servers (CurseForge, Modrinth)."
+    },
+    {
+      "path": "optional-skills/gaming/pokemon-player/SKILL.md",
+      "name": "pokemon-player",
+      "description": "Play Pokemon via headless emulator + RAM reads."
+    },
+    {
+      "path": "optional-skills/health/fitness-nutrition/SKILL.md",
+      "name": "fitness-nutrition",
+      "description": "Workout planning, macros, and body metrics via wger/USDA."
+    },
+    {
+      "path": "optional-skills/health/neuroskill-bci/SKILL.md",
+      "name": "neuroskill-bci",
+      "description": "Use live BCI cognitive and mood state from NeuroSkill."
+    },
+    {
+      "path": "optional-skills/mcp/fastmcp/SKILL.md",
+      "name": "fastmcp",
+      "description": "Build, test, and deploy Python MCP servers."
+    },
+    {
+      "path": "optional-skills/mcp/mcp-oauth-remote-gateway/SKILL.md",
+      "name": "mcp-oauth-remote-gateway",
+      "description": "Manual OAuth for remote MCP servers on headless gateways."
+    },
+    {
+      "path": "optional-skills/mcp/mcporter/SKILL.md",
+      "name": "mcporter",
+      "description": "List, auth, and call MCP servers/tools from the terminal."
+    },
+    {
+      "path": "optional-skills/media/gif-search/SKILL.md",
+      "name": "gif-search",
+      "description": "Search/download GIFs from Tenor via curl + jq."
+    },
+    {
+      "path": "optional-skills/media/songsee/SKILL.md",
+      "name": "songsee",
+      "description": "Audio spectrograms/features (mel, chroma, MFCC) via CLI."
+    },
+    {
+      "path": "optional-skills/mlops/accelerate/SKILL.md",
+      "name": "accelerate",
+      "description": "Run PyTorch training across GPUs with minimal changes."
+    },
+    {
+      "path": "optional-skills/mlops/chroma/SKILL.md",
+      "name": "chroma",
+      "description": "Embedding database for RAG and semantic search."
+    },
+    {
+      "path": "optional-skills/mlops/evaluation/evaluating-llms-harness/SKILL.md",
+      "name": "evaluating-llms-harness",
+      "description": "lm-eval-harness: benchmark LLMs (MMLU, GSM8K, etc.)."
+    },
+    {
+      "path": "optional-skills/mlops/faiss/SKILL.md",
+      "name": "faiss",
+      "description": "Fast vector similarity search at billion scale."
+    },
+    {
+      "path": "optional-skills/mlops/flash-attention/SKILL.md",
+      "name": "flash-attention",
+      "description": "Speed up long-sequence transformer training and inference."
+    },
+    {
+      "path": "optional-skills/mlops/inference/llama-cpp/SKILL.md",
+      "name": "llama-cpp",
+      "description": "llama.cpp local GGUF inference + HF Hub model discovery."
+    },
+    {
+      "path": "optional-skills/mlops/inference/serving-llms-vllm/SKILL.md",
+      "name": "serving-llms-vllm",
+      "description": "vLLM: high-throughput LLM serving, OpenAI API, quantization."
+    },
+    {
+      "path": "optional-skills/mlops/lambda-labs/SKILL.md",
+      "name": "lambda-labs",
+      "description": "On-demand GPU cloud instances for ML training."
+    },
+    {
+      "path": "optional-skills/mlops/modal/SKILL.md",
+      "name": "modal",
+      "description": "Serverless GPU cloud for ML jobs and model APIs."
+    },
+    {
+      "path": "optional-skills/mlops/models/segment-anything-model/SKILL.md",
+      "name": "segment-anything-model",
+      "description": "SAM: zero-shot image segmentation via points, boxes, masks."
+    }
+  ],
+  "hash_readme": "ca5c9f03262a10f7",
+  "hash_tree": "0161e98b866543c1",
+  "fetched_at": "2026-11-19T06:21:04Z"
+}

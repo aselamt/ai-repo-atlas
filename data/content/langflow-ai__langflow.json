@@ -1,0 +1,194 @@
+{
+  "repo": "langflow-ai/langflow",
+  "category": "automation",
+  "parts": [
+    "src",
+    "README › Highlight features",
+    "README › Langflow Desktop",
+    "README › Quickstart",
+    "docker / deploy",
+    "docs"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Yapay zekâ ajanlarını ve iş akışlarını kutuları bağlayarak görsel olarak kurup API ya da MCP sunucusu olarak yayınlama aracı",
+      "when": "Kod yazmadan, sürükle-bırakla bir ajan ya da iş akışı tasarlayıp başka bir uygulamaya bağlamak istediğinde",
+      "contents": [
+        {
+          "purpose": "Uygulamanın kaynak kodu: görsel akış editörü, Python sunucusu ve hazır bileşenler",
+          "example": "Bir bileşeni Python ile kendi ihtiyacına göre değiştirmek"
+        },
+        {
+          "purpose": "Öne çıkan özellikler: görsel editör, deneme alanı (playground), çok ajanlı düzen, API ve MCP olarak yayınlama",
+          "example": "Bir akışı MCP sunucusu yapıp Claude'a araç olarak vermek"
+        },
+        {
+          "purpose": "Python kurmadan kullanılan Windows ve macOS masaüstü uygulaması",
+          "example": "Mac'te indirip hemen ilk akışını kurmak"
+        },
+        {
+          "purpose": "uv ile kurup yerelde çalıştırma adımları",
+          "example": "uv pip install langflow -U, ardından uv run langflow run"
+        },
+        {
+          "purpose": "Docker imajı ve sunucuya dağıtım dosyaları",
+          "example": "docker run -p 7860:7860 langflowai/langflow:latest ile sunucuda açmak"
+        },
+        {
+          "purpose": "Kurulum, bileşenler ve dağıtım belgeleri",
+          "example": "Kimlik doğrulama ayarlarını öğrenmek"
+        }
+      ]
+    },
+    "en": {
+      "what": "A tool for visually building AI agents and workflows by connecting boxes, and publishing them as an API or MCP server",
+      "when": "You want to design an agent or workflow by dragging and dropping, without code, and connect it to another app",
+      "contents": [
+        {
+          "purpose": "The app's source code: the visual flow editor, the Python server and ready-made components",
+          "example": "Changing a component with Python to fit your needs"
+        },
+        {
+          "purpose": "Key features: a visual editor, a playground, multi-agent setups, and publishing as an API and MCP",
+          "example": "Turning a flow into an MCP server and giving it to Claude as a tool"
+        },
+        {
+          "purpose": "A Windows and macOS desktop app that needs no Python install",
+          "example": "Downloading it on a Mac and building your first flow right away"
+        },
+        {
+          "purpose": "Steps for installing with uv and running locally",
+          "example": "uv pip install langflow -U, then uv run langflow run"
+        },
+        {
+          "purpose": "A Docker image and files for deploying to a server",
+          "example": "Opening it on a server with docker run -p 7860:7860 langflowai/langflow:latest"
+        },
+        {
+          "purpose": "Docs on setup, components and deployment",
+          "example": "Learning the authentication settings"
+        }
+      ]
+    },
+    "de": {
+      "what": "Tool, mit dem du KI-Agenten und Workflows visuell aus verbundenen Kästchen baust und als API oder MCP-Server veröffentlichst",
+      "when": "Wenn du per Drag-and-drop ohne Code einen Agenten oder Workflow entwerfen und in eine andere Anwendung einbinden willst",
+      "contents": [
+        {
+          "purpose": "Quellcode der Anwendung: visueller Ablaufeditor, Python-Server und fertige Komponenten",
+          "example": "Eine Komponente in Python an deine Bedürfnisse anpassen"
+        },
+        {
+          "purpose": "Hauptfunktionen: visueller Editor, Spielwiese (Playground), Multi-Agenten-Aufbau, Veröffentlichung als API und MCP",
+          "example": "Einen Ablauf zum MCP-Server machen und Claude als Tool geben"
+        },
+        {
+          "purpose": "Desktop-App für Windows und macOS, die ohne Python-Installation läuft",
+          "example": "Auf dem Mac herunterladen und sofort den ersten Ablauf bauen"
+        },
+        {
+          "purpose": "Schritte zum Installieren mit uv und zum lokalen Ausführen",
+          "example": "uv pip install langflow -U, danach uv run langflow run"
+        },
+        {
+          "purpose": "Docker-Image und Dateien für die Bereitstellung auf einem Server",
+          "example": "Mit docker run -p 7860:7860 langflowai/langflow:latest auf dem Server starten"
+        },
+        {
+          "purpose": "Dokumentation zu Installation, Komponenten und Bereitstellung",
+          "example": "Die Einstellungen zur Authentifizierung kennenlernen"
+        }
+      ]
+    },
+    "es": {
+      "what": "Herramienta para montar visualmente agentes de IA y flujos de trabajo conectando cajas, y publicarlos como API o servidor MCP",
+      "when": "Cuando quieres diseñar un agente o un flujo arrastrando y soltando, sin escribir código, y conectarlo a otra aplicación",
+      "contents": [
+        {
+          "purpose": "Código fuente de la aplicación: el editor visual de flujos, el servidor en Python y los componentes ya hechos",
+          "example": "Modificar un componente con Python según tus necesidades"
+        },
+        {
+          "purpose": "Funciones destacadas: editor visual, zona de pruebas (playground), configuración multiagente, publicación como API y MCP",
+          "example": "Convertir un flujo en servidor MCP y dárselo a Claude como herramienta"
+        },
+        {
+          "purpose": "Aplicación de escritorio para Windows y macOS que se usa sin instalar Python",
+          "example": "Descargarla en un Mac y montar enseguida tu primer flujo"
+        },
+        {
+          "purpose": "Pasos para instalar con uv y ejecutar en local",
+          "example": "uv pip install langflow -U y luego uv run langflow run"
+        },
+        {
+          "purpose": "Imagen de Docker y archivos de despliegue en un servidor",
+          "example": "Ponerlo en marcha en un servidor con docker run -p 7860:7860 langflowai/langflow:latest"
+        },
+        {
+          "purpose": "Documentación de instalación, componentes y despliegue",
+          "example": "Aprender los ajustes de autenticación"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Outil pour construire visuellement des agents IA et des workflows en reliant des blocs, puis les publier comme API ou serveur MCP",
+      "when": "Quand tu veux concevoir un agent ou un workflow par glisser-déposer, sans coder, et le brancher à une autre application",
+      "contents": [
+        {
+          "purpose": "Code source de l'application : éditeur visuel de flux, serveur Python et composants prêts à l'emploi",
+          "example": "Modifier un composant en Python selon tes besoins"
+        },
+        {
+          "purpose": "Fonctions phares : éditeur visuel, espace d'essai (playground), organisation multi-agents, publication en API et en MCP",
+          "example": "Transformer un flux en serveur MCP et le donner à Claude comme outil"
+        },
+        {
+          "purpose": "Application de bureau Windows et macOS, utilisable sans installer Python",
+          "example": "La télécharger sur Mac et construire tout de suite ton premier flux"
+        },
+        {
+          "purpose": "Étapes pour installer avec uv et lancer en local",
+          "example": "uv pip install langflow -U, puis uv run langflow run"
+        },
+        {
+          "purpose": "Image Docker et fichiers de déploiement sur serveur",
+          "example": "Le lancer sur un serveur avec docker run -p 7860:7860 langflowai/langflow:latest"
+        },
+        {
+          "purpose": "Documentation d'installation, de composants et de déploiement",
+          "example": "Apprendre à régler l'authentification"
+        }
+      ]
+    },
+    "ar": {
+      "what": "أداة لبناء وكلاء الذكاء الاصطناعي وسير العمل بصريًا بوصل الصناديق ثم نشرها كـ API أو خادم MCP",
+      "when": "عندما تريد تصميم وكيل أو سير عمل بالسحب والإفلات دون كتابة شيفرة وربطه بتطبيق آخر",
+      "contents": [
+        {
+          "purpose": "الشيفرة المصدرية للتطبيق: محرر التدفق المرئي وخادم Python والمكونات الجاهزة",
+          "example": "تعديل مكوّن بـ Python بما يناسب حاجتك"
+        },
+        {
+          "purpose": "أبرز الميزات: محرر مرئي وساحة تجربة (playground) وتصميم متعدد الوكلاء والنشر كـ API وMCP",
+          "example": "تحويل تدفق إلى خادم MCP وإعطائه لـ Claude كأداة"
+        },
+        {
+          "purpose": "تطبيق سطح المكتب لـ Windows وmacOS دون تثبيت Python",
+          "example": "تنزيله على Mac وبناء أول تدفق فورًا"
+        },
+        {
+          "purpose": "خطوات التثبيت بـ uv والتشغيل محليًا",
+          "example": "uv pip install langflow -U ثم uv run langflow run"
+        },
+        {
+          "purpose": "صورة Docker وملفات النشر على خادم",
+          "example": "تشغيله على خادم بـ docker run -p 7860:7860 langflowai/langflow:latest"
+        },
+        {
+          "purpose": "وثائق التثبيت والمكونات والنشر",
+          "example": "معرفة إعدادات المصادقة"
+        }
+      ]
+    }
+  }
+}

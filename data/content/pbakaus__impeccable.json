@@ -1,0 +1,194 @@
+{
+  "repo": "pbakaus/impeccable",
+  "category": "skills",
+  "parts": [
+    "README › Installation",
+    "README › 24 commands",
+    "README › Live mode",
+    "README › Three ways to run the detector",
+    "skill",
+    "README › Project files and git"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Kodlama ajanına tasarım komutları veren, arayüzü puanlayan ve yapay zekâ kokan kalıpları yakalayan skill",
+      "when": "Ajanın yaptığı sayfalar hep aynı mor degrade ve iç içe kartlarla çıkıyor, daha özenli bir tasarım istediğinde.",
+      "contents": [
+        {
+          "purpose": "Proje klasöründe kurulum; Claude Code, Cursor, Codex gibi birçok ajanla çalışır.",
+          "example": "`npx impeccable install` ardından ajanda `/impeccable init`"
+        },
+        {
+          "purpose": "Yönlendirme (bolder, quieter, colorize, typeset, layout…) ve inceleme (critique, audit) komutları.",
+          "example": "`/impeccable bolder the pricing cards`"
+        },
+        {
+          "purpose": "Çalışan geliştirme sunucusunda bir öğe seçip varyantları yerinde denemek; kabul edilen kaynağa yazılır.",
+          "example": "`/impeccable live` ile bir Vite ya da Next projesinde butonu denemek"
+        },
+        {
+          "purpose": "62 kurallı, LLM ve API anahtarı istemeyen tasarım hatası dedektörü; ajan kancası olarak da çalışır.",
+          "example": "Ajan bir arayüz dosyasını her düzenlediğinde otomatik tarama"
+        },
+        {
+          "purpose": "Skill'in kendisi: komutların talimatları ve her hamle için yazılmış oyun kitapları.",
+          "example": "Skill dosyalarını inceleyip hangi komutun ne yaptığını görmek"
+        },
+        {
+          "purpose": "Çalışma dosyaları `.impeccable/` altında durur; config.json, design.json gibi bazıları depoya eklenmeli.",
+          "example": "`PRODUCT.md` ve `DESIGN.md` dosyalarını depoda tutmak"
+        }
+      ]
+    },
+    "en": {
+      "what": "A skill that gives a coding agent design commands, scores interfaces and catches patterns that smell like AI",
+      "when": "The pages your agent builds keep coming out with the same purple gradient and nested cards, and you want a more careful design",
+      "contents": [
+        {
+          "purpose": "Install in the project folder; it works with many agents such as Claude Code, Cursor and Codex",
+          "example": "`npx impeccable install` then `/impeccable init` in the agent"
+        },
+        {
+          "purpose": "Steering commands (bolder, quieter, colorize, typeset, layout...) and review commands (critique, audit)",
+          "example": "`/impeccable bolder the pricing cards`"
+        },
+        {
+          "purpose": "Picking an element in a running dev server and trying variants in place; the accepted one is written to the source",
+          "example": "Trying out a button in a Vite or Next project with `/impeccable live`"
+        },
+        {
+          "purpose": "A design-flaw detector with 62 rules that needs no LLM or API key; it also runs as an agent hook",
+          "example": "Scanning automatically every time the agent edits an interface file"
+        },
+        {
+          "purpose": "The skill itself: the instructions for each command and playbooks written for every move",
+          "example": "Reading the skill files to see what each command does"
+        },
+        {
+          "purpose": "Working files live under `.impeccable/`; some, like config.json and design.json, should be committed to the repo",
+          "example": "Keeping the `PRODUCT.md` and `DESIGN.md` files in the repo"
+        }
+      ]
+    },
+    "de": {
+      "what": "Skill, der einem Coding-Agenten Design-Befehle gibt, Oberflächen bewertet und typische KI-Muster aufspürt",
+      "when": "Wenn die vom Agenten gebauten Seiten immer mit demselben lila Farbverlauf und verschachtelten Karten herauskommen und du ein sorgfältigeres Design willst.",
+      "contents": [
+        {
+          "purpose": "Installation im Projektordner; funktioniert mit vielen Agenten wie Claude Code, Cursor und Codex.",
+          "example": "`npx impeccable install`, danach im Agenten `/impeccable init`"
+        },
+        {
+          "purpose": "Befehle zum Steuern (bolder, quieter, colorize, typeset, layout …) und zum Prüfen (critique, audit).",
+          "example": "`/impeccable bolder the pricing cards`"
+        },
+        {
+          "purpose": "Auf einem laufenden Entwicklungsserver ein Element auswählen und Varianten an Ort und Stelle ausprobieren; die angenommene Variante wird in den Quellcode geschrieben.",
+          "example": "Mit `/impeccable live` in einem Vite- oder Next-Projekt einen Button ausprobieren"
+        },
+        {
+          "purpose": "Detektor für Designfehler mit 62 Regeln, der kein LLM und keinen API-Schlüssel braucht; läuft auch als Agenten-Hook.",
+          "example": "Jedes Mal automatisch prüfen, wenn der Agent eine Oberflächendatei bearbeitet"
+        },
+        {
+          "purpose": "Der Skill selbst: Anweisungen der Befehle und für jeden Zug geschriebene Playbooks.",
+          "example": "Die Skill-Dateien ansehen und herausfinden, welcher Befehl was macht"
+        },
+        {
+          "purpose": "Arbeitsdateien liegen unter `.impeccable/`; einige wie config.json und design.json sollten ins Repository aufgenommen werden.",
+          "example": "Die Dateien `PRODUCT.md` und `DESIGN.md` im Repository behalten"
+        }
+      ]
+    },
+    "es": {
+      "what": "Skill que da comandos de diseño al agente de programación, puntúa la interfaz y detecta los patrones que huelen a IA",
+      "when": "Cuando las páginas que hace el agente salen siempre con el mismo degradado morado y tarjetas anidadas, y quieres un diseño más cuidado.",
+      "contents": [
+        {
+          "purpose": "Instalación en la carpeta del proyecto; funciona con muchos agentes como Claude Code, Cursor y Codex.",
+          "example": "`npx impeccable install` y luego `/impeccable init` en el agente"
+        },
+        {
+          "purpose": "Comandos de orientación (bolder, quieter, colorize, typeset, layout…) y de revisión (critique, audit).",
+          "example": "`/impeccable bolder the pricing cards`"
+        },
+        {
+          "purpose": "Elegir un elemento en el servidor de desarrollo en marcha y probar variantes en el sitio; lo que aceptas se escribe en el código fuente.",
+          "example": "Probar un botón en un proyecto de Vite o Next con `/impeccable live`"
+        },
+        {
+          "purpose": "Detector de fallos de diseño con 62 reglas, que no necesita LLM ni clave de API; también funciona como hook del agente.",
+          "example": "Análisis automático cada vez que el agente edita un archivo de interfaz"
+        },
+        {
+          "purpose": "El skill en sí: las instrucciones de los comandos y los manuales escritos para cada movimiento.",
+          "example": "Examinar los archivos del skill para ver qué hace cada comando"
+        },
+        {
+          "purpose": "Los archivos de trabajo están en `.impeccable/`; algunos, como config.json y design.json, conviene añadirlos al repositorio.",
+          "example": "Mantener los archivos `PRODUCT.md` y `DESIGN.md` en el repositorio"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Skill qui donne des commandes de design à l'agent de code, note l'interface et repère les motifs qui sentent l'IA",
+      "when": "Quand les pages faites par ton agent ressortent toujours avec le même dégradé violet et des cartes imbriquées, et que tu veux un design plus soigné.",
+      "contents": [
+        {
+          "purpose": "Installation dans le dossier du projet ; fonctionne avec de nombreux agents comme Claude Code, Cursor ou Codex.",
+          "example": "`npx impeccable install` puis `/impeccable init` dans l'agent"
+        },
+        {
+          "purpose": "Commandes d'orientation (bolder, quieter, colorize, typeset, layout…) et de revue (critique, audit).",
+          "example": "`/impeccable bolder the pricing cards`"
+        },
+        {
+          "purpose": "Sélectionner un élément sur un serveur de développement en marche et essayer des variantes sur place ; la variante acceptée est écrite dans la source.",
+          "example": "Essayer un bouton dans un projet Vite ou Next avec `/impeccable live`"
+        },
+        {
+          "purpose": "Détecteur de défauts de design à 62 règles, sans LLM ni clé d'API ; fonctionne aussi comme hook d'agent.",
+          "example": "Analyse automatique à chaque modification d'un fichier d'interface par l'agent"
+        },
+        {
+          "purpose": "Le skill lui-même : instructions des commandes et manuels écrits pour chaque action.",
+          "example": "Parcourir les fichiers du skill pour voir ce que fait chaque commande"
+        },
+        {
+          "purpose": "Les fichiers de travail sont dans `.impeccable/` ; certains, comme config.json et design.json, doivent être ajoutés au dépôt.",
+          "example": "Garder les fichiers `PRODUCT.md` et `DESIGN.md` dans le dépôt"
+        }
+      ]
+    },
+    "ar": {
+      "what": "skill يعطي وكيل البرمجة أوامر تصميم ويقيّم الواجهة ويلتقط الأنماط التي تفوح منها رائحة الذكاء الاصطناعي",
+      "when": "عندما تخرج صفحات الوكيل دائمًا بالتدرج البنفسجي نفسه وبطاقات متداخلة وتريد تصميمًا أكثر عناية",
+      "contents": [
+        {
+          "purpose": "التثبيت في مجلد المشروع؛ ويعمل مع وكلاء كثيرين مثل Claude Code وCursor وCodex",
+          "example": "npx impeccable install ثم /impeccable init في الوكيل"
+        },
+        {
+          "purpose": "أوامر التوجيه (bolder وquieter وcolorize وtypeset وlayout…) وأوامر المراجعة (critique وaudit)",
+          "example": "/impeccable bolder the pricing cards"
+        },
+        {
+          "purpose": "اختيار عنصر في خادم التطوير العامل وتجربة بدائله في مكانه؛ ويُكتب ما تقبله في المصدر",
+          "example": "تجربة زر في مشروع Vite أو Next بـ /impeccable live"
+        },
+        {
+          "purpose": "كاشف أخطاء التصميم بـ 62 قاعدة لا يحتاج LLM ولا مفتاح API؛ ويعمل أيضًا كخطّاف للوكيل",
+          "example": "فحص تلقائي كلما عدّل الوكيل ملف واجهة"
+        },
+        {
+          "purpose": "الـ skill نفسه: تعليمات الأوامر وأدلة عمل لكل خطوة",
+          "example": "فحص ملفات الـ skill لمعرفة ما يفعله كل أمر"
+        },
+        {
+          "purpose": "ملفات العمل في .impeccable/؛ وينبغي إضافة بعضها مثل config.json وdesign.json إلى المستودع",
+          "example": "الاحتفاظ بملفي PRODUCT.md وDESIGN.md في المستودع"
+        }
+      ]
+    }
+  }
+}

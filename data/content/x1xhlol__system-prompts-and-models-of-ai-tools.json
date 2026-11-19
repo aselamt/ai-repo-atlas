@@ -1,0 +1,194 @@
+{
+  "repo": "x1xhlol/system-prompts-and-models-of-ai-tools",
+  "category": "learning",
+  "parts": [
+    "Cursor Prompts / Windsurf / VSCode Agent / Xcode",
+    "Lovable / Same.dev / Leap.new / Orchids.app / v0 Prompts and Tools",
+    "Devin AI / Manus Agent Tools & Prompt / Replit / Kiro",
+    "Anthropic / Google / Perplexity / NotionAi",
+    "Open Source prompts",
+    "README › Security Notice for AI Startups"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Cursor, Devin, Lovable, Claude Code gibi yapay zekâ araçlarının sistem istemleri ve araç tanımları derlemesi",
+      "when": "Popüler yapay zekâ araçlarının ajanlarına nasıl talimat verdiğini inceleyip kendi istemlerine fikir almak istediğinde",
+      "contents": [
+        {
+          "purpose": "Kod editörü ajanlarının sistem istemleri",
+          "example": "Bir editör ajanının kod düzenleme kurallarını incelemek"
+        },
+        {
+          "purpose": "Uygulama ve arayüz üreten araçların istemleri",
+          "example": "Arayüz üretme talimatlarını karşılaştırmak"
+        },
+        {
+          "purpose": "Otonom ajanların istemleri ve araç tanımları",
+          "example": "Bir ajanın hangi araçlarla çalıştığını görmek"
+        },
+        {
+          "purpose": "Büyük şirketlerin yapay zekâ araçlarına ait istemler",
+          "example": "Farklı şirketlerin istem yazım tarzlarını karşılaştırmak"
+        },
+        {
+          "purpose": "Açık kaynak ajanların istemleri",
+          "example": "Kendi ajanına istem yazarken örnek almak"
+        },
+        {
+          "purpose": "Sistem istemlerinin sızmasına karşı yapay zekâ girişimlerine güvenlik uyarısı",
+          "example": "Kendi ürününün istemlerini korumanın önemini anlamak"
+        }
+      ]
+    },
+    "en": {
+      "what": "A collection of system prompts and tool definitions from AI tools like Cursor, Devin, Lovable and Claude Code",
+      "when": "You want to see how popular AI tools instruct their agents and get ideas for your own prompts",
+      "contents": [
+        {
+          "purpose": "System prompts of code editor agents",
+          "example": "Studying an editor agent's code editing rules"
+        },
+        {
+          "purpose": "Prompts of tools that generate apps and interfaces",
+          "example": "Comparing instructions for generating interfaces"
+        },
+        {
+          "purpose": "Prompts and tool definitions of autonomous agents",
+          "example": "Seeing which tools an agent works with"
+        },
+        {
+          "purpose": "Prompts of AI tools from large companies",
+          "example": "Comparing how different companies write prompts"
+        },
+        {
+          "purpose": "Prompts of open-source agents",
+          "example": "Using them as a model when writing prompts for your own agent"
+        },
+        {
+          "purpose": "A security warning for AI startups about system prompts leaking",
+          "example": "Understanding why it matters to protect your own product's prompts"
+        }
+      ]
+    },
+    "de": {
+      "what": "Sammlung von System-Prompts und Tool-Definitionen von KI-Werkzeugen wie Cursor, Devin, Lovable und Claude Code",
+      "when": "Wenn du sehen willst, wie beliebte KI-Tools ihre Agenten anweisen, und Ideen für deine eigenen Prompts suchst",
+      "contents": [
+        {
+          "purpose": "System-Prompts von Agenten in Code-Editoren",
+          "example": "Die Regeln zum Bearbeiten von Code bei einem Editor-Agenten ansehen"
+        },
+        {
+          "purpose": "Prompts von Tools, die Apps und Oberflächen erzeugen",
+          "example": "Anweisungen zur Oberflächenerzeugung vergleichen"
+        },
+        {
+          "purpose": "Prompts und Tool-Definitionen autonomer Agenten",
+          "example": "Sehen, mit welchen Tools ein Agent arbeitet"
+        },
+        {
+          "purpose": "Prompts von KI-Tools großer Unternehmen",
+          "example": "Den Prompt-Stil verschiedener Firmen vergleichen"
+        },
+        {
+          "purpose": "Prompts quelloffener Agenten",
+          "example": "Als Beispiel nutzen, wenn du Prompts für deinen eigenen Agenten schreibst"
+        },
+        {
+          "purpose": "Sicherheitshinweis an KI-Startups, wie sie ein Durchsickern ihrer System-Prompts verhindern",
+          "example": "Verstehen, wie wichtig es ist, die Prompts deines eigenen Produkts zu schützen"
+        }
+      ]
+    },
+    "es": {
+      "what": "Recopilación de prompts de sistema y definiciones de herramientas de herramientas de IA como Cursor, Devin, Lovable o Claude Code",
+      "when": "Cuando quieres ver cómo las herramientas de IA populares dan instrucciones a sus agentes para sacar ideas para tus propios prompts",
+      "contents": [
+        {
+          "purpose": "Prompts de sistema de agentes de editores de código",
+          "example": "Examinar las reglas con las que un agente de editor modifica el código"
+        },
+        {
+          "purpose": "Prompts de herramientas que generan aplicaciones e interfaces",
+          "example": "Comparar las instrucciones para generar interfaces"
+        },
+        {
+          "purpose": "Prompts y definiciones de herramientas de agentes autónomos",
+          "example": "Ver con qué herramientas trabaja un agente"
+        },
+        {
+          "purpose": "Prompts de las herramientas de IA de grandes empresas",
+          "example": "Comparar los estilos de redacción de prompts de distintas empresas"
+        },
+        {
+          "purpose": "Prompts de agentes de código abierto",
+          "example": "Tomar un ejemplo al escribir el prompt de tu propio agente"
+        },
+        {
+          "purpose": "Aviso de seguridad para startups de IA sobre la filtración de prompts de sistema",
+          "example": "Entender la importancia de proteger los prompts de tu propio producto"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Recueil de prompts système et de définitions d'outils d'outils d'IA comme Cursor, Devin, Lovable ou Claude Code",
+      "when": "Quand tu veux voir comment les outils d'IA populaires donnent leurs instructions à leurs agents pour t'inspirer pour tes propres prompts",
+      "contents": [
+        {
+          "purpose": "Prompts système d'agents d'éditeurs de code",
+          "example": "Examiner les règles de modification du code d'un agent d'éditeur"
+        },
+        {
+          "purpose": "Prompts d'outils qui génèrent des applications et des interfaces",
+          "example": "Comparer les instructions de génération d'interfaces"
+        },
+        {
+          "purpose": "Prompts et définitions d'outils d'agents autonomes",
+          "example": "Voir avec quels outils travaille un agent"
+        },
+        {
+          "purpose": "Prompts d'outils d'IA de grandes entreprises",
+          "example": "Comparer les styles d'écriture de prompts de différentes entreprises"
+        },
+        {
+          "purpose": "Prompts d'agents open source",
+          "example": "T'en inspirer pour écrire le prompt de ton propre agent"
+        },
+        {
+          "purpose": "Avertissement de sécurité aux startups d'IA contre la fuite des prompts système",
+          "example": "Comprendre l'importance de protéger les prompts de ton propre produit"
+        }
+      ]
+    },
+    "ar": {
+      "what": "مجموعة موجّهات النظام وتعريفات الأدوات لأدوات ذكاء اصطناعي مثل Cursor وDevin وLovable وClaude Code",
+      "when": "عندما تريد معرفة كيف تعطي أدوات الذكاء الاصطناعي الشهيرة التعليمات لوكلائها لتستلهم لموجّهاتك",
+      "contents": [
+        {
+          "purpose": "موجّهات النظام لوكلاء محررات الشيفرة",
+          "example": "فحص قواعد تعديل الشيفرة لدى وكيل محرر"
+        },
+        {
+          "purpose": "موجّهات الأدوات التي تولّد التطبيقات والواجهات",
+          "example": "مقارنة تعليمات توليد الواجهات"
+        },
+        {
+          "purpose": "موجّهات الوكلاء المستقلين وتعريفات أدواتهم",
+          "example": "معرفة الأدوات التي يعمل بها وكيل ما"
+        },
+        {
+          "purpose": "موجّهات أدوات الذكاء الاصطناعي لدى الشركات الكبرى",
+          "example": "مقارنة أساليب كتابة الموجّهات بين الشركات"
+        },
+        {
+          "purpose": "موجّهات الوكلاء المفتوحة المصدر",
+          "example": "الاقتداء بها عند كتابة موجّه لوكيلك"
+        },
+        {
+          "purpose": "تحذير أمني لشركات الذكاء الاصطناعي الناشئة من تسرّب موجّهات النظام",
+          "example": "إدراك أهمية حماية موجّهات منتجك"
+        }
+      ]
+    }
+  }
+}

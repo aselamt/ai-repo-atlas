@@ -1,0 +1,244 @@
+{
+  "repo": "datawhalechina/hello-agents",
+  "category": "learning",
+  "parts": [
+    "docs",
+    "code",
+    "README › 内容导航",
+    "README › 在线阅读",
+    "README › PDF 版本下载",
+    "Extra-Chapter",
+    "Co-creation-projects",
+    "README_EN.md"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Yapay zekâ ajanlarını temel kavramlardan çok ajanlı uygulamalara kadar adım adım anlatan ücretsiz Çince ders kitabı",
+      "when": "Ajanların nasıl çalıştığını öğrenip kendi ajan çerçeveni sıfırdan yazmak istediğinde",
+      "contents": [
+        {
+          "purpose": "Kitabın bölümleri: ajan temelleri, ReAct gibi klasik yöntemler, hafıza ve RAG, MCP/A2A protokolleri, değerlendirme",
+          "example": "Dördüncü bölümü okuyup ReAct ajanını kendi elinle yazarsın"
+        },
+        {
+          "purpose": "Bölümlere eşlik eden çalıştırılabilir örnek kodlar",
+          "example": "Akıllı seyahat asistanı örneğini indirip kendi API anahtarınla çalıştırırsın"
+        },
+        {
+          "purpose": "Tüm bölümlerin içerik tablosu ve tamamlanma durumu",
+          "example": "Hangi bölümün Coze, Dify, n8n gibi düşük kodlu platformları anlattığını buradan bulursun"
+        },
+        {
+          "purpose": "Kitabı indirmeden tarayıcıdan okuma bağlantıları",
+          "example": "datawhalechina.github.io/hello-agents adresinden okumaya başlarsın"
+        },
+        {
+          "purpose": "Kitabın PDF sürümünü indirme",
+          "example": "Çevrimdışı okumak için PDF'i indirirsin"
+        },
+        {
+          "purpose": "Topluluğun yazdığı ek bölümler",
+          "example": "Ana kitapta olmayan bir konuyu ek bölümden tamamlarsın"
+        },
+        {
+          "purpose": "Okurların kitaptan yola çıkarak yaptığı ortak projeler",
+          "example": "Başkalarının yaptığı bir ajan projesini inceleyip örnek alırsın"
+        },
+        {
+          "purpose": "README'nin İngilizce sürümü",
+          "example": "Çince bilmiyorsan projeyi önce İngilizce özetten tanırsın"
+        }
+      ]
+    },
+    "en": {
+      "what": "Free Chinese textbook that teaches AI agents step by step, from basic concepts to multi-agent applications",
+      "when": "When you want to learn how agents work and write your own agent framework from scratch",
+      "contents": [
+        {
+          "purpose": "Chapters of the book: agent basics, classic methods such as ReAct, memory and RAG, MCP/A2A protocols, evaluation",
+          "example": "You read the fourth chapter and write the ReAct agent by hand yourself"
+        },
+        {
+          "purpose": "Runnable sample code that goes with the chapters",
+          "example": "You download the smart travel assistant example and run it with your own API key"
+        },
+        {
+          "purpose": "The table of contents for all chapters and their completion status",
+          "example": "You find here which chapter covers low-code platforms such as Coze, Dify and n8n"
+        },
+        {
+          "purpose": "Links to read the book in the browser without downloading it",
+          "example": "You start reading at datawhalechina.github.io/hello-agents"
+        },
+        {
+          "purpose": "Downloading the PDF version of the book",
+          "example": "You download the PDF to read offline"
+        },
+        {
+          "purpose": "Extra chapters written by the community",
+          "example": "You fill in a topic that is not in the main book from an extra chapter"
+        },
+        {
+          "purpose": "Joint projects readers have built from the book",
+          "example": "You study an agent project someone else built and use it as a model"
+        },
+        {
+          "purpose": "The English version of the README",
+          "example": "If you do not know Chinese, you get to know the project from the English summary first"
+        }
+      ]
+    },
+    "de": {
+      "what": "Kostenloses chinesisches Lehrbuch, das KI-Agenten Schritt für Schritt von den Grundbegriffen bis zu Multi-Agenten-Anwendungen erklärt",
+      "when": "Wenn du lernen willst, wie Agenten funktionieren, und dein eigenes Agenten-Framework von Grund auf schreiben möchtest",
+      "contents": [
+        {
+          "purpose": "Kapitel des Buchs: Agenten-Grundlagen, klassische Methoden wie ReAct, Gedächtnis und RAG, MCP/A2A-Protokolle, Evaluation",
+          "example": "Du liest das vierte Kapitel und schreibst den ReAct-Agenten selbst"
+        },
+        {
+          "purpose": "Lauffähiger Beispielcode zu den Kapiteln",
+          "example": "Du lädst das Beispiel des intelligenten Reiseassistenten herunter und führst es mit deinem eigenen API-Schlüssel aus"
+        },
+        {
+          "purpose": "Inhaltsverzeichnis aller Kapitel mit Fertigstellungsstatus",
+          "example": "Hier findest du, welches Kapitel Low-Code-Plattformen wie Coze, Dify und n8n behandelt"
+        },
+        {
+          "purpose": "Links zum Lesen im Browser, ohne das Buch herunterzuladen",
+          "example": "Auf datawhalechina.github.io/hello-agents beginnst du zu lesen"
+        },
+        {
+          "purpose": "Die PDF-Version des Buchs herunterladen",
+          "example": "Du lädst das PDF zum Offline-Lesen herunter"
+        },
+        {
+          "purpose": "Von der Community geschriebene Zusatzkapitel",
+          "example": "Ein Thema, das im Hauptbuch fehlt, ergänzt du mit einem Zusatzkapitel"
+        },
+        {
+          "purpose": "Gemeinsame Projekte, die Leser auf Basis des Buchs gebaut haben",
+          "example": "Du siehst dir ein Agentenprojekt von anderen an und nimmst es als Vorbild"
+        },
+        {
+          "purpose": "Englische Fassung der README",
+          "example": "Wenn du kein Chinesisch kannst, lernst du das Projekt zuerst über die englische Zusammenfassung kennen"
+        }
+      ]
+    },
+    "es": {
+      "what": "Libro de texto gratuito en chino que explica paso a paso los agentes de IA, desde los conceptos básicos hasta las aplicaciones con varios agentes",
+      "when": "Cuando quieras aprender cómo funcionan los agentes y escribir desde cero tu propio framework de agentes.",
+      "contents": [
+        {
+          "purpose": "Capítulos del libro: fundamentos de agentes, métodos clásicos como ReAct, memoria y RAG, protocolos MCP/A2A, evaluación",
+          "example": "Lees el cuarto capítulo y escribes tú mismo el agente ReAct"
+        },
+        {
+          "purpose": "Código de ejemplo ejecutable que acompaña a los capítulos",
+          "example": "Descargas el ejemplo del asistente de viajes inteligente y lo ejecutas con tu propia clave de API"
+        },
+        {
+          "purpose": "Tabla de contenidos de todos los capítulos y estado de avance",
+          "example": "Aquí ves qué capítulo trata las plataformas de poco código como Coze, Dify y n8n"
+        },
+        {
+          "purpose": "Enlaces para leer el libro en el navegador sin descargarlo",
+          "example": "Empiezas a leer en datawhalechina.github.io/hello-agents"
+        },
+        {
+          "purpose": "Descarga de la versión en PDF del libro",
+          "example": "Descargas el PDF para leerlo sin conexión"
+        },
+        {
+          "purpose": "Capítulos adicionales escritos por la comunidad",
+          "example": "Completas con un capítulo extra un tema que el libro principal no cubre"
+        },
+        {
+          "purpose": "Proyectos conjuntos que los lectores han hecho a partir del libro",
+          "example": "Estudias un proyecto de agente hecho por otros y lo tomas como ejemplo"
+        },
+        {
+          "purpose": "Versión en inglés del README",
+          "example": "Si no sabes chino, conoces primero el proyecto con el resumen en inglés"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Manuel gratuit en chinois qui explique les agents IA pas à pas, des notions de base aux applications multi-agents",
+      "when": "Quand tu veux comprendre comment fonctionnent les agents et écrire ton propre framework d'agents de zéro",
+      "contents": [
+        {
+          "purpose": "Chapitres du livre : bases des agents, méthodes classiques comme ReAct, mémoire et RAG, protocoles MCP/A2A, évaluation",
+          "example": "Tu lis le quatrième chapitre et tu écris toi-même l'agent ReAct"
+        },
+        {
+          "purpose": "Codes d'exemple exécutables qui accompagnent les chapitres",
+          "example": "Tu télécharges l'exemple d'assistant de voyage intelligent et tu le lances avec ta propre clé d'API"
+        },
+        {
+          "purpose": "Table des matières de tous les chapitres et état d'avancement",
+          "example": "Tu y trouves quel chapitre présente les plateformes low-code comme Coze, Dify ou n8n"
+        },
+        {
+          "purpose": "Liens pour lire le livre dans le navigateur sans le télécharger",
+          "example": "Tu commences la lecture sur datawhalechina.github.io/hello-agents"
+        },
+        {
+          "purpose": "Télécharger la version PDF du livre",
+          "example": "Tu télécharges le PDF pour lire hors ligne"
+        },
+        {
+          "purpose": "Chapitres supplémentaires écrits par la communauté",
+          "example": "Tu complètes avec un chapitre supplémentaire un sujet absent du livre principal"
+        },
+        {
+          "purpose": "Projets collectifs réalisés par des lecteurs à partir du livre",
+          "example": "Tu étudies un projet d'agent fait par d'autres pour t'en inspirer"
+        },
+        {
+          "purpose": "Version anglaise du README",
+          "example": "Si tu ne lis pas le chinois, tu découvres d'abord le projet via le résumé en anglais"
+        }
+      ]
+    },
+    "ar": {
+      "what": "كتاب دراسي مجاني بالصينية يشرح وكلاء الذكاء الاصطناعي خطوة بخطوة من المفاهيم الأساسية إلى التطبيقات متعددة الوكلاء",
+      "when": "عندما تريد أن تتعلم كيف يعمل الوكلاء وتكتب إطار وكلاء خاصًا بك من الصفر",
+      "contents": [
+        {
+          "purpose": "فصول الكتاب: أساسيات الوكلاء، وطرق كلاسيكية مثل ReAct، والذاكرة وRAG، وبروتوكولات MCP/A2A، والتقييم",
+          "example": "تقرأ الفصل الرابع وتكتب وكيل ReAct بنفسك"
+        },
+        {
+          "purpose": "أكواد أمثلة قابلة للتشغيل ترافق الفصول",
+          "example": "تنزّل مثال مساعد السفر الذكي وتشغّله بمفتاح API الخاص بك"
+        },
+        {
+          "purpose": "جدول محتويات كل الفصول وحالة اكتمالها",
+          "example": "تعرف من هنا أي فصل يشرح منصات قليلة الكود مثل Coze وDify وn8n"
+        },
+        {
+          "purpose": "روابط قراءة الكتاب من المتصفح دون تنزيله",
+          "example": "تبدأ القراءة من العنوان datawhalechina.github.io/hello-agents"
+        },
+        {
+          "purpose": "تنزيل نسخة PDF من الكتاب",
+          "example": "تنزّل ملف PDF لتقرأه دون اتصال"
+        },
+        {
+          "purpose": "فصول إضافية كتبها المجتمع",
+          "example": "تكمل موضوعًا غير موجود في الكتاب الأساسي من الفصل الإضافي"
+        },
+        {
+          "purpose": "مشاريع مشتركة أنجزها القرّاء انطلاقًا من الكتاب",
+          "example": "تدرس مشروع وكيل أنجزه آخرون وتتخذه مثالًا"
+        },
+        {
+          "purpose": "النسخة الإنجليزية من README",
+          "example": "إن كنت لا تعرف الصينية تتعرف على المشروع أولًا من الملخص الإنجليزي"
+        }
+      ]
+    }
+  }
+}

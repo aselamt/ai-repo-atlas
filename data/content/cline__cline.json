@@ -1,0 +1,244 @@
+{
+  "repo": "cline/cline",
+  "category": "coding-agents",
+  "parts": [
+    "README › CLI",
+    "README › VS Code Extension",
+    "sdk",
+    "apps",
+    "README › Plan and Act",
+    "README › Extend With Plugins or MCP Servers",
+    "README › Scheduled Agents",
+    ".clinerules"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Kod düzenleyen ve terminal komutu çalıştıran açık kaynak kodlama ajanı; CLI, VS Code eklentisi, masaüstü uygulaması ve SDK olarak sunulur",
+      "when": "Editöründe ya da terminalde, her değişikliği görüp onaylayarak bir yapay zekâya kod yazdırmak istediğinde.",
+      "contents": [
+        {
+          "purpose": "Terminalde etkileşimli ya da CI/CD için arayüzsüz çalışan Cline",
+          "example": "`npm i -g cline` ile kurup proje klasöründe çalıştırmak"
+        },
+        {
+          "purpose": "Editör içinde dosya oluşturan, komut çalıştıran ve her adımı onayına sunan eklenti",
+          "example": "Marketplace'ten kurup bir hatanın düzeltilmesini istemek"
+        },
+        {
+          "purpose": "Aynı motorla kendi ajanlarını ve entegrasyonlarını yazmak için Node.js SDK",
+          "example": "`npm install @cline/sdk` ile kendi aracına ajan eklemek"
+        },
+        {
+          "purpose": "CLI, VS Code eklentisi ve masaüstü uygulamasının kaynak kodu",
+          "example": "apps/cli altında terminal arayüzünün kodunu incelemek"
+        },
+        {
+          "purpose": "Önce planlayan, onaydan sonra uygulayan iki çalışma kipi",
+          "example": "Plan kipinde yaklaşımı konuşup Act kipine geçerek uygulatmak"
+        },
+        {
+          "purpose": "Eklenti ve MCP sunucularıyla ajana yeni araç ekleme",
+          "example": "Bir veritabanı MCP sunucusu bağlayıp sorgu yazdırmak"
+        },
+        {
+          "purpose": "Belirli zamanlarda kendiliğinden çalışan ajanlar",
+          "example": "Her sabah bağımlılık güncellemelerini kontrol ettirmek"
+        },
+        {
+          "purpose": "Projeye özel kuralların yazıldığı klasör (Cline'ın kendi deposundaki örnek)",
+          "example": "Kod stili kurallarını .clinerules içine yazıp ajana uydurmak"
+        }
+      ]
+    },
+    "en": {
+      "what": "Open-source coding agent that edits code and runs terminal commands; available as a CLI, a VS Code extension, a desktop app and an SDK",
+      "when": "When you want an AI to write code in your editor or terminal while you see and approve every change.",
+      "contents": [
+        {
+          "purpose": "Cline in the terminal, interactive or headless for CI/CD",
+          "example": "Install with `npm i -g cline` and run it in the project folder"
+        },
+        {
+          "purpose": "An extension that creates files in the editor, runs commands and asks for your approval at each step",
+          "example": "Install it from the Marketplace and ask for a bug to be fixed"
+        },
+        {
+          "purpose": "A Node.js SDK for writing your own agents and integrations on the same engine",
+          "example": "Add an agent to your own tool with `npm install @cline/sdk`"
+        },
+        {
+          "purpose": "The source code of the CLI, the VS Code extension and the desktop app",
+          "example": "Study the terminal interface code under apps/cli"
+        },
+        {
+          "purpose": "Two working modes: plan first, then act after your approval",
+          "example": "Discuss the approach in Plan mode, then switch to Act mode to carry it out"
+        },
+        {
+          "purpose": "Adding new tools to the agent with extensions and MCP servers",
+          "example": "Connect a database MCP server and have it write queries"
+        },
+        {
+          "purpose": "Agents that run on their own at set times",
+          "example": "Have it check dependency updates every morning"
+        },
+        {
+          "purpose": "A folder for project-specific rules (the example in Cline's own repo)",
+          "example": "Write code style rules into .clinerules and make the agent follow them"
+        }
+      ]
+    },
+    "de": {
+      "what": "Open-Source-Coding-Agent, der Code bearbeitet und Terminalbefehle ausführt; erhältlich als CLI, VS-Code-Erweiterung, Desktop-App und SDK",
+      "when": "Wenn du in deinem Editor oder Terminal eine KI Code schreiben lassen willst und dabei jede Änderung siehst und bestätigst.",
+      "contents": [
+        {
+          "purpose": "Cline im Terminal, interaktiv oder ohne Oberfläche für CI/CD",
+          "example": "Mit `npm i -g cline` installieren und im Projektordner ausführen"
+        },
+        {
+          "purpose": "Erweiterung im Editor, die Dateien anlegt, Befehle ausführt und jeden Schritt zur Bestätigung vorlegt",
+          "example": "Aus dem Marketplace installieren und darum bitten, einen Fehler zu beheben"
+        },
+        {
+          "purpose": "Node.js-SDK, um mit derselben Engine eigene Agenten und Integrationen zu schreiben",
+          "example": "Mit `npm install @cline/sdk` dem eigenen Tool einen Agenten hinzufügen"
+        },
+        {
+          "purpose": "Quellcode von CLI, VS-Code-Erweiterung und Desktop-App",
+          "example": "Unter apps/cli den Code der Terminal-Oberfläche ansehen"
+        },
+        {
+          "purpose": "Zwei Arbeitsmodi: erst planen, nach der Bestätigung umsetzen",
+          "example": "Im Plan-Modus den Ansatz besprechen und im Act-Modus umsetzen lassen"
+        },
+        {
+          "purpose": "Dem Agenten über Plugins und MCP-Server neue Tools hinzufügen",
+          "example": "Einen Datenbank-MCP-Server anbinden und Abfragen schreiben lassen"
+        },
+        {
+          "purpose": "Agenten, die zu bestimmten Zeiten von selbst laufen",
+          "example": "Jeden Morgen Abhängigkeits-Updates prüfen lassen"
+        },
+        {
+          "purpose": "Ordner für projektspezifische Regeln (Beispiel aus dem Repository von Cline selbst)",
+          "example": "Code-Stil-Regeln in .clinerules schreiben, damit sich der Agent daran hält"
+        }
+      ]
+    },
+    "es": {
+      "what": "Agente de programación de código abierto que edita código y ejecuta comandos de terminal; se ofrece como CLI, extensión de VS Code, aplicación de escritorio y SDK",
+      "when": "Cuando quieras que una IA escriba código en tu editor o en la terminal, viendo y aprobando cada cambio.",
+      "contents": [
+        {
+          "purpose": "Cline en la terminal, interactivo o sin interfaz para CI/CD",
+          "example": "Instalarlo con `npm i -g cline` y ejecutarlo en la carpeta del proyecto"
+        },
+        {
+          "purpose": "Extensión del editor que crea archivos, ejecuta comandos y te presenta cada paso para que lo apruebes",
+          "example": "Instalarla desde el Marketplace y pedir que se corrija un error"
+        },
+        {
+          "purpose": "SDK de Node.js para escribir tus propios agentes e integraciones con el mismo motor",
+          "example": "Con `npm install @cline/sdk` añadir un agente a tu propia herramienta"
+        },
+        {
+          "purpose": "Código fuente de la CLI, la extensión de VS Code y la aplicación de escritorio",
+          "example": "Revisar el código de la interfaz de terminal en apps/cli"
+        },
+        {
+          "purpose": "Dos modos de trabajo: primero planifica y, tras tu aprobación, ejecuta",
+          "example": "Hablar del enfoque en el modo Plan y pasar al modo Act para que lo aplique"
+        },
+        {
+          "purpose": "Añadir herramientas nuevas al agente con extensiones y servidores MCP",
+          "example": "Conectar un servidor MCP de base de datos y hacer que escriba consultas"
+        },
+        {
+          "purpose": "Agentes que se ejecutan solos en momentos programados",
+          "example": "Hacer que cada mañana revise las actualizaciones de dependencias"
+        },
+        {
+          "purpose": "Carpeta donde se escriben las reglas específicas del proyecto (ejemplo del propio repositorio de Cline)",
+          "example": "Escribir las reglas de estilo de código en .clinerules para que el agente las siga"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Agent de code open source qui modifie du code et exécute des commandes de terminal ; disponible en CLI, extension VS Code, application de bureau et SDK",
+      "when": "Quand tu veux faire écrire du code par une IA dans ton éditeur ou ton terminal, en voyant et en validant chaque modification.",
+      "contents": [
+        {
+          "purpose": "Cline dans le terminal, en mode interactif ou sans interface pour la CI/CD",
+          "example": "L'installer avec `npm i -g cline` et le lancer dans le dossier du projet"
+        },
+        {
+          "purpose": "Extension d'éditeur qui crée des fichiers, exécute des commandes et soumet chaque étape à ta validation",
+          "example": "L'installer depuis le Marketplace et demander la correction d'un bug"
+        },
+        {
+          "purpose": "SDK Node.js pour écrire tes propres agents et intégrations avec le même moteur",
+          "example": "Ajouter un agent à ton propre outil avec `npm install @cline/sdk`"
+        },
+        {
+          "purpose": "Code source de la CLI, de l'extension VS Code et de l'application de bureau",
+          "example": "Étudier le code de l'interface du terminal dans apps/cli"
+        },
+        {
+          "purpose": "Deux modes de travail : planifier d'abord, appliquer après validation",
+          "example": "Discuter de l'approche en mode Plan puis passer en mode Act pour l'appliquer"
+        },
+        {
+          "purpose": "Ajouter de nouveaux outils à l'agent avec des plugins et des serveurs MCP",
+          "example": "Brancher un serveur MCP de base de données et lui faire écrire des requêtes"
+        },
+        {
+          "purpose": "Agents qui s'exécutent d'eux-mêmes à des moments précis",
+          "example": "Lui faire vérifier chaque matin les mises à jour de dépendances"
+        },
+        {
+          "purpose": "Dossier où s'écrivent les règles propres au projet (exemple du dépôt de Cline lui-même)",
+          "example": "Écrire les règles de style de code dans .clinerules pour que l'agent s'y conforme"
+        }
+      ]
+    },
+    "ar": {
+      "what": "وكيل برمجة مفتوح المصدر يعدّل الكود وينفّذ أوامر الطرفية؛ يُقدَّم كـ CLI وإضافة VS Code وتطبيق سطح مكتب وSDK",
+      "when": "عندما تريد أن يكتب لك ذكاء اصطناعي الكود داخل المحرر أو الطرفية وأنت ترى كل تغيير وتوافق عليه.",
+      "contents": [
+        {
+          "purpose": "Cline في الطرفية تفاعليًا أو دون واجهة لـ CI/CD",
+          "example": "تثبيته بـ `npm i -g cline` وتشغيله في مجلد المشروع"
+        },
+        {
+          "purpose": "إضافة داخل المحرر تنشئ الملفات وتنفّذ الأوامر وتعرض كل خطوة على موافقتك",
+          "example": "تثبيتها من Marketplace وطلب إصلاح خطأ"
+        },
+        {
+          "purpose": "SDK لـ Node.js لكتابة وكلائك وتكاملاتك بالمحرك نفسه",
+          "example": "إضافة وكيل إلى أداتك بـ `npm install @cline/sdk`"
+        },
+        {
+          "purpose": "الكود المصدري لـ CLI وإضافة VS Code وتطبيق سطح المكتب",
+          "example": "فحص كود واجهة الطرفية تحت apps/cli"
+        },
+        {
+          "purpose": "وضعا عمل: يخطط أولًا ثم ينفّذ بعد الموافقة",
+          "example": "مناقشة الطريقة في وضع Plan ثم الانتقال إلى وضع Act للتنفيذ"
+        },
+        {
+          "purpose": "إضافة أدوات جديدة للوكيل عبر الإضافات وخوادم MCP",
+          "example": "ربط خادم MCP لقاعدة بيانات وجعل الوكيل يكتب الاستعلامات"
+        },
+        {
+          "purpose": "وكلاء تعمل تلقائيًا في أوقات محددة",
+          "example": "أن تجعله يفحص تحديثات الاعتماديات كل صباح"
+        },
+        {
+          "purpose": "مجلد لكتابة القواعد الخاصة بالمشروع (مثال من مستودع Cline نفسه)",
+          "example": "كتابة قواعد أسلوب الكود في .clinerules ليلتزم بها الوكيل"
+        }
+      ]
+    }
+  }
+}

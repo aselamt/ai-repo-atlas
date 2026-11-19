@@ -1,0 +1,269 @@
+{
+  "repo": "bytedance/deer-flow",
+  "category": "agents",
+  "parts": [
+    "README › One-Line Agent Setup",
+    "README › Quick Start",
+    "README › From Deep Research to Super Agent Harness",
+    "README › Guides",
+    "skills/public",
+    "config.example.yaml",
+    "backend",
+    "frontend",
+    "README › Security Notice"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Araştırma, kod yazma ve içerik üretme gibi uzun işleri alt ajanlar, hafıza ve korumalı alanla yürüten açık kaynak süper ajan altyapısı",
+      "when": "Dakikalar ya da saatler sürecek bir araştırma, rapor veya sunum işini bir ajana baştan sona yaptırmak istediğinde",
+      "contents": [
+        {
+          "purpose": "Kurulumu tek cümlelik bir istemle Claude Code, Codex ya da Cursor'a yaptırma",
+          "example": "Ajana Install.md bağlantısını verip \"DeerFlow'u yerelde kur\" dersin"
+        },
+        {
+          "purpose": "Depoyu indirip ayar sihirbazını çalıştırma, ardından Docker ya da yerel olarak başlatma",
+          "example": "make setup, sonra make docker-init ve make docker-start"
+        },
+        {
+          "purpose": "Projenin araştırma aracından LangGraph tabanlı genel ajan altyapısına nasıl dönüştüğü",
+          "example": "Dosya sistemi, hafıza ve skill'lerin hazır geldiğini öğrenip kendi işine göre genişletirsin"
+        },
+        {
+          "purpose": "Yapılandırma, dağıtım, korumalı alan (sandbox) ve skill konularındaki ayrıntılı rehberler",
+          "example": "Model ve API anahtarı ayarları için Configuration rehberini açarsın"
+        },
+        {
+          "purpose": "Hazır skill'ler: derin araştırma, veri analizi, sunum, podcast, görsel ve video üretimi",
+          "example": "ppt-generation skill'iyle bir konudan sunum dosyası hazırlatırsın"
+        },
+        {
+          "purpose": "Model, sağlayıcı ve araç ayarları için örnek yapılandırma dosyası",
+          "example": "Dosyayı config.yaml olarak kopyalayıp kullanacağın modeli yazarsın"
+        },
+        {
+          "purpose": "Python ile yazılmış ajan altyapısı ve sunucu kodu",
+          "example": "Kendi yazdığın bir aracı ajanın kullanabileceği şekilde buraya eklersin"
+        },
+        {
+          "purpose": "Tarayıcıdan ajanla çalışmayı sağlayan web arayüzü",
+          "example": "Görevi arayüzden verip ajanın adımlarını izlersin"
+        },
+        {
+          "purpose": "Ajanın kod çalıştırabilmesi nedeniyle güvenlik uyarıları",
+          "example": "Sistemi internete açmadan önce bu uyarıları okursun"
+        }
+      ]
+    },
+    "en": {
+      "what": "Open-source super-agent infrastructure that carries out long tasks such as research, coding and content creation with sub-agents, memory and a sandbox",
+      "when": "When you want an agent to do a research, report or presentation job that takes minutes or hours from start to finish",
+      "contents": [
+        {
+          "purpose": "Have Claude Code, Codex or Cursor do the installation from a one-sentence prompt",
+          "example": "You give the agent the Install.md link and say \"Set up DeerFlow locally\""
+        },
+        {
+          "purpose": "Download the repo, run the setup wizard, then start it with Docker or locally",
+          "example": "make setup, then make docker-init and make docker-start"
+        },
+        {
+          "purpose": "How the project grew from a research tool into a general-purpose agent infrastructure based on LangGraph",
+          "example": "You learn that the file system, memory and skills come ready, and extend them for your own work"
+        },
+        {
+          "purpose": "Detailed guides on configuration, deployment, the sandbox and skills",
+          "example": "You open the Configuration guide for model and API key settings"
+        },
+        {
+          "purpose": "Ready-made skills: deep research, data analysis, presentations, podcasts, image and video creation",
+          "example": "You have a presentation file made from a topic with the ppt-generation skill"
+        },
+        {
+          "purpose": "An example configuration file for model, provider and tool settings",
+          "example": "You copy the file as config.yaml and write in the model you will use"
+        },
+        {
+          "purpose": "The agent infrastructure and server code written in Python",
+          "example": "You add a tool you wrote here so the agent can use it"
+        },
+        {
+          "purpose": "A web interface for working with the agent from the browser",
+          "example": "You give the task in the interface and follow the agent's steps"
+        },
+        {
+          "purpose": "Security warnings, because the agent can run code",
+          "example": "You read these warnings before exposing the system to the internet"
+        }
+      ]
+    },
+    "de": {
+      "what": "Open-Source-Infrastruktur für Super-Agenten, die lange Aufgaben wie Recherche, Programmieren und Content-Erstellung mit Sub-Agenten, Gedächtnis und geschützter Sandbox ausführt",
+      "when": "Wenn du eine Recherche, einen Bericht oder eine Präsentation, die Minuten oder Stunden dauert, einem Agenten von Anfang bis Ende überlassen willst",
+      "contents": [
+        {
+          "purpose": "Die Installation mit einem einzigen Satz an Claude Code, Codex oder Cursor übergeben",
+          "example": "Du gibst dem Agenten den Link zu Install.md und sagst: „Installiere DeerFlow lokal“"
+        },
+        {
+          "purpose": "Das Repository herunterladen, den Einrichtungsassistenten ausführen und dann mit Docker oder lokal starten",
+          "example": "make setup, danach make docker-init und make docker-start"
+        },
+        {
+          "purpose": "Wie sich das Projekt vom Recherche-Tool zur allgemeinen Agenten-Infrastruktur auf Basis von LangGraph entwickelt hat",
+          "example": "Du erfährst, dass Dateisystem, Gedächtnis und Skills fertig mitkommen, und erweiterst sie für deine Zwecke"
+        },
+        {
+          "purpose": "Ausführliche Anleitungen zu Konfiguration, Bereitstellung, Sandbox und Skills",
+          "example": "Für Modell- und API-Schlüssel-Einstellungen öffnest du die Anleitung Configuration"
+        },
+        {
+          "purpose": "Fertige Skills: Deep Research, Datenanalyse, Präsentationen, Podcast sowie Bild- und Videoerzeugung",
+          "example": "Mit dem Skill ppt-generation lässt du aus einem Thema eine Präsentationsdatei erstellen"
+        },
+        {
+          "purpose": "Beispiel-Konfigurationsdatei für Modell-, Anbieter- und Tool-Einstellungen",
+          "example": "Du kopierst die Datei als config.yaml und trägst das Modell ein, das du nutzen willst"
+        },
+        {
+          "purpose": "Agenten-Infrastruktur und Servercode, geschrieben in Python",
+          "example": "Ein selbst geschriebenes Tool fügst du hier so hinzu, dass der Agent es nutzen kann"
+        },
+        {
+          "purpose": "Weboberfläche, mit der du im Browser mit dem Agenten arbeitest",
+          "example": "Du gibst die Aufgabe über die Oberfläche und verfolgst die Schritte des Agenten"
+        },
+        {
+          "purpose": "Sicherheitshinweise, weil der Agent Code ausführen kann",
+          "example": "Diese Hinweise liest du, bevor du das System ins Internet stellst"
+        }
+      ]
+    },
+    "es": {
+      "what": "Infraestructura de código abierto de superagente que lleva a cabo tareas largas, como investigación, programación y creación de contenido, con subagentes, memoria y un entorno aislado",
+      "when": "Cuando quieras que un agente haga de principio a fin una investigación, un informe o una presentación que llevará minutos u horas.",
+      "contents": [
+        {
+          "purpose": "Hacer que Claude Code, Codex o Cursor se encarguen de la instalación con una sola frase",
+          "example": "Le das al agente el enlace de Install.md y le dices «instala DeerFlow en local»"
+        },
+        {
+          "purpose": "Descargar el repositorio, ejecutar el asistente de configuración y luego iniciar con Docker o en local",
+          "example": "make setup, luego make docker-init y make docker-start"
+        },
+        {
+          "purpose": "Cómo el proyecto pasó de ser una herramienta de investigación a una infraestructura de agente general basada en LangGraph",
+          "example": "Ves que el sistema de archivos, la memoria y las skills ya vienen incluidos y lo amplías según tu trabajo"
+        },
+        {
+          "purpose": "Guías detalladas de configuración, despliegue, entorno aislado (sandbox) y skills",
+          "example": "Abres la guía Configuration para ajustar el modelo y las claves de API"
+        },
+        {
+          "purpose": "Skills ya hechas: investigación profunda, análisis de datos, presentaciones, pódcast, generación de imágenes y vídeo",
+          "example": "Con la skill ppt-generation preparas una presentación a partir de un tema"
+        },
+        {
+          "purpose": "Archivo de configuración de ejemplo para los ajustes de modelo, proveedor y herramientas",
+          "example": "Copias el archivo como config.yaml y escribes el modelo que vas a usar"
+        },
+        {
+          "purpose": "Infraestructura del agente y código del servidor, escritos en Python",
+          "example": "Añades aquí una herramienta que escribiste para que el agente pueda usarla"
+        },
+        {
+          "purpose": "Interfaz web para trabajar con el agente desde el navegador",
+          "example": "Das la tarea desde la interfaz y sigues los pasos del agente"
+        },
+        {
+          "purpose": "Advertencias de seguridad, porque el agente puede ejecutar código",
+          "example": "Lees estas advertencias antes de exponer el sistema a internet"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Infrastructure open source de super-agent qui mène de longues tâches (recherche, code, création de contenu) avec des sous-agents, de la mémoire et un bac à sable",
+      "when": "Quand tu veux qu'un agent fasse de bout en bout une recherche, un rapport ou une présentation qui prendra des minutes ou des heures",
+      "contents": [
+        {
+          "purpose": "Faire installer le projet par Claude Code, Codex ou Cursor avec une seule phrase",
+          "example": "Tu donnes à l'agent le lien Install.md et tu dis « installe DeerFlow en local »"
+        },
+        {
+          "purpose": "Télécharger le dépôt, lancer l'assistant de configuration, puis démarrer avec Docker ou en local",
+          "example": "make setup, puis make docker-init et make docker-start"
+        },
+        {
+          "purpose": "Comment le projet est passé d'un outil de recherche à une infrastructure d'agents générale basée sur LangGraph",
+          "example": "Tu apprends que système de fichiers, mémoire et skills sont fournis, et tu l'étends à ton besoin"
+        },
+        {
+          "purpose": "Guides détaillés sur la configuration, le déploiement, le bac à sable (sandbox) et les skills",
+          "example": "Tu ouvres le guide Configuration pour régler le modèle et la clé d'API"
+        },
+        {
+          "purpose": "Skills prêts à l'emploi : recherche approfondie, analyse de données, présentation, podcast, création d'images et de vidéos",
+          "example": "Avec le skill ppt-generation, tu fais préparer un fichier de présentation à partir d'un sujet"
+        },
+        {
+          "purpose": "Fichier de configuration d'exemple pour les réglages de modèle, fournisseur et outils",
+          "example": "Tu le copies en config.yaml et tu y écris le modèle à utiliser"
+        },
+        {
+          "purpose": "Code de l'infrastructure d'agents et du serveur, écrit en Python",
+          "example": "Tu ajoutes ici un outil que tu as écrit pour que l'agent puisse l'utiliser"
+        },
+        {
+          "purpose": "Interface web pour travailler avec l'agent depuis le navigateur",
+          "example": "Tu donnes la tâche depuis l'interface et tu suis les étapes de l'agent"
+        },
+        {
+          "purpose": "Avertissements de sécurité, car l'agent peut exécuter du code",
+          "example": "Tu lis ces avertissements avant d'exposer le système sur Internet"
+        }
+      ]
+    },
+    "ar": {
+      "what": "بنية وكيل خارق مفتوحة المصدر تنفّذ الأعمال الطويلة مثل البحث وكتابة الكود وإنتاج المحتوى بوكلاء فرعيين وذاكرة ومساحة معزولة",
+      "when": "عندما تريد أن ينجز وكيل من البداية إلى النهاية بحثًا أو تقريرًا أو عرضًا تقديميًا يستغرق دقائق أو ساعات",
+      "contents": [
+        {
+          "purpose": "جعل Claude Code أو Codex أو Cursor يتولى التثبيت بأمر من جملة واحدة",
+          "example": "تعطي الوكيل رابط Install.md وتقول «ثبّت DeerFlow محليًا»"
+        },
+        {
+          "purpose": "تنزيل المستودع وتشغيل معالج الإعداد ثم البدء بـ Docker أو محليًا",
+          "example": "make setup ثم make docker-init وmake docker-start"
+        },
+        {
+          "purpose": "كيف تحوّل المشروع من أداة بحث إلى بنية وكلاء عامة مبنية على LangGraph",
+          "example": "تعرف أن نظام الملفات والذاكرة والـ skills جاهزة، فتوسّعها حسب عملك"
+        },
+        {
+          "purpose": "أدلة مفصلة عن الإعداد والنشر والمساحة المعزولة (sandbox) والـ skills",
+          "example": "تفتح دليل Configuration لإعدادات النموذج ومفتاح API"
+        },
+        {
+          "purpose": "skills جاهزة: بحث معمّق وتحليل بيانات وعروض تقديمية وبودكاست وإنتاج صور وفيديو",
+          "example": "بـ skill الـ ppt-generation تجهّز ملف عرض من موضوع"
+        },
+        {
+          "purpose": "ملف إعداد نموذجي لضبط النموذج والمزوّد والأدوات",
+          "example": "تنسخ الملف باسم config.yaml وتكتب النموذج الذي ستستخدمه"
+        },
+        {
+          "purpose": "بنية الوكلاء وكود الخادم المكتوبان بـ Python",
+          "example": "تضيف هنا أداة كتبتها بنفسك ليستخدمها الوكيل"
+        },
+        {
+          "purpose": "واجهة ويب تتيح العمل مع الوكيل من المتصفح",
+          "example": "تسند المهمة من الواجهة وتتابع خطوات الوكيل"
+        },
+        {
+          "purpose": "تحذيرات أمنية لأن الوكيل يستطيع تنفيذ الكود",
+          "example": "تقرأ هذه التحذيرات قبل أن تفتح النظام على الإنترنت"
+        }
+      ]
+    }
+  }
+}

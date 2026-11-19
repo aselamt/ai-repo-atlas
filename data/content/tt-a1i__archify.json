@@ -1,0 +1,244 @@
+{
+  "repo": "tt-a1i/archify",
+  "category": "skills",
+  "parts": [
+    "archify",
+    "README › Quick start",
+    "README › Refine in chat",
+    "README › Choose the right diagram",
+    "README › Ask a question, get a one-page answer",
+    "README › Understand a real repository",
+    "viewer",
+    "examples"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Bir fikri, planı ya da kod tabanını gezilip paylaşılabilen etkileşimli HTML diyagrama çeviren ajan skill'i",
+      "when": "Bir sistemin mimarisini, iş akışını ya da bir planı ekibine görsel olarak anlatmak istediğinde.",
+      "contents": [
+        {
+          "purpose": "Skill'in kendisi: ajan bu talimatlarla diyagramı üretir.",
+          "example": "“Archify ile bir web isteğini çiz: tarayıcı API'yi çağırır, API Redis'e bakar…” demek"
+        },
+        {
+          "purpose": "Kurulum: ajana llms.txt dosyasını okutup kurdurmak; Cursor, Claude Code, Codex CLI ve OpenCode ile çalışır.",
+          "example": "“Install Archify for me by reading …/llms.txt” mesajını ajana göndermek"
+        },
+        {
+          "purpose": "Diyagramı sohbetle düzeltme ve geliştirme.",
+          "example": "“Kimlik doğrulama ekle” ya da “Açık temaya geç” demek"
+        },
+        {
+          "purpose": "Mimari, iş akışı gibi on diyagram türü ve hangisinin ne zaman seçileceği.",
+          "example": "Bir CI/CD sürecini iş akışı diyagramıyla göstermek"
+        },
+        {
+          "purpose": "Soruyu tek sayfalık bir açıklama sayfası olarak yanıtlama: önce sonuç, sonra her soru için bir panel.",
+          "example": "“Bu projede ödeme nasıl işliyor?” sorusuna tek sayfalık yanıt almak"
+        },
+        {
+          "purpose": "Bir depoyu okutup kaynak bağlantılı mimari diyagram çıkarmak.",
+          "example": "Yeni katıldığın projenin haritasını çıkarmak"
+        },
+        {
+          "purpose": "Üretilen diyagramları gezmeye yarayan görüntüleyici.",
+          "example": "Diyagramda bir yolu adım adım izlemek"
+        },
+        {
+          "purpose": "Örnek diyagramlar.",
+          "example": "Kendi diyagramın için bir örneği başlangıç almak"
+        }
+      ]
+    },
+    "en": {
+      "what": "Agent skill that turns an idea, plan or codebase into an interactive HTML diagram you can explore and share",
+      "when": "When you want to explain a system's architecture, a workflow or a plan visually to your team.",
+      "contents": [
+        {
+          "purpose": "The skill itself: the agent uses these instructions to produce the diagram.",
+          "example": "Say \"Use Archify to draw a web request: the browser calls the API, the API checks Redis...\""
+        },
+        {
+          "purpose": "Installation: have the agent read the llms.txt file and install it; works with Cursor, Claude Code, Codex CLI and OpenCode.",
+          "example": "Send the agent \"Install Archify for me by reading …/llms.txt\""
+        },
+        {
+          "purpose": "Fix and improve the diagram through chat.",
+          "example": "Say \"Add authentication\" or \"Switch to the light theme\""
+        },
+        {
+          "purpose": "Ten diagram types, such as architecture and workflow, and when to pick which.",
+          "example": "Show a CI/CD process as a workflow diagram"
+        },
+        {
+          "purpose": "Answer a question as a one-page explainer: the conclusion first, then one panel per question.",
+          "example": "Get a one-page answer to \"How does payment work in this project?\""
+        },
+        {
+          "purpose": "Read a repository and produce an architecture diagram linked to the source.",
+          "example": "Map out a project you just joined"
+        },
+        {
+          "purpose": "A viewer for exploring the generated diagrams.",
+          "example": "Follow a path through the diagram step by step"
+        },
+        {
+          "purpose": "Example diagrams.",
+          "example": "Use an example as a starting point for your own diagram"
+        }
+      ]
+    },
+    "de": {
+      "what": "Agent-Skill, der eine Idee, einen Plan oder eine Codebasis in ein interaktives, durchklickbares und teilbares HTML-Diagramm verwandelt",
+      "when": "Wenn du deinem Team die Architektur eines Systems, einen Ablauf oder einen Plan visuell erklären willst.",
+      "contents": [
+        {
+          "purpose": "Der Skill selbst: Der Agent erzeugt das Diagramm anhand dieser Anweisungen.",
+          "example": "Sagen: „Zeichne mit Archify eine Web-Anfrage: Der Browser ruft die API auf, die API fragt Redis ab …“"
+        },
+        {
+          "purpose": "Installation: Den Agenten die Datei llms.txt lesen und sich selbst einrichten lassen; funktioniert mit Cursor, Claude Code, Codex CLI und OpenCode.",
+          "example": "Dem Agenten die Nachricht „Install Archify for me by reading …/llms.txt“ schicken"
+        },
+        {
+          "purpose": "Das Diagramm im Chat verbessern und weiterentwickeln.",
+          "example": "Sagen: „Füge Authentifizierung hinzu“ oder „Wechsle zum hellen Theme“"
+        },
+        {
+          "purpose": "Zehn Diagrammtypen wie Architektur und Workflow und Hinweise, wann welcher passt.",
+          "example": "Einen CI/CD-Prozess als Workflow-Diagramm darstellen"
+        },
+        {
+          "purpose": "Eine Frage als einseitige Erklärseite beantworten: erst das Ergebnis, dann ein Panel pro Frage.",
+          "example": "Auf die Frage „Wie läuft die Zahlung in diesem Projekt ab?“ eine einseitige Antwort bekommen"
+        },
+        {
+          "purpose": "Ein Repository einlesen und ein Architekturdiagramm mit Quellenverweisen erzeugen.",
+          "example": "Eine Übersicht über ein neues Projekt erstellen, in das du gerade eingestiegen bist"
+        },
+        {
+          "purpose": "Viewer zum Durchsehen der erzeugten Diagramme.",
+          "example": "Einen Pfad im Diagramm Schritt für Schritt verfolgen"
+        },
+        {
+          "purpose": "Beispieldiagramme.",
+          "example": "Ein Beispiel als Ausgangspunkt für dein eigenes Diagramm nehmen"
+        }
+      ]
+    },
+    "es": {
+      "what": "Skill de agente que convierte una idea, un plan o un código base en un diagrama HTML interactivo que se puede recorrer y compartir",
+      "when": "Cuando quieras explicar visualmente a tu equipo la arquitectura de un sistema, un flujo de trabajo o un plan.",
+      "contents": [
+        {
+          "purpose": "La skill en sí: con estas instrucciones el agente genera el diagrama.",
+          "example": "Decir «Dibuja con Archify una petición web: el navegador llama a la API, la API consulta Redis…»"
+        },
+        {
+          "purpose": "Instalación: pedirle al agente que lea el archivo llms.txt y se instale; funciona con Cursor, Claude Code, Codex CLI y OpenCode.",
+          "example": "Enviar al agente el mensaje «Install Archify for me by reading …/llms.txt»"
+        },
+        {
+          "purpose": "Corregir y mejorar el diagrama conversando.",
+          "example": "Decir «Añade autenticación» o «Cambia al tema claro»"
+        },
+        {
+          "purpose": "Diez tipos de diagrama, como arquitectura y flujo de trabajo, y cuándo elegir cada uno.",
+          "example": "Mostrar un proceso de CI/CD con un diagrama de flujo de trabajo"
+        },
+        {
+          "purpose": "Responde una pregunta con una página explicativa de una sola hoja: primero la conclusión y luego un panel por cada pregunta.",
+          "example": "Obtener en una página la respuesta a «¿Cómo funcionan los pagos en este proyecto?»"
+        },
+        {
+          "purpose": "Leer un repositorio y sacar un diagrama de arquitectura con enlaces al código fuente.",
+          "example": "Hacer el mapa de un proyecto al que acabas de incorporarte"
+        },
+        {
+          "purpose": "Visor para recorrer los diagramas generados.",
+          "example": "Seguir un camino paso a paso en el diagrama"
+        },
+        {
+          "purpose": "Diagramas de ejemplo.",
+          "example": "Tomar un ejemplo como punto de partida para tu propio diagrama"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Skill d'agent qui transforme une idée, un plan ou une base de code en diagramme HTML interactif, navigable et partageable",
+      "when": "Quand tu veux expliquer visuellement à ton équipe l'architecture d'un système, un flux de travail ou un plan.",
+      "contents": [
+        {
+          "purpose": "Le skill lui-même : l'agent produit le diagramme à partir de ces instructions.",
+          "example": "Dire « Dessine avec Archify une requête web : le navigateur appelle l'API, l'API consulte Redis… »"
+        },
+        {
+          "purpose": "Installation : faire lire le fichier llms.txt à l'agent pour qu'il s'installe ; compatible avec Cursor, Claude Code, Codex CLI et OpenCode.",
+          "example": "Envoyer à l'agent le message « Install Archify for me by reading …/llms.txt »"
+        },
+        {
+          "purpose": "Corriger et améliorer le diagramme par la conversation.",
+          "example": "Dire « Ajoute l'authentification » ou « Passe au thème clair »"
+        },
+        {
+          "purpose": "Dix types de diagrammes (architecture, flux de travail, etc.) et comment choisir le bon.",
+          "example": "Montrer un processus CI/CD avec un diagramme de flux de travail"
+        },
+        {
+          "purpose": "Répondre à une question sous forme de page explicative d'une page : d'abord la conclusion, puis un panneau par question.",
+          "example": "Obtenir une réponse d'une page à la question « Comment le paiement fonctionne-t-il dans ce projet ? »"
+        },
+        {
+          "purpose": "Lire un dépôt et produire un diagramme d'architecture avec liens vers les sources.",
+          "example": "Dresser la carte d'un projet que tu viens de rejoindre"
+        },
+        {
+          "purpose": "Visionneuse pour parcourir les diagrammes générés.",
+          "example": "Suivre un chemin étape par étape dans le diagramme"
+        },
+        {
+          "purpose": "Exemples de diagrammes.",
+          "example": "Partir d'un exemple pour créer ton propre diagramme"
+        }
+      ]
+    },
+    "ar": {
+      "what": "skill لوكيل الذكاء الاصطناعي يحوّل فكرة أو خطة أو قاعدة كود إلى مخطط HTML تفاعلي يمكن التنقل فيه ومشاركته",
+      "when": "عندما تريد أن تشرح لفريقك بصريًا بنية نظام أو سير عمل أو خطة.",
+      "contents": [
+        {
+          "purpose": "الـ skill نفسه: يبني الوكيل المخطط وفق هذه التعليمات.",
+          "example": "أن تقول: «ارسم طلب ويب بـ Archify: المتصفح يستدعي الـ API والـ API يراجع Redis…»"
+        },
+        {
+          "purpose": "التثبيت: اطلب من الوكيل قراءة ملف llms.txt ليثبّته؛ يعمل مع Cursor وClaude Code وCodex CLI وOpenCode.",
+          "example": "إرسال رسالة «Install Archify for me by reading …/llms.txt» إلى الوكيل"
+        },
+        {
+          "purpose": "تصحيح المخطط وتطويره عبر المحادثة.",
+          "example": "أن تقول «أضف المصادقة» أو «حوّل إلى السمة الفاتحة»"
+        },
+        {
+          "purpose": "عشرة أنواع من المخططات مثل البنية وسير العمل، ومتى تختار كل نوع.",
+          "example": "عرض عملية CI/CD بمخطط سير عمل"
+        },
+        {
+          "purpose": "الإجابة عن سؤال بصفحة شرح واحدة: النتيجة أولًا ثم لوحة لكل سؤال.",
+          "example": "الحصول على إجابة في صفحة واحدة عن سؤال «كيف يعمل الدفع في هذا المشروع؟»"
+        },
+        {
+          "purpose": "قراءة مستودع واستخراج مخطط بنية مرتبط بالمصادر.",
+          "example": "رسم خريطة لمشروع انضممت إليه حديثًا"
+        },
+        {
+          "purpose": "عارض للتنقل بين المخططات المُنتَجة.",
+          "example": "تتبّع مسار في المخطط خطوة بخطوة"
+        },
+        {
+          "purpose": "مخططات نموذجية.",
+          "example": "اتخاذ مثال نقطة انطلاق لمخططك"
+        }
+      ]
+    }
+  }
+}

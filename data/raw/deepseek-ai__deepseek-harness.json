@@ -1,0 +1,270 @@
+{
+  "full_name": "deepseek-ai/deepseek-harness",
+  "owner": "deepseek-ai",
+  "name": "deepseek-harness",
+  "url": "https://github.com/deepseek-ai/deepseek-harness",
+  "description": "DeepSeek Harness: Everything is a Plugin.",
+  "stars": 283813,
+  "language": "TypeScript",
+  "topics": [
+    "ai-agents",
+    "cordis",
+    "dsh",
+    "dsh-plugin"
+  ],
+  "pushed_at": "2026-11-18T12:48:10Z",
+  "updated_at": "2026-11-19T06:18:51Z",
+  "default_branch": "master",
+  "homepage": "https://deepseek.com/harness",
+  "license": "MIT",
+  "fork": false,
+  "archived": false,
+  "top_level_dirs": [
+    ".agents",
+    ".claude",
+    ".github",
+    "apps",
+    "benchmarks",
+    "docs",
+    "native",
+    "packages",
+    "patches",
+    "python",
+    "scripts",
+    "snapshots",
+    "vendor",
+    "website"
+  ],
+  "top_level_files": [
+    ".editorconfig",
+    ".gitattributes",
+    ".gitignore",
+    ".gitlab-ci.yml",
+    ".jscpd.json",
+    ".oxlintrc.json",
+    ".oxlintrc.staged.json",
+    ".rgignore",
+    "AGENTS.md",
+    "BENCHMARK.md",
+    "BRAND_GUIDELINES.i18n.yaml",
+    "BRAND_GUIDELINES.md",
+    "BRAND_GUIDELINES.zh.md",
+    "CLAUDE.md",
+    "CONTRIBUTING.i18n.yaml",
+    "CONTRIBUTING.md",
+    "CONTRIBUTING.zh.md",
+    "LICENSE",
+    "Makefile",
+    "README.i18n.yaml",
+    "README.md",
+    "README.zh.md",
+    "SAFETY.i18n.yaml",
+    "SAFETY.md",
+    "SAFETY.zh.md",
+    "THIRD_PARTY_NOTICES.md",
+    "lefthook.yml",
+    "package.json",
+    "pnpm-lock.yaml",
+    "pnpm-workspace.yaml",
+    "pytest.ini",
+    "tsconfig.base.client.json",
+    "tsconfig.base.json",
+    "tsconfig.client.json",
+    "tsconfig.host.json",
+    "tsconfig.json",
+    "tsconfig.node.base.json",
+    "tsdown.config.ts",
+    "vitest.bench.config.ts",
+    "vitest.config.ts",
+    "vitest.e2e.config.ts",
+    "vitest.expected.config.ts",
+    "vitest.shared.ts",
+    "vitest.snapshot.config.ts",
+    "vitest.web-stress.config.ts",
+    "vitest.web.config.ts",
+    "vitest.web.perf.config.ts"
+  ],
+  "readme_headings": [
+    "DeepSeek Harness",
+    "Developer preview",
+    "Run",
+    "Run from npm",
+    "Run from source",
+    "Community and support",
+    "Contributing",
+    "Development",
+    "Citation",
+    "License"
+  ],
+  "readme": "# DeepSeek Harness\n\nEnglish | [中文](README.zh.md)\n\nDeepSeek Harness (`dsh`) is an open-source agent harness developed by [DeepSeek AI](https://deepseek.com).\n\nIt is built on an **everything-is-a-plugin** architecture and powered by [Cordis](https://github.com/cordiverse/cordis), whose design is described in [_A Programming Paradigm for Spatiotemporal Composability_](https://arxiv.org/abs/2608.25512).\n\nDocumentation: [https://deepseek-harness.github.io/deepseek-harness/](https://deepseek-harness.github.io/deepseek-harness/)\n\n## Developer preview\n\nDeepSeek Harness is in _developer preview_ and iterating rapidly. **THERE WILL BE COMPATIBILITY-BREAKING CHANGES.**\n\nReview the [safety notice](SAFETY.md) before running the project.\n\n## Run\n\n### Run from `npm`\n\nInstall `Node.js`, then run:\n\n```sh\nnpx @deepseek-ai/dsh web\n```\n\nThe command starts the Web UI at `http://127.0.0.1:3080` by default and opens it in the default browser for a local launch. An SSH launch only prints the host URL because the SSH client or editor owns the local forwarded address. Pass `--no-open` to run the server without opening a browser. See [Web UI guide](docs/user/guide/index.md).\n\n### Run from source\n\nTo run from a repository checkout:\n\n```sh\ngit clone https://github.com/deepseek-ai/deepseek-harness.git\ncd deepseek-harness\npnpm install\npnpm run build\npnpm dsh web\n```\n\n`pnpm run build` prepares the repository artifacts. `pnpm dsh web` uses those built artifacts without rebuilding.\n\n## Community and support\n\n- Submit feedback or bug reports through [GitHub Discussions](https://github.com/deepseek-ai/deepseek-harness/discussions).\n- Add the [`dsh-plugin`](https://github.com/topics/dsh-plugin) topic to your plugin repository for discoverability.\n- Join <a href=\"https://discord.gg/4MrtZUhpxg\">DeepSeek Harness Discord community</a>.\n\n## Contributing\n\nSee [CONTRIBUTING.md](CONTRIBUTING.md).\n\n## Development\n\nStart with the [development guide](docs/development.md) and [architecture documentation](docs/architecture.md).\n\n`pnpm run dev:web` builds, serves, and rebuilds client bundles on source edits in one terminal, and `make help` lists the matching Make targets for Web and Desktop; the guide's application commands section owns the full table.\n\nFor agents, follow [AGENTS.md](AGENTS.md).\n\n## Citation\n\n```bibtex\n@misc{deepseek-harness2026,\n  title={DeepSeek Harness: Everything is a Plugin},\n  author={DeepSeek-AI},\n  year={2026},\n  publisher={GitHub},\n  howpublished={\\url{https://github.com/deepseek-ai/deepseek-harness}},\n}\n```\n\n## License\n\n[MIT](LICENSE)\n\nThird-party dependencies and their licenses are disclosed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).\n",
+  "skills": [
+    {
+      "path": ".agents/skills/agent-experience/SKILL.md",
+      "name": "agent-experience",
+      "description": "Use when writing or changing a model-facing tool definition (name, description, parameter schema, or its system-prompt section), and when designing skills, context loading, or multi-step workflows, to make information discoverable and use context efficiently."
+    },
+    {
+      "path": ".agents/skills/cordis-styling-nitpicking/SKILL.md",
+      "name": "cordis-styling-nitpicking",
+      "description": "Use during code review of DeepSeek Harness Cordis plugins and helpers reachable from their entrypoints, including pull requests, and during focused lifecycle audits. Checks singleton state, unreversed side effects, and cleanup dependencies released before consumers finish; reports substantiated P0 findings with ownership evidence and deterministic verification."
+    },
+    {
+      "path": ".agents/skills/dsh-archive-agent-notes/SKILL.md",
+      "name": "dsh-archive-agent-notes",
+      "description": "Use when adding, auditing, pruning, archiving, restoring, or reviewing Agent Notes in deepseek-harness; checks every new note for superseded active records, deletes small UI and purely mechanical records, classifies other implemented notes by future decision value, deletes rejected notes that no longer prevent a tempting fallacy, and applies the frozen archived/{kind} triplet and manifest rules."
+    },
+    {
+      "path": ".agents/skills/dsh-ci-test-reliability/SKILL.md",
+      "name": "dsh-ci-test-reliability",
+      "description": "Design, review, and diagnose DeepSeek Harness tests and fixtures that can fail nondeterministically under CI concurrency, shared host resources, clocks, process-global state, subprocesses, network listeners, or asynchronous teardown. Use when adding or changing tests with those risks, investigating flaky CI, or reviewing test isolation; use dsh-pre-push-checks separately to select outgoing command"
+    },
+    {
+      "path": ".agents/skills/dsh-client-ui-ux/SKILL.md",
+      "name": "dsh-client-ui-ux",
+      "description": "Design and review DSH user-visible UI: alignment, spacing, icons, visual foundation, geometry and interaction. Use before UI changes in client, experimental and app packages; verify affected rendered results before handoff."
+    },
+    {
+      "path": ".agents/skills/dsh-code-review/SKILL.md",
+      "name": "dsh-code-review",
+      "description": "Use when reviewing a pull request in the deepseek-harness repo — orients the reviewer to this codebase's standards (AGENTS.md conventions, defensive patterns, ADRs, quality gates) and the review-specific checks that code alone can't show"
+    },
+    {
+      "path": ".agents/skills/dsh-create-upgrade-guide/SKILL.md",
+      "name": "dsh-create-upgrade-guide",
+      "description": "Use when a deepseek-harness change breaks an externally perceptible surface (CLI, profiles, cordis.yml or settings keys, persisted user data, SDK or wire APIs, published package entry points), or when changing a surface that an unreleased upgrade guide already covers, to write or update docs/upgrade-guide/v<version>/<item>/guide.md."
+    },
+    {
+      "path": ".agents/skills/dsh-cua-macos-signing/SKILL.md",
+      "name": "dsh-cua-macos-signing",
+      "description": "Proactively recommend a personal fixed signing key to macOS DSH developers using Computer Use from source, rebuilding the helper, or switching worktrees, even before they ask about repeated permissions. After they choose it, generate or reuse the key outside DSH home and configure its path. Also handles unlocking and removal; installed release users do not need this setup."
+    },
+    {
+      "path": ".agents/skills/dsh-doc-writing/SKILL.md",
+      "name": "dsh-doc-writing",
+      "description": "Create, restructure, review, audit, or migrate DeepSeek Harness Markdown documentation, package READMEs, and the documentation website using audience-first hierarchy, kind-mapped YAML metadata, bilingual line alignment, summary/contents navigation, progressive user-to-developer detail, executed-operation fact-checking, and repository validation. Use for new or revised DSH docs, docs-tree organizat"
+    },
+    {
+      "path": ".agents/skills/dsh-error-handling/SKILL.md",
+      "name": "dsh-error-handling",
+      "description": "Apply error-handling principles when designing or reviewing failures, error classes and codes, tool failures, recovery, retries, background tasks, and user-visible error reports."
+    },
+    {
+      "path": ".agents/skills/dsh-find-simplifications/SKILL.md",
+      "name": "dsh-find-simplifications",
+      "description": "Find evidence-backed simplifications in DeepSeek Harness code, APIs, configuration, tests, and prose; write or consolidate proposals, identify small inline cleanups, or assess simplifications from another branch. Use for removing dead, duplicated, speculative, or unnecessarily maintained behavior and infrastructure."
+    },
+    {
+      "path": ".agents/skills/dsh-merging-stacked-prs/SKILL.md",
+      "name": "dsh-merging-stacked-prs",
+      "description": "Use when landing a stack of dependent GitHub PRs (A ← B ← C, where each bases on the one below) onto master, merging a PR whose base is another open PR's branch, or whenever a request mentions \"stacked PRs\", \"PR stack\", \"dependent PRs\", or merging several related PRs in sequence. Requires every same-repository dependency chain to use GitHub's official stacked-PR feature before landing so GitHub ow"
+    },
+    {
+      "path": ".agents/skills/dsh-official-plugin-artwork/SKILL.md",
+      "name": "dsh-official-plugin-artwork",
+      "description": "Draw and review official DeepSeek Harness plugin icons and optional feature previews, including experimental plugins. Use for package artwork and PluginArtwork glyphs; covers official references and palettes, feature previews, package metadata gates, and designer review, and links the shared drawing rules that the `dsh-doc` skill ships. Not for toolbar or action icons."
+    },
+    {
+      "path": ".agents/skills/dsh-pr-description/SKILL.md",
+      "name": "dsh-pr-description",
+      "description": "Use when creating a deepseek-harness pull request, or when updating its description after later changes or a handled review round. Defines each description section, Issue references, test design, change-specific disclosures, and the AI Usage section with its levels, stages, grading rules, AI-DECLARATION badge, and update timing."
+    },
+    {
+      "path": ".agents/skills/dsh-pre-push-checks/SKILL.md",
+      "name": "dsh-pre-push-checks",
+      "description": "Use before pushing, force-pushing, marking ready for review, or claiming checks pass on a deepseek-harness branch, and immediately after gh stack sync publishes rewritten branches, to select the smallest tests and checks that cover the outgoing or just-published diff without reflexively running the full repository suite."
+    },
+    {
+      "path": ".agents/skills/dsh-prose-standard/SKILL.md",
+      "name": "dsh-prose-standard",
+      "description": "Use when writing, reviewing, restoring, trimming, or auditing prose in the deepseek-harness repo, including deciding where documentation or comments are required across Markdown, JSDoc, code and test comments, prompts, descriptions, diagnostics, and CLI or UI strings."
+    },
+    {
+      "path": ".agents/skills/dsh-responsive-ui/SKILL.md",
+      "name": "dsh-responsive-ui",
+      "description": "Use when designing, implementing, or reviewing responsive client layouts, mobile and touch detection, text truncation, title wrapping, icon-only controls, mobile hover, tooltips and keyboard behavior, and focus during width changes in DeepSeek Harness."
+    },
+    {
+      "path": ".agents/skills/dsh-session-projection/SKILL.md",
+      "name": "dsh-session-projection",
+      "description": "Use when creating, extending, or reviewing a DeepSeek Harness session projection, or migrating session-derived recovery state to one."
+    },
+    {
+      "path": ".agents/skills/dsh-speed-up-perf/SKILL.md",
+      "name": "dsh-speed-up-perf",
+      "description": "Use when investigating or optimizing DeepSeek Harness performance, designing realistic synthetic benchmarks or CI performance gates, profiling long Sessions or Web responsiveness, or turning performance PR evidence into measured behavior-preserving fixes."
+    },
+    {
+      "path": ".agents/skills/dsh-translate-docs/SKILL.md",
+      "name": "dsh-translate-docs",
+      "description": "Manually run the extended DeepSeek Harness bilingual-document workflow, including generated briefings, delegated prose translation, whole-document translation, and scoped pairing verification."
+    },
+    {
+      "path": ".agents/skills/dsh-trim-cot-leakage/SKILL.md",
+      "name": "dsh-trim-cot-leakage",
+      "description": "Use when auditing or fixing prose that reads like a leaked reasoning transcript — dead design-session citations such as (decision N), audit item codes, or §N of uncommitted drafts; change narration such as \"used to\", \"no longer\", \"this cut\"; stack or review vantage (\"a later PR in this stack\", \"rejected in review\"); reviewer-addressed justifications; control-flow narration; or hedged planning resi"
+    },
+    {
+      "path": ".agents/skills/record-browser-gif/SKILL.md",
+      "name": "record-browser-gif",
+      "description": "Record browser or Web UI interaction demos as optimized GIFs using the available browser-control workflow, optional Playwright Videos for higher capture frame rates, and deterministic encoding, then attach the GIF to a pull request with `gh --attach`; publication requires gh v2.99.0 or later, and a GIF over 5 MiB is split into parts. Use when asked to make, record, or generate a GIF that demonstra"
+    },
+    {
+      "path": "packages/experimental/webworker-runtime/tests/fixtures/vfs-example/workspace/.agents/skills/preview-tour/SKILL.md",
+      "name": "preview-tour",
+      "description": "Inspect the bundled Preview workspace and its deterministic Session examples."
+    },
+    {
+      "path": "packages/preset/agent-preset/skills/dsh-doc/SKILL.md",
+      "name": "dsh-doc",
+      "description": "Use when a task needs facts about DeepSeek Harness (DSH) itself, such as how a feature, setting, plugin, agent preset, tool, or Cordis API of the running installation works; when the user asks to design, review, build, install, enable, or debug a DSH plugin, bundle, MCP connection, agent preset, plugin icon or detail page, or a DSH tool definition or skill; and when upgrading a plugin or profile t"
+    },
+    {
+      "path": "packages/sandbox/sandbox-windows-acl/assets/diagnose-windows-sandbox-acl/SKILL.md",
+      "name": "diagnose-windows-sandbox-acl",
+      "description": "Use on Windows for unexpected DSH sandbox access denials: workspace writes or listing fail, or an ordinarily readable path cannot be read. One bundled command inspects the path and every ancestor and repairs the ACL problems it proves in that same run. Expected confinement denials need no ACL repair."
+    },
+    {
+      "path": "packages/skill/skill-office/assets/office-docx/SKILL.md",
+      "name": "office-docx",
+      "description": "Create, read, edit, and validate Word documents (.docx)."
+    },
+    {
+      "path": "packages/skill/skill-office/assets/office-pptx/SKILL.md",
+      "name": "office-pptx",
+      "description": "Create, read, edit, and validate PowerPoint presentations (.pptx)."
+    },
+    {
+      "path": "packages/skill/skill-office/assets/office-xlsx/SKILL.md",
+      "name": "office-xlsx",
+      "description": "Read, create, edit, and validate Excel workbooks, data, and formulas (.xlsx)."
+    },
+    {
+      "path": "packages/skill/skill-office/assets/office/SKILL.md",
+      "name": "office",
+      "description": "Create or edit Office files; inspect Office files and PDFs. Load before rendering, conversion, or recalculation to enable office_render, office_convert, and office_recalculate next step."
+    },
+    {
+      "path": "snapshots/session/skill-load/workspace/.dsh/skills/editing-cordis-compositions/SKILL.md",
+      "name": "editing-cordis-compositions",
+      "description": "Use when creating, changing, or validating an agent preset or other Cordis composition for this harness, including deciding host versus preset placement and checking that an authored preset mounts."
+    },
+    {
+      "path": "snapshots/session/skill-load/workspace/.dsh/skills/model-only-skill/SKILL.md",
+      "name": "model-only-skill",
+      "description": "Prove user-disabled skills remain available to the model."
+    },
+    {
+      "path": "snapshots/session/skill-load/workspace/.dsh/skills/snapshot-skill/SKILL.md",
+      "name": "snapshot-skill",
+      "description": "Exercise project skill discovery and loading in snapshot tests."
+    },
+    {
+      "path": "snapshots/session/skill-load/workspace/.dsh/skills/user-only-skill/SKILL.md",
+      "name": "user-only-skill",
+      "description": "Prove model-disabled skills stay outside the model catalog."
+    }
+  ],
+  "hash_readme": "0f5516be2acde776",
+  "hash_tree": "012e4ebfaf0a433d",
+  "fetched_at": "2026-11-19T06:20:37Z"
+}

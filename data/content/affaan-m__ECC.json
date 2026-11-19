@@ -1,0 +1,244 @@
+{
+  "repo": "affaan-m/ECC",
+  "category": "skills",
+  "parts": [
+    "skills (327)",
+    "agents (72)",
+    "commands / COMMANDS-QUICK-REF.md",
+    "hooks / rules",
+    "mcp-configs",
+    "install.sh / install.ps1",
+    "the-shortform-guide.md / the-longform-guide.md / the-security-guide.md",
+    "README › Token Optimization"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Claude Code, Codex, Cursor, OpenCode gibi ajanlar için skill, alt ajan, komut, kanca ve kural içeren büyük ayar paketi",
+      "when": "Kodlama ajanının kurulumunu tek tek uğraşmadan hazır bir paketle güçlendirmek istediğinde",
+      "contents": [
+        {
+          "purpose": "Geniş skill koleksiyonu: TDD, araştırma, güvenlik, belge yazma, ön yüz, veri, makine öğrenmesi, pazar araştırması, video düzenleme…",
+          "example": "Ajana hazır bir güvenlik inceleme skill'i eklemek"
+        },
+        {
+          "purpose": "Belirli işler için alt ajan tanımları: planlama, kod inceleme, derleme hatası onarımı, güvenlik, mimari",
+          "example": "Bir incelemeyi ayrı bir uzman alt ajana yaptırmak"
+        },
+        {
+          "purpose": "Hazır eğik çizgi komutları (98) ve hepsinin kısa özet listesi",
+          "example": "Tek komutla plan ya da inceleme başlatmak"
+        },
+        {
+          "purpose": "Ajan bir iş yaptığında otomatik çalışan kancalar ve kodlama kuralları",
+          "example": "Her dosya düzenlemesinden sonra kontrol çalıştırmak"
+        },
+        {
+          "purpose": "Hazır MCP sunucu ayarları",
+          "example": "Yeni bir araç bağlantısını hızlıca eklemek"
+        },
+        {
+          "purpose": "macOS/Linux ve Windows için kurulum betikleri; README'de adım adım kurulum yolları var",
+          "example": "Paketi yalnızca kullandığın ajana kurmak"
+        },
+        {
+          "purpose": "Kısa ve uzun kullanım rehberleri ile güvenlik rehberi",
+          "example": "Paketi kurduktan sonra nereden başlayacağını öğrenmek"
+        },
+        {
+          "purpose": "Daha az jeton (token) harcamak için öneriler",
+          "example": "Uzun oturumlarda maliyeti düşürmek"
+        }
+      ]
+    },
+    "en": {
+      "what": "A large configuration pack for agents like Claude Code, Codex, Cursor and OpenCode, with skills, sub-agents, commands, hooks and rules",
+      "when": "You want to upgrade your coding agent's setup with a ready-made pack instead of fiddling with each piece",
+      "contents": [
+        {
+          "purpose": "A broad skill collection: TDD, research, security, writing docs, front end, data, machine learning, market research, video editing...",
+          "example": "Adding a ready-made security review skill to your agent"
+        },
+        {
+          "purpose": "Sub-agent definitions for specific jobs: planning, code review, fixing build errors, security, architecture",
+          "example": "Having a separate specialist sub-agent do a review"
+        },
+        {
+          "purpose": "Ready-made slash commands (98) and a short summary list of all of them",
+          "example": "Starting a plan or review with a single command"
+        },
+        {
+          "purpose": "Hooks that run automatically when the agent does something, plus coding rules",
+          "example": "Running a check after every file edit"
+        },
+        {
+          "purpose": "Ready-made MCP server settings",
+          "example": "Quickly adding a new tool connection"
+        },
+        {
+          "purpose": "Install scripts for macOS/Linux and Windows; the README has step-by-step install paths",
+          "example": "Installing the pack only for the agent you actually use"
+        },
+        {
+          "purpose": "Short and long usage guides plus a security guide",
+          "example": "Learning where to start after installing the pack"
+        },
+        {
+          "purpose": "Tips for spending fewer tokens",
+          "example": "Cutting costs in long sessions"
+        }
+      ]
+    },
+    "de": {
+      "what": "Großes Konfigurationspaket mit Skills, Subagenten, Befehlen, Hooks und Regeln für Agenten wie Claude Code, Codex, Cursor und OpenCode",
+      "when": "Wenn du deinen Coding-Agenten mit einem fertigen Paket aufrüsten willst, statt alles einzeln einzurichten",
+      "contents": [
+        {
+          "purpose": "Breite Skill-Sammlung: TDD, Recherche, Sicherheit, Dokumentation, Frontend, Daten, maschinelles Lernen, Marktforschung, Videoschnitt …",
+          "example": "Dem Agenten einen fertigen Sicherheitsprüfungs-Skill hinzufügen"
+        },
+        {
+          "purpose": "Definitionen von Subagenten für bestimmte Aufgaben: Planung, Code-Review, Behebung von Build-Fehlern, Sicherheit, Architektur",
+          "example": "Ein Review von einem eigenen Fach-Subagenten durchführen lassen"
+        },
+        {
+          "purpose": "Fertige Slash-Befehle (98) mit einer kurzen Übersichtsliste aller Befehle",
+          "example": "Mit einem Befehl einen Plan oder ein Review starten"
+        },
+        {
+          "purpose": "Hooks, die automatisch laufen, wenn der Agent etwas tut, sowie Programmierregeln",
+          "example": "Nach jeder Dateiänderung eine Prüfung ausführen"
+        },
+        {
+          "purpose": "Fertige MCP-Server-Einstellungen",
+          "example": "Eine neue Tool-Anbindung schnell hinzufügen"
+        },
+        {
+          "purpose": "Installationsskripte für macOS/Linux und Windows; in der README stehen die Installationswege Schritt für Schritt",
+          "example": "Das Paket nur für den Agenten installieren, den du nutzt"
+        },
+        {
+          "purpose": "Kurze und lange Nutzungsanleitungen sowie ein Sicherheitsleitfaden",
+          "example": "Nach der Installation erfahren, wo du anfangen sollst"
+        },
+        {
+          "purpose": "Tipps, um weniger Token zu verbrauchen",
+          "example": "Die Kosten bei langen Sitzungen senken"
+        }
+      ]
+    },
+    "es": {
+      "what": "Gran paquete de configuración con skills, subagentes, comandos, hooks y reglas para agentes como Claude Code, Codex, Cursor y OpenCode",
+      "when": "Cuando quieres reforzar la instalación de tu agente de programación con un paquete ya preparado, sin configurar todo a mano",
+      "contents": [
+        {
+          "purpose": "Amplia colección de skills: TDD, investigación, seguridad, redacción de documentos, front-end, datos, aprendizaje automático, estudios de mercado, edición de vídeo…",
+          "example": "Añadir al agente un skill de revisión de seguridad ya hecho"
+        },
+        {
+          "purpose": "Definiciones de subagentes para tareas concretas: planificación, revisión de código, reparación de errores de compilación, seguridad, arquitectura",
+          "example": "Hacer que un subagente especialista haga una revisión aparte"
+        },
+        {
+          "purpose": "Comandos con barra listos para usar (98) y una lista resumida de todos",
+          "example": "Iniciar un plan o una revisión con un solo comando"
+        },
+        {
+          "purpose": "Hooks que se ejecutan solos cuando el agente hace algo, y reglas de programación",
+          "example": "Ejecutar una comprobación tras cada edición de archivo"
+        },
+        {
+          "purpose": "Ajustes de servidores MCP ya preparados",
+          "example": "Añadir rápidamente la conexión a una nueva herramienta"
+        },
+        {
+          "purpose": "Scripts de instalación para macOS/Linux y Windows; el README explica la instalación paso a paso",
+          "example": "Instalar el paquete solo en el agente que usas"
+        },
+        {
+          "purpose": "Guías de uso cortas y largas, y una guía de seguridad",
+          "example": "Saber por dónde empezar después de instalar el paquete"
+        },
+        {
+          "purpose": "Recomendaciones para gastar menos tokens",
+          "example": "Reducir el coste en sesiones largas"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Grand ensemble de réglages avec skills, sous-agents, commandes, hooks et règles pour des agents comme Claude Code, Codex, Cursor ou OpenCode",
+      "when": "Quand tu veux renforcer ton agent de code avec un pack tout prêt, sans tout configurer à la main",
+      "contents": [
+        {
+          "purpose": "Vaste collection de skills : TDD, recherche, sécurité, rédaction de documents, front-end, données, machine learning, étude de marché, montage vidéo…",
+          "example": "Ajouter à l'agent un skill de revue de sécurité prêt à l'emploi"
+        },
+        {
+          "purpose": "Définitions de sous-agents pour des tâches précises : planification, revue de code, correction d'erreurs de build, sécurité, architecture",
+          "example": "Faire réaliser une revue par un sous-agent spécialiste"
+        },
+        {
+          "purpose": "Commandes slash prêtes à l'emploi (98) et la liste récapitulative de toutes",
+          "example": "Lancer un plan ou une revue en une seule commande"
+        },
+        {
+          "purpose": "Hooks qui se déclenchent automatiquement quand l'agent fait une tâche, et règles de codage",
+          "example": "Lancer une vérification après chaque modification de fichier"
+        },
+        {
+          "purpose": "Réglages de serveurs MCP prêts à l'emploi",
+          "example": "Ajouter rapidement une nouvelle connexion d'outil"
+        },
+        {
+          "purpose": "Scripts d'installation pour macOS/Linux et Windows ; le README détaille les chemins d'installation pas à pas",
+          "example": "Installer le pack seulement pour l'agent que tu utilises"
+        },
+        {
+          "purpose": "Guides d'utilisation courts et longs, et guide de sécurité",
+          "example": "Savoir par où commencer après l'installation"
+        },
+        {
+          "purpose": "Conseils pour consommer moins de jetons (tokens)",
+          "example": "Réduire les coûts lors de longues sessions"
+        }
+      ]
+    },
+    "ar": {
+      "what": "حزمة إعدادات كبيرة لوكلاء مثل Claude Code وCodex وCursor وOpenCode، تضم skills ووكلاء فرعيين وأوامر وخطافات وقواعد",
+      "when": "عندما تريد تقوية إعداد وكيل البرمجة بحزمة جاهزة بدل ضبط كل شيء بنفسك",
+      "contents": [
+        {
+          "purpose": "مجموعة skills واسعة: TDD وبحث وأمان وكتابة وثائق وواجهات أمامية وبيانات وتعلّم آلي وأبحاث سوق ومونتاج فيديو…",
+          "example": "إضافة skill جاهز لمراجعة الأمان إلى الوكيل"
+        },
+        {
+          "purpose": "تعريفات وكلاء فرعيين لمهام محددة: التخطيط ومراجعة الشيفرة وإصلاح أخطاء البناء والأمان والعمارة",
+          "example": "إسناد مراجعة إلى وكيل فرعي متخصص منفصل"
+        },
+        {
+          "purpose": "أوامر الشرطة المائلة الجاهزة (98) وقائمة موجزة بها كلها",
+          "example": "بدء خطة أو مراجعة بأمر واحد"
+        },
+        {
+          "purpose": "خطافات تعمل تلقائيًا عندما ينفذ الوكيل عملًا، وقواعد برمجة",
+          "example": "تشغيل فحص بعد كل تعديل لملف"
+        },
+        {
+          "purpose": "إعدادات خوادم MCP جاهزة",
+          "example": "إضافة ربط بأداة جديدة بسرعة"
+        },
+        {
+          "purpose": "سكربتات التثبيت لـ macOS/Linux وWindows؛ وفي README مسارات تثبيت خطوة بخطوة",
+          "example": "تثبيت الحزمة للوكيل الذي تستخدمه فقط"
+        },
+        {
+          "purpose": "أدلة استخدام قصيرة وطويلة ودليل أمان",
+          "example": "معرفة من أين تبدأ بعد تثبيت الحزمة"
+        },
+        {
+          "purpose": "نصائح لاستهلاك عدد أقل من الرموز (tokens)",
+          "example": "خفض التكلفة في الجلسات الطويلة"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "repo": "PaddlePaddle/PaddleOCR",
+  "category": "rag",
+  "parts": [
+    "README › Intelligent Document Parsing (LLM-Ready)",
+    "README › Universal Text Recognition (Scene OCR)",
+    "README › Quick Start",
+    "paddleocr",
+    "mcp_server",
+    "skills",
+    "langchain-paddleocr",
+    "deploy"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "PDF ve görsellerdeki metni 100'den fazla dilde okuyup yapay zekâ için Markdown ya da JSON veriye çeviren OCR aracı",
+      "when": "Taranmış belgeleri, tabloları ya da formülleri RAG sistemine veya ajanına verilecek düzenli metne dönüştürmek istediğinde.",
+      "contents": [
+        {
+          "purpose": "PaddleOCR-VL ve PP-StructureV3 ile karmaşık PDF'leri tablo ve formüller dahil Markdown/JSON'a çevirme.",
+          "example": "Bir makale PDF'ini tablolarıyla birlikte Markdown'a dönüştürmek"
+        },
+        {
+          "purpose": "Fotoğraf ve belgelerdeki metni çok dilde hızlı tanıma (PP-OCR serisi).",
+          "example": "Bir tabela fotoğrafındaki yazıyı okumak"
+        },
+        {
+          "purpose": "Önce çevrimiçi deneme, sonra ihtiyaca göre yerel kurulum.",
+          "example": "Belgeyi önce web sitesinde deneyip sonra kendi bilgisayarına kurmak"
+        },
+        {
+          "purpose": "Python paketi ve komut satırı aracının kaynak kodu.",
+          "example": "Kendi Python kodundan OCR çalıştırmak"
+        },
+        {
+          "purpose": "Ajanların OCR'ı MCP üzerinden kullanması için sunucu.",
+          "example": "Claude'a bir faturayı MCP ile okutmak"
+        },
+        {
+          "purpose": "Ajan skill'leri: `paddleocr-doc-parsing` ve `paddleocr-text-recognition`.",
+          "example": "Kodlama ajanına bir PDF'i ayrıştırtmak"
+        },
+        {
+          "purpose": "LangChain ile kullanım için entegrasyon paketi.",
+          "example": "LangChain tabanlı bir RAG zincirine PDF okuyucu eklemek"
+        },
+        {
+          "purpose": "Farklı ortamlara dağıtım için dosyalar.",
+          "example": "OCR'ı bir sunucuda servis olarak çalıştırmak"
+        }
+      ]
+    },
+    "en": {
+      "what": "OCR tool that reads text in PDFs and images in more than 100 languages and turns it into Markdown or JSON data for AI",
+      "when": "When you want to turn scanned documents, tables or formulas into clean text for a RAG system or an agent.",
+      "contents": [
+        {
+          "purpose": "Convert complex PDFs, including tables and formulas, to Markdown/JSON with PaddleOCR-VL and PP-StructureV3.",
+          "example": "Convert a paper PDF to Markdown with its tables"
+        },
+        {
+          "purpose": "Fast multilingual recognition of text in photos and documents (PP-OCR series).",
+          "example": "Read the text on a photo of a sign"
+        },
+        {
+          "purpose": "Try it online first, then install locally if you need to.",
+          "example": "Try a document on the website first, then install it on your own computer"
+        },
+        {
+          "purpose": "Source code of the Python package and the command-line tool.",
+          "example": "Run OCR from your own Python code"
+        },
+        {
+          "purpose": "A server that lets agents use OCR through MCP.",
+          "example": "Have Claude read an invoice through MCP"
+        },
+        {
+          "purpose": "Agent skills: `paddleocr-doc-parsing` and `paddleocr-text-recognition`.",
+          "example": "Have a coding agent parse a PDF"
+        },
+        {
+          "purpose": "Integration package for use with LangChain.",
+          "example": "Add a PDF reader to a LangChain-based RAG chain"
+        },
+        {
+          "purpose": "Files for deploying to different environments.",
+          "example": "Run OCR as a service on a server"
+        }
+      ]
+    },
+    "de": {
+      "what": "OCR-Werkzeug, das Text in PDFs und Bildern in über 100 Sprachen erkennt und in Markdown oder JSON für KI umwandelt",
+      "when": "Wenn du gescannte Dokumente, Tabellen oder Formeln in sauberen Text für dein RAG-System oder deinen Agenten umwandeln willst.",
+      "contents": [
+        {
+          "purpose": "Komplexe PDFs inklusive Tabellen und Formeln mit PaddleOCR-VL und PP-StructureV3 in Markdown/JSON umwandeln.",
+          "example": "Ein Paper-PDF samt Tabellen in Markdown umwandeln"
+        },
+        {
+          "purpose": "Schnelle mehrsprachige Texterkennung in Fotos und Dokumenten (PP-OCR-Serie).",
+          "example": "Den Text auf einem Foto von einem Schild lesen"
+        },
+        {
+          "purpose": "Erst online ausprobieren, dann je nach Bedarf lokal installieren.",
+          "example": "Das Dokument zuerst auf der Website testen und dann auf dem eigenen Rechner installieren"
+        },
+        {
+          "purpose": "Quellcode des Python-Pakets und des Kommandozeilen-Tools.",
+          "example": "OCR aus dem eigenen Python-Code ausführen"
+        },
+        {
+          "purpose": "Server, damit Agenten OCR über MCP nutzen können.",
+          "example": "Claude über MCP eine Rechnung lesen lassen"
+        },
+        {
+          "purpose": "Agent-Skills: `paddleocr-doc-parsing` und `paddleocr-text-recognition`.",
+          "example": "Einen Coding-Agenten ein PDF auslesen lassen"
+        },
+        {
+          "purpose": "Integrationspaket für die Nutzung mit LangChain.",
+          "example": "Einer RAG-Kette auf LangChain-Basis einen PDF-Reader hinzufügen"
+        },
+        {
+          "purpose": "Dateien für die Bereitstellung in verschiedenen Umgebungen.",
+          "example": "OCR auf einem Server als Dienst betreiben"
+        }
+      ]
+    },
+    "es": {
+      "what": "Herramienta de OCR que lee texto de PDF e imágenes en más de 100 idiomas y lo convierte en Markdown o JSON para la IA",
+      "when": "Cuando quieras convertir documentos escaneados, tablas o fórmulas en texto ordenado para dárselo a un sistema RAG o a un agente.",
+      "contents": [
+        {
+          "purpose": "Convertir PDF complejos a Markdown/JSON, con tablas y fórmulas incluidas, usando PaddleOCR-VL y PP-StructureV3.",
+          "example": "Pasar a Markdown el PDF de un artículo con sus tablas"
+        },
+        {
+          "purpose": "Reconocimiento rápido de texto multilingüe en fotos y documentos (serie PP-OCR).",
+          "example": "Leer el texto de la foto de un letrero"
+        },
+        {
+          "purpose": "Primero una prueba en línea y luego, según lo que necesites, instalación local.",
+          "example": "Probar el documento en la web y después instalarlo en tu equipo"
+        },
+        {
+          "purpose": "Código fuente del paquete de Python y de la herramienta de línea de comandos.",
+          "example": "Ejecutar OCR desde tu propio código de Python"
+        },
+        {
+          "purpose": "Servidor para que los agentes usen el OCR por MCP.",
+          "example": "Hacer que Claude lea una factura por MCP"
+        },
+        {
+          "purpose": "Skills de agente: `paddleocr-doc-parsing` y `paddleocr-text-recognition`.",
+          "example": "Pedirle a un agente de programación que analice un PDF"
+        },
+        {
+          "purpose": "Paquete de integración para usar con LangChain.",
+          "example": "Añadir un lector de PDF a una cadena RAG basada en LangChain"
+        },
+        {
+          "purpose": "Archivos para desplegar en distintos entornos.",
+          "example": "Ejecutar el OCR como servicio en un servidor"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Outil d'OCR qui lit le texte des PDF et des images dans plus de 100 langues et le convertit en Markdown ou JSON pour l'IA",
+      "when": "Quand tu veux transformer des documents scannés, des tableaux ou des formules en texte propre pour un système RAG ou un agent.",
+      "contents": [
+        {
+          "purpose": "Convertir des PDF complexes, tableaux et formules compris, en Markdown/JSON avec PaddleOCR-VL et PP-StructureV3.",
+          "example": "Convertir en Markdown le PDF d'un article avec ses tableaux"
+        },
+        {
+          "purpose": "Reconnaissance rapide et multilingue du texte des photos et documents (série PP-OCR).",
+          "example": "Lire le texte d'une photo d'enseigne"
+        },
+        {
+          "purpose": "D'abord un essai en ligne, puis une installation locale selon le besoin.",
+          "example": "Essayer d'abord le document sur le site web, puis l'installer sur ton ordinateur"
+        },
+        {
+          "purpose": "Code source du paquet Python et de l'outil en ligne de commande.",
+          "example": "Lancer l'OCR depuis ton propre code Python"
+        },
+        {
+          "purpose": "Serveur pour que les agents utilisent l'OCR via MCP.",
+          "example": "Faire lire une facture à Claude via MCP"
+        },
+        {
+          "purpose": "Skills d'agent : `paddleocr-doc-parsing` et `paddleocr-text-recognition`.",
+          "example": "Faire analyser un PDF par ton agent de code"
+        },
+        {
+          "purpose": "Paquet d'intégration pour utiliser avec LangChain.",
+          "example": "Ajouter un lecteur de PDF à une chaîne RAG basée sur LangChain"
+        },
+        {
+          "purpose": "Fichiers de déploiement pour différents environnements.",
+          "example": "Exécuter l'OCR comme service sur un serveur"
+        }
+      ]
+    },
+    "ar": {
+      "what": "أداة OCR تقرأ النص في ملفات PDF والصور بأكثر من 100 لغة وتحوّله إلى Markdown أو JSON للذكاء الاصطناعي",
+      "when": "عندما تريد تحويل المستندات الممسوحة والجداول والمعادلات إلى نص منظم لتغذية نظام RAG أو وكيلك.",
+      "contents": [
+        {
+          "purpose": "تحويل ملفات PDF المعقدة بجداولها ومعادلاتها إلى Markdown/JSON عبر PaddleOCR-VL وPP-StructureV3.",
+          "example": "تحويل PDF لبحث علمي مع جداوله إلى Markdown"
+        },
+        {
+          "purpose": "تعرّف سريع على النص في الصور والمستندات بلغات كثيرة (سلسلة PP-OCR).",
+          "example": "قراءة الكتابة في صورة لافتة"
+        },
+        {
+          "purpose": "جرّب أولًا عبر الإنترنت، ثم ثبّت محليًا حسب حاجتك.",
+          "example": "تجربة المستند على الموقع أولًا ثم تثبيته على حاسوبك"
+        },
+        {
+          "purpose": "الكود المصدري لحزمة بايثون وأداة سطر الأوامر.",
+          "example": "تشغيل OCR من كود بايثون الخاص بك"
+        },
+        {
+          "purpose": "خادم يتيح للوكلاء استخدام OCR عبر MCP.",
+          "example": "جعل Claude يقرأ فاتورة عبر MCP"
+        },
+        {
+          "purpose": "skills للوكلاء: `paddleocr-doc-parsing` و`paddleocr-text-recognition`.",
+          "example": "جعل وكيل البرمجة يحلل ملف PDF"
+        },
+        {
+          "purpose": "حزمة تكامل للاستخدام مع LangChain.",
+          "example": "إضافة قارئ PDF إلى سلسلة RAG مبنية على LangChain"
+        },
+        {
+          "purpose": "ملفات النشر في بيئات مختلفة.",
+          "example": "تشغيل OCR كخدمة على خادم"
+        }
+      ]
+    }
+  }
+}

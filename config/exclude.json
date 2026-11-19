@@ -1,0 +1,11 @@
+{
+  "_note": "Konu etiketi olsa da asıl işi yapay zekâ olmayan depolar. Biçim: \"sahip/depo\".",
+  "repos": [
+    "Snailclimb/JavaGuide",
+    "Developer-Y/cs-video-courses",
+    "binhnguyennus/awesome-scalability",
+    "thedaviddias/Front-End-Checklist",
+    "shadcn-ui/ui",
+    "netdata/netdata"
+  ]
+}

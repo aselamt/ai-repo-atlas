@@ -1,0 +1,244 @@
+{
+  "repo": "Egonex-AI/Understand-Anything",
+  "category": "skills",
+  "parts": [
+    "README › Quick Start",
+    "understand",
+    "understand-dashboard",
+    "understand-chat",
+    "understand-diff",
+    "understand-onboard",
+    "understand-knowledge",
+    "README › Share the Graph with Your Team"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Kod tabanını ya da bilgi tabanını gezilip sorgulanabilen etkileşimli bir bilgi grafiğine çeviren ajan eklentisi",
+      "when": "Yeni katıldığın büyük bir projede kodun parçalarının birbirine nasıl bağlandığını hızlıca anlamak istediğinde.",
+      "contents": [
+        {
+          "purpose": "Eklentiyi kurup projeyi analiz ettirme ve paneli açma.",
+          "example": "`/plugin marketplace add Egonex-AI/Understand-Anything` ardından `/plugin install understand-anything`"
+        },
+        {
+          "purpose": "Projeyi çok ajanlı bir süreçle analiz edip dosya, fonksiyon, sınıf ve bağımlılık grafiğini çıkarır.",
+          "example": "`/understand`"
+        },
+        {
+          "purpose": "Grafiği tarayıcıda gezilebilen etkileşimli bir panelde gösterir.",
+          "example": "Bir dosyaya tıklayıp düz dille yazılmış özetini okumak"
+        },
+        {
+          "purpose": "Grafiğe dayanarak kod hakkında soru sorma.",
+          "example": "“Ödeme akışı hangi dosyalardan geçiyor?” diye sormak"
+        },
+        {
+          "purpose": "Bir değişikliğin hangi parçaları etkileyeceğini gösterir.",
+          "example": "PR incelemesinden önce etkilenen modülleri görmek"
+        },
+        {
+          "purpose": "Yeni gelenler için projede rehberli tur.",
+          "example": "Yeni ekip arkadaşına adım adım proje turu hazırlamak"
+        },
+        {
+          "purpose": "Karpathy tarzı bir LLM wiki'sini bilgi grafiğine çevirir.",
+          "example": "Not wiki'ndeki gizli bağlantıları ortaya çıkarmak"
+        },
+        {
+          "purpose": "Grafik bir JSON dosyasıdır; bir kez commit edilince ekip analizi yeniden çalıştırmaz.",
+          "example": "Grafiği depoya ekleyip ekibin hazır kullanmasını sağlamak"
+        }
+      ]
+    },
+    "en": {
+      "what": "Agent plugin that turns a codebase or knowledge base into an interactive knowledge graph you can explore and query",
+      "when": "When you have just joined a big project and want to quickly see how its parts connect.",
+      "contents": [
+        {
+          "purpose": "Install the plugin, have it analyze the project and open the dashboard.",
+          "example": "`/plugin marketplace add Egonex-AI/Understand-Anything` then `/plugin install understand-anything`"
+        },
+        {
+          "purpose": "Analyzes the project with a multi-agent process and builds a graph of files, functions, classes and dependencies.",
+          "example": "`/understand`"
+        },
+        {
+          "purpose": "Shows the graph in an interactive dashboard you can browse in the browser.",
+          "example": "Click a file and read its plain-language summary"
+        },
+        {
+          "purpose": "Ask questions about the code based on the graph.",
+          "example": "Ask \"Which files does the payment flow go through?\""
+        },
+        {
+          "purpose": "Shows which parts a change will affect.",
+          "example": "See the affected modules before a PR review"
+        },
+        {
+          "purpose": "A guided tour of the project for newcomers.",
+          "example": "Prepare a step-by-step project tour for a new teammate"
+        },
+        {
+          "purpose": "Turns a Karpathy-style LLM wiki into a knowledge graph.",
+          "example": "Reveal hidden connections in a notes wiki"
+        },
+        {
+          "purpose": "The graph is a JSON file; once it is committed, the team does not need to rerun the analysis.",
+          "example": "Add the graph to the repo so the team can use it right away"
+        }
+      ]
+    },
+    "de": {
+      "what": "Agent-Plugin, das eine Codebasis oder Wissensbasis in einen interaktiven, durchsuch- und abfragbaren Wissensgraphen verwandelt",
+      "when": "Wenn du in einem großen, neuen Projekt schnell verstehen willst, wie die Teile des Codes zusammenhängen.",
+      "contents": [
+        {
+          "purpose": "Plugin installieren, das Projekt analysieren lassen und das Dashboard öffnen.",
+          "example": "`/plugin marketplace add Egonex-AI/Understand-Anything`, danach `/plugin install understand-anything`"
+        },
+        {
+          "purpose": "Analysiert das Projekt in einem Multi-Agenten-Ablauf und erstellt einen Graphen aus Dateien, Funktionen, Klassen und Abhängigkeiten.",
+          "example": "`/understand`"
+        },
+        {
+          "purpose": "Zeigt den Graphen in einem interaktiven Dashboard im Browser an.",
+          "example": "Auf eine Datei klicken und ihre Zusammenfassung in einfacher Sprache lesen"
+        },
+        {
+          "purpose": "Fragen zum Code auf Grundlage des Graphen stellen.",
+          "example": "Fragen: „Durch welche Dateien läuft der Zahlungsablauf?“"
+        },
+        {
+          "purpose": "Zeigt, welche Teile von einer Änderung betroffen sind.",
+          "example": "Vor dem PR-Review die betroffenen Module sehen"
+        },
+        {
+          "purpose": "Geführte Tour durch das Projekt für Neueinsteiger.",
+          "example": "Für neue Teammitglieder eine Projekttour Schritt für Schritt vorbereiten"
+        },
+        {
+          "purpose": "Wandelt ein LLM-Wiki im Stil von Karpathy in einen Wissensgraphen um.",
+          "example": "Versteckte Verbindungen im Notiz-Wiki sichtbar machen"
+        },
+        {
+          "purpose": "Der Graph ist eine JSON-Datei; wird sie einmal committet, muss das Team die Analyse nicht erneut ausführen.",
+          "example": "Den Graphen ins Repo legen, damit das Team ihn sofort nutzen kann"
+        }
+      ]
+    },
+    "es": {
+      "what": "Plugin de agente que convierte un código base o una base de conocimiento en un grafo de conocimiento interactivo que se puede recorrer y consultar",
+      "when": "Cuando quieras entender rápido cómo se conectan las partes del código en un proyecto grande al que acabas de llegar.",
+      "contents": [
+        {
+          "purpose": "Instalar el plugin, analizar el proyecto y abrir el panel.",
+          "example": "`/plugin marketplace add Egonex-AI/Understand-Anything` y después `/plugin install understand-anything`"
+        },
+        {
+          "purpose": "Analiza el proyecto con un proceso de varios agentes y genera el grafo de archivos, funciones, clases y dependencias.",
+          "example": "`/understand`"
+        },
+        {
+          "purpose": "Muestra el grafo en un panel interactivo que se recorre en el navegador.",
+          "example": "Hacer clic en un archivo y leer su resumen en lenguaje sencillo"
+        },
+        {
+          "purpose": "Hacer preguntas sobre el código apoyándose en el grafo.",
+          "example": "Preguntar «¿Por qué archivos pasa el flujo de pago?»"
+        },
+        {
+          "purpose": "Muestra qué partes afectará un cambio.",
+          "example": "Ver los módulos afectados antes de revisar un PR"
+        },
+        {
+          "purpose": "Recorrido guiado del proyecto para quien se incorpora.",
+          "example": "Preparar un recorrido paso a paso del proyecto para un compañero nuevo"
+        },
+        {
+          "purpose": "Convierte un wiki de LLM al estilo Karpathy en un grafo de conocimiento.",
+          "example": "Descubrir las conexiones ocultas en un wiki de notas"
+        },
+        {
+          "purpose": "El grafo es un archivo JSON; una vez que se hace commit, el equipo no necesita repetir el análisis.",
+          "example": "Subir el grafo al repositorio para que el equipo lo use ya hecho"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Plugin d'agent qui transforme une base de code ou une base de connaissances en graphe de connaissances interactif, navigable et interrogeable",
+      "when": "Quand tu veux comprendre vite comment les parties du code s'articulent dans un gros projet que tu viens de rejoindre.",
+      "contents": [
+        {
+          "purpose": "Installer le plugin, faire analyser le projet et ouvrir le panneau.",
+          "example": "`/plugin marketplace add Egonex-AI/Understand-Anything` puis `/plugin install understand-anything`"
+        },
+        {
+          "purpose": "Analyse le projet avec un processus multi-agents et en sort le graphe des fichiers, fonctions, classes et dépendances.",
+          "example": "`/understand`"
+        },
+        {
+          "purpose": "Affiche le graphe dans un panneau interactif navigable depuis le navigateur.",
+          "example": "Cliquer sur un fichier et lire son résumé en langage simple"
+        },
+        {
+          "purpose": "Poser des questions sur le code à partir du graphe.",
+          "example": "Demander « Quels fichiers traversent le flux de paiement ? »"
+        },
+        {
+          "purpose": "Montre quelles parties une modification va toucher.",
+          "example": "Voir les modules touchés avant de relire une PR"
+        },
+        {
+          "purpose": "Visite guidée du projet pour les nouveaux arrivants.",
+          "example": "Préparer une visite pas à pas du projet pour un nouveau coéquipier"
+        },
+        {
+          "purpose": "Transforme un wiki LLM de style Karpathy en graphe de connaissances.",
+          "example": "Révéler les liens cachés d'un wiki de notes"
+        },
+        {
+          "purpose": "Le graphe est un fichier JSON ; une fois commité, l'équipe n'a pas à relancer l'analyse.",
+          "example": "Ajouter le graphe au dépôt pour que l'équipe l'utilise tel quel"
+        }
+      ]
+    },
+    "ar": {
+      "what": "إضافة للوكلاء تحوّل قاعدة الكود أو قاعدة المعرفة إلى رسم معرفي تفاعلي يمكن التنقل فيه والاستعلام عنه",
+      "when": "عندما تريد أن تفهم بسرعة كيف ترتبط أجزاء الكود ببعضها في مشروع كبير انضممت إليه حديثًا.",
+      "contents": [
+        {
+          "purpose": "تثبيت الإضافة وتحليل المشروع وفتح اللوحة.",
+          "example": "`/plugin marketplace add Egonex-AI/Understand-Anything` ثم `/plugin install understand-anything`"
+        },
+        {
+          "purpose": "يحلل المشروع بعملية متعددة الوكلاء ويستخرج رسمًا للملفات والدوال والأصناف والاعتماديات.",
+          "example": "`/understand`"
+        },
+        {
+          "purpose": "يعرض الرسم في لوحة تفاعلية يمكن التنقل فيها داخل المتصفح.",
+          "example": "النقر على ملف وقراءة ملخصه بلغة بسيطة"
+        },
+        {
+          "purpose": "طرح أسئلة عن الكود اعتمادًا على الرسم.",
+          "example": "سؤال: «أي الملفات يمر بها مسار الدفع؟»"
+        },
+        {
+          "purpose": "يبيّن أي الأجزاء سيتأثر بتغيير ما.",
+          "example": "رؤية الوحدات المتأثرة قبل مراجعة PR"
+        },
+        {
+          "purpose": "جولة إرشادية في المشروع للقادمين الجدد.",
+          "example": "تجهيز جولة تعريفية خطوة بخطوة لزميل جديد"
+        },
+        {
+          "purpose": "يحوّل ويكي LLM على طريقة Karpathy إلى رسم معرفي.",
+          "example": "كشف الروابط الخفية في ويكي الملاحظات"
+        },
+        {
+          "purpose": "الرسم ملف JSON؛ وعند إيداعه (commit) مرة واحدة لا يعيد الفريق التحليل.",
+          "example": "إضافة الرسم إلى المستودع ليستخدمه الفريق جاهزًا"
+        }
+      ]
+    }
+  }
+}

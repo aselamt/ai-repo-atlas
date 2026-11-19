@@ -1,0 +1,194 @@
+{
+  "repo": "dair-ai/Prompt-Engineering-Guide",
+  "category": "learning",
+  "parts": [
+    "README › Guides",
+    "guides",
+    "pages",
+    "notebooks",
+    "lecture",
+    "README › Running the guide locally"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "İstem (prompt) mühendisliği, bağlam mühendisliği, RAG ve yapay zekâ ajanları için rehberler, makaleler ve örnek defterler",
+      "when": "Bir dil modelinden daha iyi sonuç almak için istem yazma tekniklerini öğrenmek istediğinde",
+      "contents": [
+        {
+          "purpose": "Temellerden ileri tekniklere kadar rehber listesi: model ayarları, istem öğeleri, örnekler",
+          "example": "Basics of Prompting rehberiyle ilk düzenli istemini yazarsın"
+        },
+        {
+          "purpose": "Rehberlerin depodaki metin dosyaları",
+          "example": "Few-shot gibi bir tekniği çevrimdışı okursun"
+        },
+        {
+          "purpose": "promptingguide.ai web sitesinin içerik sayfaları",
+          "example": "Sitedeki bir konuyu kendi dilinde okursun"
+        },
+        {
+          "purpose": "Teknikleri kodla deneyen Jupyter defterleri",
+          "example": "pe-lecture.ipynb defterini açıp örnek istemleri çalıştırırsın"
+        },
+        {
+          "purpose": "Bir saatlik ders videosunun sunum dosyası",
+          "example": "Ekibine istem mühendisliğini anlatırken bu slaytları kullanırsın"
+        },
+        {
+          "purpose": "Rehber sitesini kendi bilgisayarında çalıştırma",
+          "example": "pnpm dev ile siteyi açıp http://localhost:3000 adresinden incelersin"
+        }
+      ]
+    },
+    "en": {
+      "what": "Guides, papers and example notebooks on prompt engineering, context engineering, RAG and AI agents",
+      "when": "When you want to learn prompt-writing techniques to get better results from a language model",
+      "contents": [
+        {
+          "purpose": "A list of guides from the basics to advanced techniques: model settings, prompt elements, examples",
+          "example": "You write your first well-structured prompt with the Basics of Prompting guide"
+        },
+        {
+          "purpose": "The text files of the guides in the repo",
+          "example": "You read a technique like few-shot offline"
+        },
+        {
+          "purpose": "The content pages of the promptingguide.ai website",
+          "example": "You read a topic from the site in your own language"
+        },
+        {
+          "purpose": "Jupyter notebooks that try the techniques in code",
+          "example": "You open the pe-lecture.ipynb notebook and run the example prompts"
+        },
+        {
+          "purpose": "The slides for the one-hour lecture video",
+          "example": "You use these slides when you explain prompt engineering to your team"
+        },
+        {
+          "purpose": "Running the guide site on your own computer",
+          "example": "You open the site with pnpm dev and browse it at http://localhost:3000"
+        }
+      ]
+    },
+    "de": {
+      "what": "Anleitungen, Artikel und Beispiel-Notebooks zu Prompt Engineering, Context Engineering, RAG und KI-Agenten",
+      "when": "Wenn du Techniken zum Schreiben von Prompts lernen willst, um bessere Ergebnisse von einem Sprachmodell zu bekommen",
+      "contents": [
+        {
+          "purpose": "Liste der Anleitungen von den Grundlagen bis zu fortgeschrittenen Techniken: Modelleinstellungen, Prompt-Elemente, Beispiele",
+          "example": "Mit der Anleitung Basics of Prompting schreibst du deinen ersten gut strukturierten Prompt"
+        },
+        {
+          "purpose": "Textdateien der Anleitungen im Repository",
+          "example": "Du liest eine Technik wie Few-Shot offline"
+        },
+        {
+          "purpose": "Inhaltsseiten der Website promptingguide.ai",
+          "example": "Du liest ein Thema der Seite in deiner eigenen Sprache"
+        },
+        {
+          "purpose": "Jupyter-Notebooks, die Techniken mit Code ausprobieren",
+          "example": "Du öffnest das Notebook pe-lecture.ipynb und führst die Beispiel-Prompts aus"
+        },
+        {
+          "purpose": "Folien zum einstündigen Vorlesungsvideo",
+          "example": "Diese Folien nutzt du, wenn du deinem Team Prompt Engineering erklärst"
+        },
+        {
+          "purpose": "Die Anleitungsseite auf dem eigenen Rechner ausführen",
+          "example": "Mit pnpm dev öffnest du die Seite und siehst sie dir unter http://localhost:3000 an"
+        }
+      ]
+    },
+    "es": {
+      "what": "Guías, artículos y cuadernos de ejemplo sobre ingeniería de prompts, ingeniería de contexto, RAG y agentes de IA",
+      "when": "Cuando quieras aprender técnicas para escribir prompts y obtener mejores resultados de un modelo de lenguaje.",
+      "contents": [
+        {
+          "purpose": "Lista de guías, de lo básico a técnicas avanzadas: ajustes del modelo, elementos del prompt, ejemplos",
+          "example": "Con la guía Basics of Prompting escribes tu primer prompt bien estructurado"
+        },
+        {
+          "purpose": "Archivos de texto de las guías dentro del repositorio",
+          "example": "Lees sin conexión una técnica como few-shot"
+        },
+        {
+          "purpose": "Páginas de contenido del sitio promptingguide.ai",
+          "example": "Lees un tema del sitio en tu propio idioma"
+        },
+        {
+          "purpose": "Cuadernos de Jupyter que prueban las técnicas con código",
+          "example": "Abres el cuaderno pe-lecture.ipynb y ejecutas los prompts de ejemplo"
+        },
+        {
+          "purpose": "Archivo de presentación del vídeo de una hora de clase",
+          "example": "Usas estas diapositivas para explicar la ingeniería de prompts a tu equipo"
+        },
+        {
+          "purpose": "Ejecutar el sitio de la guía en tu propio equipo",
+          "example": "Con pnpm dev abres el sitio y lo revisas en http://localhost:3000"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Guides, articles et notebooks d'exemples sur le prompt engineering, le context engineering, le RAG et les agents IA",
+      "when": "Quand tu veux apprendre les techniques d'écriture de prompts pour obtenir de meilleurs résultats d'un modèle de langage",
+      "contents": [
+        {
+          "purpose": "Liste de guides des bases aux techniques avancées : réglages du modèle, éléments d'un prompt, exemples",
+          "example": "Avec le guide Basics of Prompting, tu écris ton premier prompt bien structuré"
+        },
+        {
+          "purpose": "Fichiers texte des guides dans le dépôt",
+          "example": "Tu lis hors ligne une technique comme le few-shot"
+        },
+        {
+          "purpose": "Pages de contenu du site promptingguide.ai",
+          "example": "Tu lis dans ta langue un sujet du site"
+        },
+        {
+          "purpose": "Notebooks Jupyter qui testent les techniques en code",
+          "example": "Tu ouvres le notebook pe-lecture.ipynb et tu exécutes les prompts d'exemple"
+        },
+        {
+          "purpose": "Support de présentation de la vidéo de cours d'une heure",
+          "example": "Tu utilises ces slides pour présenter le prompt engineering à ton équipe"
+        },
+        {
+          "purpose": "Exécuter le site du guide sur ton propre ordinateur",
+          "example": "Avec pnpm dev, tu ouvres le site et tu le parcours à l'adresse http://localhost:3000"
+        }
+      ]
+    },
+    "ar": {
+      "what": "أدلة ومقالات ودفاتر أمثلة عن هندسة الأوامر (prompts) وهندسة السياق وRAG ووكلاء الذكاء الاصطناعي",
+      "when": "عندما تريد تعلّم تقنيات كتابة الأوامر للحصول على نتائج أفضل من نموذج لغة",
+      "contents": [
+        {
+          "purpose": "قائمة أدلة من الأساسيات إلى التقنيات المتقدمة: إعدادات النموذج وعناصر الأمر وأمثلة",
+          "example": "بدليل Basics of Prompting تكتب أول أمر منظم لك"
+        },
+        {
+          "purpose": "ملفات نصوص الأدلة داخل المستودع",
+          "example": "تقرأ تقنية مثل Few-shot دون اتصال"
+        },
+        {
+          "purpose": "صفحات محتوى موقع promptingguide.ai",
+          "example": "تقرأ موضوعًا من الموقع بلغتك"
+        },
+        {
+          "purpose": "دفاتر Jupyter تجرّب التقنيات بالكود",
+          "example": "تفتح دفتر pe-lecture.ipynb وتشغّل الأوامر النموذجية"
+        },
+        {
+          "purpose": "ملف عرض محاضرة مصوّرة مدتها ساعة",
+          "example": "تستخدم هذه الشرائح وأنت تشرح هندسة الأوامر لفريقك"
+        },
+        {
+          "purpose": "تشغيل موقع الدليل على حاسوبك",
+          "example": "بـ pnpm dev تفتح الموقع وتتصفحه على http://localhost:3000"
+        }
+      ]
+    }
+  }
+}

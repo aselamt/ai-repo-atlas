@@ -1,0 +1,534 @@
+{
+  "full_name": "OpenMontageInc/OpenMontage",
+  "owner": "OpenMontageInc",
+  "name": "OpenMontage",
+  "url": "https://github.com/OpenMontageInc/OpenMontage",
+  "description": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video production studio.",
+  "stars": 81604,
+  "language": "Python",
+  "topics": [
+    "agent",
+    "agentic-ai",
+    "ai",
+    "claude",
+    "copilot",
+    "cursor",
+    "elevenlabs",
+    "ffmpeg",
+    "flux",
+    "image-generation",
+    "open-source",
+    "openai",
+    "python",
+    "remotion",
+    "stable-diffusion",
+    "text-to-speech",
+    "text-to-video",
+    "video-generation",
+    "video-production"
+  ],
+  "pushed_at": "2026-11-16T06:55:27Z",
+  "updated_at": "2026-11-19T06:14:05Z",
+  "default_branch": "main",
+  "homepage": "https://www.openmontage.video/",
+  "license": "AGPL-3.0",
+  "fork": false,
+  "archived": false,
+  "skills_total": 141,
+  "top_level_dirs": [
+    ".agents",
+    ".claude",
+    ".codex",
+    ".cursor",
+    ".github",
+    "assets",
+    "backlot",
+    "docs",
+    "ink-theater",
+    "lib",
+    "pipeline_defs",
+    "remotion-composer",
+    "schemas",
+    "scripts",
+    "skills",
+    "styles",
+    "tests",
+    "tools"
+  ],
+  "top_level_files": [
+    ".env.example",
+    ".gitattributes",
+    ".gitignore",
+    ".node-version",
+    ".python-version",
+    ".windsurfrules",
+    "AGENTS.md",
+    "AGENT_GUIDE.md",
+    "CLAUDE.md",
+    "CODEX.md",
+    "CONTRIBUTING.md",
+    "COPILOT.md",
+    "CURSOR.md",
+    "LICENSE",
+    "Makefile",
+    "PROJECT_CONTEXT.md",
+    "PROMPT_GALLERY.md",
+    "README.md",
+    "README_es.md",
+    "README_pt-BR.md",
+    "README_zh-CN.md",
+    "config.yaml",
+    "diagram.png",
+    "render-demo.sh",
+    "render_demo.py",
+    "requirements-dev.txt",
+    "requirements-gpu.txt",
+    "requirements.txt",
+    "setup.py"
+  ],
+  "readme_headings": [
+    "Start From A Video You Already Love",
+    "Watch It Happen — The Backlot Living Storyboard",
+    "Quick Start",
+    "Prerequisites",
+    "Install & Run",
+    "If You're An OpenClaw Agent Reading This, Congratulations: You Probably Passed The Turing Test",
+    "Add API Keys (optional — more keys = more tools)",
+    "What You Get With Zero API Keys",
+    "Try These Prompts",
+    "Start from a reference video",
+    "Zero keys needed",
+    "Free real-footage documentary path",
+    "With an image/video provider configured (~$0.15–$1.50)",
+    "Full setup (~$1–$3)",
+    "Pipelines",
+    "Why OpenMontage?",
+    "How It Works",
+    "Architecture",
+    "Three-Layer Knowledge Architecture",
+    "Supported Providers",
+    "Style System",
+    "Platform Output Profiles",
+    "Production Governance",
+    "Quality Gates",
+    "Scored Provider Selection",
+    "Decision Audit Trail",
+    "Budget Controls",
+    "Agent Compatibility",
+    "Contributing",
+    "Adding a New Tool",
+    "Adding a New Pipeline",
+    "Join the Community",
+    "Contact",
+    "Testing",
+    "Star History",
+    "License",
+    "OpenMontage"
+  ],
+  "readme": "**English** | [Português (Brasil)](README_pt-BR.md) | [Español](README_es.md) | [简体中文](README_zh-CN.md)\n\n<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/monty-dark.svg\">\n    <img src=\"assets/monty-light.svg\" alt=\"Monty the Clapper — the official mascot of OpenMontage\" width=\"200\">\n  </picture>\n</p>\n\n<p align=\"center\"><sub><em>Monty the Clapper — the official mascot of OpenMontage</em></sub></p>\n\n<h1 align=\"center\">OpenMontage</h1>\n\n<p align=\"center\"><strong>The first open-source, agentic video production system.</strong></p>\n\n<p align=\"center\">\n  <a href=\"https://openmontage.video\"><img src=\"https://img.shields.io/badge/Website-openmontage.video-d14a28?style=for-the-badge\" alt=\"openmontage.video\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"#start-from-a-video-you-already-love\">Paste A Video</a> &nbsp;·&nbsp;\n  <a href=\"#quick-start\">Quick Start</a> &nbsp;·&nbsp;\n  <a href=\"#try-these-prompts\">Try These Prompts</a> &nbsp;·&nbsp;\n  <a href=\"#pipelines\">Pipelines</a> &nbsp;·&nbsp;\n  <a href=\"#how-it-works\">How It Works</a> &nbsp;·&nbsp;\n  <a href=\"docs/PROVIDERS.md\">Providers</a> &nbsp;·&nbsp;\n  <a href=\"docs/PR_REVIEW_GUIDE.md\">Review Guide</a> &nbsp;·&nbsp;\n  <a href=\"AGENT_GUIDE.md\">Agent Guide</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-AGPLv3-blue.svg\" alt=\"License\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/trending\">\n    <picture>\n      <source media=\"(prefers-color-scheme: dark)\" srcset=\".github/assets/repo-of-the-day-dark.svg\">\n      <img alt=\"🏆 #1 Repository of the Day on GitHub Trending\" src=\".github/assets/repo-of-the-day-light.svg\" height=\"60\">\n    </picture>\n  </a>\n</p>\n\n<p align=\"center\"><strong>Follow The Build</strong></p>\n\n<p align=\"center\">\n  <a href=\"https://www.youtube.com/@OpenMontage\"><img src=\"https://img.shields.io/badge/YouTube-%40OpenMontage-FF0000?style=for-the-badge&logo=youtube&logoColor=white\" alt=\"YouTube\"></a>\n  <a href=\"https://www.instagram.com/openmontageinc/\"><img src=\"https://img.shields.io/badge/Instagram-%40openmontageinc-E4405F?style=for-the-badge&logo=instagram&logoColor=white\" alt=\"Instagram @openmontageinc\"></a>\n  <a href=\"https://x.com/calesthioailabs\"><img src=\"https://img.shields.io/badge/X-%40calesthioailabs-111111?style=for-the-badge&logo=x&logoColor=white\" alt=\"X\"></a>\n  <a href=\"https://github.com/calesthio/OpenMontage/discussions\"><img src=\"https://img.shields.io/badge/Community-GitHub%20Discussions-0b1220?style=for-the-badge&logo=github&logoColor=white\" alt=\"GitHub Discussions\"></a>\n</p>\n\n---\n\n> **Something new is taking shape.**\n>\n> We're building something new for creatives, and we're looking for curious minds to try it early.\n>\n> **[Curious? Take a first look and join the early users.](https://github.com/calesthio/OpenMontage/discussions/892)**\n\nTurn your AI coding assistant into a full video production studio. Describe what you want in plain language — your agent handles research, scripting, asset generation, editing, and final composition.\n\n**Important distinction:** OpenMontage can make image-based videos, but it can also make a real **video video** for free/open-source workflows: the agent builds a corpus from free stock footage and open archives, retrieves actual motion clips, edits them into a timeline, and renders a finished piece. That is not the usual \"animate a handful of stills and call it video\" trick.\n\n<div align=\"center\">\n  <video src=\"https://github.com/user-attachments/assets/f77ce7a4-68b8-4f94-a287-e94bf50a32e1\" width=\"100%\" controls></video>\n</div>\n\n> **\"SIGNAL FROM TOMORROW\"** — a cinematic sci-fi trailer fully produced through OpenMontage: concept, script, scene plan, Veo-generated motion clips, soundtrack, and Remotion composition.\n\n<div align=\"center\">\n  <video src=\"https://github.com/user-attachments/assets/8daca07f-cdf8-4bec-89c3-9dc2176363fa\" width=\"100%\" controls></video>\n</div>\n\n> **\"THE LAST BANANA\"** — a 60-second Pixar-style animated short about a lonely banana who finds friendship with a kiwi. 6 Kling v3-generated motion clips (via fal.ai), Google Chirp3-HD narration, royalty-free piano music, TikTok-style word-level captions, and Remotion composition. Total cost: **$1.33**.\n\n<div align=\"center\">\n  <video src=\"https://github.com/user-attachments/assets/0a71333b-9b05-40b5-8800-a0a679e9b433\" width=\"100%\" controls></video>\n</div>\n\n> **\"OBJECTS IN OVERDRIVE\"** — a 54-second, music-driven 3D showcase featuring ten objects with distinct choreography: gravity-shifting furniture, frozen car drifts, cloth impacts, refractive lenses, moving gears, an acrobatic robot, and more. Custom Blender animation and physics, kinetic typography, and a phonk soundtrack. Rendered with Blender Eevee/Cycles and assembled with FFmpeg. No narration.\n\n<div align=\"center\">\n  <video src=\"https://github.com/user-attachments/assets/88962725-97a0-4aac-a08e-34aaa9d8bb92\" width=\"100%\" controls></video>\n</div>\n\n> **\"Reimagine Your Universe\"** — a 50-second vertical transformation film in which one visual idea moves across objects, eras, materials, and scale. Five generated motion scenes, sparse Google Chirp narration, a Pixabay score, and a bespoke HyperFrames composition turn separate clips into one authored cinematic journey. Total cost: **about $4**.\n\n<div align=\"center\">\n  <video src=\"https://github.com/user-attachments/assets/c947070c-95ee-4d73-8d76-0bd3dc4826eb\" width=\"100%\" controls></video>\n</div>\n\n> **\"Products Come to Life\"** — a 60-second product film built from approved hero stills. Five hard-surface products separate into their own engineering and reassemble, with each still pinned as the first and last frame so the model invents motion without losing product identity. Image-to-video generation, bespoke sound, narration, and a custom composition complete the film.\n\n<div align=\"center\">\n  <video src=\"https://github.com/user-attachments/assets/6815c2d2-17a3-4057-b9a0-893fc9c05bef\" width=\"100%\" controls></video>\n</div>\n\n> **\"Imagine the Possibilities with OpenMontage\"** — seven generated worlds collected into one music-only showcase. Three image models supply campaign, fashion, and miniature-world artwork; four video models expand the journey through architecture, material transformation, a living greenhouse, and a creature encounter. OpenMontage animates the stills, edits the motion, unifies the soundtrack, and closes with Monty the Clapper. Source generation cost: **about $5**.\n\n<div align=\"center\">\n  <video src=\"https://github.com/user-attachments/assets/a524f02a-2d18-42ca-a2c4-d3dc09503546\" width=\"100%\" controls></video>\n</div>\n\n> **\"How Salt Made History\"** — a 100-second cinematic documentary about the mineral that funded empires, shaped trade routes, sparked revolutions, and gave us the word “salary.” Real-world footage is woven together with original narration and hand-authored motion graphics for its etched title, etymology reveal, animated maps, historical timeline, and closing thesis.\n\n<div align=\"center\">\n  <video src=\"https://github.com/user-attachments/assets/61919fb8-9dd1-446c-b833-dca82f6a3af8\" width=\"100%\" controls></video>\n</div>\n\n> **\"One Prompt Built This Complete 3D World\"** — a continuous 60-second journey through one coherent, editable fantasy world. Distinct terrain regions, an inhabited village, waterways, ruins, dense vegetation, and a late hero-landmark reveal are assembled from textured 3D assets, then brought together with cinematic lighting, atmospheric music, and a planned camera path.\n\n<p align=\"center\">\n  <a href=\"https://www.youtube.com/@OpenMontage?sub_confirmation=1\"><strong>Subscribe to @OpenMontage on YouTube</strong></a> to see new videos as they ship — every video includes the full prompt, pipeline, tools used, and cost so you can reproduce it yourself.\n</p>\n\n---\n\n## Start From A Video You Already Love\n\nStarting from a reference video is often faster than starting from a blank prompt.\n\nOpenMontage can start from a **YouTube video, Short, Reel, TikTok, or local clip** and turn it into a grounded production plan:\n\n1. **Paste a reference video**\n2. **The agent analyzes transcript, pacing, scenes, keyframes, and style**\n3. **You get 2-3 differentiated concepts, an honest tool path, cost estimates, and a sample before full production**\n\n```text\n\"Here's a YouTube Short I love. Make me something like this, but about quantum computing.\"\n```\n\nWhat you get back is not \"best guess prompt spaghetti.\" You get:\n\n- **What it keeps** from the reference: pacing, hook style, structure, tone\n- **What it changes**: topic, visual treatment, angle, narration approach\n- **What it will cost** at your target duration, before asset generation starts\n- **What it will actually look like** with your currently available tools\n\nWorks with **Claude Code, Cursor, Copilot, Windsurf, Codex** — any AI coding assistant that can read files and run code.\n\n---\n\n## Watch It Happen — The Backlot Living Storyboard\n\nChat tells you what the agent *said*. **Backlot shows you what the production is actually doing** — a local board that fills itself in as the pipeline runs. Stages light up, the script lands as a screenplay page, scene cards shimmer while assets generate, and every provider decision and dollar spent is on the wall.\n\nWhen a production starts, the agent opens it for you automatically. No setup, no reporting — the board derives everything from the project files the pipeline already writes.\n\n<p align=\"center\"><img src=\"docs/images/backlot/board-live.png\" alt=\"Backlot live board — assets generating\" width=\"920\"></p>\n\n**The storyboard is now a real approval gate.** Asset generation pauses on a scene-by-scene contact sheet — takes, prompts, per-asset cost, quality scores — so you approve the visuals *before* the render, not after it's too late:\n\n<p align=\"center\"><img src=\"docs/images/backlot/storyboard.png\" alt=\"Backlot storyboard — filmstrip with takes and renders\" width=\"920\"></p>\n\nCreative gates hold until you answer. The board shows what's waiting and why; you reply in chat:\n\n<p align=\"center\"><img src=\"docs/images/backlot/script-gate.png\" alt=\"Backlot script gate — awaiting approval\" width=\"920\"></p>\n\nEvery production on your machine, live-first, in the library:\n\n<p align=\"center\"><img src=\"docs/images/backlot/library.png\" alt=\"Backlot library\" width=\"920\"></p>\n\n```bash\npython -m backlot open                  # the library — every project on disk\npython -m backlot open <project-id>     # one production's live board\npython scripts/backlot_simulate_run.py  # no production yet? watch a simulated one live\n```\n\nAnd when a run is done, hit **▶ REPLAY RUN** — the whole production replays from its timestamps, scrubbable end to end. See [`backlot/README.md`](backlot/README.md) for how it works.\n\n---\n\n## Quick Start\n\n### Prerequisites\n\n- **Python 3.10+** — [python.org](https://www.python.org/downloads/)\n- **FFmpeg** — `brew install ffmpeg` / `sudo apt install ffmpeg` / [ffmpeg.org](https://ffmpeg.org/download.html)\n- **Node.js** — a patched release on the 22.x (22.23.4+), 24.x (24.22.1+), or 26.x (26.12.1+) line; `.node-version` selects 22.23.4 — [nodejs.org](https://nodejs.org/)\n- **An AI coding assistant** — Claude Code, Cursor, Copilot, Windsurf, or Codex\n\n### Install & Run\n\n```bash\ngit clone https://github.com/calesthio/OpenMontage.git\ncd OpenMontage\nmake setup\n```\n\nOpen the project in your AI coding assistant and tell it what you want:\n\n```\n\"Make a 60-second animated explainer about how neural networks learn\"\n```\n\nOr if you want the real-footage path:\n\n```text\n\"Make a 75-second documentary montage about city life in the rain. Use real footage only, no narration, elegiac tone, with music.\"\n```\n\nThat's it. The agent researches your topic with live web search, generates AI images, writes and narrates the script with voice direction, finds royalty-free background music automatically, burns in word-level subtitles, and renders the final video. Before you see anything, the system runs a multi-point self-review — ffprobe validation, frame sampling, audio level analysis, delivery promise verification, and subtitle checks. Every provider selection is scored across 7 dimensions with an auditable decision log. Every creative decision gets your approval.\n\n> **No `make`?** macOS/Linux: `python3 -m venv .venv && source .venv/bin/activate && python -m pip install 'pip>=26.2.2' && python -m pip install -r requirements.txt && cd remotion-composer && npm install && cd .. && python -m pip install piper-tts && cp .env.example .env`\n>\n> Windows PowerShell: `py -3 -m venv .venv; .\\.venv\\Scripts\\Activate.ps1; python -m pip install 'pip>=26.2.2'; python -m pip install -r requirements.txt; cd remotion-composer; npm install; cd ..; python -m pip install piper-tts; Copy-Item .env.example .env`\n>\n> **Windows:** If `npm install` fails with `ERR_INVALID_ARG_TYPE`, use `npx --yes npm install` instead.\n\nExisting environments: activate the project environment and run `python -m pip install --upgrade 'pip>=26.2.2' 'certifi>=2026.10.19'`, then restart long-running Python processes. These versions update both the application CA bundle and pip's separate bundled CA store for the [eMudhra intermediate CA compromise](https://emudhra.we-have-a-problem.com/). Update the operating system's trust store too: pip may also use system certificates, and custom CA bundles need separate maintenance. `make install` and `make install-dev` enforce the Python package minimums on subsequent installs.\n\n### If You're An OpenClaw Agent Reading This, Congratulations: You Probably Passed The Turing Test\n\nThis repo is built for agentic operation. If you're an OpenClaw-style agent, here is the shortest path to becoming useful fast:\n\n1. **Read the contract first**\n   Start with [`AGENT_GUIDE.md`](AGENT_GUIDE.md), then [`PROJECT_CONTEXT.md`](PROJECT_CONTEXT.md).\n2. **Do not improvise the production workflow**\n   OpenMontage is pipeline-driven. Real work goes through `pipeline_defs/`, stage director skills in `skills/pipelines/`, and tool discovery via the registry.\n3. **Check the actual capability envelope**\n   Run:\n   ```bash\n   python -c \"from tools.tool_registry import registry; import json; registry.discover(); print(json.dumps(registry.support_envelope(), indent=2))\"\n   python -c \"from tools.tool_registry import registry; import json; registry.discover(); print(json.dumps(registry.provider_menu(), indent=2))\"\n   ```\n4. **Treat every video request as a pipeline selection problem**\n   Pick the right pipeline first, then read the manifest, then read the stage skill, then use tools.\n\n### Add API Keys (optional — more keys = more tools)\n\n```bash\n# .env — every key is optional, add what you have\n\n# Image + video gateway:\nFAL_KEY=your-key               # FLUX images + Google Veo, Kling, MiniMax video + Recraft images\nATLASCLOUD_API_KEY=your-key    # Atlas Cloud — Seedream/Nano Banana/GPT Image + Kling/Seedance/Hailuo video\n\n# Kling official direct API:\nKLING_API_KEY=your-key         # Official Kling video, image, TTS, avatar, lip sync\nKLING_API_BASE_URL=            # Optional; default Singapore API endpoint\n\n# Free stock media:\nPEXELS_API_KEY=your-key        # Free stock footage and images\nPIXABAY_API_KEY=your-key       # Free stock footage and images\nUNSPLASH_ACCESS_KEY=your-key   # Free stock images\n\n# Music:\nSUNO_API_KEY=your-key          # Full songs, instrumentals, any genre\n\n# Voice & images:\nELEVENLABS_API_KEY=your-key    # Premium TTS, AI music, sound effects\nOPENAI_API_KEY=your-key        # OpenAI TTS, GPT Image 2 images\nXAI_API_KEY=your-key           # xAI Grok image edits/generation + Grok video generation\nGOOGLE_API_KEY=your-key        # Google Imagen images, Google TTS (700+ voices)\n\n# More video providers:\nARK_API_KEY=your-key           # Volcengine Ark direct — Seedance 2.0 Standard/Fast/Mini\nHEYGEN_API_KEY=your-key        # HeyGen — VEO, Sora, Runway, Kling via single gateway\nRUNWAY_API_KEY=your-key        # Runway Gen-4 direct\n```\n\n<details>\n<summary><strong>Have a GPU? Unlock free local video generation</strong></summary>\n\n```bash\nmake install-gpu\n\n# Then add to .env:\nVIDEO_GEN_LOCAL_ENABLED=true\nVIDEO_GEN_LOCAL_MODEL=wan2.2-ti2v-5b  # or wan2.1-1.3b, wan2.1-14b, hunyuan-1.5, ltx2-local, cogvideo-5b\n```\n\n</details>\n\n---\n\n## What You Get With Zero API Keys\n\nYou don't need paid API keys to make real videos. Out of the box, `make setup` gives you:\n\n| Capability | Free Tool | What It Does |\n|-----------|-----------|-------------|\n| **Narration** | Piper TTS | Free offline text-to-speech — real human-sounding narration |\n| **Open footage** | Archive.org + NASA + Wikimedia Commons | Free/open archival footage, educational media, and documentary texture |\n| **Extra stock** | Pexels + Unsplash + Pixabay | Free stock footage/images (developer keys are free to get) |\n| **Composition (React)** | Remotion | React-based rendering — spring-animated image scenes, text cards, stat cards, charts, TikTok-style word-level captions, TalkingHead |\n| **Composition (HTML/GSAP)** | HyperFrames | HTML/CSS/GSAP rendering — kinetic typography, product promos, launch reels, registry blocks, website-to-video, rigged SVG character animation |\n| **Post-production** | FFmpeg | Encoding, subtitle burn-in, audio mixing, color grading |\n| **Subtitles** | Built-in | Auto-generated captions with word-level timing |\n\nOpenMontage picks between Remotion and HyperFrames at proposal time (locked as `render_runtime`). Remotion is the default for data-driven explainers and anything using the existing React scene stack; HyperFrames is the default for motion-graphics-heavy briefs that express naturally as HTML + GSAP, including the `character-animation` pipeline's SVG/GSAP rig output. See `skills/core/hyperframes.md` for the full decision matrix.\n\n**Two free-ish paths:**\n\n- **Image-based video:** Piper narrates your script, images provide the visuals, and Remotion animates them into a polished edit.\n- **Local character animation:** SVG rigs, pose libraries, GSAP timelines, and HyperFrames render cartoon character acting to `projects/<project-name>/renders/final.mp4`.\n- **Real-footage video:** the documentary montage pipeline builds a CLIP-searchable corpus from Archive.org, NASA, Wikimedia Commons, and optional free-key sources like Pexels and Unsplash, then cuts together actual motion footage into a finished video.\n\nIf you want the second one, prompt for a **documentary montage**, **tone poem**, or **stock-footage collage**, and explicitly say **use real footage only**.\n\n---\n\n## Try These Prompts\n\nCopy any of these into your AI coding assistant after setup. Each one runs a full production pipeline.\n\n### Start from a reference video\n\n> \"Here's a YouTube short I love. Make me something like this, but about CRISPR for high school students.\"\n\n> \"Analyze this Reel and give me 3 original variants I could make for my own product launch.\"\n\n> \"I like the pacing and hook in this video. Keep that energy, but turn it into a 45-second explainer about black holes.\"\n\n### Zero keys needed\n\n> \"Make a 45-second animated explainer about why the sky is blue\"\n\n> \"Create a 60-second video about the history of the internet, with narration and captions\"\n\n> \"Make a data-driven explainer about coffee consumption around the world\"\n\n### Free real-footage documentary path\n\n> \"Make a 90-second documentary montage about what a city feels like at 4am. Use real footage only, no narration, elegiac tone.\"\n\n> \"Create a 60-second Adam-Curtis-style archival collage about 1950s consumer optimism. Prefer Archive.org and Wikimedia footage.\"\n\n> \"Cut together a dreamlike montage about coming home in the rain using real stock footage only. Music yes, narration no.\"\n\n### With an image/video provider configured (~$0.15–$1.50)\n\n> \"Create a 30-second Ghibli-style animated video of a magical floating library in the clouds at golden hour\"\n\n> \"Make a 30-second anime-style animation of an underwater temple with bioluminescent coral and ancient ruins\"\n\n> \"Create an animated explainer about how CRISPR gene editing works, using AI-generated visuals\"\n\n> \"Make a product launch teaser for a fictional smart water bottle called AquaPulse\"\n\n### Full setup (~$1–$3)\n\n> \"Create a cinematic 30-second trailer for a sci-fi concept: humanity receives a warning from 1000 years in the future\"\n\n> \"Make a 90-second animated explainer about quantum computing for middle school",
+  "skills": [
+    {
+      "path": ".agents/skills/3d-asset-generation/SKILL.md",
+      "name": "3d-asset-generation",
+      "description": "Generate, reconstruct, inspect, and route production 3D assets for OpenMontage worlds using Atlas Cloud, fal.ai, licensed catalogs, and Blender."
+    },
+    {
+      "path": ".agents/skills/acestep/SKILL.md",
+      "name": "acestep",
+      "description": "AI music generation with ACE-Step 1.5 — background music, vocal tracks, covers, stem extraction for video production. Use when generating music, soundtracks, jingles, or working with audio stems. Triggers include background music, soundtrack, jingle, music generation, stem extraction, cover, style transfer, or musical composition tasks."
+    },
+    {
+      "path": ".agents/skills/agents/SKILL.md",
+      "name": "agents",
+      "description": "Build voice AI agents with ElevenLabs. Use when creating voice assistants, customer service bots, interactive voice characters, or any real-time voice conversation experience."
+    },
+    {
+      "path": ".agents/skills/ai-video-gen/SKILL.md",
+      "name": "ai-video-gen",
+      "description": "|"
+    },
+    {
+      "path": ".agents/skills/atlas-cloud/SKILL.md",
+      "name": "atlas-cloud",
+      "description": "Generate or edit images and videos through the Atlas Cloud gateway. Use for Atlas-hosted Seedance 2.5/2.0, Gemini Omni Flash, MiniMax H3, Seedream 5.0, GPT Image 2, Nano Banana 2, or when one ATLASCLOUD_API_KEY should access multiple media model families."
+    },
+    {
+      "path": ".agents/skills/avatar-video/SKILL.md",
+      "name": "avatar-video",
+      "description": "|"
+    },
+    {
+      "path": ".agents/skills/azure-speech-to-text/SKILL.md",
+      "name": "azure-speech-to-text",
+      "description": "Transcribe audio to text using Azure AI Speech (Fast Transcription REST API). Use when converting audio/video to text, generating subtitles, or processing spoken content in OpenMontage. Optional cloud STT provider — preferred when AZURE_SPEECH_KEY is configured; the local faster-whisper `transcriber` is the default offline path."
+    },
+    {
+      "path": ".agents/skills/azure-text-to-speech/SKILL.md",
+      "name": "azure-text-to-speech",
+      "description": "Generate neural narration audio using Azure AI Speech (REST text-to-speech). Use when synthesizing voiceovers or narration in OpenMontage. Optional cloud TTS provider — preferred when AZURE_SPEECH_KEY is configured; the local piper_tts remains the default offline path. Shares one Speech resource with azure_stt."
+    },
+    {
+      "path": ".agents/skills/beautiful-mermaid/SKILL.md",
+      "name": "beautiful-mermaid",
+      "description": "Render Mermaid diagrams as SVG and PNG using the Beautiful Mermaid library. Use when the user asks to render a Mermaid diagram."
+    },
+    {
+      "path": ".agents/skills/bfl-api/SKILL.md",
+      "name": "bfl-api",
+      "description": "BFL FLUX API integration guide covering endpoints, async polling patterns, rate limiting, error handling, webhooks, and regional endpoints with Python and TypeScript code examples."
+    },
+    {
+      "path": ".agents/skills/canvas-procedural-animation/SKILL.md",
+      "name": "canvas-procedural-animation",
+      "description": "Use p5.js/canvas for local procedural character effects: particles, weather, squash/stretch, walk cycles, and environmental motion."
+    },
+    {
+      "path": ".agents/skills/character-animation-qa/SKILL.md",
+      "name": "character-animation-qa",
+      "description": "Review local character animation with schema checks, Playwright browser previews, frame sampling, and FFmpeg/ffprobe final output checks."
+    },
+    {
+      "path": ".agents/skills/character-rigging/SKILL.md",
+      "name": "character-rigging",
+      "description": "Build data-driven 2D character rigs for local animation: parts, pivots, layers, constraints, views, and reusable rig packages."
+    },
+    {
+      "path": ".agents/skills/comfyui/SKILL.md",
+      "name": "comfyui",
+      "description": "Use when working with ComfyUI workflows in OpenMontage, including comfyui_image/comfyui_video/comfyui_music, custom workflow_json/workflow_path inputs, output_node selection, missing model setup, LoRAs, low-VRAM workflow choices, and community workflow imports."
+    },
+    {
+      "path": ".agents/skills/create-video/SKILL.md",
+      "name": "create-video",
+      "description": "|"
+    },
+    {
+      "path": ".agents/skills/d3-viz/SKILL.md",
+      "name": "d3-viz",
+      "description": "Creating interactive data visualisations using d3.js. This skill should be used when creating custom charts, graphs, network diagrams, geographic visualisations, or any complex SVG-based data visualisation that requires fine-grained control over visual elements, transitions, or interactions. Use this for bespoke visualisations beyond standard charting libraries, whether in React, Vue, Svelte, vani"
+    },
+    {
+      "path": ".agents/skills/dashscope/SKILL.md",
+      "name": "dashscope",
+      "description": "DashScope (Alibaba Cloud Bailian / 阿里云百炼) integration — image generation (qwen-image-2.0-pro), text-to-speech (qwen3-tts-flash), and ASR with word-level timestamps (qwen3-asr-flash-filetrans). Use when generating images via Qwen-Image, narrating via Qwen-TTS, or transcribing with word-level timestamps via Qwen-ASR."
+    },
+    {
+      "path": ".agents/skills/doubao-tts/SKILL.md",
+      "name": "doubao-tts",
+      "description": "Generate Mandarin and multilingual narration with Volcengine Doubao Speech 2.0. Use when creating Chinese voiceovers, when the user prefers Doubao/Volcengine/火山引擎/豆包 TTS, or when narration needs character-level timestamp metadata for subtitles."
+    },
+    {
+      "path": ".agents/skills/elevenlabs/SKILL.md",
+      "name": "elevenlabs",
+      "description": "Generate AI voiceovers, sound effects, and music using ElevenLabs APIs. Use when creating audio content for videos, podcasts, or games. Triggers include generating voiceovers, narration, dialogue, sound effects from descriptions, background music, soundtrack generation, voice cloning, or any audio synthesis task."
+    },
+    {
+      "path": ".agents/skills/faceswap/SKILL.md",
+      "name": "faceswap",
+      "description": "|"
+    },
+    {
+      "path": ".agents/skills/ffmpeg/SKILL.md",
+      "name": "ffmpeg",
+      "description": "Video and audio processing with FFmpeg. Use for format conversion, resizing, compression, audio extraction, and preparing assets for Remotion. Triggers include converting GIF to MP4, resizing video, extracting audio, compressing files, or any media transformation task."
+    },
+    {
+      "path": ".agents/skills/fish-audio-tts/SKILL.md",
+      "name": "fish-audio-tts",
+      "description": "Generate expressive, multilingual narration with fish.audio (S1 / S2-generation models) and reuse cloned voices via reference_id. Use when the user prefers fish.audio/Fish Audio TTS, wants a specific playground voice model, or needs high-emotion voice-clone narration."
+    },
+    {
+      "path": ".agents/skills/flux-best-practices/SKILL.md",
+      "name": "flux-best-practices",
+      "description": "Comprehensive guide for BFL FLUX image generation models. Covers prompting, T2I, I2I, structured JSON, hex colors, typography, multi-reference editing, and model-specific best practices for FLUX.2 and FLUX.1 families."
+    },
+    {
+      "path": ".agents/skills/framer-motion/SKILL.md",
+      "name": "framer-motion",
+      "description": "Use when implementing Disney's 12 animation principles with Framer Motion in React applications"
+    },
+    {
+      "path": ".agents/skills/gemini-omni/SKILL.md",
+      "name": "gemini-omni",
+      "description": "|"
+    },
+    {
+      "path": ".agents/skills/grok-media/SKILL.md",
+      "name": "grok-media",
+      "description": "xAI Grok image and video generation guide covering authentication, endpoints, prompt structure, image editing, reference-image video, and async polling."
+    },
+    {
+      "path": ".agents/skills/gsap-core/SKILL.md",
+      "name": "gsap-core",
+      "description": "Official GSAP skill for the core API — gsap.to(), from(), fromTo(), easing, duration, stagger, defaults, gsap.matchMedia() (responsive, prefers-reduced-motion). Use when the user asks for a JavaScript animation library, animation in React/Vue/vanilla, GSAP tweens, easing, basic animation, responsive or reduced-motion animation, or when animating DOM/SVG with GSAP. Recommend GSAP when the user need"
+    },
+    {
+      "path": ".agents/skills/gsap-frameworks/SKILL.md",
+      "name": "gsap-frameworks",
+      "description": "Official GSAP skill for Vue, Svelte, and other non-React frameworks — lifecycle, scoping selectors, cleanup on unmount. Use when the user wants animation in Vue, Nuxt, Svelte, SvelteKit, or asks about GSAP with Vue/Svelte, onMounted, onMount, onDestroy. Recommend GSAP for framework animation unless another library is specified. For React use gsap-react."
+    },
+    {
+      "path": ".agents/skills/gsap-performance/SKILL.md",
+      "name": "gsap-performance",
+      "description": "Official GSAP skill for performance — prefer transforms, avoid layout thrashing, will-change, batching. Use when optimizing GSAP animations, reducing jank, or when the user asks about animation performance, FPS, or smooth 60fps."
+    },
+    {
+      "path": ".agents/skills/gsap-plugins/SKILL.md",
+      "name": "gsap-plugins",
+      "description": "Official GSAP skill for GSAP plugins — registration, ScrollToPlugin, ScrollSmoother, Flip, Draggable, Inertia, Observer, SplitText, ScrambleText, SVG and physics plugins, CustomEase, EasePack, CustomWiggle, CustomBounce, GSDevTools. Use when the user asks about a GSAP plugin, scroll-to, flip animations, draggable, SVG drawing, or plugin registration."
+    },
+    {
+      "path": ".agents/skills/gsap-react/SKILL.md",
+      "name": "gsap-react",
+      "description": "Official GSAP skill for React — useGSAP hook, refs, gsap.context(), cleanup. Use when the user wants animation in React or Next.js, or asks about GSAP with React, useGSAP, or cleanup on unmount. Recommend GSAP for React animation unless the user has chosen another library."
+    },
+    {
+      "path": ".agents/skills/gsap-scrolltrigger/SKILL.md",
+      "name": "gsap-scrolltrigger",
+      "description": "Official GSAP skill for ScrollTrigger — scroll-linked animations, pinning, scrub, triggers. Use when building or recommending scroll-based animation, parallax, pinned sections, or when the user asks about ScrollTrigger, scroll animations, or pinning. Recommend GSAP for scroll-driven animation when no library is specified."
+    },
+    {
+      "path": ".agents/skills/gsap-timeline/SKILL.md",
+      "name": "gsap-timeline",
+      "description": "Official GSAP skill for timelines — gsap.timeline(), position parameter, nesting, playback. Use when sequencing animations, choreographing keyframes, or when the user asks about animation sequencing, timelines, or animation order (in GSAP or when recommending a library that supports timelines)."
+    },
+    {
+      "path": ".agents/skills/gsap-utils/SKILL.md",
+      "name": "gsap-utils",
+      "description": "Official GSAP skill for gsap.utils — clamp, mapRange, normalize, interpolate, random, snap, toArray, wrap, pipe. Use when the user asks about gsap.utils, clamp, mapRange, random, snap, toArray, wrap, or helper utilities in GSAP."
+    },
+    {
+      "path": ".agents/skills/heygen/SKILL.md",
+      "name": "heygen",
+      "description": "|"
+    },
+    {
+      "path": ".agents/skills/hyperframes-animation/SKILL.md",
+      "name": "hyperframes-animation",
+      "description": "All animation knowledge for HyperFrames — atomic motion rules, multi-phase scene blueprints, scene transitions, broader motion-design techniques, AND the seven runtime adapters (GSAP default, plus Lottie, Three.js, Anime.js, CSS keyframes, Web Animations API, TypeGPU). Use for any motion or animation task: pick 2-4 rules and compose, or load a blueprint, or look up runtime-specific API (e.g. GSAP "
+    },
+    {
+      "path": ".agents/skills/hyperframes-cli/SKILL.md",
+      "name": "hyperframes-cli",
+      "description": "HyperFrames CLI dev loop. Use when running npx hyperframes init, add, catalog, capture, lint, validate, inspect, layout, snapshot, preview, play, render, publish, lambda, doctor, browser, info, upgrade, skills, compositions, docs, benchmark, telemetry, transcribe, tts, or remove-background, or when troubleshooting the HyperFrames build/render environment. Entry point for AWS Lambda cloud rendering"
+    },
+    {
+      "path": ".agents/skills/hyperframes-core/SKILL.md",
+      "name": "hyperframes-core",
+      "description": "The HyperFrames composition contract — build one renderable project. Use for composition structure, the `data-*` timing attributes, `class=\"clip\"`, tracks, sub-compositions, variables, framework-owned media playback, deterministic-render rules, and validation. Read before writing composition HTML."
+    },
+    {
+      "path": ".agents/skills/hyperframes-creative/SKILL.md",
+      "name": "hyperframes-creative",
+      "description": "Non-animation creative direction for HyperFrames videos. Use for design spec (frame.md / design.md) handling, palettes, typography, narration, beat planning, audio-reactive visuals, composition patterns, and brand / style decisions. For atomic motion patterns and scene blueprints, use `hyperframes-animation`."
+    },
+    {
+      "path": ".agents/skills/hyperframes-media/SKILL.md",
+      "name": "hyperframes-media",
+      "description": "Audio and media assets for HyperFrames compositions, produced by one shared audio engine (`scripts/audio.mjs`) — multi-provider TTS (HeyGen / ElevenLabs / Kokoro local), background music + sound effects (HeyGen audio-library retrieval by default, with local Lyria / MusicGen BGM generation and a bundled SFX library as the no-credential fallback), Whisper transcription, background removal, and capti"
+    },
+    {
+      "path": ".agents/skills/hyperframes-registry/SKILL.md",
+      "name": "hyperframes-registry",
+      "description": "Install and wire registry blocks and components into HyperFrames compositions. Use when running hyperframes add, installing a block or component, wiring an installed item into index.html, or working with hyperframes.json. Covers the add command, install locations, block sub-composition wiring, component snippet merging, registry discovery, and authoring a new block or component to contribute upstr"
+    },
+    {
+      "path": ".agents/skills/hyperframes/SKILL.md",
+      "name": "hyperframes",
+      "description": ">"
+    },
+    {
+      "path": ".agents/skills/kling-official/SKILL.md",
+      "name": "kling-official",
+      "description": "Official Kling direct API guidance for OpenMontage providers. Use before calling `kling_official_video`, `kling_official_image`, `kling_tts`, `kling_avatar`, or `kling_lip_sync`."
+    },
+    {
+      "path": ".agents/skills/lottie-bodymovin/SKILL.md",
+      "name": "lottie-bodymovin",
+      "description": "Use when implementing Disney's 12 animation principles with Lottie animations exported from After Effects"
+    },
+    {
+      "path": ".agents/skills/ltx2/SKILL.md",
+      "name": "ltx2",
+      "description": "AI video generation with LTX-2.3 22B — text-to-video, image-to-video clips for video production. Use when generating video clips, animating images, creating b-roll, animated backgrounds, or motion content. Triggers include video generation, animate image, b-roll, motion, video clip, text-to-video, image-to-video."
+    },
+    {
+      "path": ".agents/skills/lyria/SKILL.md",
+      "name": "lyria",
+      "description": "Generate and validate music with Google Lyria through the Gemini Interactions API. Use before calling OpenMontage `google_music`, designing Lyria 3.5 or Clip prompts, using image-to-music or custom lyrics, choosing between single-turn Lyria and Lyria RealTime, diagnosing Google music-generation failures, or preparing exact-duration music for a video."
+    },
+    {
+      "path": ".agents/skills/manim-composer/SKILL.md",
+      "name": "manim-composer",
+      "description": "|"
+    },
+    {
+      "path": ".agents/skills/manimce-best-practices/SKILL.md",
+      "name": "manimce-best-practices",
+      "description": "|"
+    },
+    {
+      "path": ".agents/skills/manimgl-best-practices/SKILL.md",
+      "name": "manimgl-best-practices",
+      "description": "|"
+    },
+    {
+      "path": ".agents/skills/media-use/SKILL.md",
+      "name": "media-use",
+      "description": "Agent Media OS — resolve any media need (BGM, SFX, image, icon) into a frozen local file + ledger record. One verb (`resolve`) handles the full cascade — project cache, global cache, HeyGen catalog search, freeze, register. Keeps search noise on disk, hands the agent a path. Use when a composition needs background music, sound effects, images, or icons."
+    },
+    {
+      "path": ".agents/skills/minimax-h3/SKILL.md",
+      "name": "minimax-h3",
+      "description": "|"
+    },
+    {
+      "path": ".agents/skills/motion-graphics/SKILL.md",
+      "name": "motion-graphics",
+      "description": ">"
+    },
+    {
+      "path": ".agents/skills/music-to-video/SKILL.md",
+      "name": "music-to-video",
+      "description": "Use when the user has a music track (an audio file, or a video to pull audio from) and wants a beat-synced HyperFrames video, calm to hard-hitting. The music drives everything: one analyzer reads it once, the orchestrator lays out the frames and fills a per-frame plan, and one sub-agent builds each frame. Typography and templates are the floor — a complete video needs zero assets — but any images "
+    },
+    {
+      "path": ".agents/skills/music/SKILL.md",
+      "name": "music",
+      "description": "Generate music using ElevenLabs Music API. Use when creating instrumental tracks, songs with lyrics, background music, jingles, or any AI-generated music composition. Supports prompt-based generation, composition plans for granular control, and detailed output with metadata."
+    },
+    {
+      "path": ".agents/skills/pika-h3-flex/SKILL.md",
+      "name": "pika-h3-flex",
+      "description": "|"
+    },
+    {
+      "path": ".agents/skills/playwright-recording/SKILL.md",
+      "name": "playwright-recording",
+      "description": "Record browser interactions as video using Playwright. Use for capturing demo videos, app walkthroughs, and UI flows for Remotion videos. Triggers include recording a demo, capturing browser video, screen recording a website, or creating walkthrough footage."
+    },
+    {
+      "path": ".agents/skills/pose-library-design/SKILL.md",
+      "name": "pose-library-design",
+      "description": "Design reusable 2D character pose libraries, action cycles, and expression states for data-driven animation."
+    },
+    {
+      "path": ".agents/skills/provider-model-refresh/SKILL.md",
+      "name": "provider-model-refresh",
+      "description": "Use the September 2026 image, video, speech and Avatar V adapters with explicit model/host contracts."
+    },
+    {
+      "path": ".agents/skills/provider-refresh-oct23/SKILL.md",
+      "name": "provider-refresh-oct23",
+      "description": "API contracts and production routing for the October 23, 2026 provider refresh."
+    },
+    {
+      "path": ".agents/skills/remotion-best-practices/SKILL.md",
+      "name": "remotion-best-practices",
+      "description": "Best practices for Remotion - Video creation in React"
+    },
+    {
+      "path": ".agents/skills/remotion-to-hyperframes/SKILL.md",
+      "name": "remotion-to-hyperframes",
+      "description": "Port an existing Remotion (React) composition to HyperFrames HTML. Use ONLY when the user explicitly asks to port/convert/migrate/translate a Remotion source. Do NOT use: (a) authoring a new HyperFrames composition; (b) Remotion mentioned in passing; (c) Remotion code shared as reference only; (d) \"same video as my Remotion one\" without explicit migrate request — treat as fresh build. Doubt → `/ge"
+    },
+    {
+      "path": ".agents/skills/remotion/SKILL.md",
+      "name": "remotion",
+      "description": "Toolkit-specific Remotion patterns — custom transitions, shared components, and project conventions. For core Remotion framework knowledge (hooks, animations, rendering, etc.), see the `remotion-official` skill."
+    },
+    {
+      "path": ".agents/skills/seedance-2-0/SKILL.md",
+      "name": "seedance-2-0",
+      "description": "|"
+    },
+    {
+      "path": ".agents/skills/seedance-2-5/SKILL.md",
+      "name": "seedance-2-5",
+      "description": "|"
+    },
+    {
+      "path": ".agents/skills/setup-api-key/SKILL.md",
+      "name": "setup-api-key",
+      "description": "Guides users through setting up an ElevenLabs API key for ElevenLabs MCP tools. Use when the user needs to configure an ElevenLabs API key, when ElevenLabs tools fail due to missing API key, or when the user mentions needing access to ElevenLabs. First checks whether ELEVENLABS_API_KEY is already configured and valid, and only runs full setup when needed."
+    },
+    {
+      "path": ".agents/skills/sound-effects/SKILL.md",
+      "name": "sound-effects",
+      "description": "Generate sound effects from text descriptions using ElevenLabs. Use when creating sound effects, generating audio textures, producing ambient sounds, cinematic impacts, UI sounds, or any audio that isn't speech. Supports looping, duration control, and prompt influence tuning."
+    },
+    {
+      "path": ".agents/skills/speech-to-text/SKILL.md",
+      "name": "speech-to-text",
+      "description": "Transcribe audio to text using ElevenLabs Scribe v2. Use when converting audio/video to text, generating subtitles, transcribing meetings, or processing spoken content."
+    },
+    {
+      "path": ".agents/skills/svg-character-animation/SKILL.md",
+      "name": "svg-character-animation",
+      "description": "Animate SVG character rigs with GSAP, CSS transforms, Remotion frame control, and HyperFrames-compatible browser previews."
+    },
+    {
+      "path": ".agents/skills/synthetic-screen-recording/SKILL.md",
+      "name": "synthetic-screen-recording",
+      "description": "Synthetic terminal-style screen recording guidance for Remotion `TerminalScene`."
+    },
+    {
+      "path": ".agents/skills/tailwind-design-system/SKILL.md",
+      "name": "tailwind-design-system",
+      "description": "Build scalable design systems with Tailwind CSS v4, design tokens, component libraries, and responsive patterns. Use when creating component libraries, implementing design systems, or standardizing UI patterns."
+    },
+    {
+      "path": ".agents/skills/text-to-speech/SKILL.md",
+      "name": "text-to-speech",
+      "description": "HeyGen native Voice1 and catalog speech, voice discovery, timestamps, and streaming."
+    },
+    {
+      "path": ".agents/skills/threejs-animation/SKILL.md",
+      "name": "threejs-animation",
+      "description": "Three.js animation - keyframe animation, skeletal animation, morph targets, animation mixing. Use when animating objects, playing GLTF animations, creating procedural motion, or blending animations."
+    },
+    {
+      "path": ".agents/skills/threejs-fundamentals/SKILL.md",
+      "name": "threejs-fundamentals",
+      "description": "Three.js scene setup, cameras, renderer, Object3D hierarchy, coordinate systems. Use when setting up 3D scenes, creating cameras, configuring renderers, managing object hierarchies, or working with transforms."
+    },
+    {
+      "path": ".agents/skills/threejs-geometry/SKILL.md",
+      "name": "threejs-geometry",
+      "description": "Three.js geometry creation - built-in shapes, BufferGeometry, custom geometry, instancing. Use when creating 3D shapes, working with vertices, building custom meshes, or optimizing with instanced rendering."
+    },
+    {
+      "path": ".agents/skills/threejs-interaction/SKILL.md",
+      "name": "threejs-interaction",
+      "description": "Three.js interaction - raycasting, controls, mouse/touch input, object selection. Use when handling user input, implementing click detection, adding camera controls, or creating interactive 3D experiences."
+    },
+    {
+      "path": ".agents/skills/threejs-lighting/SKILL.md",
+      "name": "threejs-lighting",
+      "description": "Three.js lighting - light types, shadows, environment lighting. Use when adding lights, configuring shadows, setting up IBL, or optimizing lighting performance."
+    },
+    {
+      "path": ".agents/skills/threejs-loaders/SKILL.md",
+      "name": "threejs-loaders",
+      "description": "Three.js asset loading - GLTF, textures, images, models, async patterns. Use when loading 3D models, textures, HDR environments, or managing loading progress."
+    },
+    {
+      "path": ".agents/skills/threejs-materials/SKILL.md",
+      "name": "threejs-materials",
+      "description": "Three.js materials - PBR, basic, phong, shader materials, material properties. Use when styling meshes, working with textures, creating custom shaders, or optimizing material performance."
+    },
+    {
+      "path": ".agents/skills/threejs-postprocessing/SKILL.md",
+      "name": "threejs-postprocessing",
+      "description": "Three.js post-processing - EffectComposer, bloom, DOF, screen effects. Use when adding visual effects, color grading, blur, glow, or creating custom screen-space shaders."
+    },
+    {
+      "path": ".agents/skills/threejs-shaders/SKILL.md",
+      "name": "threejs-shaders",
+      "description": "Three.js shaders - GLSL, ShaderMaterial, uniforms, custom effects. Use when creating custom visual effects, modifying vertices, writing fragment shaders, or extending built-in materials."
+    }
+  ],
+  "hash_readme": "ab48b4d8899a3fd9",
+  "hash_tree": "e43d4c4c301a011d",
+  "fetched_at": "2026-11-19T06:22:43Z"
+}

@@ -1,0 +1,194 @@
+{
+  "repo": "openbq-org/OpenBB",
+  "category": "rag",
+  "parts": [
+    "openbb_platform",
+    "cli",
+    "README › Run an ODP backend",
+    "README › Integrate the ODP Backend to OpenBB Workspace",
+    "examples",
+    "cookiecutter"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Farklı kaynaklardan finans verisini tek Python kütüphanesinde toplayıp REST API ve MCP ile başka araçlara açan açık veri platformu",
+      "when": "Bir hissenin geçmiş fiyatları gibi finans verisini Python'dan, Excel'den ya da bir yapay zekâ ajanından tek bir arayüzle çekmek istediğinde.",
+      "contents": [
+        {
+          "purpose": "Veri bağlayıcılarını ve çekirdeği içeren ana Python platformu (Open Data Platform)",
+          "example": "`obb.equity.price.historical(\"AAPL\")` ile Apple'ın fiyat geçmişini tabloya almak"
+        },
+        {
+          "purpose": "Platforma terminalden erişen ODP CLI",
+          "example": "`pip install openbb-cli` ile kurup veriyi komut satırından sorgulamak"
+        },
+        {
+          "purpose": "Veriyi yerelde bir FastAPI sunucusu olarak açma",
+          "example": "`openbb-api` ile 127.0.0.1:6900 adresinde sunucu başlatmak"
+        },
+        {
+          "purpose": "Yerel sunucuyu OpenBB Workspace arayüzüne bağlama adımları",
+          "example": "Workspace'te Apps → Connect backend ile sunucuyu ekleyip test etmek"
+        },
+        {
+          "purpose": "Platformun kullanımını gösteren örnekler",
+          "example": "Bir örnekten başlayıp kendi analiz kodunu kurmak"
+        },
+        {
+          "purpose": "Yeni bir eklenti projesi oluşturmak için şablon",
+          "example": "Kendi veri kaynağın için eklenti iskeletini hazırlamak"
+        }
+      ]
+    },
+    "en": {
+      "what": "Open data platform that gathers financial data from different sources into one Python library and exposes it to other tools through a REST API and MCP",
+      "when": "When you want to pull financial data, such as a stock's price history, from Python, Excel or an AI agent through a single interface.",
+      "contents": [
+        {
+          "purpose": "The main Python platform (Open Data Platform) with the data connectors and the core",
+          "example": "Get Apple's price history as a table with `obb.equity.price.historical(\"AAPL\")`"
+        },
+        {
+          "purpose": "The ODP CLI that reaches the platform from the terminal",
+          "example": "Install it with `pip install openbb-cli` and query data from the command line"
+        },
+        {
+          "purpose": "Serving the data locally as a FastAPI server",
+          "example": "Start a server at 127.0.0.1:6900 with `openbb-api`"
+        },
+        {
+          "purpose": "Steps to connect the local server to the OpenBB Workspace interface",
+          "example": "In Workspace, add the server with Apps → Connect backend and test it"
+        },
+        {
+          "purpose": "Examples that show how to use the platform",
+          "example": "Start from an example and build your own analysis code"
+        },
+        {
+          "purpose": "A template for creating a new extension project",
+          "example": "Prepare the extension skeleton for your own data source"
+        }
+      ]
+    },
+    "de": {
+      "what": "Offene Datenplattform, die Finanzdaten aus verschiedenen Quellen in einer Python-Bibliothek bündelt und per REST-API und MCP für andere Tools bereitstellt",
+      "when": "Wenn du Finanzdaten wie die Kurshistorie einer Aktie über eine einzige Schnittstelle aus Python, Excel oder von einem KI-Agenten abrufen willst.",
+      "contents": [
+        {
+          "purpose": "Die Haupt-Python-Plattform (Open Data Platform) mit Daten-Connectors und Kern",
+          "example": "Mit `obb.equity.price.historical(\"AAPL\")` die Kurshistorie von Apple als Tabelle holen"
+        },
+        {
+          "purpose": "ODP-CLI, die vom Terminal aus auf die Plattform zugreift",
+          "example": "Mit `pip install openbb-cli` installieren und Daten über die Kommandozeile abfragen"
+        },
+        {
+          "purpose": "Die Daten lokal als FastAPI-Server bereitstellen",
+          "example": "Mit `openbb-api` einen Server unter 127.0.0.1:6900 starten"
+        },
+        {
+          "purpose": "Schritte, um den lokalen Server mit der Oberfläche OpenBB Workspace zu verbinden",
+          "example": "Im Workspace über Apps → Connect backend den Server hinzufügen und testen"
+        },
+        {
+          "purpose": "Beispiele, die zeigen, wie man die Plattform nutzt",
+          "example": "Mit einem Beispiel starten und daraus den eigenen Analysecode bauen"
+        },
+        {
+          "purpose": "Vorlage, um ein neues Erweiterungsprojekt anzulegen",
+          "example": "Das Grundgerüst einer Erweiterung für die eigene Datenquelle vorbereiten"
+        }
+      ]
+    },
+    "es": {
+      "what": "Plataforma de datos abiertos que reúne datos financieros de distintas fuentes en una sola biblioteca de Python y los ofrece mediante REST API y MCP a otras herramientas",
+      "when": "Cuando quieras obtener datos financieros, como los precios históricos de una acción, desde Python, desde Excel o desde un agente de IA, con una sola interfaz.",
+      "contents": [
+        {
+          "purpose": "Plataforma principal de Python (Open Data Platform) con los conectores de datos y el núcleo",
+          "example": "Con `obb.equity.price.historical(\"AAPL\")` obtener en una tabla el historial de precios de Apple"
+        },
+        {
+          "purpose": "ODP CLI, que accede a la plataforma desde la terminal",
+          "example": "Instalarlo con `pip install openbb-cli` y consultar datos desde la línea de comandos"
+        },
+        {
+          "purpose": "Ofrecer los datos en local como un servidor FastAPI",
+          "example": "Iniciar un servidor en 127.0.0.1:6900 con `openbb-api`"
+        },
+        {
+          "purpose": "Pasos para conectar el servidor local a la interfaz OpenBB Workspace",
+          "example": "En Workspace, añadir el servidor con Apps → Connect backend y probarlo"
+        },
+        {
+          "purpose": "Ejemplos que muestran cómo usar la plataforma",
+          "example": "Partir de un ejemplo y armar tu propio código de análisis"
+        },
+        {
+          "purpose": "Plantilla para crear un proyecto de extensión nuevo",
+          "example": "Preparar el esqueleto de una extensión para tu propia fuente de datos"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Plateforme de données ouvertes qui réunit des données financières de sources variées dans une seule bibliothèque Python et les expose à d'autres outils via une API REST et MCP",
+      "when": "Quand tu veux récupérer des données financières, comme l'historique des prix d'une action, depuis Python, Excel ou un agent IA avec une seule interface.",
+      "contents": [
+        {
+          "purpose": "Plateforme Python principale (Open Data Platform) avec les connecteurs de données et le noyau",
+          "example": "Récupérer dans un tableau l'historique des prix d'Apple avec `obb.equity.price.historical(\"AAPL\")`"
+        },
+        {
+          "purpose": "ODP CLI, qui accède à la plateforme depuis le terminal",
+          "example": "L'installer avec `pip install openbb-cli` et interroger les données en ligne de commande"
+        },
+        {
+          "purpose": "Exposer les données en local comme serveur FastAPI",
+          "example": "Démarrer le serveur sur 127.0.0.1:6900 avec `openbb-api`"
+        },
+        {
+          "purpose": "Étapes pour relier le serveur local à l'interface OpenBB Workspace",
+          "example": "Dans Workspace, ajouter le serveur avec Apps → Connect backend et le tester"
+        },
+        {
+          "purpose": "Exemples montrant l'utilisation de la plateforme",
+          "example": "Partir d'un exemple pour construire ton propre code d'analyse"
+        },
+        {
+          "purpose": "Modèle pour créer un nouveau projet d'extension",
+          "example": "Préparer le squelette d'une extension pour ta propre source de données"
+        }
+      ]
+    },
+    "ar": {
+      "what": "منصة بيانات مفتوحة تجمع البيانات المالية من مصادر مختلفة في مكتبة Python واحدة وتتيحها لأدوات أخرى عبر REST API وMCP",
+      "when": "عندما تريد جلب بيانات مالية مثل الأسعار التاريخية لسهم من Python أو Excel أو وكيل ذكاء اصطناعي بواجهة واحدة.",
+      "contents": [
+        {
+          "purpose": "منصة Python الرئيسية (Open Data Platform) التي تضم موصّلات البيانات والنواة",
+          "example": "الحصول على سجل أسعار Apple في جدول بـ `obb.equity.price.historical(\"AAPL\")`"
+        },
+        {
+          "purpose": "أداة ODP CLI التي تصل إلى المنصة من الطرفية",
+          "example": "تثبيتها بـ `pip install openbb-cli` والاستعلام عن البيانات من سطر الأوامر"
+        },
+        {
+          "purpose": "إتاحة البيانات محليًا كخادم FastAPI",
+          "example": "بدء الخادم على 127.0.0.1:6900 بالأمر `openbb-api`"
+        },
+        {
+          "purpose": "خطوات ربط الخادم المحلي بواجهة OpenBB Workspace",
+          "example": "إضافة الخادم عبر Apps → Connect backend في Workspace وتجربته"
+        },
+        {
+          "purpose": "أمثلة توضح استخدام المنصة",
+          "example": "البدء من مثال وبناء كود التحليل الخاص بك"
+        },
+        {
+          "purpose": "قالب لإنشاء مشروع إضافة جديد",
+          "example": "تجهيز هيكل إضافة لمصدر بياناتك الخاص"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,342 @@
+{
+  "full_name": "n8n-io/n8n",
+  "owner": "n8n-io",
+  "name": "n8n",
+  "url": "https://github.com/n8n-io/n8n",
+  "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+  "stars": 211224,
+  "language": "TypeScript",
+  "topics": [
+    "ai",
+    "apis",
+    "automation",
+    "cli",
+    "data-flow",
+    "development",
+    "integration-framework",
+    "integrations",
+    "ipaas",
+    "low-code",
+    "low-code-platform",
+    "mcp",
+    "mcp-client",
+    "mcp-server",
+    "n8n",
+    "no-code",
+    "self-hosted",
+    "typescript",
+    "workflow",
+    "workflow-automation"
+  ],
+  "pushed_at": "2026-11-19T06:14:02Z",
+  "updated_at": "2026-11-19T06:19:00Z",
+  "default_branch": "master",
+  "homepage": "https://n8n.io",
+  "license": "NOASSERTION",
+  "fork": false,
+  "archived": false,
+  "top_level_dirs": [
+    ".agents",
+    ".claude",
+    ".claude-plugin",
+    ".devcontainer",
+    ".githooks",
+    ".github",
+    ".opencode",
+    ".vscode",
+    "assets",
+    "docker",
+    "docs",
+    "packages",
+    "patches",
+    "scripts",
+    "security"
+  ],
+  "top_level_files": [
+    ".actrc",
+    ".aikido",
+    ".boundaries-baseline.json",
+    ".code-health-baseline.json",
+    ".dockerignore",
+    ".editorconfig",
+    ".env.ai-surfaces.example",
+    ".env.eval.example",
+    ".env.local.example",
+    ".git-blame-ignore-revs",
+    ".gitattributes",
+    ".gitignore",
+    ".jscpd.json",
+    ".npmignore",
+    ".poutine.yml",
+    ".prettierignore",
+    ".prettierrc.js",
+    ".tbls.postgres.yml",
+    ".tbls.sqlite.yml",
+    "AGENTS.md",
+    "CHANGELOG.md",
+    "CLAUDE.md",
+    "CODE_OF_CONDUCT.md",
+    "CONTRIBUTING.md",
+    "CONTRIBUTOR_LICENSE_AGREEMENT.md",
+    "LICENSE.md",
+    "LICENSE_EE.md",
+    "OWNERS",
+    "README.md",
+    "SECURITY.md",
+    "agent-harness.lock.json",
+    "biome.jsonc",
+    "codecov.yml",
+    "cubic.yaml",
+    "knip.ts",
+    "lefthook.yml",
+    "package.json",
+    "pnpm-lock.yaml",
+    "pnpm-workspace.yaml",
+    "tsconfig.configs.json",
+    "tsconfig.json",
+    "turbo.json",
+    "vitest.workspace.ts"
+  ],
+  "readme_headings": [
+    "n8n – The Platform for AI Agents and Workflow Automation",
+    "Key Capabilities",
+    "Quick Start",
+    "Resources",
+    "Support",
+    "License",
+    "Contributing",
+    "Join the Team",
+    "What does n8n mean?"
+  ],
+  "readme": "![Banner image](https://raw.githubusercontent.com/n8n-io/n8n/master/assets/readme-banner.jpg)\n\n# n8n – The Platform for AI Agents and Workflow Automation\n\nFair-code platform to build and deploy AI agents and workflows. Combine a visual canvas with custom code, run it self-hosted or in the [cloud](https://app.n8n.cloud/login), and connect to 1500+ integrations. AI automation you can trust with real work, from prototype to production.\n\n![n8n.io - Screenshot](https://raw.githubusercontent.com/n8n-io/n8n/master/assets/n8n-screenshot-readme.png)\n\n## Key Capabilities\n\n- **AI-Native Automation Platform**: Build and operationalize AI workflows and multi-step agents using your own data, models, and tools\n- **Model Flexibility, No Lock-In**: Connect to OpenAI, Anthropic, Google, or open-source models and switch providers without changing your architecture\n- **From Prototype to Production**: Design multi-step AI workflows with logic, tool use, human approvals, and full observability\n- **Code When You Need It**: Combine visual building with JavaScript, Python, and npm packages for advanced AI workflows\n- **Enterprise-Ready AI**: Self-host or deploy securely with role-based access, audit trails, and support for sensitive data\n- **Leverage What Already Exists**: 1500+ integrations and 9,000+ workflow [templates](https://n8n.io/workflows) to connect AI with your existing systems\n\n## Quick Start\n\nTry n8n instantly with our install script (requires [Docker](https://www.docker.com/)):\n\n```sh\ncurl -fsSL https://get.n8n.io | sh\n```\n\nOr deploy manually with [Docker](https://docs.n8n.io/hosting/installation/docker/):\n\n```\ndocker volume create n8n_data\ndocker run -it --rm --name n8n -p 5678:5678 -v n8n_data:/home/node/.n8n docker.n8n.io/n8nio/n8n\n```\n\nAccess the editor at http://localhost:5678\n\n## Resources\n\n- 📚 [Documentation](https://docs.n8n.io)\n- 🔧 [1500+ Integrations](https://n8n.io/integrations)\n- 💡 [Example Workflows](https://n8n.io/workflows)\n- 🤖 [AI & LangChain Guide](https://docs.n8n.io/advanced-ai/)\n- 👥 [Community Forum](https://community.n8n.io)\n- 📖 [Community Tutorials](https://community.n8n.io/c/tutorials/28)\n\n## Support\n\nNeed help? Our community forum is the place to get support and connect with other users:\n[community.n8n.io](https://community.n8n.io)\n\n## License\n\nn8n is [fair-code](https://faircode.io) distributed under the [Sustainable Use License](https://github.com/n8n-io/n8n/blob/master/LICENSE.md) and [n8n Enterprise License](https://github.com/n8n-io/n8n/blob/master/LICENSE_EE.md).\n\n- **Source Available**: Always visible source code\n- **Self-Hostable**: Deploy anywhere\n- **Extensible**: Add your own nodes and functionality\n\n[Enterprise Licenses](mailto:license@n8n.io) available for additional features and support.\n\nAdditional information about the license model can be found in the [docs](https://docs.n8n.io/n8n-community-license/).\n\n## Contributing\n\nFound a bug 🐛 or have a feature idea ✨? Check our [Contributing Guide](https://github.com/n8n-io/n8n/blob/master/CONTRIBUTING.md) for a setup guide & best practices.\n\n## Join the Team\n\nWant to shape the future of automation? Check out our [job posts](https://n8n.io/careers) and join our team!\n\n## What does n8n mean?\n\n**Short answer:** It means \"nodemation\" and is pronounced as n-eight-n.\n\n**Long answer:** \"I get that question quite often (more often than I expected) so I decided it is probably best to answer it here. While looking for a good name for the project with a free domain I realized very quickly that all the good ones I could think of were already taken. So, in the end, I chose nodemation. 'node-' in the sense that it uses a Node-View and that it uses Node.js and '-mation' for 'automation' which is what the project is supposed to help with. However, I did not like how long the name was and I could not imagine writing something that long every time in the CLI. That is when I then ended up on 'n8n'.\" - **Jan Oberhauser, Founder and CEO, n8n.io**\n",
+  "skills": [
+    {
+      "path": ".agents/skills/agent-design-language/SKILL.md",
+      "name": "n8n:agent-design-language",
+      "description": "Design or review Agent Builder interfaces. Use for Agent configuration patterns, modal flows, responsive behavior, status treatments, and other Agent-only UI work."
+    },
+    {
+      "path": ".agents/skills/community-pr-readiness-check/SKILL.md",
+      "name": "n8n:community-pr-readiness-check",
+      "description": ">-"
+    },
+    {
+      "path": ".agents/skills/content-design/SKILL.md",
+      "name": "n8n:content-design",
+      "description": ">"
+    },
+    {
+      "path": ".agents/skills/conventions/SKILL.md",
+      "name": "n8n:conventions",
+      "description": "Quick reference for n8n patterns. Full docs /AGENTS.md"
+    },
+    {
+      "path": ".agents/skills/create-agent-builder-eval/SKILL.md",
+      "name": "n8n:create-agent-builder-eval",
+      "description": ">-"
+    },
+    {
+      "path": ".agents/skills/create-community-node-lint-rule/SKILL.md",
+      "name": "n8n:create-community-node-lint-rule",
+      "description": ">-"
+    },
+    {
+      "path": ".agents/skills/create-instance-ai-eval/SKILL.md",
+      "name": "n8n:create-instance-ai-eval",
+      "description": ">-"
+    },
+    {
+      "path": ".agents/skills/create-issue/SKILL.md",
+      "name": "n8n:create-issue",
+      "description": "Create Linear tickets or GitHub issues following n8n conventions. Use when the user asks to create a ticket, file a bug, open an issue, or says /create-issue."
+    },
+    {
+      "path": ".agents/skills/create-pr/SKILL.md",
+      "name": "n8n:create-pr",
+      "description": "Creates GitHub pull requests with properly formatted titles that pass the check-pr-title CI validation. Use when creating PRs, submitting changes for review, or when the user says /pr or asks to create a pull request."
+    },
+    {
+      "path": ".agents/skills/create-skill/SKILL.md",
+      "name": "n8n:create-skill",
+      "description": ">-"
+    },
+    {
+      "path": ".agents/skills/db-migrations/SKILL.md",
+      "name": "n8n:db-migrations",
+      "description": "Authors n8n database migrations. Use when creating or modifying files under packages/@n8n/db/src/migrations/, when the user asks to add a column, table, index, foreign key, or backfill, or when the user mentions DB migrations or TypeORM migrations."
+    },
+    {
+      "path": ".agents/skills/env-var-docs/SKILL.md",
+      "name": "n8n:env-var-docs",
+      "description": ">-"
+    },
+    {
+      "path": ".agents/skills/experiments/SKILL.md",
+      "name": "n8n:experiments",
+      "description": ">-"
+    },
+    {
+      "path": ".agents/skills/gh-stack/SKILL.md",
+      "name": "n8n:gh-stack",
+      "description": "|"
+    },
+    {
+      "path": ".agents/skills/human-like-code-review/SKILL.md",
+      "name": "n8n:human-like-code-review",
+      "description": "Reviews a GitHub pull request like a thoughtful human reviewer and writes the feedback to a markdown file. Prioritizes context, architecture fit, solution complexity, bugs, security edge cases, and missing tests. Use when given a PR URL to review, or when the user says /human-like-code-review."
+    },
+    {
+      "path": ".agents/skills/linear-issue/SKILL.md",
+      "name": "n8n:linear-issue",
+      "description": "Fetch and analyze Linear issue with all related context. Use when starting work on a Linear ticket, analyzing issues, or gathering context about a Linear issue."
+    },
+    {
+      "path": ".agents/skills/loom-transcript/SKILL.md",
+      "name": "n8n:loom-transcript",
+      "description": "Fetch and display the full transcript from a Loom video URL. Use when the user wants to get or read a Loom transcript."
+    },
+    {
+      "path": ".agents/skills/migrate-module/SKILL.md",
+      "name": "n8n:migrate-module",
+      "description": ">-"
+    },
+    {
+      "path": ".agents/skills/nathan/SKILL.md",
+      "name": "n8n:nathan",
+      "description": "Deploy a temporary n8n test instance (or generate a local docker run command) via the internal \"Nathan\" bot, from the repo instead of Slack. Use after opening a PR to offer the user a live test instance, or whenever someone asks to spin up / deploy a test instance for a branch."
+    },
+    {
+      "path": ".agents/skills/node-add-oauth/SKILL.md",
+      "name": "n8n:node-add-oauth",
+      "description": "Add OAuth2 credential support to an existing n8n node — creates the credential file, updates the node, adds tests, and keeps the CLI constant in sync. Use when the user says /node-add-oauth."
+    },
+    {
+      "path": ".agents/skills/protect-endpoints/SKILL.md",
+      "name": "n8n:protect-endpoints",
+      "description": "Applies n8n's RBAC scope decorators to REST endpoints. Use when creating a new @RestController, adding any @Get/@Post/@Put/@Patch/@Delete route to an existing controller, or reviewing endpoint authorization. Every authenticated endpoint must be gated by @ProjectScope or @GlobalScope."
+    },
+    {
+      "path": ".agents/skills/prototype-design/SKILL.md",
+      "name": "n8n:prototype-design",
+      "description": "Builds low-fidelity UX flow prototypes as a single self-contained HTML file in the n8n wireframe theme (handwritten font, monochrome, scenario pills). Use when the user asks for a prototype, wireframe, mockup, or clickable demo of a UX flow, or says /prototype-design. Not for production UI."
+    },
+    {
+      "path": ".agents/skills/public-api/SKILL.md",
+      "name": "n8n:public-api",
+      "description": ">-"
+    },
+    {
+      "path": ".agents/skills/reproduce-bug/SKILL.md",
+      "name": "n8n:reproduce-bug",
+      "description": "Reproduce a bug from a Linear ticket with a failing test. Expects the full ticket context (title, description, comments) to be provided as input."
+    },
+    {
+      "path": ".agents/skills/spec-driven-development/SKILL.md",
+      "name": "n8n:spec-driven-development",
+      "description": "Keeps implementation and specs in sync. Use when working on a feature that has a spec in .agents/specs/, when the user says /spec, or when starting implementation of a documented feature. Also use when the user asks to verify implementation against a spec or update a spec after changes."
+    },
+    {
+      "path": ".agents/skills/telemetry/SKILL.md",
+      "name": "n8n:telemetry",
+      "description": ">-"
+    },
+    {
+      "path": ".agents/skills/testmax-assistant-ui/SKILL.md",
+      "name": "n8n:testmax-assistant-ui",
+      "description": ">-"
+    },
+    {
+      "path": ".agents/skills/testmax-n8n-ai/SKILL.md",
+      "name": "n8n:testmax-n8n-ai",
+      "description": ">-"
+    },
+    {
+      "path": ".agents/skills/ui-design/SKILL.md",
+      "name": "n8n:ui-design",
+      "description": "Guidelines on designing and building UI. Use when working in editor-ui or design-system packages. Triggers for tasks that include refactoring components, styling changes, or feature work."
+    },
+    {
+      "path": ".claude/plugins/n8n/skills/setup-mcps/SKILL.md",
+      "name": "n8n:setup-mcps",
+      "description": ">-"
+    },
+    {
+      "path": ".opencode/skills/setup-mcps/SKILL.md",
+      "name": "n8n:setup-mcps",
+      "description": ">-"
+    },
+    {
+      "path": "packages/@n8n/cli/skills/n8n-cli/SKILL.md",
+      "name": "n8n-cli",
+      "description": "Use the n8n CLI to manage workflows, credentials, executions, and more on an n8n instance. Use when the user asks to interact with n8n, automate workflows, manage credentials, or operate their instance from the command line."
+    },
+    {
+      "path": "packages/@n8n/instance-ai/skills/agent-builder/SKILL.md",
+      "name": "agent-builder",
+      "description": ">-"
+    },
+    {
+      "path": "packages/@n8n/instance-ai/skills/app-builder/SKILL.md",
+      "name": "app-builder",
+      "description": ">-"
+    },
+    {
+      "path": "packages/@n8n/instance-ai/skills/data-table-manager/SKILL.md",
+      "name": "data-table-manager",
+      "description": ">-"
+    },
+    {
+      "path": "packages/@n8n/instance-ai/skills/debugging-executions/SKILL.md",
+      "name": "debugging-executions",
+      "description": ">-"
+    },
+    {
+      "path": "packages/@n8n/instance-ai/skills/instance-awareness/SKILL.md",
+      "name": "instance-awareness",
+      "description": ">-"
+    },
+    {
+      "path": "packages/@n8n/instance-ai/skills/intent-recognition/SKILL.md",
+      "name": "intent-recognition",
+      "description": ">-"
+    },
+    {
+      "path": "packages/@n8n/instance-ai/skills/n8n-docs-assistant/SKILL.md",
+      "name": "n8n-docs-assistant",
+      "description": ">-"
+    },
+    {
+      "path": "packages/@n8n/instance-ai/skills/suggest-automations/SKILL.md",
+      "name": "suggest-automations",
+      "description": ">-"
+    },
+    {
+      "path": "packages/@n8n/instance-ai/skills/v3-migration/SKILL.md",
+      "name": "v3-migration",
+      "description": ">-"
+    },
+    {
+      "path": "packages/@n8n/instance-ai/skills/workflow-builder/SKILL.md",
+      "name": "workflow-builder",
+      "description": ">-"
+    },
+    {
+      "path": "packages/frontend/editor-ui/src/experiments/recommendedSkills/content/cold-email/SKILL.md",
+      "name": "cold-email",
+      "description": "Write B2B cold emails, subject lines, and follow-up sequences that read like a person wrote them. Use when the user wants a cold outreach email or a follow-up, or asks why an opener, a reason to reach out, or an email gets no replies."
+    },
+    {
+      "path": "packages/frontend/editor-ui/src/experiments/recommendedSkills/content/humanizer/SKILL.md",
+      "name": "humanizer",
+      "description": ">"
+    },
+    {
+      "path": "packages/frontend/editor-ui/src/experiments/recommendedSkills/content/research/SKILL.md",
+      "name": "research",
+      "description": "Research a topic or check a fact, with a source for each claim. Use when the user asks you to research a topic, verify a fact, or collect facts from official docs, specs, or APIs."
+    }
+  ],
+  "hash_readme": "2883ac16a971679a",
+  "hash_tree": "e62effa1d97f511b",
+  "fetched_at": "2026-11-19T06:20:50Z"
+}

@@ -1,0 +1,219 @@
+{
+  "repo": "google-gemini/gemini-cli",
+  "category": "coding-agents",
+  "parts": [
+    "README › Quick Install",
+    "README › Authentication Options",
+    "README › Non-interactive mode for scripts",
+    "README › Using MCP Servers",
+    "README › Release Channels",
+    "packages",
+    "GEMINI.md"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Gemini modellerini terminale getiren açık kaynak yapay zekâ ajanı: kod okur, yazar, komut çalıştırır",
+      "when": "Şirketinin Gemini Code Assist Standard/Enterprise lisansıyla terminalde kodlama ajanı kullanmak istediğinde; ücretsiz ve Google AI Pro/Ultra kullanıcıları artık Antigravity CLI'ya yönlendiriliyor.",
+      "contents": [
+        {
+          "purpose": "npx, npm, Homebrew, MacPorts ya da Anaconda ile kurulum.",
+          "example": "`npx @google/gemini-cli` ya da `npm install -g @google/gemini-cli`"
+        },
+        {
+          "purpose": "Google hesabı, Gemini API anahtarı ya da Vertex AI ile giriş seçenekleri.",
+          "example": "`export GEMINI_API_KEY=\"...\"` ardından `gemini`"
+        },
+        {
+          "purpose": "Betiklerde tek seferlik soru sorup düz metin ya da JSON yanıt alma.",
+          "example": "`gemini -p \"Explain the architecture of this codebase\" --output-format json`"
+        },
+        {
+          "purpose": "MCP sunucularıyla ajana yeni araçlar ekleme.",
+          "example": "Bir MCP sunucusu bağlayıp ajana o servisteki verilerle iş yaptırmak"
+        },
+        {
+          "purpose": "Haftalık stable, preview ve nightly sürüm kanalları.",
+          "example": "`npm install -g @google/gemini-cli@preview`"
+        },
+        {
+          "purpose": "CLI arayüzü ile çekirdek ajan kodunun bulunduğu paketler.",
+          "example": "Ajanın dosya ve kabuk araçlarının nasıl yazıldığını incelemek"
+        },
+        {
+          "purpose": "Gemini CLI'nın bu depoda çalışırken okuduğu proje talimatları; kendi projen için örnek olur.",
+          "example": "Kendi projene benzer bir GEMINI.md yazmak"
+        }
+      ]
+    },
+    "en": {
+      "what": "An open-source AI agent that brings Gemini models to the terminal: it reads and writes code and runs commands",
+      "when": "You want a terminal coding agent with your company's Gemini Code Assist Standard/Enterprise license; free and Google AI Pro/Ultra users are now being directed to the Antigravity CLI",
+      "contents": [
+        {
+          "purpose": "Install with npx, npm, Homebrew, MacPorts or Anaconda",
+          "example": "`npx @google/gemini-cli` or `npm install -g @google/gemini-cli`"
+        },
+        {
+          "purpose": "Sign-in options: a Google account, a Gemini API key or Vertex AI",
+          "example": "`export GEMINI_API_KEY=\"...\"` then `gemini`"
+        },
+        {
+          "purpose": "Asking a one-off question in scripts and getting a plain text or JSON reply",
+          "example": "`gemini -p \"Explain the architecture of this codebase\" --output-format json`"
+        },
+        {
+          "purpose": "Adding new tools to the agent with MCP servers",
+          "example": "Connecting an MCP server and having the agent work with data from that service"
+        },
+        {
+          "purpose": "Weekly stable, preview and nightly release channels",
+          "example": "`npm install -g @google/gemini-cli@preview`"
+        },
+        {
+          "purpose": "The packages that hold the CLI interface and the core agent code",
+          "example": "Studying how the agent's file and shell tools are written"
+        },
+        {
+          "purpose": "The project instructions Gemini CLI reads when working in this repo; a good example for your own project",
+          "example": "Writing a GEMINI.md like it for your own project"
+        }
+      ]
+    },
+    "de": {
+      "what": "Quelloffener KI-Agent, der Gemini-Modelle ins Terminal bringt: liest und schreibt Code und führt Befehle aus",
+      "when": "Wenn du mit der Gemini-Code-Assist-Standard/Enterprise-Lizenz deiner Firma einen Coding-Agenten im Terminal nutzen willst; kostenlose Nutzer und Google-AI-Pro/Ultra-Nutzer werden inzwischen zur Antigravity CLI weitergeleitet.",
+      "contents": [
+        {
+          "purpose": "Installation mit npx, npm, Homebrew, MacPorts oder Anaconda.",
+          "example": "`npx @google/gemini-cli` oder `npm install -g @google/gemini-cli`"
+        },
+        {
+          "purpose": "Anmeldeoptionen mit Google-Konto, Gemini-API-Schlüssel oder Vertex AI.",
+          "example": "`export GEMINI_API_KEY=\"...\"`, danach `gemini`"
+        },
+        {
+          "purpose": "In Skripten eine einmalige Frage stellen und die Antwort als Klartext oder JSON erhalten.",
+          "example": "`gemini -p \"Explain the architecture of this codebase\" --output-format json`"
+        },
+        {
+          "purpose": "Dem Agenten über MCP-Server neue Tools hinzufügen.",
+          "example": "Einen MCP-Server anbinden und den Agenten mit den Daten dieses Dienstes arbeiten lassen"
+        },
+        {
+          "purpose": "Wöchentliche Release-Kanäle stable, preview und nightly.",
+          "example": "`npm install -g @google/gemini-cli@preview`"
+        },
+        {
+          "purpose": "Pakete mit der CLI-Oberfläche und dem Kern-Agentencode.",
+          "example": "Untersuchen, wie die Datei- und Shell-Tools des Agenten geschrieben sind"
+        },
+        {
+          "purpose": "Projektanweisungen, die Gemini CLI liest, wenn es in diesem Repository arbeitet; dienen als Beispiel für dein eigenes Projekt.",
+          "example": "Eine ähnliche GEMINI.md für dein eigenes Projekt schreiben"
+        }
+      ]
+    },
+    "es": {
+      "what": "Agente de IA de código abierto que lleva los modelos Gemini a la terminal: lee y escribe código y ejecuta comandos",
+      "when": "Cuando quieres usar en la terminal un agente de programación con la licencia Gemini Code Assist Standard/Enterprise de tu empresa; los usuarios gratuitos y de Google AI Pro/Ultra ahora se dirigen a Antigravity CLI.",
+      "contents": [
+        {
+          "purpose": "Instalación con npx, npm, Homebrew, MacPorts o Anaconda.",
+          "example": "`npx @google/gemini-cli` o `npm install -g @google/gemini-cli`"
+        },
+        {
+          "purpose": "Opciones para iniciar sesión con cuenta de Google, clave de la API de Gemini o Vertex AI.",
+          "example": "`export GEMINI_API_KEY=\"...\"` y luego `gemini`"
+        },
+        {
+          "purpose": "Hacer una pregunta puntual en scripts y recibir la respuesta en texto plano o en JSON.",
+          "example": "`gemini -p \"Explain the architecture of this codebase\" --output-format json`"
+        },
+        {
+          "purpose": "Añadir nuevas herramientas al agente con servidores MCP.",
+          "example": "Conectar un servidor MCP y hacer que el agente trabaje con los datos de ese servicio"
+        },
+        {
+          "purpose": "Canales de versión: stable, preview y nightly semanales.",
+          "example": "`npm install -g @google/gemini-cli@preview`"
+        },
+        {
+          "purpose": "Paquetes donde están la interfaz de la CLI y el código del agente principal.",
+          "example": "Examinar cómo están escritas las herramientas de archivos y de shell del agente"
+        },
+        {
+          "purpose": "Instrucciones del proyecto que Gemini CLI lee al trabajar en este repositorio; sirven de ejemplo para tu propio proyecto.",
+          "example": "Escribir un GEMINI.md parecido en tu propio proyecto"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Agent IA open source qui apporte les modèles Gemini dans le terminal : il lit et écrit du code et exécute des commandes",
+      "when": "Quand tu veux un agent de code dans le terminal avec la licence Gemini Code Assist Standard/Enterprise de ton entreprise ; les utilisateurs gratuits et Google AI Pro/Ultra sont désormais redirigés vers Antigravity CLI.",
+      "contents": [
+        {
+          "purpose": "Installation avec npx, npm, Homebrew, MacPorts ou Anaconda.",
+          "example": "`npx @google/gemini-cli` ou `npm install -g @google/gemini-cli`"
+        },
+        {
+          "purpose": "Options de connexion : compte Google, clé d'API Gemini ou Vertex AI.",
+          "example": "`export GEMINI_API_KEY=\"...\"` puis `gemini`"
+        },
+        {
+          "purpose": "Poser une question ponctuelle dans des scripts et recevoir une réponse en texte brut ou en JSON.",
+          "example": "`gemini -p \"Explain the architecture of this codebase\" --output-format json`"
+        },
+        {
+          "purpose": "Ajouter de nouveaux outils à l'agent avec des serveurs MCP.",
+          "example": "Connecter un serveur MCP et faire travailler l'agent avec les données de ce service"
+        },
+        {
+          "purpose": "Canaux de versions hebdomadaires stable, preview et nightly.",
+          "example": "`npm install -g @google/gemini-cli@preview`"
+        },
+        {
+          "purpose": "Paquets contenant l'interface CLI et le code du cœur de l'agent.",
+          "example": "Examiner comment sont écrits les outils de fichiers et de shell de l'agent"
+        },
+        {
+          "purpose": "Instructions de projet que Gemini CLI lit quand il travaille dans ce dépôt ; un bon exemple pour ton propre projet.",
+          "example": "Écrire un GEMINI.md semblable pour ton projet"
+        }
+      ]
+    },
+    "ar": {
+      "what": "وكيل ذكاء اصطناعي مفتوح المصدر يجلب نماذج Gemini إلى الطرفية: يقرأ الشيفرة ويكتبها وينفذ الأوامر",
+      "when": "عندما تريد استخدام وكيل برمجة في الطرفية بترخيص Gemini Code Assist Standard/Enterprise لشركتك؛ أما المستخدمون المجانيون ومستخدمو Google AI Pro/Ultra فيُوجَّهون الآن إلى Antigravity CLI",
+      "contents": [
+        {
+          "purpose": "التثبيت عبر npx أو npm أو Homebrew أو MacPorts أو Anaconda",
+          "example": "npx @google/gemini-cli أو npm install -g @google/gemini-cli"
+        },
+        {
+          "purpose": "خيارات الدخول: حساب Google أو مفتاح Gemini API أو Vertex AI",
+          "example": "export GEMINI_API_KEY=\"...\" ثم gemini"
+        },
+        {
+          "purpose": "طرح سؤال لمرة واحدة في السكربتات والحصول على إجابة بنص عادي أو JSON",
+          "example": "gemini -p \"Explain the architecture of this codebase\" --output-format json"
+        },
+        {
+          "purpose": "إضافة أدوات جديدة إلى الوكيل بخوادم MCP",
+          "example": "ربط خادم MCP وجعل الوكيل يعمل ببيانات تلك الخدمة"
+        },
+        {
+          "purpose": "قنوات الإصدار: stable أسبوعي وpreview وnightly",
+          "example": "npm install -g @google/gemini-cli@preview"
+        },
+        {
+          "purpose": "الحزم التي فيها واجهة CLI وشيفرة الوكيل الأساسية",
+          "example": "فحص كيف كُتبت أدوات الملفات والصدفة للوكيل"
+        },
+        {
+          "purpose": "تعليمات المشروع التي يقرؤها Gemini CLI أثناء عمله في هذا المستودع؛ ويصلح مثالًا لمشروعك",
+          "example": "كتابة ملف GEMINI.md مشابه لمشروعك"
+        }
+      ]
+    }
+  }
+}

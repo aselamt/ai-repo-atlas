@@ -1,0 +1,219 @@
+{
+  "repo": "TauricResearch/TradingAgents",
+  "category": "agents",
+  "parts": [
+    "tradingagents",
+    "cli",
+    "README › Analyst Team",
+    "README › Researcher Team",
+    "README › Risk Management and Portfolio Manager",
+    "README › Required APIs",
+    "README › Python Usage"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Analist, araştırmacı, işlemci ve risk yöneticisi rollerindeki ajanların birlikte piyasa analizi yaptığı araştırma çatısı",
+      "when": "Çok ajanlı bir sistemin rolleri nasıl paylaşıp tartışarak karar verdiğini incelemek istediğinde; yatırım tavsiyesi vermez",
+      "contents": [
+        {
+          "purpose": "Ana Python paketi: ajan rolleri ve aralarındaki konuşma akışı",
+          "example": "Kendi kodundan bir analiz çalıştırmak"
+        },
+        {
+          "purpose": "Etkileşimli komut satırı: hisse, tarih, model ve araştırma derinliği seçimi",
+          "example": "tradingagents komutuyla örnek bir analiz başlatmak"
+        },
+        {
+          "purpose": "Temel, duyarlılık, haber ve teknik analiz yapan ajanlar",
+          "example": "Haberlerin ve göstergelerin nasıl yorumlandığını görmek"
+        },
+        {
+          "purpose": "Olumlu ve olumsuz görüşü savunan araştırmacıların tartışması",
+          "example": "Ajanların birbirinin görüşünü nasıl sorguladığını incelemek"
+        },
+        {
+          "purpose": "Riski değerlendiren ekip ve son kararı veren portföy yöneticisi",
+          "example": "Karar sürecinin son adımını incelemek"
+        },
+        {
+          "purpose": "Gereken model ve veri API anahtarları",
+          "example": "Hangi sağlayıcının anahtarına ihtiyaç olduğunu öğrenmek"
+        },
+        {
+          "purpose": "Çatıyı Python kodundan kullanma",
+          "example": "Analizi bir betiğe eklemek"
+        }
+      ]
+    },
+    "en": {
+      "what": "A research framework where agents in roles like analyst, researcher, trader and risk manager analyze the market together",
+      "when": "You want to see how a multi-agent system shares roles and debates to reach a decision; it does not give investment advice",
+      "contents": [
+        {
+          "purpose": "The main Python package: the agent roles and the flow of conversation between them",
+          "example": "Running an analysis from your own code"
+        },
+        {
+          "purpose": "An interactive command line: choose the stock, date, model and research depth",
+          "example": "Starting a sample analysis with the tradingagents command"
+        },
+        {
+          "purpose": "Agents that do fundamental, sentiment, news and technical analysis",
+          "example": "Seeing how news and indicators are interpreted"
+        },
+        {
+          "purpose": "A debate between researchers arguing the bullish and bearish views",
+          "example": "Studying how the agents challenge each other's views"
+        },
+        {
+          "purpose": "A team that assesses risk and a portfolio manager who makes the final decision",
+          "example": "Looking at the last step of the decision process"
+        },
+        {
+          "purpose": "The model and data API keys it needs",
+          "example": "Finding out which provider's key you need"
+        },
+        {
+          "purpose": "Using the framework from Python code",
+          "example": "Adding the analysis to a script"
+        }
+      ]
+    },
+    "de": {
+      "what": "Forschungsframework, in dem Agenten in den Rollen Analyst, Forscher, Trader und Risikomanager gemeinsam Marktanalysen erstellen",
+      "when": "Wenn du untersuchen willst, wie ein System aus mehreren Agenten Rollen aufteilt und durch Diskussion zu Entscheidungen kommt; es gibt keine Anlageberatung",
+      "contents": [
+        {
+          "purpose": "Haupt-Python-Paket: Agentenrollen und der Gesprächsablauf zwischen ihnen",
+          "example": "Aus deinem eigenen Code eine Analyse ausführen"
+        },
+        {
+          "purpose": "Interaktive Kommandozeile: Auswahl von Aktie, Datum, Modell und Recherchetiefe",
+          "example": "Mit dem Befehl tradingagents eine Beispielanalyse starten"
+        },
+        {
+          "purpose": "Agenten für Fundamental-, Stimmungs-, Nachrichten- und technische Analyse",
+          "example": "Sehen, wie Nachrichten und Indikatoren gedeutet werden"
+        },
+        {
+          "purpose": "Diskussion zwischen Forschern, die die positive und die negative Sicht vertreten",
+          "example": "Untersuchen, wie die Agenten die Ansichten der anderen hinterfragen"
+        },
+        {
+          "purpose": "Team, das das Risiko bewertet, und der Portfoliomanager, der die endgültige Entscheidung trifft",
+          "example": "Den letzten Schritt des Entscheidungsprozesses ansehen"
+        },
+        {
+          "purpose": "Benötigte API-Schlüssel für Modelle und Daten",
+          "example": "Herausfinden, welchen Anbieterschlüssel du brauchst"
+        },
+        {
+          "purpose": "Das Framework aus Python-Code nutzen",
+          "example": "Die Analyse in ein Skript einbauen"
+        }
+      ]
+    },
+    "es": {
+      "what": "Framework de investigación en el que agentes con los roles de analista, investigador, operador y gestor de riesgos analizan juntos el mercado",
+      "when": "Cuando quieres ver cómo un sistema de varios agentes reparte roles y debate para tomar una decisión; no da consejos de inversión",
+      "contents": [
+        {
+          "purpose": "Paquete principal de Python: los roles de los agentes y el flujo de conversación entre ellos",
+          "example": "Ejecutar un análisis desde tu propio código"
+        },
+        {
+          "purpose": "Línea de comandos interactiva: elección de acción, fecha, modelo y profundidad de investigación",
+          "example": "Iniciar un análisis de ejemplo con el comando tradingagents"
+        },
+        {
+          "purpose": "Agentes que hacen análisis fundamental, de sentimiento, de noticias y técnico",
+          "example": "Ver cómo se interpretan las noticias y los indicadores"
+        },
+        {
+          "purpose": "Debate entre investigadores que defienden la opinión positiva y la negativa",
+          "example": "Examinar cómo los agentes cuestionan la opinión de los demás"
+        },
+        {
+          "purpose": "Equipo que evalúa el riesgo y gestor de cartera que toma la decisión final",
+          "example": "Examinar el último paso del proceso de decisión"
+        },
+        {
+          "purpose": "Claves de API del modelo y de datos que se necesitan",
+          "example": "Saber de qué proveedor necesitas una clave"
+        },
+        {
+          "purpose": "Usar el framework desde código Python",
+          "example": "Añadir el análisis a un script"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Framework de recherche où des agents aux rôles d'analyste, de chercheur, de trader et de gestionnaire de risques analysent ensemble le marché",
+      "when": "Quand tu veux étudier comment un système multi-agents se répartit les rôles et débat pour décider ; il ne donne pas de conseils en investissement",
+      "contents": [
+        {
+          "purpose": "Paquet Python principal : rôles des agents et déroulement de leurs échanges",
+          "example": "Lancer une analyse depuis ton propre code"
+        },
+        {
+          "purpose": "Ligne de commande interactive : choix de l'action, de la date, du modèle et de la profondeur de recherche",
+          "example": "Lancer une analyse d'exemple avec la commande tradingagents"
+        },
+        {
+          "purpose": "Agents qui font l'analyse fondamentale, de sentiment, d'actualités et technique",
+          "example": "Voir comment les actualités et les indicateurs sont interprétés"
+        },
+        {
+          "purpose": "Débat entre chercheurs qui défendent un avis favorable et un avis défavorable",
+          "example": "Examiner comment les agents remettent en question l'avis des autres"
+        },
+        {
+          "purpose": "Équipe qui évalue le risque et gestionnaire de portefeuille qui prend la décision finale",
+          "example": "Examiner la dernière étape du processus de décision"
+        },
+        {
+          "purpose": "Clés d'API nécessaires pour le modèle et les données",
+          "example": "Savoir de quel fournisseur il te faut une clé"
+        },
+        {
+          "purpose": "Utiliser le framework depuis du code Python",
+          "example": "Ajouter l'analyse à un script"
+        }
+      ]
+    },
+    "ar": {
+      "what": "إطار بحثي يحلّل فيه وكلاء بأدوار محلل وباحث ومتداول ومدير مخاطر السوق معًا",
+      "when": "عندما تريد دراسة كيف يتقاسم نظام متعدد الوكلاء الأدوار ويتناقش ليتخذ قرارًا؛ لا يقدّم نصيحة استثمارية",
+      "contents": [
+        {
+          "purpose": "الحزمة الرئيسية بـ Python: أدوار الوكلاء وتدفق الحوار بينهم",
+          "example": "تشغيل تحليل من شيفرتك"
+        },
+        {
+          "purpose": "سطر أوامر تفاعلي: اختيار السهم والتاريخ والنموذج وعمق البحث",
+          "example": "بدء تحليل تجريبي بالأمر tradingagents"
+        },
+        {
+          "purpose": "وكلاء التحليل الأساسي والمعنويات والأخبار والتحليل الفني",
+          "example": "رؤية كيف تُفسَّر الأخبار والمؤشرات"
+        },
+        {
+          "purpose": "نقاش الباحثين المدافعين عن الرأي الإيجابي والسلبي",
+          "example": "فحص كيف يشكّك الوكلاء في آراء بعضهم"
+        },
+        {
+          "purpose": "فريق تقييم المخاطر ومدير المحفظة الذي يتخذ القرار النهائي",
+          "example": "فحص الخطوة الأخيرة في عملية القرار"
+        },
+        {
+          "purpose": "مفاتيح API المطلوبة للنماذج والبيانات",
+          "example": "معرفة أي مزوّد تحتاج مفتاحه"
+        },
+        {
+          "purpose": "استخدام الإطار من شيفرة Python",
+          "example": "إضافة التحليل إلى سكربت"
+        }
+      ]
+    }
+  }
+}

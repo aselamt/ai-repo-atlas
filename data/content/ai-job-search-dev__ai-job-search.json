@@ -1,0 +1,244 @@
+{
+  "repo": "ai-job-search-dev/ai-job-search",
+  "category": "automation",
+  "parts": [
+    "README › Quick start",
+    "README › How /apply works",
+    "job-application-assistant",
+    "job_scraper",
+    "cv / cover_letters",
+    "upskill",
+    "salary_lookup.py",
+    "company_research"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Claude Code üzerine kurulu iş başvurusu çerçevesi: ilanları değerlendirir, CV ve ön yazıyı ilana göre uyarlar, mülakata hazırlar",
+      "when": "Çok sayıda ilana başvururken her biri için CV ve ön yazıyı elle düzenlemekten kurtulmak istediğinde.",
+      "contents": [
+        {
+          "purpose": "Fork, profil oluşturma, iş arama ve başvuru adımları; Claude Code, Python, Bun ve LaTeX gerekir",
+          "example": "Depoyu fork'layıp profilini doldurduktan sonra ilk ilanı denemek"
+        },
+        {
+          "purpose": "İlanı değerlendirip taslak yazan ve ayrı bir adımda gözden geçiren başvuru akışı",
+          "example": "`/apply` ile bir ilana uygun CV ve ön yazı ürettirmek"
+        },
+        {
+          "purpose": "Başvuru sürecini yöneten ana skill",
+          "example": "Bir ilanın profiline ne kadar uyduğunu puanlatmak"
+        },
+        {
+          "purpose": "İş portallarında ilan arayan araçlar ve `/scrape` komutu",
+          "example": "`/scrape` ile kendi pazarındaki yeni ilanları toplamak"
+        },
+        {
+          "purpose": "LaTeX CV ve ön yazı dosyaları",
+          "example": "İlana göre uyarlanan CV'yi PDF olarak derlemek"
+        },
+        {
+          "purpose": "Hedef işlere göre gelişim önerileri sunan skill",
+          "example": "Sık istenen ama sende eksik olan becerileri listeletmek"
+        },
+        {
+          "purpose": "İsteğe bağlı maaş karşılaştırma aracı",
+          "example": "Başvurmadan önce pozisyonun maaş aralığına bakmak"
+        },
+        {
+          "purpose": "Şirket araştırma notlarının tutulduğu klasör",
+          "example": "Mülakattan önce şirket hakkındaki bilgileri tek yerde toplamak"
+        }
+      ]
+    },
+    "en": {
+      "what": "Job application framework built on Claude Code: evaluates postings, tailors your CV and cover letter to each posting, and prepares you for interviews",
+      "when": "When you apply to many postings and want to stop editing your CV and cover letter by hand for each one.",
+      "contents": [
+        {
+          "purpose": "Steps for forking, creating a profile, searching for jobs and applying; needs Claude Code, Python, Bun and LaTeX",
+          "example": "Fork the repo, fill in your profile, then try the first posting"
+        },
+        {
+          "purpose": "An application flow that evaluates a posting and writes a draft, then reviews it in a separate step",
+          "example": "Generate a CV and cover letter suited to a posting with `/apply`"
+        },
+        {
+          "purpose": "The main skill that manages the application process",
+          "example": "Get a score for how well a posting fits your profile"
+        },
+        {
+          "purpose": "Tools that look for postings on job portals, and the `/scrape` command",
+          "example": "Collect new postings in your market with `/scrape`"
+        },
+        {
+          "purpose": "LaTeX CV and cover letter files",
+          "example": "Compile the CV tailored to a posting as a PDF"
+        },
+        {
+          "purpose": "A skill that suggests development areas based on your target jobs",
+          "example": "Have it list the skills that are often asked for but you lack"
+        },
+        {
+          "purpose": "An optional salary comparison tool",
+          "example": "Check the salary range for a position before you apply"
+        },
+        {
+          "purpose": "A folder for keeping company research notes",
+          "example": "Gather what you know about a company in one place before an interview"
+        }
+      ]
+    },
+    "de": {
+      "what": "Bewerbungs-Framework auf Basis von Claude Code: bewertet Anzeigen, passt Lebenslauf und Anschreiben an die Stelle an und bereitet auf Vorstellungsgespräche vor",
+      "when": "Wenn du dich auf viele Stellen bewirbst und Lebenslauf und Anschreiben nicht für jede einzeln von Hand anpassen willst.",
+      "contents": [
+        {
+          "purpose": "Schritte für Fork, Profilerstellung, Jobsuche und Bewerbung; benötigt Claude Code, Python, Bun und LaTeX",
+          "example": "Das Repo forken, das Profil ausfüllen und danach die erste Anzeige ausprobieren"
+        },
+        {
+          "purpose": "Bewerbungsablauf, der die Anzeige bewertet, einen Entwurf schreibt und ihn in einem eigenen Schritt prüft",
+          "example": "Mit `/apply` einen passenden Lebenslauf und ein Anschreiben für eine Anzeige erzeugen lassen"
+        },
+        {
+          "purpose": "Haupt-Skill, der den Bewerbungsprozess steuert",
+          "example": "Bewerten lassen, wie gut eine Anzeige zu deinem Profil passt"
+        },
+        {
+          "purpose": "Tools, die auf Jobportalen nach Anzeigen suchen, und der Befehl `/scrape`",
+          "example": "Mit `/scrape` neue Anzeigen in deinem Markt sammeln"
+        },
+        {
+          "purpose": "LaTeX-Dateien für Lebenslauf und Anschreiben",
+          "example": "Den an die Anzeige angepassten Lebenslauf als PDF kompilieren"
+        },
+        {
+          "purpose": "Skill, der Entwicklungsvorschläge passend zu den Zielstellen macht",
+          "example": "Häufig verlangte Fähigkeiten auflisten lassen, die dir fehlen"
+        },
+        {
+          "purpose": "Optionales Tool für Gehaltsvergleiche",
+          "example": "Vor der Bewerbung die Gehaltsspanne der Position ansehen"
+        },
+        {
+          "purpose": "Ordner, in dem Notizen zur Firmenrecherche gespeichert werden",
+          "example": "Vor dem Gespräch die Informationen über die Firma an einem Ort sammeln"
+        }
+      ]
+    },
+    "es": {
+      "what": "Marco de solicitud de empleo construido sobre Claude Code: evalúa ofertas, adapta el currículum y la carta de presentación a cada una y prepara para la entrevista",
+      "when": "Cuando te postulas a muchas ofertas y quieres dejar de editar a mano el currículum y la carta para cada una.",
+      "contents": [
+        {
+          "purpose": "Pasos de fork, creación del perfil, búsqueda de empleo y solicitud; requiere Claude Code, Python, Bun y LaTeX",
+          "example": "Hacer fork del repositorio, completar tu perfil y probar con la primera oferta"
+        },
+        {
+          "purpose": "Flujo de solicitud que evalúa la oferta, escribe un borrador y lo revisa en un paso aparte",
+          "example": "Con `/apply` generar un currículum y una carta adaptados a una oferta"
+        },
+        {
+          "purpose": "Skill principal que gestiona el proceso de solicitud",
+          "example": "Pedir una puntuación de cuánto encaja una oferta con tu perfil"
+        },
+        {
+          "purpose": "Herramientas que buscan ofertas en portales de empleo y el comando `/scrape`",
+          "example": "Con `/scrape` reunir las ofertas nuevas de tu mercado"
+        },
+        {
+          "purpose": "Archivos LaTeX del currículum y de la carta de presentación",
+          "example": "Compilar en PDF el currículum adaptado a la oferta"
+        },
+        {
+          "purpose": "Skill que ofrece sugerencias de desarrollo según los trabajos a los que apuntas",
+          "example": "Pedir una lista de las habilidades que se piden mucho y que a ti te faltan"
+        },
+        {
+          "purpose": "Herramienta opcional de comparación de salarios",
+          "example": "Mirar el rango salarial del puesto antes de postularte"
+        },
+        {
+          "purpose": "Carpeta donde se guardan las notas de investigación sobre las empresas",
+          "example": "Reunir en un solo lugar la información de la empresa antes de la entrevista"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Cadre de candidature bâti sur Claude Code : il évalue les offres, adapte le CV et la lettre de motivation à chaque offre et prépare l'entretien",
+      "when": "Quand tu postules à beaucoup d'offres et ne veux plus retoucher à la main le CV et la lettre de motivation pour chacune.",
+      "contents": [
+        {
+          "purpose": "Étapes : fork, création du profil, recherche d'emploi et candidature ; Claude Code, Python, Bun et LaTeX sont nécessaires",
+          "example": "Forker le dépôt, remplir ton profil, puis essayer la première offre"
+        },
+        {
+          "purpose": "Flux de candidature qui évalue l'offre, rédige un brouillon et le fait relire dans une étape séparée",
+          "example": "Faire produire un CV et une lettre de motivation adaptés à une offre avec `/apply`"
+        },
+        {
+          "purpose": "Skill principal qui gère le processus de candidature",
+          "example": "Faire noter à quel point une offre correspond à ton profil"
+        },
+        {
+          "purpose": "Outils qui cherchent des offres sur les portails d'emploi et commande `/scrape`",
+          "example": "Collecter avec `/scrape` les nouvelles offres de ton marché"
+        },
+        {
+          "purpose": "Fichiers LaTeX du CV et de la lettre de motivation",
+          "example": "Compiler en PDF le CV adapté à l'offre"
+        },
+        {
+          "purpose": "Skill qui propose des pistes de progression selon les postes visés",
+          "example": "Faire lister les compétences souvent demandées qui te manquent"
+        },
+        {
+          "purpose": "Outil facultatif de comparaison des salaires",
+          "example": "Regarder la fourchette de salaire du poste avant de postuler"
+        },
+        {
+          "purpose": "Dossier où l'on conserve les notes de recherche sur les entreprises",
+          "example": "Réunir au même endroit les informations sur l'entreprise avant l'entretien"
+        }
+      ]
+    },
+    "ar": {
+      "what": "إطار للتقديم على الوظائف مبني على Claude Code: يقيّم الإعلانات ويكيّف السيرة الذاتية ورسالة التغطية مع كل إعلان ويحضّرك للمقابلة",
+      "when": "عندما تقدّم على إعلانات كثيرة وتريد التخلص من تعديل السيرة ورسالة التغطية يدويًا لكل إعلان.",
+      "contents": [
+        {
+          "purpose": "خطوات النسخ (fork) وإنشاء الملف الشخصي والبحث عن عمل والتقديم؛ يتطلب Claude Code وPython وBun وLaTeX",
+          "example": "نسخ المستودع وملء ملفك الشخصي ثم تجربة أول إعلان"
+        },
+        {
+          "purpose": "مسار التقديم الذي يقيّم الإعلان ويكتب مسودة ثم يراجعها في خطوة منفصلة",
+          "example": "أن تطلب بالأمر `/apply` سيرة ورسالة تغطية تناسب إعلانًا"
+        },
+        {
+          "purpose": "الـ skill الرئيسي الذي يدير عملية التقديم",
+          "example": "أن تطلب تقييم مدى ملاءمة إعلان لملفك"
+        },
+        {
+          "purpose": "أدوات تبحث عن الإعلانات في بوابات الوظائف وأمر `/scrape`",
+          "example": "جمع الإعلانات الجديدة في سوقك بالأمر `/scrape`"
+        },
+        {
+          "purpose": "ملفات السيرة الذاتية ورسالة التغطية بـ LaTeX",
+          "example": "تصدير السيرة المكيَّفة مع الإعلان بصيغة PDF"
+        },
+        {
+          "purpose": "skill يقدّم اقتراحات للتطور بحسب الوظائف المستهدفة",
+          "example": "أن تطلب قائمة بالمهارات المطلوبة كثيرًا وتنقصك"
+        },
+        {
+          "purpose": "أداة اختيارية لمقارنة الرواتب",
+          "example": "الاطلاع على نطاق راتب الوظيفة قبل التقديم"
+        },
+        {
+          "purpose": "مجلد يحفظ ملاحظات البحث عن الشركات",
+          "example": "جمع معلومات الشركة في مكان واحد قبل المقابلة"
+        }
+      ]
+    }
+  }
+}

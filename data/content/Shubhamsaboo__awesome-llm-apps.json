@@ -1,0 +1,244 @@
+{
+  "repo": "Shubhamsaboo/awesome-llm-apps",
+  "category": "learning",
+  "parts": [
+    "agent_skills",
+    "starter_ai_agents",
+    "advanced_ai_agents",
+    "rag_tutorials",
+    "mcp_ai_agents / voice_ai_agents",
+    "always_on_agents / generative_ui_agents",
+    "advanced_llm_apps",
+    "ai_agent_framework_crash_course"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Çalışan kodlarıyla 100'den fazla yapay zekâ ajanı, ajan skill'i ve RAG uygulaması örneği",
+      "when": "Kendi yapay zekâ uygulaman için hazır, çalıştırılabilir bir örnekten başlamak istediğinde",
+      "contents": [
+        {
+          "purpose": "Kodlama ajanlarına tek komutla eklenen skill örnekleri",
+          "example": "npx skills add ile Project Graveyard skill'ini kurmak"
+        },
+        {
+          "purpose": "Başlangıç ajanları: seyahat planlayıcı ve benzeri basit örnekler",
+          "example": "streamlit run travel_agent.py ile ilk ajanını çalıştırmak"
+        },
+        {
+          "purpose": "İleri düzey ve çok ajanlı ekip örnekleri",
+          "example": "Birkaç ajandan bir araştırma ekibi kurmak"
+        },
+        {
+          "purpose": "Belgelerden cevap veren (RAG) uygulama örnekleri",
+          "example": "PDF'lerinle sohbet eden bir uygulama yapmak"
+        },
+        {
+          "purpose": "MCP kullanan ve sesle konuşan ajan örnekleri",
+          "example": "Sesli bir asistan yapmak"
+        },
+        {
+          "purpose": "Sürekli çalışan ajanlar ve arayüz üreten ajan örnekleri",
+          "example": "Arka planda sürekli bir işi izleyen ajan kurmak"
+        },
+        {
+          "purpose": "Bellekli uygulamalar, \"Chat with X\" örnekleri, ince ayar ve optimizasyon araçları",
+          "example": "Bir GitHub deposuyla sohbet eden uygulama yapmak"
+        },
+        {
+          "purpose": "Ajan çatılarına hızlı giriş kursları",
+          "example": "Ajan yazmayı adım adım öğrenmek"
+        }
+      ]
+    },
+    "en": {
+      "what": "More than 100 examples of AI agents, agent skills and RAG apps, with working code",
+      "when": "You want to start from a ready-made, runnable example for your own AI app",
+      "contents": [
+        {
+          "purpose": "Skill examples you add to coding agents with one command",
+          "example": "Installing the Project Graveyard skill with npx skills add"
+        },
+        {
+          "purpose": "Starter agents: a travel planner and similar simple examples",
+          "example": "Running your first agent with streamlit run travel_agent.py"
+        },
+        {
+          "purpose": "Advanced and multi-agent team examples",
+          "example": "Building a research team out of a few agents"
+        },
+        {
+          "purpose": "Examples of apps that answer from documents (RAG)",
+          "example": "Making an app that chats with your PDFs"
+        },
+        {
+          "purpose": "Examples of agents that use MCP and agents that talk by voice",
+          "example": "Building a voice assistant"
+        },
+        {
+          "purpose": "Examples of always-running agents and agents that generate interfaces",
+          "example": "Setting up an agent that keeps watching something in the background"
+        },
+        {
+          "purpose": "Apps with memory, \"Chat with X\" examples, and fine-tuning and optimization tools",
+          "example": "Making an app that chats with a GitHub repo"
+        },
+        {
+          "purpose": "Quick-start courses for agent frameworks",
+          "example": "Learning to write agents step by step"
+        }
+      ]
+    },
+    "de": {
+      "what": "Über 100 Beispiele für KI-Agenten, Agenten-Skills und RAG-Anwendungen mit lauffähigem Code",
+      "when": "Wenn du für deine eigene KI-Anwendung mit einem fertigen, lauffähigen Beispiel starten willst",
+      "contents": [
+        {
+          "purpose": "Skill-Beispiele, die mit einem Befehl zu Coding-Agenten hinzugefügt werden",
+          "example": "Mit npx skills add den Skill Project Graveyard installieren"
+        },
+        {
+          "purpose": "Einsteiger-Agenten: Reiseplaner und ähnliche einfache Beispiele",
+          "example": "Mit streamlit run travel_agent.py deinen ersten Agenten starten"
+        },
+        {
+          "purpose": "Fortgeschrittene Beispiele und Beispiele für Teams aus mehreren Agenten",
+          "example": "Aus mehreren Agenten ein Recherche-Team bilden"
+        },
+        {
+          "purpose": "Beispiele für Anwendungen, die aus Dokumenten antworten (RAG)",
+          "example": "Eine App bauen, die mit deinen PDFs chattet"
+        },
+        {
+          "purpose": "Beispiele für Agenten, die MCP nutzen und per Sprache sprechen",
+          "example": "Einen Sprachassistenten bauen"
+        },
+        {
+          "purpose": "Beispiele für dauerhaft laufende Agenten und Agenten, die Oberflächen erzeugen",
+          "example": "Einen Agenten aufsetzen, der im Hintergrund dauerhaft etwas überwacht"
+        },
+        {
+          "purpose": "Anwendungen mit Gedächtnis, „Chat with X“-Beispiele sowie Tools für Feinabstimmung und Optimierung",
+          "example": "Eine App bauen, die mit einem GitHub-Repository chattet"
+        },
+        {
+          "purpose": "Schnelle Einführungskurse in Agenten-Frameworks",
+          "example": "Schritt für Schritt lernen, Agenten zu schreiben"
+        }
+      ]
+    },
+    "es": {
+      "what": "Más de 100 ejemplos con código que funciona de agentes de IA, skills de agentes y aplicaciones RAG",
+      "when": "Cuando quieres partir de un ejemplo ya hecho y ejecutable para tu propia aplicación de IA",
+      "contents": [
+        {
+          "purpose": "Ejemplos de skills que se añaden a los agentes de programación con un solo comando",
+          "example": "Instalar el skill Project Graveyard con npx skills add"
+        },
+        {
+          "purpose": "Agentes para empezar: planificador de viajes y otros ejemplos sencillos",
+          "example": "Ejecutar tu primer agente con streamlit run travel_agent.py"
+        },
+        {
+          "purpose": "Ejemplos avanzados y de equipos con varios agentes",
+          "example": "Montar un equipo de investigación con varios agentes"
+        },
+        {
+          "purpose": "Ejemplos de aplicaciones que responden a partir de documentos (RAG)",
+          "example": "Hacer una aplicación que chatee con tus PDF"
+        },
+        {
+          "purpose": "Ejemplos de agentes que usan MCP y que hablan por voz",
+          "example": "Hacer un asistente de voz"
+        },
+        {
+          "purpose": "Ejemplos de agentes que funcionan de forma continua y de agentes que generan interfaces",
+          "example": "Montar un agente que vigile una tarea en segundo plano"
+        },
+        {
+          "purpose": "Aplicaciones con memoria, ejemplos «Chat with X» y herramientas de ajuste fino y optimización",
+          "example": "Hacer una aplicación que chatee con un repositorio de GitHub"
+        },
+        {
+          "purpose": "Cursos de introducción rápida a los frameworks de agentes",
+          "example": "Aprender a escribir agentes paso a paso"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Plus de 100 exemples avec code fonctionnel d'agents IA, de skills d'agents et d'applications RAG",
+      "when": "Quand tu veux partir d'un exemple prêt à l'emploi et exécutable pour ta propre application d'IA",
+      "contents": [
+        {
+          "purpose": "Exemples de skills qui s'ajoutent en une commande aux agents de code",
+          "example": "Installer le skill Project Graveyard avec npx skills add"
+        },
+        {
+          "purpose": "Agents pour débuter : planificateur de voyage et autres exemples simples",
+          "example": "Lancer ton premier agent avec streamlit run travel_agent.py"
+        },
+        {
+          "purpose": "Exemples avancés et d'équipes multi-agents",
+          "example": "Monter une équipe de recherche à partir de plusieurs agents"
+        },
+        {
+          "purpose": "Exemples d'applications qui répondent à partir de documents (RAG)",
+          "example": "Créer une application qui discute avec tes PDF"
+        },
+        {
+          "purpose": "Exemples d'agents qui utilisent MCP et qui parlent à la voix",
+          "example": "Créer un assistant vocal"
+        },
+        {
+          "purpose": "Exemples d'agents qui tournent en continu et d'agents qui génèrent des interfaces",
+          "example": "Monter un agent qui surveille une tâche en arrière-plan"
+        },
+        {
+          "purpose": "Applications avec mémoire, exemples « Chat with X », outils de fine-tuning et d'optimisation",
+          "example": "Créer une application qui discute avec un dépôt GitHub"
+        },
+        {
+          "purpose": "Cours d'introduction rapide aux frameworks d'agents",
+          "example": "Apprendre à écrire un agent pas à pas"
+        }
+      ]
+    },
+    "ar": {
+      "what": "أكثر من 100 مثال بشيفرة تعمل لوكلاء ذكاء اصطناعي وskills للوكلاء وتطبيقات RAG",
+      "when": "عندما تريد البدء من مثال جاهز قابل للتشغيل لتطبيق الذكاء الاصطناعي الخاص بك",
+      "contents": [
+        {
+          "purpose": "أمثلة skills تُضاف إلى وكلاء البرمجة بأمر واحد",
+          "example": "تثبيت skill ‏Project Graveyard بـ npx skills add"
+        },
+        {
+          "purpose": "وكلاء للبدء: مخطط سفر وأمثلة بسيطة مشابهة",
+          "example": "تشغيل أول وكيل لك بـ streamlit run travel_agent.py"
+        },
+        {
+          "purpose": "أمثلة متقدمة لفرق متعددة الوكلاء",
+          "example": "بناء فريق بحث من عدة وكلاء"
+        },
+        {
+          "purpose": "أمثلة تطبيقات تجيب من المستندات (RAG)",
+          "example": "صنع تطبيق يحادث ملفات PDF الخاصة بك"
+        },
+        {
+          "purpose": "أمثلة وكلاء يستخدمون MCP ويتحدثون بالصوت",
+          "example": "صنع مساعد صوتي"
+        },
+        {
+          "purpose": "وكلاء تعمل باستمرار ووكلاء يولّدون الواجهات",
+          "example": "بناء وكيل يراقب عملًا باستمرار في الخلفية"
+        },
+        {
+          "purpose": "تطبيقات بذاكرة وأمثلة «Chat with X» وأدوات الضبط الدقيق والتحسين",
+          "example": "صنع تطبيق يحادث مستودع GitHub"
+        },
+        {
+          "purpose": "دورات تمهيدية سريعة لأطر الوكلاء",
+          "example": "تعلّم كتابة الوكلاء خطوة بخطوة"
+        }
+      ]
+    }
+  }
+}

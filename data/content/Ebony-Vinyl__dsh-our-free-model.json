@@ -1,0 +1,244 @@
+{
+  "repo": "Ebony-Vinyl/dsh-our-free-model",
+  "category": "models",
+  "parts": [
+    "README › 亮点",
+    "README › 安装",
+    "README › 聚合渠道、省 Token、路由与本地网关",
+    "README › 思考强度：档位菜单与预算阶梯",
+    "README › 上游是哪些源",
+    "README › 免责声明 / README › 安全与隐私",
+    "README_EN.md",
+    "index.js / client.js"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "dsh ajan aracına giriş, kayıt ya da API anahtarı istemeden DeepSeek ve Kimi gibi modelleri ücretsiz ekleyen eklenti",
+      "when": "dsh kullanıyorsan ve hesap açmadan ya da anahtar girmeden güncel modelleri denemek istediğinde",
+      "contents": [
+        {
+          "purpose": "Öne çıkanlar: ayar gerektirmez, model listesi kaynaktan güncellenir, yalnızca çalışan modeller gösterilir, kullanım panosu verileri bilgisayarda kalır",
+          "example": "Eklentiyi kurunca model seçicide yalnızca o an erişebildiğin modelleri görürsün"
+        },
+        {
+          "purpose": "Kurulum; npm'deki kapsamsız aynı adlı paketin bu depoya ait olmadığına dair uyarı",
+          "example": "dsh plugin --profile web add @ebony-vinyl/dsh-our-free-model@2.8.6"
+        },
+        {
+          "purpose": "Kendi anahtarınla eklenebilen sağlayıcılar, token tasarrufu, yedek model zinciri ve yerel ağ geçidi",
+          "example": "Bir model yanıt vermezse sıradakine geçen bir yedek zinciri tanımlarsın"
+        },
+        {
+          "purpose": "Modelin ne kadar uzun düşüneceğini seviye ya da token bütçesiyle ayarlama",
+          "example": "Zor bir soru için düşünme seviyesini High ya da Deep yaparsın"
+        },
+        {
+          "purpose": "İsteklerin hangi kaynaklara gittiği (OpenCode Zen ve Kilo AI ağ geçitleri)",
+          "example": "Verinin nereye gittiğini kurmadan önce buradan kontrol edersin"
+        },
+        {
+          "purpose": "Sorumluluk reddi, güvenlik ve gizlilik notları",
+          "example": "Hassas kod göndermeden önce gizlilik koşullarını okursun"
+        },
+        {
+          "purpose": "README'nin İngilizce sürümü",
+          "example": "Çince bilmiyorsan kurulumu İngilizce açıklamadan izlersin"
+        },
+        {
+          "purpose": "Eklentinin ana kodu",
+          "example": "Eklentinin ne yaptığını görmek için kodu kendin incelersin"
+        }
+      ]
+    },
+    "en": {
+      "what": "Plugin that adds models such as DeepSeek and Kimi to the dsh agent tool for free, with no login, sign-up or API key",
+      "when": "If you use dsh and want to try current models without opening an account or entering a key",
+      "contents": [
+        {
+          "purpose": "Highlights: no setup needed, the model list is updated from the source, only working models are shown, and usage dashboard data stays on your computer",
+          "example": "After installing the plugin, the model picker shows only the models you can reach at that moment"
+        },
+        {
+          "purpose": "Installation; a warning that the unscoped npm package with the same name does not belong to this repo",
+          "example": "dsh plugin --profile web add @ebony-vinyl/dsh-our-free-model@2.8.6"
+        },
+        {
+          "purpose": "Providers you can add with your own key, token savings, a fallback model chain and a local gateway",
+          "example": "You define a fallback chain that moves on to the next model if one does not respond"
+        },
+        {
+          "purpose": "Setting how long the model thinks, by level or token budget",
+          "example": "For a hard question you set the thinking level to High or Deep"
+        },
+        {
+          "purpose": "Which sources requests go to (the OpenCode Zen and Kilo AI gateways)",
+          "example": "You check here where your data goes before installing"
+        },
+        {
+          "purpose": "Disclaimer, security and privacy notes",
+          "example": "You read the privacy terms before sending sensitive code"
+        },
+        {
+          "purpose": "The English version of the README",
+          "example": "If you do not read Chinese, you follow the installation from the English description"
+        },
+        {
+          "purpose": "The plugin's main code",
+          "example": "You read the code yourself to see what the plugin does"
+        }
+      ]
+    },
+    "de": {
+      "what": "Plugin, das dem Agenten-Tool dsh ohne Login, Registrierung oder API-Schlüssel kostenlos Modelle wie DeepSeek und Kimi hinzufügt",
+      "when": "Wenn du dsh nutzt und aktuelle Modelle ausprobieren willst, ohne ein Konto anzulegen oder einen Schlüssel einzugeben",
+      "contents": [
+        {
+          "purpose": "Highlights: keine Einrichtung nötig, Modellliste wird von der Quelle aktualisiert, nur funktionierende Modelle werden angezeigt, Daten des Nutzungs-Dashboards bleiben auf dem Rechner",
+          "example": "Nach der Installation siehst du in der Modellauswahl nur die Modelle, die gerade erreichbar sind"
+        },
+        {
+          "purpose": "Installation; mit Hinweis, dass das gleichnamige npm-Paket ohne Scope nicht zu diesem Repository gehört",
+          "example": "dsh plugin --profile web add @ebony-vinyl/dsh-our-free-model@2.8.6"
+        },
+        {
+          "purpose": "Anbieter, die sich mit deinem eigenen Schlüssel hinzufügen lassen, Token-Ersparnis, Fallback-Modellkette und lokales Gateway",
+          "example": "Du legst eine Fallback-Kette fest, die zum nächsten Modell wechselt, wenn eines nicht antwortet"
+        },
+        {
+          "purpose": "Einstellen, wie lange das Modell nachdenkt, über Stufen oder ein Token-Budget",
+          "example": "Bei einer schweren Frage stellst du die Denkstufe auf High oder Deep"
+        },
+        {
+          "purpose": "Wohin die Anfragen gehen (die Gateways OpenCode Zen und Kilo AI)",
+          "example": "Vor der Installation prüfst du hier, wohin deine Daten gehen"
+        },
+        {
+          "purpose": "Haftungsausschluss sowie Hinweise zu Sicherheit und Datenschutz",
+          "example": "Bevor du sensiblen Code sendest, liest du die Datenschutzbedingungen"
+        },
+        {
+          "purpose": "Englische Fassung der README",
+          "example": "Wenn du kein Chinesisch kannst, folgst du der Installation in der englischen Erklärung"
+        },
+        {
+          "purpose": "Der Hauptcode des Plugins",
+          "example": "Du siehst dir den Code selbst an, um zu verstehen, was das Plugin tut"
+        }
+      ]
+    },
+    "es": {
+      "what": "Plugin que añade modelos como DeepSeek y Kimi gratis a la herramienta de agente dsh, sin iniciar sesión, registrarte ni pedir clave de API",
+      "when": "Cuando usas dsh y quieres probar modelos actuales sin crear una cuenta ni introducir una clave.",
+      "contents": [
+        {
+          "purpose": "Puntos destacados: no necesita configuración, la lista de modelos se actualiza desde la fuente, solo se muestran los modelos que funcionan y los datos del panel de uso se quedan en tu equipo",
+          "example": "Al instalar el plugin, el selector de modelos muestra solo los que puedes usar en ese momento"
+        },
+        {
+          "purpose": "Instalación; aviso de que el paquete del mismo nombre sin ámbito en npm no pertenece a este repositorio",
+          "example": "dsh plugin --profile web add @ebony-vinyl/dsh-our-free-model@2.8.6"
+        },
+        {
+          "purpose": "Proveedores que se pueden añadir con tu propia clave, ahorro de tokens, cadena de modelos de respaldo y puerta de enlace local",
+          "example": "Defines una cadena de respaldo que pasa al siguiente modelo si uno no responde"
+        },
+        {
+          "purpose": "Ajustar cuánto piensa el modelo mediante un nivel o un presupuesto de tokens",
+          "example": "Para una pregunta difícil, pones el nivel de razonamiento en High o Deep"
+        },
+        {
+          "purpose": "A qué fuentes van las peticiones (las puertas de enlace de OpenCode Zen y Kilo AI)",
+          "example": "Compruebas aquí adónde van tus datos antes de instalar"
+        },
+        {
+          "purpose": "Descargo de responsabilidad y notas de seguridad y privacidad",
+          "example": "Lees las condiciones de privacidad antes de enviar código sensible"
+        },
+        {
+          "purpose": "Versión en inglés del README",
+          "example": "Si no sabes chino, sigues la instalación con la explicación en inglés"
+        },
+        {
+          "purpose": "Código principal del plugin",
+          "example": "Revisas el código tú mismo para ver qué hace el plugin"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Plugin qui ajoute gratuitement des modèles comme DeepSeek et Kimi à l'outil d'agent dsh, sans connexion, inscription ni clé d'API",
+      "when": "Quand tu utilises dsh et veux essayer des modèles récents sans créer de compte ni saisir de clé",
+      "contents": [
+        {
+          "purpose": "Points forts : aucune configuration, liste de modèles mise à jour depuis la source, seuls les modèles qui fonctionnent sont affichés, les données du tableau de bord d'usage restent sur l'ordinateur",
+          "example": "Une fois le plugin installé, tu ne vois dans le sélecteur que les modèles auxquels tu as accès à ce moment-là"
+        },
+        {
+          "purpose": "Installation ; avertissement : le paquet npm du même nom, sans scope, n'appartient pas à ce dépôt",
+          "example": "dsh plugin --profile web add @ebony-vinyl/dsh-our-free-model@2.8.6"
+        },
+        {
+          "purpose": "Fournisseurs ajoutables avec ta propre clé, économie de tokens, chaîne de modèles de secours et passerelle locale",
+          "example": "Tu définis une chaîne de secours qui passe au modèle suivant quand un modèle ne répond pas"
+        },
+        {
+          "purpose": "Régler la durée de réflexion du modèle par niveau ou par budget de tokens",
+          "example": "Pour une question difficile, tu passes le niveau de réflexion sur High ou Deep"
+        },
+        {
+          "purpose": "Vers quelles sources vont les requêtes (passerelles OpenCode Zen et Kilo AI)",
+          "example": "Tu vérifies ici où vont tes données avant d'installer"
+        },
+        {
+          "purpose": "Notes sur l'avertissement de responsabilité, la sécurité et la confidentialité",
+          "example": "Tu lis les conditions de confidentialité avant d'envoyer du code sensible"
+        },
+        {
+          "purpose": "Version anglaise du README",
+          "example": "Si tu ne lis pas le chinois, tu suis l'installation à partir de l'explication en anglais"
+        },
+        {
+          "purpose": "Code principal du plugin",
+          "example": "Tu lis le code toi-même pour voir ce que fait le plugin"
+        }
+      ]
+    },
+    "ar": {
+      "what": "إضافة لأداة الوكلاء dsh تضيف نماذج مثل DeepSeek وKimi مجانًا دون تسجيل دخول أو اشتراك أو مفتاح API",
+      "when": "عندما تستخدم dsh وتريد تجربة أحدث النماذج دون فتح حساب أو إدخال مفتاح",
+      "contents": [
+        {
+          "purpose": "أبرز الميزات: لا تحتاج إعدادًا، وتتحدث قائمة النماذج من المصدر، ولا تظهر إلا النماذج العاملة، وتبقى بيانات لوحة الاستخدام على حاسوبك",
+          "example": "بعد تثبيت الإضافة ترى في منتقي النماذج النماذج المتاحة لك الآن فقط"
+        },
+        {
+          "purpose": "التثبيت؛ مع تنبيه إلى أن الحزمة التي بالاسم نفسه دون نطاق على npm لا تتبع هذا المستودع",
+          "example": "dsh plugin --profile web add @ebony-vinyl/dsh-our-free-model@2.8.6"
+        },
+        {
+          "purpose": "مزوّدون يمكن إضافتهم بمفتاحك، وتوفير الرموز، وسلسلة نماذج احتياطية، وبوابة محلية",
+          "example": "تعرّف سلسلة احتياطية تنتقل إلى النموذج التالي إذا لم يستجب نموذج"
+        },
+        {
+          "purpose": "ضبط مدة تفكير النموذج بمستوى أو بميزانية رموز",
+          "example": "لسؤال صعب ترفع مستوى التفكير إلى High أو Deep"
+        },
+        {
+          "purpose": "المصادر التي تذهب إليها الطلبات (بوابتا OpenCode Zen وKilo AI)",
+          "example": "تتحقق من هنا إلى أين تذهب بياناتك قبل التثبيت"
+        },
+        {
+          "purpose": "ملاحظات إخلاء المسؤولية والأمان والخصوصية",
+          "example": "تقرأ شروط الخصوصية قبل إرسال كود حساس"
+        },
+        {
+          "purpose": "النسخة الإنجليزية من README",
+          "example": "إن كنت لا تعرف الصينية تتبع التثبيت من الشرح الإنجليزي"
+        },
+        {
+          "purpose": "الكود الرئيسي للإضافة",
+          "example": "تفحص الكود بنفسك لترى ماذا تفعل الإضافة"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "repo": "asgeirtj/system_prompts_leaks",
+  "category": "learning",
+  "parts": [
+    "Anthropic",
+    "OpenAI",
+    "Google",
+    "xAI",
+    "Cursor / Perplexity",
+    "Misc",
+    "README › Most recent additions"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "ChatGPT, Claude, Gemini, Grok gibi sohbet botlarının ve kodlama ajanlarının sızdırılmış sistem istemlerini sürüm sürüm toplayan arşiv",
+      "when": "Popüler yapay zekâ ürünlerinin hangi gizli talimatlarla çalıştığını incelemek ya da kendi sistem istemini yazarken örnek görmek istediğinde; içerikler resmî değildir, sızdırılmıştır ve doğruluğu garanti değildir.",
+      "contents": [
+        {
+          "purpose": "Claude.ai, Claude Code ve diğer Claude ürünlerinin istemleri",
+          "example": "Claude Code sistem isteminin iki sürümünü karşılaştırmak"
+        },
+        {
+          "purpose": "ChatGPT ve Codex istemleri",
+          "example": "ChatGPT'nin arama aracını nasıl kullandığını istemden okumak"
+        },
+        {
+          "purpose": "Gemini ürünlerinin istemleri",
+          "example": "Gemini'nin yanıt biçimi kurallarına bakmak"
+        },
+        {
+          "purpose": "Grok istemleri",
+          "example": "Grok'un istemini diğer sohbet botlarıyla karşılaştırmak"
+        },
+        {
+          "purpose": "Cursor kodlama aracının ve Perplexity'nin istemleri",
+          "example": "Bir kodlama ajanının araç tanımlarını incelemek"
+        },
+        {
+          "purpose": "Diğer ürünlerin istemleri (ör. Kagi Assistant, LM Studio)",
+          "example": "Daha az bilinen bir asistanın istemini bulmak"
+        },
+        {
+          "purpose": "Son eklenen ve güncellenen istemlerin tarihli tablosu",
+          "example": "Bu hafta hangi ürünün isteminin eklendiğine bakmak"
+        }
+      ]
+    },
+    "en": {
+      "what": "Archive that collects, version by version, the leaked system prompts of chatbots and coding agents such as ChatGPT, Claude, Gemini and Grok",
+      "when": "When you want to examine the hidden instructions popular AI products run on, or see examples while writing your own system prompt; the contents are not official, they are leaked, and their accuracy is not guaranteed.",
+      "contents": [
+        {
+          "purpose": "Prompts of Claude.ai, Claude Code and other Claude products",
+          "example": "Compare two versions of the Claude Code system prompt"
+        },
+        {
+          "purpose": "ChatGPT and Codex prompts",
+          "example": "Read from the prompt how ChatGPT uses its search tool"
+        },
+        {
+          "purpose": "Prompts of Gemini products",
+          "example": "Look at Gemini's response format rules"
+        },
+        {
+          "purpose": "Grok prompts",
+          "example": "Compare Grok's prompt with other chatbots"
+        },
+        {
+          "purpose": "Prompts of the Cursor coding tool and Perplexity",
+          "example": "Study a coding agent's tool definitions"
+        },
+        {
+          "purpose": "Prompts of other products (for example Kagi Assistant, LM Studio)",
+          "example": "Find the prompt of a lesser-known assistant"
+        },
+        {
+          "purpose": "A dated table of the most recently added and updated prompts",
+          "example": "See which product's prompt was added this week"
+        }
+      ]
+    },
+    "de": {
+      "what": "Archiv, das die geleakten System-Prompts von Chatbots wie ChatGPT, Claude, Gemini und Grok sowie von Coding-Agenten Version für Version sammelt",
+      "when": "Wenn du dir ansehen willst, mit welchen versteckten Anweisungen beliebte KI-Produkte arbeiten, oder ein Beispiel für den eigenen System-Prompt suchst; die Inhalte sind nicht offiziell, sondern geleakt, und ihre Richtigkeit ist nicht garantiert.",
+      "contents": [
+        {
+          "purpose": "Prompts von Claude.ai, Claude Code und weiteren Claude-Produkten",
+          "example": "Zwei Versionen des System-Prompts von Claude Code vergleichen"
+        },
+        {
+          "purpose": "Prompts von ChatGPT und Codex",
+          "example": "Im Prompt nachlesen, wie ChatGPT sein Suchtool nutzt"
+        },
+        {
+          "purpose": "Prompts der Gemini-Produkte",
+          "example": "Die Regeln zum Antwortformat von Gemini ansehen"
+        },
+        {
+          "purpose": "Grok-Prompts",
+          "example": "Den Prompt von Grok mit anderen Chatbots vergleichen"
+        },
+        {
+          "purpose": "Prompts des Coding-Tools Cursor und von Perplexity",
+          "example": "Die Tool-Definitionen eines Coding-Agenten untersuchen"
+        },
+        {
+          "purpose": "Prompts weiterer Produkte (z. B. Kagi Assistant, LM Studio)",
+          "example": "Den Prompt eines weniger bekannten Assistenten finden"
+        },
+        {
+          "purpose": "Datierte Tabelle der zuletzt hinzugefügten und aktualisierten Prompts",
+          "example": "Nachsehen, welches Produkt diese Woche neu aufgenommen wurde"
+        }
+      ]
+    },
+    "es": {
+      "what": "Archivo que reúne, versión por versión, los prompts de sistema filtrados de chatbots y agentes de programación como ChatGPT, Claude, Gemini y Grok",
+      "when": "Cuando quieras ver con qué instrucciones secretas funcionan los productos de IA más populares, o buscar ejemplos para escribir tu propio prompt de sistema; los contenidos no son oficiales, están filtrados y no se garantiza que sean exactos.",
+      "contents": [
+        {
+          "purpose": "Prompts de Claude.ai, Claude Code y otros productos de Claude",
+          "example": "Comparar dos versiones del prompt de sistema de Claude Code"
+        },
+        {
+          "purpose": "Prompts de ChatGPT y Codex",
+          "example": "Leer en el prompt cómo usa ChatGPT su herramienta de búsqueda"
+        },
+        {
+          "purpose": "Prompts de los productos de Gemini",
+          "example": "Ver las reglas de formato de respuesta de Gemini"
+        },
+        {
+          "purpose": "Prompts de Grok",
+          "example": "Comparar el prompt de Grok con el de otros chatbots"
+        },
+        {
+          "purpose": "Prompts de la herramienta de programación Cursor y de Perplexity",
+          "example": "Revisar las definiciones de herramientas de un agente de programación"
+        },
+        {
+          "purpose": "Prompts de otros productos (por ejemplo Kagi Assistant, LM Studio)",
+          "example": "Encontrar el prompt de un asistente menos conocido"
+        },
+        {
+          "purpose": "Tabla con fechas de los prompts añadidos y actualizados más recientemente",
+          "example": "Ver el prompt de qué producto se añadió esta semana"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Archive qui rassemble, version par version, les prompts système divulgués de chatbots comme ChatGPT, Claude, Gemini, Grok et d'agents de code",
+      "when": "Quand tu veux étudier les instructions cachées avec lesquelles fonctionnent des produits d'IA populaires, ou voir des exemples pour écrire ton propre prompt système ; les contenus ne sont pas officiels, ils ont fuité et leur exactitude n'est pas garantie.",
+      "contents": [
+        {
+          "purpose": "Prompts de Claude.ai, Claude Code et d'autres produits Claude",
+          "example": "Comparer deux versions du prompt système de Claude Code"
+        },
+        {
+          "purpose": "Prompts de ChatGPT et Codex",
+          "example": "Lire dans le prompt comment ChatGPT utilise son outil de recherche"
+        },
+        {
+          "purpose": "Prompts des produits Gemini",
+          "example": "Regarder les règles de format de réponse de Gemini"
+        },
+        {
+          "purpose": "Prompts de Grok",
+          "example": "Comparer le prompt de Grok avec ceux d'autres chatbots"
+        },
+        {
+          "purpose": "Prompts de l'outil de code Cursor et de Perplexity",
+          "example": "Étudier les définitions d'outils d'un agent de code"
+        },
+        {
+          "purpose": "Prompts d'autres produits (par ex. Kagi Assistant, LM Studio)",
+          "example": "Trouver le prompt d'un assistant moins connu"
+        },
+        {
+          "purpose": "Tableau daté des prompts ajoutés et mis à jour récemment",
+          "example": "Voir quel prompt de produit a été ajouté cette semaine"
+        }
+      ]
+    },
+    "ar": {
+      "what": "أرشيف يجمع نسخة بعد نسخة تعليمات النظام المسرّبة لروبوتات الدردشة ووكلاء البرمجة مثل ChatGPT وClaude وGemini وGrok",
+      "when": "عندما تريد الاطلاع على التعليمات الخفية التي تعمل بها منتجات الذكاء الاصطناعي الشهيرة أو رؤية أمثلة وأنت تكتب تعليمات النظام الخاصة بك؛ المحتوى غير رسمي ومسرَّب ولا تُضمن صحته.",
+      "contents": [
+        {
+          "purpose": "تعليمات Claude.ai وClaude Code ومنتجات Claude الأخرى",
+          "example": "مقارنة نسختين من تعليمات نظام Claude Code"
+        },
+        {
+          "purpose": "تعليمات ChatGPT وCodex",
+          "example": "قراءة كيف يستخدم ChatGPT أداة البحث من التعليمات"
+        },
+        {
+          "purpose": "تعليمات منتجات Gemini",
+          "example": "الاطلاع على قواعد تنسيق الإجابة في Gemini"
+        },
+        {
+          "purpose": "تعليمات Grok",
+          "example": "مقارنة تعليمات Grok بروبوتات الدردشة الأخرى"
+        },
+        {
+          "purpose": "تعليمات أداة البرمجة Cursor وPerplexity",
+          "example": "فحص تعريفات الأدوات لدى وكيل برمجة"
+        },
+        {
+          "purpose": "تعليمات منتجات أخرى (مثل Kagi Assistant وLM Studio)",
+          "example": "إيجاد تعليمات مساعد أقل شهرة"
+        },
+        {
+          "purpose": "جدول مؤرَّخ بأحدث التعليمات المضافة والمحدَّثة",
+          "example": "معرفة أي منتج أُضيفت تعليماته هذا الأسبوع"
+        }
+      ]
+    }
+  }
+}

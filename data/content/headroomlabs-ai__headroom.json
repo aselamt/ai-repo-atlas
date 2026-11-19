@@ -1,0 +1,269 @@
+{
+  "repo": "headroomlabs-ai/headroom",
+  "category": "coding-agents",
+  "parts": [
+    "README › Start here",
+    "README › What it does",
+    "README › Reduce input tokens in your own app",
+    "README › How it works",
+    "README › Proof: measured token savings",
+    "README › Agent compatibility",
+    "README › headroom learn",
+    "headroom",
+    "skills/headroom"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Araç çıktılarını, logları, dosyaları ve RAG parçalarını modele gitmeden sıkıştırıp token harcamasını azaltan kütüphane, proxy ve MCP sunucusu",
+      "when": "Kodlama ajanın ya da LLM uygulaman uzun loglar ve JSON çıktıları yüzünden çok token harcıyorsa",
+      "contents": [
+        {
+          "purpose": "Kullanım şekline göre başlangıç: kendi uygulaman için kütüphane, kodlama ajanları için sarmalayıcı",
+          "example": "uv tool install \"headroom-ai[all]\" ardından headroom wrap claude"
+        },
+        {
+          "purpose": "Üç kullanım yolu: Python/TypeScript kütüphanesi, kod değiştirmeden proxy ve ajan sarmalama",
+          "example": "headroom proxy --port 8787 ile tüm istekleri sıkıştırarak geçirirsin"
+        },
+        {
+          "purpose": "Kendi kodunda mesajları göndermeden önce sıkıştırma",
+          "example": "from headroom import compress; result = compress(messages, model=\"gpt-4o\")"
+        },
+        {
+          "purpose": "Sıkıştırmanın ajan ile model arasında nerede devreye girdiği; asıl içerik yerelde saklanır, gerekirse geri alınır",
+          "example": "Özetlenen bir logun tamamına model istediğinde yeniden ulaşılır"
+        },
+        {
+          "purpose": "Farklı senaryolarda ölçülen token tasarrufu",
+          "example": "Tekrarlayan JSON dizilerinde yüzde 90'ı aşan azalmayı tablodan görürsün"
+        },
+        {
+          "purpose": "Desteklenen ajanlar: Claude Code, Codex, Cursor, Copilot, Aider ve diğerleri",
+          "example": "Kullandığın ajanın headroom wrap ile çalışıp çalışmadığını buradan bakarsın"
+        },
+        {
+          "purpose": "Başarısız oturumları inceleyip düzeltmeleri CLAUDE.md gibi dosyalara yazan özellik",
+          "example": "headroom learn ile ajanın tekrar eden hatalarından kalıcı notlar çıkarırsın"
+        },
+        {
+          "purpose": "Python paketinin kaynak kodu",
+          "example": "Kendi sıkıştırma kuralını eklemek için bu klasörde çalışırsın"
+        },
+        {
+          "purpose": "Ajanlara Headroom kullanmayı öğreten skill",
+          "example": "Ajan uzun bir çıktıyı okumadan önce sıkıştırmayı kendisi çalıştırır"
+        }
+      ]
+    },
+    "en": {
+      "what": "Library, proxy and MCP server that compresses tool output, logs, files and RAG chunks before they reach the model, cutting token use",
+      "when": "If your coding agent or LLM app spends lots of tokens on long logs and JSON output",
+      "contents": [
+        {
+          "purpose": "Getting started by use case: a library for your own app, a wrapper for coding agents",
+          "example": "uv tool install \"headroom-ai[all]\", then headroom wrap claude"
+        },
+        {
+          "purpose": "Three ways to use it: a Python/TypeScript library, a proxy that needs no code changes, and agent wrapping",
+          "example": "With headroom proxy --port 8787 you pass all requests through with compression"
+        },
+        {
+          "purpose": "Compress messages in your own code before sending them",
+          "example": "from headroom import compress; result = compress(messages, model=\"gpt-4o\")"
+        },
+        {
+          "purpose": "Where compression sits between the agent and the model; the original content is stored locally and can be retrieved if needed",
+          "example": "If the model asks for the whole of a summarized log, it can get it again"
+        },
+        {
+          "purpose": "Token savings measured in different scenarios",
+          "example": "From the table you see reductions of over 90 percent on repetitive JSON arrays"
+        },
+        {
+          "purpose": "Supported agents: Claude Code, Codex, Cursor, Copilot, Aider and others",
+          "example": "You check here whether the agent you use works with headroom wrap"
+        },
+        {
+          "purpose": "A feature that reviews failed sessions and writes fixes into files such as CLAUDE.md",
+          "example": "With headroom learn you turn the agent's repeated mistakes into lasting notes"
+        },
+        {
+          "purpose": "The source code of the Python package",
+          "example": "You work in this folder to add your own compression rule"
+        },
+        {
+          "purpose": "A skill that teaches agents to use Headroom",
+          "example": "The agent runs compression itself before reading a long output"
+        }
+      ]
+    },
+    "de": {
+      "what": "Bibliothek, Proxy und MCP-Server, die Tool-Ausgaben, Logs, Dateien und RAG-Abschnitte komprimieren, bevor sie ans Modell gehen, und so den Token-Verbrauch senken",
+      "when": "Wenn dein Coding-Agent oder deine LLM-Anwendung wegen langer Logs und JSON-Ausgaben zu viele Tokens verbraucht",
+      "contents": [
+        {
+          "purpose": "Einstieg je nach Nutzungsart: Bibliothek für die eigene Anwendung, Wrapper für Coding-Agenten",
+          "example": "Nach uv tool install \"headroom-ai[all]\" folgt headroom wrap claude"
+        },
+        {
+          "purpose": "Drei Nutzungswege: Python/TypeScript-Bibliothek, Proxy ohne Codeänderung und Agent-Wrapper",
+          "example": "Mit headroom proxy --port 8787 schickst du alle Anfragen komprimiert durch"
+        },
+        {
+          "purpose": "Nachrichten im eigenen Code komprimieren, bevor sie gesendet werden",
+          "example": "from headroom import compress; result = compress(messages, model=\"gpt-4o\")"
+        },
+        {
+          "purpose": "Wo die Komprimierung zwischen Agent und Modell eingreift; der Originalinhalt wird lokal gespeichert und kann bei Bedarf zurückgeholt werden",
+          "example": "Auf ein zusammengefasstes Log kann das Modell vollständig wieder zugreifen, wenn es das möchte"
+        },
+        {
+          "purpose": "Gemessene Token-Ersparnis in verschiedenen Szenarien",
+          "example": "Bei wiederholten JSON-Arrays siehst du in der Tabelle eine Reduktion von über 90 Prozent"
+        },
+        {
+          "purpose": "Unterstützte Agenten: Claude Code, Codex, Cursor, Copilot, Aider und weitere",
+          "example": "Hier prüfst du, ob dein Agent mit headroom wrap funktioniert"
+        },
+        {
+          "purpose": "Funktion, die fehlgeschlagene Sitzungen auswertet und Korrekturen in Dateien wie CLAUDE.md schreibt",
+          "example": "Mit headroom learn leitest du aus wiederkehrenden Fehlern des Agenten dauerhafte Notizen ab"
+        },
+        {
+          "purpose": "Quellcode des Python-Pakets",
+          "example": "Um eine eigene Komprimierungsregel hinzuzufügen, arbeitest du in diesem Ordner"
+        },
+        {
+          "purpose": "Skill, der Agenten den Umgang mit Headroom beibringt",
+          "example": "Vor dem Lesen einer langen Ausgabe führt der Agent die Komprimierung selbst aus"
+        }
+      ]
+    },
+    "es": {
+      "what": "Biblioteca, proxy y servidor MCP que comprimen salidas de herramientas, logs, archivos y fragmentos de RAG antes de que lleguen al modelo, para gastar menos tokens",
+      "when": "Cuando tu agente de programación o tu aplicación con LLM gasta demasiados tokens por logs largos y salidas JSON.",
+      "contents": [
+        {
+          "purpose": "Punto de partida según el uso: biblioteca para tu propia aplicación, envoltorio para agentes de programación",
+          "example": "uv tool install \"headroom-ai[all]\" y luego headroom wrap claude"
+        },
+        {
+          "purpose": "Tres formas de uso: biblioteca de Python/TypeScript, proxy sin cambiar código y envoltorio de agentes",
+          "example": "Con headroom proxy --port 8787 pasas todas las peticiones comprimidas"
+        },
+        {
+          "purpose": "Comprimir los mensajes en tu propio código antes de enviarlos",
+          "example": "from headroom import compress; result = compress(messages, model=\"gpt-4o\")"
+        },
+        {
+          "purpose": "En qué punto entre el agente y el modelo actúa la compresión; el contenido original se guarda en local y se puede recuperar si hace falta",
+          "example": "Si el modelo lo pide, puede volver a acceder al log completo que se resumió"
+        },
+        {
+          "purpose": "Ahorro de tokens medido en distintos escenarios",
+          "example": "En la tabla ves reducciones de más del 90 % en series repetitivas de JSON"
+        },
+        {
+          "purpose": "Agentes compatibles: Claude Code, Codex, Cursor, Copilot, Aider y otros",
+          "example": "Aquí compruebas si el agente que usas funciona con headroom wrap"
+        },
+        {
+          "purpose": "Función que revisa las sesiones fallidas y escribe las correcciones en archivos como CLAUDE.md",
+          "example": "Con headroom learn sacas notas permanentes de los errores que el agente repite"
+        },
+        {
+          "purpose": "Código fuente del paquete de Python",
+          "example": "Trabajas en esta carpeta para añadir tu propia regla de compresión"
+        },
+        {
+          "purpose": "Skill que enseña a los agentes a usar Headroom",
+          "example": "El agente ejecuta la compresión por sí mismo antes de leer una salida larga"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Bibliothèque, proxy et serveur MCP qui compressent les sorties d'outils, les logs, les fichiers et les extraits RAG avant qu'ils n'arrivent au modèle, pour réduire les tokens",
+      "when": "Quand ton agent de code ou ton application LLM dépense trop de tokens à cause de longs logs et de sorties JSON",
+      "contents": [
+        {
+          "purpose": "Démarrer selon l'usage : bibliothèque pour ta propre application, wrapper pour les agents de code",
+          "example": "uv tool install \"headroom-ai[all]\" puis headroom wrap claude"
+        },
+        {
+          "purpose": "Trois façons de l'utiliser : bibliothèque Python/TypeScript, proxy sans changer le code et wrapper d'agent",
+          "example": "Avec headroom proxy --port 8787, tu fais passer toutes les requêtes en les compressant"
+        },
+        {
+          "purpose": "Compresser les messages dans ton propre code avant de les envoyer",
+          "example": "from headroom import compress; result = compress(messages, model=\"gpt-4o\")"
+        },
+        {
+          "purpose": "Où la compression intervient entre l'agent et le modèle ; le contenu d'origine est conservé en local et récupérable au besoin",
+          "example": "Si le modèle le demande, il retrouve l'intégralité d'un log résumé"
+        },
+        {
+          "purpose": "Économies de tokens mesurées selon les scénarios",
+          "example": "Tu vois dans le tableau une réduction de plus de 90 % sur les tableaux JSON répétitifs"
+        },
+        {
+          "purpose": "Agents pris en charge : Claude Code, Codex, Cursor, Copilot, Aider et d'autres",
+          "example": "Tu vérifies ici si ton agent fonctionne avec headroom wrap"
+        },
+        {
+          "purpose": "Fonction qui analyse les sessions échouées et inscrit les corrections dans des fichiers comme CLAUDE.md",
+          "example": "Avec headroom learn, tu tires des notes durables des erreurs répétées de l'agent"
+        },
+        {
+          "purpose": "Code source du paquet Python",
+          "example": "Tu travailles dans ce dossier pour ajouter ta propre règle de compression"
+        },
+        {
+          "purpose": "Skill qui apprend aux agents à utiliser Headroom",
+          "example": "Avant de lire une longue sortie, l'agent lance lui-même la compression"
+        }
+      ]
+    },
+    "ar": {
+      "what": "مكتبة وبروكسي وخادم MCP يضغط مخرجات الأدوات والسجلات والملفات وأجزاء RAG قبل وصولها إلى النموذج فيقلل استهلاك الرموز (tokens)",
+      "when": "عندما يستهلك وكيل البرمجة أو تطبيق LLM رموزًا كثيرة بسبب السجلات الطويلة ومخرجات JSON",
+      "contents": [
+        {
+          "purpose": "البداية بحسب طريقة الاستخدام: مكتبة لتطبيقك، أو غلاف لوكلاء البرمجة",
+          "example": "uv tool install \"headroom-ai[all]\" ثم headroom wrap claude"
+        },
+        {
+          "purpose": "ثلاث طرق للاستخدام: مكتبة Python/TypeScript، وبروكسي دون تغيير الكود، وتغليف الوكيل",
+          "example": "بـ headroom proxy --port 8787 تمرّر كل الطلبات مضغوطة"
+        },
+        {
+          "purpose": "ضغط الرسائل في كودك قبل إرسالها",
+          "example": "from headroom import compress; result = compress(messages, model=\"gpt-4o\")"
+        },
+        {
+          "purpose": "أين يدخل الضغط بين الوكيل والنموذج؛ يُحفظ المحتوى الأصلي محليًا ويمكن استرجاعه عند الحاجة",
+          "example": "عندما يطلب النموذج سجلًا مُلخَّصًا بكامله يمكنه الوصول إليه من جديد"
+        },
+        {
+          "purpose": "وفر الرموز المقيس في سيناريوهات مختلفة",
+          "example": "ترى من الجدول انخفاضًا يتجاوز 90% في مصفوفات JSON المتكررة"
+        },
+        {
+          "purpose": "الوكلاء المدعومون: Claude Code وCodex وCursor وCopilot وAider وغيرها",
+          "example": "تتحقق من هنا هل يعمل وكيلك مع headroom wrap"
+        },
+        {
+          "purpose": "ميزة تفحص الجلسات الفاشلة وتكتب التصحيحات في ملفات مثل CLAUDE.md",
+          "example": "بـ headroom learn تستخرج ملاحظات دائمة من أخطاء الوكيل المتكررة"
+        },
+        {
+          "purpose": "الكود المصدري لحزمة Python",
+          "example": "تعمل في هذا المجلد لإضافة قاعدة ضغط خاصة بك"
+        },
+        {
+          "purpose": "skill تعلّم الوكلاء استخدام Headroom",
+          "example": "يشغّل الوكيل الضغط بنفسه قبل قراءة مخرجات طويلة"
+        }
+      ]
+    }
+  }
+}

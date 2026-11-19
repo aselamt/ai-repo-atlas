@@ -1,0 +1,507 @@
+{
+  "date": "2026-11-19",
+  "list": [
+    "morluto/rea",
+    "openclaw/openclaw",
+    "obra/superpowers",
+    "affaan-m/ECC",
+    "deepseek-ai/deepseek-harness",
+    "NousResearch/hermes-agent",
+    "anomalyco/opencode",
+    "n8n-io/n8n",
+    "firecrawl/firecrawl",
+    "tensorflow/tensorflow",
+    "anthropics/skills",
+    "microsoft/markitdown",
+    "DietrichGebert/ponytail",
+    "Significant-Gravitas/AutoGPT",
+    "ollama/ollama",
+    "f/prompts.chat",
+    "huggingface/transformers",
+    "AUTOMATIC1111/stable-diffusion-webui",
+    "langgenius/dify",
+    "open-webui/open-webui",
+    "langflow-ai/langflow",
+    "anthropics/claude-code",
+    "farion1231/cc-switch",
+    "nextlevelbuilder/ui-ux-pro-max-skill",
+    "github/spec-kit",
+    "Graphify-Labs/graphify",
+    "langchain-ai/langchain",
+    "Comfy-Org/ComfyUI",
+    "Shubhamsaboo/awesome-llm-apps",
+    "x1xhlol/system-prompts-and-models-of-ai-tools",
+    "harry0703/MoneyPrinterTurbo",
+    "openai/codex",
+    "ggml-org/llama.cpp",
+    "stablyai/orca",
+    "microsoft/generative-ai-for-beginners",
+    "TauricResearch/TradingAgents",
+    "browser-use/browser-use",
+    "JuliusBrussee/caveman",
+    "addyosmani/agent-skills",
+    "Leonxlnx/taste-skill",
+    "thedotmack/claude-mem",
+    "paperclipai/paperclip",
+    "Panniantong/Agent-Reach",
+    "openai/whisper",
+    "pbakaus/impeccable",
+    "google-gemini/gemini-cli",
+    "rasbt/LLMs-from-scratch",
+    "nexu-io/open-design",
+    "pytorch/pytorch",
+    "ruvnet/RuView",
+    "D4Vinci/Scrapling",
+    "hacksider/Deep-Live-Cam",
+    "punkpeye/awesome-mcp-servers",
+    "tt-a1i/archify",
+    "vllm-project/vllm",
+    "infiniflow/ragflow",
+    "OpenHands/OpenHands",
+    "Egonex-AI/Understand-Anything",
+    "PaddlePaddle/PaddleOCR",
+    "microsoft/ML-For-Beginners",
+    "modelcontextprotocol/servers",
+    "opencv/opencv",
+    "koala73/worldmonitor",
+    "ChatGPTNextWeb/NextChat",
+    "cheaper-inference/OmniRoute",
+    "unclecode/crawl4ai",
+    "datawhalechina/hello-agents",
+    "rtk-ai/rtk",
+    "heygen-com/hyperframes",
+    "lobehub/lobehub",
+    "bytedance/deer-flow",
+    "mlabonne/llm-course",
+    "career-ops-hq/career-ops",
+    "ruvnet/ruflo",
+    "OpenMontageInc/OpenMontage",
+    "shareAI-lab/learn-claude-code",
+    "microsoft/ai-agents-for-beginners",
+    "dair-ai/Prompt-Engineering-Guide",
+    "Ebony-Vinyl/dsh-our-free-model",
+    "headroomlabs-ai/headroom",
+    "ComposioHQ/awesome-claude-skills",
+    "unslothai/unsloth",
+    "rohitg00/ai-engineering-from-scratch",
+    "tesseract-ocr/tesseract",
+    "openai/openai-cookbook",
+    "usestrix/strix",
+    "hiyouga/LlamaFactory",
+    "openbq-org/OpenBB",
+    "ZhuLinsen/daily_stock_analysis",
+    "ai-job-search-dev/ai-job-search",
+    "cline/cline",
+    "asgeirtj/system_prompts_leaks",
+    "binary-husky/gpt_academic",
+    "FoundationAgents/MetaGPT",
+    "microsoft/AI-For-Beginners",
+    "code-yeongyu/oh-my-openagent",
+    "blader/humanizer",
+    "mvanhorn/last30days-skill",
+    "mem0ai/mem0",
+    "shanraisshan/claude-code-best-practice"
+  ],
+  "repos": {
+    "morluto/rea": {
+      "hash_readme": "e666f2a43422f222",
+      "hash_tree": "1a142e2ffc67f906"
+    },
+    "openclaw/openclaw": {
+      "hash_readme": "c1e6995debaac000",
+      "hash_tree": "c758da3283e7c642"
+    },
+    "obra/superpowers": {
+      "hash_readme": "79f29f50c735862d",
+      "hash_tree": "912466d3020492fb"
+    },
+    "affaan-m/ECC": {
+      "hash_readme": "dba95f5534ea8e85",
+      "hash_tree": "fb5687ec622a7dc7"
+    },
+    "deepseek-ai/deepseek-harness": {
+      "hash_readme": "0f5516be2acde776",
+      "hash_tree": "012e4ebfaf0a433d"
+    },
+    "NousResearch/hermes-agent": {
+      "hash_readme": "ca5c9f03262a10f7",
+      "hash_tree": "0161e98b866543c1"
+    },
+    "anomalyco/opencode": {
+      "hash_readme": "df8e642cd42bf262",
+      "hash_tree": "fff7c52306014ca3"
+    },
+    "n8n-io/n8n": {
+      "hash_readme": "2883ac16a971679a",
+      "hash_tree": "e62effa1d97f511b"
+    },
+    "firecrawl/firecrawl": {
+      "hash_readme": "bacfbbd138faa58f",
+      "hash_tree": "947675d534f6aac4"
+    },
+    "tensorflow/tensorflow": {
+      "hash_readme": "e2f779cef212fbc5",
+      "hash_tree": "4280a3a3e045a49f"
+    },
+    "anthropics/skills": {
+      "hash_readme": "1fca448ca17ccf90",
+      "hash_tree": "2c174eb1c91adfa9"
+    },
+    "microsoft/markitdown": {
+      "hash_readme": "7d27ea30126c35a1",
+      "hash_tree": "9e70bdd0035fc152"
+    },
+    "DietrichGebert/ponytail": {
+      "hash_readme": "9608191c42ef9421",
+      "hash_tree": "953ad3cedfc5eb8f"
+    },
+    "Significant-Gravitas/AutoGPT": {
+      "hash_readme": "78d56ddcb2117f80",
+      "hash_tree": "15e9ee8fa800e611"
+    },
+    "ollama/ollama": {
+      "hash_readme": "02904cdfc8865b25",
+      "hash_tree": "ec02149407d93a73"
+    },
+    "f/prompts.chat": {
+      "hash_readme": "efccbc554151c5fc",
+      "hash_tree": "7e90d6a437761a7d"
+    },
+    "huggingface/transformers": {
+      "hash_readme": "b9f1f01787738eab",
+      "hash_tree": "bebc288531e0b7ff"
+    },
+    "AUTOMATIC1111/stable-diffusion-webui": {
+      "hash_readme": "bd853b26858ab8f5",
+      "hash_tree": "b6396a1afa595060"
+    },
+    "langgenius/dify": {
+      "hash_readme": "81a960f6d59aeffa",
+      "hash_tree": "1bb0a212082c72c2"
+    },
+    "open-webui/open-webui": {
+      "hash_readme": "b13f7a8daa9b3c98",
+      "hash_tree": "e613f4c6c1d89550"
+    },
+    "langflow-ai/langflow": {
+      "hash_readme": "0c91b63e58aeac38",
+      "hash_tree": "3d358b8bdc9aeb89"
+    },
+    "anthropics/claude-code": {
+      "hash_readme": "07445fe9698dd4e0",
+      "hash_tree": "278c46d840cad6fb"
+    },
+    "farion1231/cc-switch": {
+      "hash_readme": "7191f17642a5e189",
+      "hash_tree": "0bfbbc109cbbeb6a"
+    },
+    "nextlevelbuilder/ui-ux-pro-max-skill": {
+      "hash_readme": "f4da587ae2386f42",
+      "hash_tree": "ac0e6f8bfecdd040"
+    },
+    "github/spec-kit": {
+      "hash_readme": "076c7ae6d7f58798",
+      "hash_tree": "c4bb2d71837aadb1"
+    },
+    "Graphify-Labs/graphify": {
+      "hash_readme": "b7450609cb4dcd04",
+      "hash_tree": "146562c66215a4cd"
+    },
+    "langchain-ai/langchain": {
+      "hash_readme": "9e6d706b38215c69",
+      "hash_tree": "d8db8c7ad06518dd"
+    },
+    "Comfy-Org/ComfyUI": {
+      "hash_readme": "7b4ef883d0f63422",
+      "hash_tree": "7d5e00502b1104f3"
+    },
+    "Shubhamsaboo/awesome-llm-apps": {
+      "hash_readme": "f152ef456586e7f2",
+      "hash_tree": "2c5a541bc799ffce"
+    },
+    "x1xhlol/system-prompts-and-models-of-ai-tools": {
+      "hash_readme": "13bd1e88a01de77b",
+      "hash_tree": "316cef61e9795e6b"
+    },
+    "harry0703/MoneyPrinterTurbo": {
+      "hash_readme": "602df349ca75b4c5",
+      "hash_tree": "c00d82cb00a9bfbf"
+    },
+    "openai/codex": {
+      "hash_readme": "ba4e1f69ff48386e",
+      "hash_tree": "f5594519b00d943a"
+    },
+    "ggml-org/llama.cpp": {
+      "hash_readme": "e115253de24f69a8",
+      "hash_tree": "b4947a566991533d"
+    },
+    "stablyai/orca": {
+      "hash_readme": "93345305a73defc9",
+      "hash_tree": "7187aae7cc548613"
+    },
+    "microsoft/generative-ai-for-beginners": {
+      "hash_readme": "0c88284498ece748",
+      "hash_tree": "78afb6ba0462a3c1"
+    },
+    "TauricResearch/TradingAgents": {
+      "hash_readme": "cffed7f3d8189cc0",
+      "hash_tree": "3102173a84283545"
+    },
+    "browser-use/browser-use": {
+      "hash_readme": "b5804870be00e57c",
+      "hash_tree": "575ca36e54e9a776"
+    },
+    "JuliusBrussee/caveman": {
+      "hash_readme": "ed034b65087fa3e5",
+      "hash_tree": "8d88ec701e2db52b"
+    },
+    "addyosmani/agent-skills": {
+      "hash_readme": "fc83ae2792770a32",
+      "hash_tree": "8dd6f21b9ae0e708"
+    },
+    "Leonxlnx/taste-skill": {
+      "hash_readme": "f044ee75b88772dc",
+      "hash_tree": "0b8d913de316f284"
+    },
+    "thedotmack/claude-mem": {
+      "hash_readme": "1033d183b2a6835c",
+      "hash_tree": "ba0be14167fea942"
+    },
+    "paperclipai/paperclip": {
+      "hash_readme": "7025291164ffbbe0",
+      "hash_tree": "5ae758c11c829cf8"
+    },
+    "Panniantong/Agent-Reach": {
+      "hash_readme": "a110755fc0e8279f",
+      "hash_tree": "eb2e5b08d578d52c"
+    },
+    "openai/whisper": {
+      "hash_readme": "38c180c2a8d8ba62",
+      "hash_tree": "d06e980bcaacb31c"
+    },
+    "pbakaus/impeccable": {
+      "hash_readme": "24ae9abcfbf91338",
+      "hash_tree": "15dd00705f624a5f"
+    },
+    "google-gemini/gemini-cli": {
+      "hash_readme": "1dcb655995df3a66",
+      "hash_tree": "25b1bd78e504c0a6"
+    },
+    "rasbt/LLMs-from-scratch": {
+      "hash_readme": "7fe7c2073510b1e9",
+      "hash_tree": "667f5751de46eb4f"
+    },
+    "nexu-io/open-design": {
+      "hash_readme": "5d524a3413820fe2",
+      "hash_tree": "05a3b1e7c4e6d756"
+    },
+    "pytorch/pytorch": {
+      "hash_readme": "3ad49faff26017c7",
+      "hash_tree": "5f3ab08b8a906180"
+    },
+    "ruvnet/RuView": {
+      "hash_readme": "0d4a04f72df4e891",
+      "hash_tree": "1cc3efdfed4d5754"
+    },
+    "D4Vinci/Scrapling": {
+      "hash_readme": "e58074d68d4367c6",
+      "hash_tree": "dd23cfc881247632"
+    },
+    "hacksider/Deep-Live-Cam": {
+      "hash_readme": "9ec45c8d5253521f",
+      "hash_tree": "600b1865b981d133"
+    },
+    "punkpeye/awesome-mcp-servers": {
+      "hash_readme": "e3b0c44298fc1c14",
+      "hash_tree": "a91475e1518df4a5"
+    },
+    "tt-a1i/archify": {
+      "hash_readme": "b27a2b23201ee9a6",
+      "hash_tree": "2d957b7a2368dc49"
+    },
+    "vllm-project/vllm": {
+      "hash_readme": "ba4998a852005125",
+      "hash_tree": "5263022509851ca6"
+    },
+    "infiniflow/ragflow": {
+      "hash_readme": "2bd7274cb70a7962",
+      "hash_tree": "61e75ea01ed8e12f"
+    },
+    "OpenHands/OpenHands": {
+      "hash_readme": "c12648eea5eb9bfe",
+      "hash_tree": "d15bdbf754195c78"
+    },
+    "Egonex-AI/Understand-Anything": {
+      "hash_readme": "0df07ff4dd191bbc",
+      "hash_tree": "7aa6e4c1b8fb7450"
+    },
+    "PaddlePaddle/PaddleOCR": {
+      "hash_readme": "63d76041f1dcb84e",
+      "hash_tree": "f1038f29612c312d"
+    },
+    "microsoft/ML-For-Beginners": {
+      "hash_readme": "415f706e761039e5",
+      "hash_tree": "a12ecbec3f5b4c26"
+    },
+    "modelcontextprotocol/servers": {
+      "hash_readme": "aa92dbfc1ca3a809",
+      "hash_tree": "f5a5eb26fe94c172"
+    },
+    "opencv/opencv": {
+      "hash_readme": "a894f3aaef865eaf",
+      "hash_tree": "95935c6cd649f253"
+    },
+    "koala73/worldmonitor": {
+      "hash_readme": "07fd55b7550766ca",
+      "hash_tree": "d3f4bbd3402e256a"
+    },
+    "ChatGPTNextWeb/NextChat": {
+      "hash_readme": "99b65bd305d6ad2e",
+      "hash_tree": "289055bdc7104654"
+    },
+    "cheaper-inference/OmniRoute": {
+      "hash_readme": "490418fa155fd0cd",
+      "hash_tree": "d68f738b70d57e47"
+    },
+    "unclecode/crawl4ai": {
+      "hash_readme": "cbe8e3075935cf98",
+      "hash_tree": "226429b652391956"
+    },
+    "datawhalechina/hello-agents": {
+      "hash_readme": "df1c1fae8a47dcde",
+      "hash_tree": "21d8a47cd8cb79f7"
+    },
+    "rtk-ai/rtk": {
+      "hash_readme": "2bc5aaef14d1467e",
+      "hash_tree": "e8588f90b4d377da"
+    },
+    "heygen-com/hyperframes": {
+      "hash_readme": "409fc0b760fe1343",
+      "hash_tree": "14fb0c93abb5755f"
+    },
+    "lobehub/lobehub": {
+      "hash_readme": "80d19b0fcfa3e7b2",
+      "hash_tree": "a7cddae18a32a5a9"
+    },
+    "bytedance/deer-flow": {
+      "hash_readme": "c3fd49e14561d8b3",
+      "hash_tree": "c406c35d75e18fa5"
+    },
+    "mlabonne/llm-course": {
+      "hash_readme": "1614a13cb3645b1f",
+      "hash_tree": "763570ad2e210ed5"
+    },
+    "career-ops-hq/career-ops": {
+      "hash_readme": "8fa7a514a5a42507",
+      "hash_tree": "b6dffa4cefb36565"
+    },
+    "ruvnet/ruflo": {
+      "hash_readme": "14c3041dc495832f",
+      "hash_tree": "c922532b909c0cc3"
+    },
+    "OpenMontageInc/OpenMontage": {
+      "hash_readme": "ab48b4d8899a3fd9",
+      "hash_tree": "e43d4c4c301a011d"
+    },
+    "shareAI-lab/learn-claude-code": {
+      "hash_readme": "dd04e477feecf3c1",
+      "hash_tree": "1955c7682f1f5691"
+    },
+    "microsoft/ai-agents-for-beginners": {
+      "hash_readme": "566d58efed1cb985",
+      "hash_tree": "f1d835863556ea51"
+    },
+    "dair-ai/Prompt-Engineering-Guide": {
+      "hash_readme": "5c1f0fcf7bdd3776",
+      "hash_tree": "01710f14eeb6b564"
+    },
+    "Ebony-Vinyl/dsh-our-free-model": {
+      "hash_readme": "b12328bd066bd729",
+      "hash_tree": "265f713947c94fc9"
+    },
+    "headroomlabs-ai/headroom": {
+      "hash_readme": "9d9d01971ac36a10",
+      "hash_tree": "9e8fae21329a3969"
+    },
+    "ComposioHQ/awesome-claude-skills": {
+      "hash_readme": "e693f2701840f26f",
+      "hash_tree": "0b531db7151cea11"
+    },
+    "unslothai/unsloth": {
+      "hash_readme": "266f6599cfaeec67",
+      "hash_tree": "46e3a70ea81e85ec"
+    },
+    "rohitg00/ai-engineering-from-scratch": {
+      "hash_readme": "2c38511f08d7a8d1",
+      "hash_tree": "c0c857672dd23aff"
+    },
+    "tesseract-ocr/tesseract": {
+      "hash_readme": "1a14c7cd54039ffb",
+      "hash_tree": "aedd044363e0cd42"
+    },
+    "openai/openai-cookbook": {
+      "hash_readme": "62ec26c39fe03bb6",
+      "hash_tree": "70f87eb85f7ea9da"
+    },
+    "usestrix/strix": {
+      "hash_readme": "0baa29969c46e021",
+      "hash_tree": "3f685944bffd9739"
+    },
+    "hiyouga/LlamaFactory": {
+      "hash_readme": "9d241cb43295691f",
+      "hash_tree": "c20e8c9fcf5d1efc"
+    },
+    "openbq-org/OpenBB": {
+      "hash_readme": "4a7df430d0e8fdbb",
+      "hash_tree": "fcc3752105dcce45"
+    },
+    "ZhuLinsen/daily_stock_analysis": {
+      "hash_readme": "357ea1f83eb35d3a",
+      "hash_tree": "cd724c719fd9d91f"
+    },
+    "ai-job-search-dev/ai-job-search": {
+      "hash_readme": "16db67f11e932cee",
+      "hash_tree": "8c1866b5eac94c77"
+    },
+    "cline/cline": {
+      "hash_readme": "6640ce1ef463f641",
+      "hash_tree": "108f6022b13991ca"
+    },
+    "asgeirtj/system_prompts_leaks": {
+      "hash_readme": "5f0c5b3ec1e0634e",
+      "hash_tree": "7817103929fc09ff"
+    },
+    "binary-husky/gpt_academic": {
+      "hash_readme": "cc3b11351aeae0a8",
+      "hash_tree": "52b1ccf52e6ecda1"
+    },
+    "FoundationAgents/MetaGPT": {
+      "hash_readme": "c3fc0ecd674161a7",
+      "hash_tree": "31bdb81d5ad21376"
+    },
+    "microsoft/AI-For-Beginners": {
+      "hash_readme": "fd276f45cb056f1a",
+      "hash_tree": "75cfa1c74f1a7f86"
+    },
+    "code-yeongyu/oh-my-openagent": {
+      "hash_readme": "2072b05d4778c705",
+      "hash_tree": "d9ee5a3904fc9760"
+    },
+    "blader/humanizer": {
+      "hash_readme": "bff3e7aae020e5ee",
+      "hash_tree": "bbef7243d0762dee"
+    },
+    "mvanhorn/last30days-skill": {
+      "hash_readme": "d2c2e51e13b636db",
+      "hash_tree": "b872c332c395f27c"
+    },
+    "mem0ai/mem0": {
+      "hash_readme": "f72db3426438dbdf",
+      "hash_tree": "b6b1a4feea181b53"
+    },
+    "shanraisshan/claude-code-best-practice": {
+      "hash_readme": "3a7c0183f0014654",
+      "hash_tree": "41d6b30c684dcb35"
+    }
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "repo": "mvanhorn/last30days-skill",
+  "category": "skills",
+  "parts": [
+    "skills/last30days",
+    "README › Install",
+    "README › Bring your own keys",
+    "README › How it works",
+    "CONFIGURATION.md",
+    "mcp",
+    "README › Data handling"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Bir konuyu son 30 günde Reddit, X, YouTube, HN, Polymarket ve web üzerinde araştırıp kaynaklı özet çıkaran ajan skill'i",
+      "when": "Bir şirket, ürün ya da konu hakkında son haftalarda insanların gerçekte ne konuştuğunu hızlıca öğrenmek istediğinde.",
+      "contents": [
+        {
+          "purpose": "Skill'in kendisi; güncel komut ve kurulum davranışının tanımı",
+          "example": "`/last30days Claude Code` ile son ayın tartışmalarını özetletmek"
+        },
+        {
+          "purpose": "Claude Code, Codex, Cursor, Gemini CLI, claude.ai ve OpenClaw için kurulum",
+          "example": "`/plugin marketplace add mvanhorn/last30days-skill` ardından `/plugin install last30days`"
+        },
+        {
+          "purpose": "X, YouTube, TikTok gibi kaynakları açmak için kendi API anahtarlarını ekleme",
+          "example": "Kurulum sihirbazıyla X erişimini açıp aramaya dahil etmek"
+        },
+        {
+          "purpose": "Kaynakları paralel arayan, etkileşime göre puanlayan ve tek bir özete bağlayan akış",
+          "example": "Yüksek oy alan Reddit yorumlarının özette öne çıkması"
+        },
+        {
+          "purpose": "Ayar seçenekleri belgesi",
+          "example": "Hangi kaynakların varsayılan açık olacağını belirlemek"
+        },
+        {
+          "purpose": "MCP sunucusu olarak kullanım bileşeni",
+          "example": "Skill desteklemeyen bir araçtan aramayı MCP üzerinden çağırmak"
+        },
+        {
+          "purpose": "Verilerin ve anahtarların nasıl işlendiğini anlatan bölüm",
+          "example": "Anahtarlarını macOS Anahtar Zinciri'nde saklamaya karar vermeden önce okumak"
+        }
+      ]
+    },
+    "en": {
+      "what": "Agent skill that researches a topic across Reddit, X, YouTube, HN, Polymarket and the web for the last 30 days and produces a summary with sources",
+      "when": "When you want to quickly learn what people are actually saying in recent weeks about a company, product or topic.",
+      "contents": [
+        {
+          "purpose": "The skill itself; the definition of the current command and install behavior",
+          "example": "Summarize the last month's discussion with `/last30days Claude Code`"
+        },
+        {
+          "purpose": "Installation for Claude Code, Codex, Cursor, Gemini CLI, claude.ai and OpenClaw",
+          "example": "`/plugin marketplace add mvanhorn/last30days-skill`, then `/plugin install last30days`"
+        },
+        {
+          "purpose": "Adding your own API keys to enable sources such as X, YouTube and TikTok",
+          "example": "Turn on X access with the setup wizard and include it in the search"
+        },
+        {
+          "purpose": "A flow that searches the sources in parallel, scores them by engagement and ties them into one summary",
+          "example": "Highly upvoted Reddit comments stand out in the summary"
+        },
+        {
+          "purpose": "The settings options document",
+          "example": "Decide which sources are on by default"
+        },
+        {
+          "purpose": "A component for using it as an MCP server",
+          "example": "Call the search through MCP from a tool that does not support skills"
+        },
+        {
+          "purpose": "A section on how data and keys are handled",
+          "example": "Read it before deciding to store your keys in the macOS Keychain"
+        }
+      ]
+    },
+    "de": {
+      "what": "Agent-Skill, der ein Thema der letzten 30 Tage auf Reddit, X, YouTube, HN, Polymarket und im Web recherchiert und eine Zusammenfassung mit Quellen erstellt",
+      "when": "Wenn du schnell erfahren willst, worüber die Leute in den letzten Wochen über eine Firma, ein Produkt oder ein Thema tatsächlich sprechen.",
+      "contents": [
+        {
+          "purpose": "Der Skill selbst; Definition des aktuellen Befehls und des Installationsverhaltens",
+          "example": "Mit `/last30days Claude Code` die Diskussionen des letzten Monats zusammenfassen lassen"
+        },
+        {
+          "purpose": "Installation für Claude Code, Codex, Cursor, Gemini CLI, claude.ai und OpenClaw",
+          "example": "`/plugin marketplace add mvanhorn/last30days-skill`, danach `/plugin install last30days`"
+        },
+        {
+          "purpose": "Eigene API-Schlüssel hinzufügen, um Quellen wie X, YouTube und TikTok freizuschalten",
+          "example": "Mit dem Einrichtungsassistenten den Zugriff auf X aktivieren und in die Suche aufnehmen"
+        },
+        {
+          "purpose": "Ablauf, der Quellen parallel durchsucht, nach Interaktion bewertet und zu einer Zusammenfassung verbindet",
+          "example": "Reddit-Kommentare mit vielen Stimmen erscheinen prominent in der Zusammenfassung"
+        },
+        {
+          "purpose": "Dokument zu den Konfigurationsoptionen",
+          "example": "Festlegen, welche Quellen standardmäßig aktiv sind"
+        },
+        {
+          "purpose": "Komponente, um es als MCP-Server zu nutzen",
+          "example": "Die Suche in einem Tool ohne Skill-Unterstützung über MCP aufrufen"
+        },
+        {
+          "purpose": "Abschnitt dazu, wie Daten und Schlüssel verarbeitet werden",
+          "example": "Lesen, bevor du dich entscheidest, deine Schlüssel im macOS-Schlüsselbund zu speichern"
+        }
+      ]
+    },
+    "es": {
+      "what": "Skill de agente que investiga un tema de los últimos 30 días en Reddit, X, YouTube, HN, Polymarket y la web, y prepara un resumen con fuentes",
+      "when": "Cuando quieras saber rápido de qué ha estado hablando la gente realmente en las últimas semanas sobre una empresa, un producto o un tema.",
+      "contents": [
+        {
+          "purpose": "La skill en sí; definición del comando actual y del comportamiento de instalación",
+          "example": "Con `/last30days Claude Code` resumir las discusiones del último mes"
+        },
+        {
+          "purpose": "Instalación para Claude Code, Codex, Cursor, Gemini CLI, claude.ai y OpenClaw",
+          "example": "`/plugin marketplace add mvanhorn/last30days-skill` y después `/plugin install last30days`"
+        },
+        {
+          "purpose": "Añadir tus propias claves de API para activar fuentes como X, YouTube y TikTok",
+          "example": "Activar el acceso a X con el asistente de instalación e incluirlo en la búsqueda"
+        },
+        {
+          "purpose": "Flujo que busca en las fuentes en paralelo, las puntúa según la interacción y las une en un solo resumen",
+          "example": "Que los comentarios de Reddit con más votos destaquen en el resumen"
+        },
+        {
+          "purpose": "Documento con las opciones de configuración",
+          "example": "Decidir qué fuentes estarán activas por defecto"
+        },
+        {
+          "purpose": "Componente para usarlo como servidor MCP",
+          "example": "Llamar a la búsqueda por MCP desde una herramienta que no admite skills"
+        },
+        {
+          "purpose": "Sección que explica cómo se tratan los datos y las claves",
+          "example": "Leerla antes de decidir si guardas tus claves en el Llavero de macOS"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Skill d'agent qui explore un sujet sur les 30 derniers jours sur Reddit, X, YouTube, HN, Polymarket et le web, et en tire un résumé avec ses sources",
+      "when": "Quand tu veux savoir vite de quoi les gens parlent vraiment, ces dernières semaines, à propos d'une entreprise, d'un produit ou d'un sujet.",
+      "contents": [
+        {
+          "purpose": "Le skill lui-même ; définition de la commande actuelle et du comportement d'installation",
+          "example": "Faire résumer les discussions du mois dernier avec `/last30days Claude Code`"
+        },
+        {
+          "purpose": "Installation pour Claude Code, Codex, Cursor, Gemini CLI, claude.ai et OpenClaw",
+          "example": "`/plugin marketplace add mvanhorn/last30days-skill` puis `/plugin install last30days`"
+        },
+        {
+          "purpose": "Ajouter tes propres clés d'API pour ouvrir des sources comme X, YouTube, TikTok",
+          "example": "Activer l'accès à X avec l'assistant d'installation et l'inclure dans la recherche"
+        },
+        {
+          "purpose": "Flux qui cherche les sources en parallèle, les note selon l'engagement et les réunit en un seul résumé",
+          "example": "Voir les commentaires Reddit les plus votés ressortir dans le résumé"
+        },
+        {
+          "purpose": "Document des options de configuration",
+          "example": "Décider quelles sources sont activées par défaut"
+        },
+        {
+          "purpose": "Composant d'utilisation comme serveur MCP",
+          "example": "Appeler la recherche via MCP depuis un outil qui ne gère pas les skills"
+        },
+        {
+          "purpose": "Partie qui explique comment les données et les clés sont traitées",
+          "example": "La lire avant de décider de stocker tes clés dans le Trousseau macOS"
+        }
+      ]
+    },
+    "ar": {
+      "what": "skill للوكلاء يبحث عن موضوع في آخر 30 يومًا على Reddit وX وYouTube وHN وPolymarket والويب ويعدّ ملخصًا بمصادره",
+      "when": "عندما تريد أن تعرف بسرعة ما يقوله الناس فعلًا عن شركة أو منتج أو موضوع في الأسابيع الأخيرة.",
+      "contents": [
+        {
+          "purpose": "الـ skill نفسه؛ وتعريف الأوامر الحالية وسلوك التثبيت",
+          "example": "تلخيص نقاشات الشهر الماضي بالأمر `/last30days Claude Code`"
+        },
+        {
+          "purpose": "التثبيت في Claude Code وCodex وCursor وGemini CLI وclaude.ai وOpenClaw",
+          "example": "`/plugin marketplace add mvanhorn/last30days-skill` ثم `/plugin install last30days`"
+        },
+        {
+          "purpose": "إضافة مفاتيح API الخاصة بك لفتح مصادر مثل X وYouTube وTikTok",
+          "example": "تفعيل الوصول إلى X بمعالج الإعداد وإدخاله في البحث"
+        },
+        {
+          "purpose": "مسار يبحث في المصادر بالتوازي ويقيّمها بحسب التفاعل ويجمعها في ملخص واحد",
+          "example": "ظهور تعليقات Reddit الأعلى تصويتًا في مقدمة الملخص"
+        },
+        {
+          "purpose": "وثيقة خيارات الإعداد",
+          "example": "تحديد المصادر المفعّلة افتراضيًا"
+        },
+        {
+          "purpose": "مكوّن للاستخدام كخادم MCP",
+          "example": "استدعاء البحث عبر MCP من أداة لا تدعم الـ skills"
+        },
+        {
+          "purpose": "قسم يشرح كيف تُعالَج البيانات والمفاتيح",
+          "example": "قراءته قبل أن تقرر حفظ مفاتيحك في سلسلة مفاتيح macOS"
+        }
+      ]
+    }
+  }
+}

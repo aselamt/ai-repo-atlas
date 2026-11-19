@@ -1,0 +1,244 @@
+{
+  "repo": "D4Vinci/Scrapling",
+  "category": "rag",
+  "parts": [
+    "README › Basic Usage",
+    "README › Spiders",
+    "README › Advanced Websites Fetching with Session Support",
+    "README › Parsing and Data Extraction",
+    "README › AI Features",
+    "agent-skill",
+    "README › CLI & Interactive Shell",
+    "Dockerfile"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Tek sayfadan bütün siteye kadar veri çeken Python web kazıma kütüphanesi: hızlı istek, tarayıcı, ayrıştırma ve tarayıcı örümcekler",
+      "when": "Bir siteden veri toplamak ya da sayfaları temiz Markdown olarak yapay zekâ ajanına vermek istediğinde.",
+      "contents": [
+        {
+          "purpose": "Tek bir sayfayı çekip CSS seçicilerle veri alma.",
+          "example": "`Fetcher.get('https://quotes.toscrape.com/').css('.quote .text::text').getall()`"
+        },
+        {
+          "purpose": "Eşzamanlı tarama, proxy döndürme, yeniden deneme, duraklatıp devam etme ve JSON/CSV dışa aktarma.",
+          "example": "`QuotesSpider().start()` ile tüm alıntıları toplayıp `quotes.json` olarak kaydetmek"
+        },
+        {
+          "purpose": "JavaScript çalıştıran tarayıcılar ve kalıcı oturumlarla dinamik sayfaları çekme.",
+          "example": "JavaScript ile yüklenen bir ürün listesini okumak"
+        },
+        {
+          "purpose": "CSS, XPath, metin ve regex ile seçim; site değişince öğeyi yeniden bulan uyarlanır takip.",
+          "example": "Benzer tüm ürün kartlarını tek seferde bulmak"
+        },
+        {
+          "purpose": "Yapay zekâ ajanları için MCP sunucusu ve Agent Skill.",
+          "example": "Claude'a MCP üzerinden bir sayfayı Markdown olarak çektirmek"
+        },
+        {
+          "purpose": "Ajanlara Scrapling'i nasıl kullanacaklarını anlatan skill dosyaları.",
+          "example": "Skill'i kodlama ajanına ekleyip kazıma işini ona yaptırmak"
+        },
+        {
+          "purpose": "Kod yazmadan terminalden kazıma ve deneme için etkileşimli kabuk.",
+          "example": "Bir seçiciyi kabukta deneyip sonra koda taşımak"
+        },
+        {
+          "purpose": "Scrapling'i Docker içinde çalıştırmak için imaj tanımı.",
+          "example": "Kazıma işini bir sunucuda konteynerle çalıştırmak"
+        }
+      ]
+    },
+    "en": {
+      "what": "Python web scraping library that handles everything from a single page to a whole site: fast requests, browsers, parsing and crawling spiders",
+      "when": "When you want to collect data from a site or hand pages to an AI agent as clean Markdown.",
+      "contents": [
+        {
+          "purpose": "Fetch a single page and pull data out with CSS selectors.",
+          "example": "`Fetcher.get('https://quotes.toscrape.com/').css('.quote .text::text').getall()`"
+        },
+        {
+          "purpose": "Concurrent crawling, proxy rotation, retries, pause and resume, and JSON/CSV export.",
+          "example": "Collect every quote with `QuotesSpider().start()` and save them as `quotes.json`"
+        },
+        {
+          "purpose": "Browsers that run JavaScript, plus persistent sessions, for scraping dynamic pages.",
+          "example": "Read a product list that loads through JavaScript"
+        },
+        {
+          "purpose": "Select with CSS, XPath, text and regex; adaptive tracking finds an element again after the site changes.",
+          "example": "Find all similar product cards in one go"
+        },
+        {
+          "purpose": "An MCP server and Agent Skill for AI agents.",
+          "example": "Have Claude fetch a page as Markdown through MCP"
+        },
+        {
+          "purpose": "Skill files that teach agents how to use Scrapling.",
+          "example": "Add the skill to a coding agent and let it do the scraping"
+        },
+        {
+          "purpose": "An interactive shell for trying out scraping from the terminal without writing code.",
+          "example": "Test a selector in the shell, then move it into your code"
+        },
+        {
+          "purpose": "Image definition for running Scrapling inside Docker.",
+          "example": "Run a scraping job in a container on a server"
+        }
+      ]
+    },
+    "de": {
+      "what": "Python-Bibliothek fürs Web-Scraping, vom einzelnen Seitenabruf bis zum Crawl ganzer Websites: schnelle Anfragen, Browser, Parser und Crawler-Spiders",
+      "when": "Wenn du Daten von einer Website sammeln oder Seiten als sauberes Markdown an einen KI-Agenten übergeben willst.",
+      "contents": [
+        {
+          "purpose": "Eine einzelne Seite abrufen und Daten mit CSS-Selektoren auslesen.",
+          "example": "`Fetcher.get('https://quotes.toscrape.com/').css('.quote .text::text').getall()`"
+        },
+        {
+          "purpose": "Paralleles Crawlen, Proxy-Rotation, Wiederholungsversuche, Pausieren und Fortsetzen sowie Export als JSON/CSV.",
+          "example": "Mit `QuotesSpider().start()` alle Zitate sammeln und als `quotes.json` speichern"
+        },
+        {
+          "purpose": "Dynamische Seiten mit Browsern, die JavaScript ausführen, und dauerhaften Sitzungen abrufen.",
+          "example": "Eine per JavaScript nachgeladene Produktliste auslesen"
+        },
+        {
+          "purpose": "Auswahl per CSS, XPath, Text und Regex; adaptives Tracking findet ein Element wieder, wenn sich die Seite ändert.",
+          "example": "Alle ähnlichen Produktkarten auf einmal finden"
+        },
+        {
+          "purpose": "MCP-Server und Agent Skill für KI-Agenten.",
+          "example": "Claude über MCP eine Seite als Markdown abrufen lassen"
+        },
+        {
+          "purpose": "Skill-Dateien, die Agenten erklären, wie sie Scrapling benutzen.",
+          "example": "Den Skill zu einem Coding-Agenten hinzufügen und ihn das Scraping erledigen lassen"
+        },
+        {
+          "purpose": "Interaktive Shell zum Scrapen und Ausprobieren im Terminal, ohne Code zu schreiben.",
+          "example": "Einen Selektor in der Shell testen und danach in den Code übernehmen"
+        },
+        {
+          "purpose": "Image-Definition, um Scrapling in Docker auszuführen.",
+          "example": "Den Scraping-Job auf einem Server in einem Container laufen lassen"
+        }
+      ]
+    },
+    "es": {
+      "what": "Biblioteca de Python para extraer datos web, desde una sola página hasta un sitio completo: peticiones rápidas, navegador, análisis y arañas rastreadoras",
+      "when": "Cuando quieras recopilar datos de un sitio o pasarle páginas en Markdown limpio a un agente de IA.",
+      "contents": [
+        {
+          "purpose": "Descargar una sola página y obtener datos con selectores CSS.",
+          "example": "`Fetcher.get('https://quotes.toscrape.com/').css('.quote .text::text').getall()`"
+        },
+        {
+          "purpose": "Rastreo concurrente, rotación de proxies, reintentos, pausar y reanudar, y exportación a JSON/CSV.",
+          "example": "Reunir todas las citas con `QuotesSpider().start()` y guardarlas en `quotes.json`"
+        },
+        {
+          "purpose": "Descargar páginas dinámicas con navegadores que ejecutan JavaScript y sesiones persistentes.",
+          "example": "Leer una lista de productos que se carga con JavaScript"
+        },
+        {
+          "purpose": "Selección con CSS, XPath, texto y regex; seguimiento adaptable que vuelve a encontrar el elemento cuando el sitio cambia.",
+          "example": "Encontrar de una vez todas las tarjetas de producto parecidas"
+        },
+        {
+          "purpose": "Servidor MCP y Agent Skill para agentes de IA.",
+          "example": "Pedirle a Claude por MCP que descargue una página como Markdown"
+        },
+        {
+          "purpose": "Archivos de skill que explican a los agentes cómo usar Scrapling.",
+          "example": "Añadir la skill a un agente de programación para que haga el scraping por ti"
+        },
+        {
+          "purpose": "Shell interactivo para extraer datos y hacer pruebas desde la terminal sin escribir código.",
+          "example": "Probar un selector en el shell y luego pasarlo al código"
+        },
+        {
+          "purpose": "Definición de imagen para ejecutar Scrapling dentro de Docker.",
+          "example": "Ejecutar el scraping en un servidor con un contenedor"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Bibliothèque Python de web scraping, de la page isolée au site entier : requêtes rapides, navigateurs, analyse et spiders",
+      "when": "Quand tu veux collecter des données sur un site ou donner des pages en Markdown propre à un agent IA.",
+      "contents": [
+        {
+          "purpose": "Récupérer une seule page et extraire des données avec des sélecteurs CSS.",
+          "example": "`Fetcher.get('https://quotes.toscrape.com/').css('.quote .text::text').getall()`"
+        },
+        {
+          "purpose": "Exploration simultanée, rotation de proxys, nouvelles tentatives, pause/reprise et export JSON/CSV.",
+          "example": "Collecter toutes les citations avec `QuotesSpider().start()` et les enregistrer dans `quotes.json`"
+        },
+        {
+          "purpose": "Navigateurs qui exécutent JavaScript et sessions persistantes pour récupérer les pages dynamiques.",
+          "example": "Lire une liste de produits chargée par JavaScript"
+        },
+        {
+          "purpose": "Sélection par CSS, XPath, texte et regex ; suivi adaptatif qui retrouve l'élément quand le site change.",
+          "example": "Trouver d'un coup toutes les fiches produit similaires"
+        },
+        {
+          "purpose": "Serveur MCP et Agent Skill pour les agents IA.",
+          "example": "Demander à Claude de récupérer une page en Markdown via MCP"
+        },
+        {
+          "purpose": "Fichiers de skill qui expliquent aux agents comment utiliser Scrapling.",
+          "example": "Ajouter le skill à ton agent de code et lui faire faire le scraping"
+        },
+        {
+          "purpose": "Shell interactif pour scraper et tester depuis le terminal sans écrire de code.",
+          "example": "Essayer un sélecteur dans le shell avant de le reprendre dans ton code"
+        },
+        {
+          "purpose": "Définition d'image pour exécuter Scrapling dans Docker.",
+          "example": "Lancer le scraping dans un conteneur sur un serveur"
+        }
+      ]
+    },
+    "ar": {
+      "what": "مكتبة بايثون لكشط الويب تجلب البيانات من صفحة واحدة أو من موقع كامل، وتشمل طلبات سريعة ومتصفحات ومحلل صفحات وعناكب زاحفة",
+      "when": "عندما تريد جمع بيانات من موقع ما أو تقديم الصفحات إلى وكيل الذكاء الاصطناعي بصيغة Markdown نظيفة.",
+      "contents": [
+        {
+          "purpose": "جلب صفحة واحدة واستخراج البيانات منها بمحددات CSS.",
+          "example": "`Fetcher.get('https://quotes.toscrape.com/').css('.quote .text::text').getall()`"
+        },
+        {
+          "purpose": "زحف متزامن مع تدوير البروكسي وإعادة المحاولة والإيقاف المؤقت والاستئناف والتصدير إلى JSON/CSV.",
+          "example": "تشغيل `QuotesSpider().start()` لجمع كل الاقتباسات وحفظها في `quotes.json`"
+        },
+        {
+          "purpose": "جلب الصفحات الديناميكية عبر متصفحات تنفّذ JavaScript وجلسات دائمة.",
+          "example": "قراءة قائمة منتجات تُحمَّل بواسطة JavaScript"
+        },
+        {
+          "purpose": "الاختيار بـ CSS وXPath والنص وregex، مع تتبّع تكيّفي يعيد إيجاد العنصر إذا تغيّر الموقع.",
+          "example": "إيجاد كل بطاقات المنتجات المتشابهة دفعة واحدة"
+        },
+        {
+          "purpose": "خادم MCP وAgent Skill لوكلاء الذكاء الاصطناعي.",
+          "example": "جعل Claude يجلب صفحة بصيغة Markdown عبر MCP"
+        },
+        {
+          "purpose": "ملفات skill تشرح للوكلاء كيف يستخدمون Scrapling.",
+          "example": "إضافة الـ skill إلى وكيل البرمجة ليتولى عمل الكشط"
+        },
+        {
+          "purpose": "صدفة تفاعلية للكشط والتجربة من الطرفية دون كتابة كود.",
+          "example": "تجربة محدِّد في الصدفة ثم نقله إلى الكود"
+        },
+        {
+          "purpose": "تعريف صورة لتشغيل Scrapling داخل Docker.",
+          "example": "تشغيل مهمة الكشط في حاوية على خادم"
+        }
+      ]
+    }
+  }
+}

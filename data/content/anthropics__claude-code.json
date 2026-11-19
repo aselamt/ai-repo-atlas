@@ -1,0 +1,194 @@
+{
+  "repo": "anthropics/claude-code",
+  "category": "coding-agents",
+  "parts": [
+    "README › Get started",
+    "plugins",
+    "examples",
+    "CHANGELOG.md",
+    "README › Reporting Bugs",
+    "README › Data collection, usage, and retention"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Anthropic'in terminalde çalışan, kod tabanını anlayıp düz yazıyla verilen işleri yapan kodlama ajanı",
+      "when": "Terminalde ya da editöründe kod yazdırmak, karmaşık kodu açıklatmak veya git işlerini yaptırmak istediğinde",
+      "contents": [
+        {
+          "purpose": "macOS, Linux ve Windows için kurulum komutları",
+          "example": "curl -fsSL https://claude.ai/install.sh | bash ile kurup proje klasöründe claude yazmak"
+        },
+        {
+          "purpose": "Eklenti örnekleri; resmi eklentiler ayrı bir depoda (claude-plugins-official) geliştiriliyor",
+          "example": "Kendi eklentini yazarken örnek almak"
+        },
+        {
+          "purpose": "Claude Code ile kullanılacak örnek dosyalar",
+          "example": "Hazır bir örneği kendi projene uyarlamak"
+        },
+        {
+          "purpose": "Her sürümde nelerin değiştiği",
+          "example": "Yeni gelen özellikleri takip etmek"
+        },
+        {
+          "purpose": "Hata bildirme yolları: /bug komutu ya da GitHub Issues",
+          "example": "Uygulama içinden /bug yazıp hata bildirmek"
+        },
+        {
+          "purpose": "Hangi kullanım verilerinin toplandığı ve nasıl korunduğu",
+          "example": "Gizlilik koşullarını kullanmadan önce okumak"
+        }
+      ]
+    },
+    "en": {
+      "what": "Anthropic's terminal coding agent that understands your codebase and does tasks you give it in plain language",
+      "when": "You want code written in the terminal or your editor, complicated code explained, or git chores handled",
+      "contents": [
+        {
+          "purpose": "Install commands for macOS, Linux and Windows",
+          "example": "Installing with curl -fsSL https://claude.ai/install.sh | bash and typing claude in the project folder"
+        },
+        {
+          "purpose": "Plugin examples; the official plugins are developed in a separate repo (claude-plugins-official)",
+          "example": "Using them as a model when writing your own plugin"
+        },
+        {
+          "purpose": "Example files to use with Claude Code",
+          "example": "Adapting a ready-made example to your own project"
+        },
+        {
+          "purpose": "What changed in each release",
+          "example": "Keeping up with new features"
+        },
+        {
+          "purpose": "Ways to report bugs: the /bug command or GitHub Issues",
+          "example": "Typing /bug inside the app to report a problem"
+        },
+        {
+          "purpose": "What usage data is collected and how it's protected",
+          "example": "Reading the privacy terms before using it"
+        }
+      ]
+    },
+    "de": {
+      "what": "Coding-Agent von Anthropic, der im Terminal läuft, deine Codebasis versteht und in einfachem Text gegebene Aufgaben erledigt",
+      "when": "Wenn du im Terminal oder Editor Code schreiben lassen, komplexen Code erklären lassen oder Git-Aufgaben erledigen lassen willst",
+      "contents": [
+        {
+          "purpose": "Installationsbefehle für macOS, Linux und Windows",
+          "example": "Mit curl -fsSL https://claude.ai/install.sh | bash installieren und im Projektordner claude eingeben"
+        },
+        {
+          "purpose": "Plugin-Beispiele; die offiziellen Plugins werden in einem eigenen Repository (claude-plugins-official) entwickelt",
+          "example": "Als Vorlage dienen, wenn du ein eigenes Plugin schreibst"
+        },
+        {
+          "purpose": "Beispieldateien zur Verwendung mit Claude Code",
+          "example": "Ein fertiges Beispiel an dein eigenes Projekt anpassen"
+        },
+        {
+          "purpose": "Was sich in jeder Version geändert hat",
+          "example": "Die neuen Funktionen verfolgen"
+        },
+        {
+          "purpose": "Wege, Fehler zu melden: der Befehl /bug oder GitHub Issues",
+          "example": "In der App /bug eingeben und einen Fehler melden"
+        },
+        {
+          "purpose": "Welche Nutzungsdaten erhoben und wie sie geschützt werden",
+          "example": "Die Datenschutzbedingungen vor der Nutzung lesen"
+        }
+      ]
+    },
+    "es": {
+      "what": "Agente de programación de Anthropic que funciona en la terminal, entiende tu base de código y ejecuta tareas que le pides en lenguaje llano",
+      "when": "Cuando quieres que escriba código en la terminal o en tu editor, explique código complejo o se encargue de tareas de git",
+      "contents": [
+        {
+          "purpose": "Comandos de instalación para macOS, Linux y Windows",
+          "example": "Instalar con curl -fsSL https://claude.ai/install.sh | bash y escribir claude en la carpeta del proyecto"
+        },
+        {
+          "purpose": "Ejemplos de plugins; los plugins oficiales se desarrollan en otro repositorio (claude-plugins-official)",
+          "example": "Tomar un ejemplo al escribir tu propio plugin"
+        },
+        {
+          "purpose": "Archivos de ejemplo para usar con Claude Code",
+          "example": "Adaptar un ejemplo ya hecho a tu propio proyecto"
+        },
+        {
+          "purpose": "Qué ha cambiado en cada versión",
+          "example": "Seguir las funciones nuevas"
+        },
+        {
+          "purpose": "Vías para informar de errores: el comando /bug o GitHub Issues",
+          "example": "Escribir /bug dentro de la aplicación para informar de un fallo"
+        },
+        {
+          "purpose": "Qué datos de uso se recogen y cómo se protegen",
+          "example": "Leer las condiciones de privacidad antes de usarlo"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Agent de code d'Anthropic qui tourne dans le terminal, comprend ta base de code et exécute des tâches décrites en langage courant",
+      "when": "Quand tu veux faire écrire du code dans le terminal ou ton éditeur, faire expliquer du code complexe ou déléguer des tâches git",
+      "contents": [
+        {
+          "purpose": "Commandes d'installation pour macOS, Linux et Windows",
+          "example": "Installer avec curl -fsSL https://claude.ai/install.sh | bash puis taper claude dans le dossier du projet"
+        },
+        {
+          "purpose": "Exemples de plugins ; les plugins officiels sont développés dans un dépôt séparé (claude-plugins-official)",
+          "example": "T'en inspirer pour écrire ton propre plugin"
+        },
+        {
+          "purpose": "Fichiers d'exemple à utiliser avec Claude Code",
+          "example": "Adapter un exemple tout prêt à ton projet"
+        },
+        {
+          "purpose": "Ce qui a changé à chaque version",
+          "example": "Suivre les nouvelles fonctionnalités"
+        },
+        {
+          "purpose": "Façons de signaler un bug : la commande /bug ou GitHub Issues",
+          "example": "Signaler un bug en tapant /bug dans l'application"
+        },
+        {
+          "purpose": "Quelles données d'usage sont collectées et comment elles sont protégées",
+          "example": "Lire les conditions de confidentialité avant de l'utiliser"
+        }
+      ]
+    },
+    "ar": {
+      "what": "وكيل برمجة من Anthropic يعمل في الطرفية، يفهم قاعدة الشيفرة وينفذ الأعمال التي تصفها بنص عادي",
+      "when": "عندما تريد كتابة شيفرة في الطرفية أو المحرر، أو شرح شيفرة معقدة، أو إنجاز أعمال git",
+      "contents": [
+        {
+          "purpose": "أوامر التثبيت لأنظمة macOS وLinux وWindows",
+          "example": "التثبيت بـ curl -fsSL https://claude.ai/install.sh | bash ثم كتابة claude في مجلد المشروع"
+        },
+        {
+          "purpose": "أمثلة على الإضافات؛ وتُطوَّر الإضافات الرسمية في مستودع منفصل (claude-plugins-official)",
+          "example": "الاقتداء بها عند كتابة إضافتك"
+        },
+        {
+          "purpose": "ملفات أمثلة تُستخدم مع Claude Code",
+          "example": "تكييف مثال جاهز مع مشروعك"
+        },
+        {
+          "purpose": "ما تغيّر في كل إصدار",
+          "example": "متابعة الميزات الجديدة"
+        },
+        {
+          "purpose": "طرق الإبلاغ عن الأخطاء: الأمر /bug أو GitHub Issues",
+          "example": "كتابة /bug داخل التطبيق للإبلاغ عن خطأ"
+        },
+        {
+          "purpose": "أي بيانات استخدام تُجمع وكيف تُحمى",
+          "example": "قراءة شروط الخصوصية قبل الاستخدام"
+        }
+      ]
+    }
+  }
+}

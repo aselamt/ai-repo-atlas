@@ -1,0 +1,269 @@
+{
+  "repo": "ChatGPTNextWeb/NextChat",
+  "category": "apps",
+  "parts": [
+    "app",
+    "src-tauri",
+    "README › Features",
+    "README › Get Started",
+    "README › Environment Variables",
+    "README › Docker (Recommended)",
+    "README › NextChat Support MCP",
+    "README › Synchronizing Chat Records (UpStash)",
+    "docs"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "GPT, Claude, Gemini, DeepSeek gibi birçok modelle sohbet etmeni sağlayan hafif web ve masaüstü sohbet uygulaması",
+      "when": "Kendi API anahtarınla çalışan, kendine ait bir ChatGPT benzeri sohbet arayüzü kurmak istediğinde",
+      "contents": [
+        {
+          "purpose": "Next.js ile yazılmış sohbet arayüzünün ve sunucu tarafının kaynak kodu",
+          "example": "Arayüze kendi şirket logonu ve renklerini eklemek için bu klasörü düzenlersin"
+        },
+        {
+          "purpose": "Windows, macOS ve Linux için yaklaşık 5 MB'lık masaüstü uygulaması",
+          "example": "Sohbeti tarayıcı yerine küçük bir masaüstü programından kullanırsın"
+        },
+        {
+          "purpose": "Özellikler: tek tıkla Vercel'e kurulum, verilerin tarayıcıda saklanması, Markdown ve LaTeX desteği, istem şablonları (mask)",
+          "example": "Sık kullandığın bir istemi mask olarak kaydedip tekrar tekrar kullanırsın"
+        },
+        {
+          "purpose": "OpenAI anahtarı alıp tek tıkla Vercel'e kurma adımları",
+          "example": "Kurulumda CODE değişkenine bir parola verip sayfanı başkalarına kapatırsın"
+        },
+        {
+          "purpose": "OpenAI, Azure, Anthropic, Google, DeepSeek gibi sağlayıcıların anahtarları ve model ayarları",
+          "example": "CUSTOM_MODELS=+llama,-gpt-3.5-turbo ile listeye model ekler, istemediğini gizlersin"
+        },
+        {
+          "purpose": "Uygulamayı Docker ile kendi sunucunda çalıştırma",
+          "example": "docker run -d -p 3000:3000 -e OPENAI_API_KEY=sk-xxxx -e CODE=parolan yidadaa/chatgpt-next-web"
+        },
+        {
+          "purpose": "MCP araçlarını sohbete bağlama desteği",
+          "example": "Derlemeden önce ENABLE_MCP=true ayarlayıp MCP sunucularını açarsın"
+        },
+        {
+          "purpose": "Sohbet geçmişini UpStash ile cihazlar arasında eşitleme",
+          "example": "Bilgisayarda başladığın sohbeti telefondan sürdürürsün"
+        },
+        {
+          "purpose": "SSS, çeviri ekleme ve dağıtım rehberleri",
+          "example": "Yeni bir arayüz dili eklemek için çeviri rehberini izlersin"
+        }
+      ]
+    },
+    "en": {
+      "what": "Lightweight web and desktop chat app that lets you talk to many models such as GPT, Claude, Gemini and DeepSeek",
+      "when": "When you want to set up your own ChatGPT-like chat interface that runs on your own API keys",
+      "contents": [
+        {
+          "purpose": "Source code of the chat interface and its server side, written with Next.js",
+          "example": "You edit this folder to add your company logo and colors to the interface"
+        },
+        {
+          "purpose": "A desktop app of about 5 MB for Windows, macOS and Linux",
+          "example": "You use the chat from a small desktop program instead of the browser"
+        },
+        {
+          "purpose": "Features: one-click Vercel deploy, data kept in the browser, Markdown and LaTeX support, prompt templates (masks)",
+          "example": "You save a prompt you use often as a mask and reuse it"
+        },
+        {
+          "purpose": "Steps for getting an OpenAI key and deploying to Vercel in one click",
+          "example": "During setup you give the CODE variable a password to keep your page closed to others"
+        },
+        {
+          "purpose": "Keys and model settings for providers such as OpenAI, Azure, Anthropic, Google and DeepSeek",
+          "example": "With CUSTOM_MODELS=+llama,-gpt-3.5-turbo you add a model to the list and hide one you do not want"
+        },
+        {
+          "purpose": "Running the app on your own server with Docker",
+          "example": "docker run -d -p 3000:3000 -e OPENAI_API_KEY=sk-xxxx -e CODE=yourpassword yidadaa/chatgpt-next-web"
+        },
+        {
+          "purpose": "Support for connecting MCP tools to the chat",
+          "example": "You set ENABLE_MCP=true before building to turn on MCP servers"
+        },
+        {
+          "purpose": "Syncing chat history across devices with UpStash",
+          "example": "You continue on your phone a chat you started on your computer"
+        },
+        {
+          "purpose": "FAQ, adding translations and deployment guides",
+          "example": "You follow the translation guide to add a new interface language"
+        }
+      ]
+    },
+    "de": {
+      "what": "Leichte Web- und Desktop-Chat-App, mit der du mit vielen Modellen wie GPT, Claude, Gemini und DeepSeek chatten kannst",
+      "when": "Wenn du dir eine eigene, ChatGPT-ähnliche Chat-Oberfläche mit deinem eigenen API-Schlüssel einrichten willst",
+      "contents": [
+        {
+          "purpose": "Quellcode der mit Next.js gebauten Chat-Oberfläche und der Serverseite",
+          "example": "Du bearbeitest diesen Ordner, um der Oberfläche dein Firmenlogo und deine Farben zu geben"
+        },
+        {
+          "purpose": "Desktop-App für Windows, macOS und Linux mit rund 5 MB",
+          "example": "Du nutzt den Chat in einem kleinen Desktop-Programm statt im Browser"
+        },
+        {
+          "purpose": "Funktionen: Einrichtung auf Vercel mit einem Klick, Daten bleiben im Browser, Markdown- und LaTeX-Unterstützung, Prompt-Vorlagen (Masks)",
+          "example": "Einen oft genutzten Prompt speicherst du als Mask und verwendest ihn immer wieder"
+        },
+        {
+          "purpose": "Schritte, um mit einem OpenAI-Schlüssel per Klick auf Vercel zu installieren",
+          "example": "Bei der Installation setzt du ein Passwort in der Variable CODE und sperrst deine Seite für andere"
+        },
+        {
+          "purpose": "Schlüssel und Modelleinstellungen für Anbieter wie OpenAI, Azure, Anthropic, Google und DeepSeek",
+          "example": "Mit CUSTOM_MODELS=+llama,-gpt-3.5-turbo fügst du der Liste ein Modell hinzu und blendest ein unerwünschtes aus"
+        },
+        {
+          "purpose": "Die App mit Docker auf dem eigenen Server ausführen",
+          "example": "docker run -d -p 3000:3000 -e OPENAI_API_KEY=sk-xxxx -e CODE=deinpasswort yidadaa/chatgpt-next-web"
+        },
+        {
+          "purpose": "Unterstützung, um MCP-Tools in den Chat einzubinden",
+          "example": "Vor dem Build setzt du ENABLE_MCP=true und schaltest MCP-Server frei"
+        },
+        {
+          "purpose": "Den Chatverlauf über UpStash zwischen Geräten synchronisieren",
+          "example": "Einen am Computer begonnenen Chat setzt du am Handy fort"
+        },
+        {
+          "purpose": "FAQ sowie Anleitungen zum Übersetzen und zur Bereitstellung",
+          "example": "Um der Oberfläche eine neue Sprache hinzuzufügen, folgst du der Übersetzungsanleitung"
+        }
+      ]
+    },
+    "es": {
+      "what": "Aplicación de chat ligera, web y de escritorio, para conversar con muchos modelos como GPT, Claude, Gemini y DeepSeek",
+      "when": "Cuando quieras montar tu propia interfaz de chat tipo ChatGPT que funcione con tu clave de API.",
+      "contents": [
+        {
+          "purpose": "Código fuente de la interfaz de chat y del lado del servidor, escritos con Next.js",
+          "example": "Editas esta carpeta para poner el logo y los colores de tu empresa en la interfaz"
+        },
+        {
+          "purpose": "Aplicación de escritorio de unos 5 MB para Windows, macOS y Linux",
+          "example": "Usas el chat desde un pequeño programa de escritorio en lugar del navegador"
+        },
+        {
+          "purpose": "Funciones: despliegue en Vercel con un clic, datos guardados en el navegador, soporte de Markdown y LaTeX, plantillas de prompts (mask)",
+          "example": "Guardas como mask un prompt que usas a menudo y lo reutilizas"
+        },
+        {
+          "purpose": "Pasos para conseguir una clave de OpenAI y desplegar en Vercel con un clic",
+          "example": "Al desplegar, pones una contraseña en la variable CODE para cerrar tu página a otras personas"
+        },
+        {
+          "purpose": "Claves y ajustes de modelos de proveedores como OpenAI, Azure, Anthropic, Google y DeepSeek",
+          "example": "Con CUSTOM_MODELS=+llama,-gpt-3.5-turbo añades un modelo a la lista y ocultas el que no quieres"
+        },
+        {
+          "purpose": "Ejecutar la aplicación en tu propio servidor con Docker",
+          "example": "docker run -d -p 3000:3000 -e OPENAI_API_KEY=sk-xxxx -e CODE=tucontraseña yidadaa/chatgpt-next-web"
+        },
+        {
+          "purpose": "Soporte para conectar herramientas MCP al chat",
+          "example": "Activas los servidores MCP poniendo ENABLE_MCP=true antes de compilar"
+        },
+        {
+          "purpose": "Sincronizar el historial de chat entre dispositivos con UpStash",
+          "example": "Sigues desde el móvil una conversación que empezaste en el ordenador"
+        },
+        {
+          "purpose": "Preguntas frecuentes y guías para añadir traducciones y para desplegar",
+          "example": "Para añadir un idioma nuevo a la interfaz, sigues la guía de traducción"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Application de chat web et de bureau légère pour discuter avec de nombreux modèles comme GPT, Claude, Gemini ou DeepSeek",
+      "when": "Quand tu veux monter ta propre interface de chat de type ChatGPT, qui fonctionne avec ta propre clé d'API",
+      "contents": [
+        {
+          "purpose": "Code source de l'interface de chat et de la partie serveur, écrits avec Next.js",
+          "example": "Tu modifies ce dossier pour ajouter le logo et les couleurs de ton entreprise à l'interface"
+        },
+        {
+          "purpose": "Application de bureau d'environ 5 Mo pour Windows, macOS et Linux",
+          "example": "Tu utilises le chat depuis un petit programme de bureau plutôt que depuis le navigateur"
+        },
+        {
+          "purpose": "Fonctions : déploiement sur Vercel en un clic, données stockées dans le navigateur, prise en charge de Markdown et LaTeX, modèles de prompts (mask)",
+          "example": "Tu enregistres en mask un prompt que tu utilises souvent pour le réutiliser"
+        },
+        {
+          "purpose": "Étapes pour récupérer une clé OpenAI et déployer sur Vercel en un clic",
+          "example": "À l'installation, tu donnes un mot de passe à la variable CODE pour fermer ta page aux autres"
+        },
+        {
+          "purpose": "Clés et réglages de modèles des fournisseurs comme OpenAI, Azure, Anthropic, Google, DeepSeek",
+          "example": "Avec CUSTOM_MODELS=+llama,-gpt-3.5-turbo, tu ajoutes un modèle à la liste et tu masques celui dont tu ne veux pas"
+        },
+        {
+          "purpose": "Exécuter l'application sur ton propre serveur avec Docker",
+          "example": "docker run -d -p 3000:3000 -e OPENAI_API_KEY=sk-xxxx -e CODE=ton_mot_de_passe yidadaa/chatgpt-next-web"
+        },
+        {
+          "purpose": "Prise en charge de la connexion d'outils MCP au chat",
+          "example": "Tu règles ENABLE_MCP=true avant la compilation pour activer les serveurs MCP"
+        },
+        {
+          "purpose": "Synchronisation de l'historique des conversations entre appareils avec UpStash",
+          "example": "Tu continues sur ton téléphone une conversation commencée sur l'ordinateur"
+        },
+        {
+          "purpose": "FAQ, guides d'ajout de traductions et de déploiement",
+          "example": "Tu suis le guide de traduction pour ajouter une nouvelle langue d'interface"
+        }
+      ]
+    },
+    "ar": {
+      "what": "تطبيق دردشة خفيف للويب وسطح المكتب يتيح لك المحادثة مع نماذج كثيرة مثل GPT وClaude وGemini وDeepSeek",
+      "when": "عندما تريد إنشاء واجهة دردشة خاصة بك شبيهة بـ ChatGPT تعمل بمفتاح API الخاص بك",
+      "contents": [
+        {
+          "purpose": "الكود المصدري لواجهة الدردشة وجانب الخادم المكتوبَين بـ Next.js",
+          "example": "تعدّل هذا المجلد لإضافة شعار شركتك وألوانها إلى الواجهة"
+        },
+        {
+          "purpose": "تطبيق سطح مكتب بحجم نحو 5 MB لأنظمة Windows وmacOS وLinux",
+          "example": "تستخدم الدردشة من برنامج صغير على سطح المكتب بدل المتصفح"
+        },
+        {
+          "purpose": "المزايا: نشر بنقرة واحدة على Vercel، وحفظ البيانات في المتصفح، ودعم Markdown وLaTeX، وقوالب الأوامر (mask)",
+          "example": "تحفظ أمرًا تستخدمه كثيرًا كـ mask وتعيد استخدامه"
+        },
+        {
+          "purpose": "خطوات الحصول على مفتاح OpenAI والنشر بنقرة واحدة على Vercel",
+          "example": "عند النشر تضع كلمة مرور في المتغير CODE فتغلق صفحتك أمام الآخرين"
+        },
+        {
+          "purpose": "مفاتيح المزوّدين مثل OpenAI وAzure وAnthropic وGoogle وDeepSeek وإعدادات النماذج",
+          "example": "بـ CUSTOM_MODELS=+llama,-gpt-3.5-turbo تضيف نموذجًا إلى القائمة وتخفي ما لا تريده"
+        },
+        {
+          "purpose": "تشغيل التطبيق على خادمك بواسطة Docker",
+          "example": "docker run -d -p 3000:3000 -e OPENAI_API_KEY=sk-xxxx -e CODE=كلمة_مرورك yidadaa/chatgpt-next-web"
+        },
+        {
+          "purpose": "دعم ربط أدوات MCP بالدردشة",
+          "example": "تضبط ENABLE_MCP=true قبل البناء لتفعيل خوادم MCP"
+        },
+        {
+          "purpose": "مزامنة سجل الدردشة بين الأجهزة عبر UpStash",
+          "example": "تتابع من هاتفك محادثة بدأتها على الحاسوب"
+        },
+        {
+          "purpose": "أدلة الأسئلة الشائعة وإضافة الترجمات والنشر",
+          "example": "تتبع دليل الترجمة لإضافة لغة جديدة للواجهة"
+        }
+      ]
+    }
+  }
+}

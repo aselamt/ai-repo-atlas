@@ -1,0 +1,269 @@
+{
+  "repo": "obra/superpowers",
+  "category": "skills",
+  "parts": [
+    "brainstorming",
+    "writing-plans",
+    "executing-plans / subagent-driven-development",
+    "test-driven-development",
+    "systematic-debugging",
+    "verification-before-completion",
+    "requesting-code-review / receiving-code-review",
+    "using-git-worktrees / finishing-a-development-branch",
+    "writing-skills"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Kodlama ajanlarına beyin fırtınası, plan yazma ve önce test gibi düzenli bir çalışma yöntemi kazandıran skill paketi",
+      "when": "Claude Code'un büyük bir işi önce planlayıp sonra adım adım yürütmesini istediğinde",
+      "contents": [
+        {
+          "purpose": "Kod yazmadan önce fikri sorularla netleştirir ve bir tasarım çıkarır",
+          "example": "Yeni bir sayfa ya da özelliğe başlamadan önce ne istediğini oturtmak"
+        },
+        {
+          "purpose": "Netleşen tasarımı küçük adımlara bölünmüş bir uygulama planına çevirir",
+          "example": "Çok dosyalı bir işi parça parça yürütmek"
+        },
+        {
+          "purpose": "Planı kendisi uygular ya da her adımı ayrı bir alt ajana verip sonucu denetler",
+          "example": "Uzun bir planı alt ajanlara paylaştırmak"
+        },
+        {
+          "purpose": "Önce başarısız bir test, sonra onu geçen kod, sonra düzenleme",
+          "example": "Hata kabul etmeyen bir hesaplama kodu yazarken"
+        },
+        {
+          "purpose": "Hatayı tahminle değil, kanıta dayalı adımlarla bulur",
+          "example": "Bir hata yalnızca bazen ortaya çıkıyorsa"
+        },
+        {
+          "purpose": "“Bitti” demeden önce işin gerçekten çalıştığını komut çıktısıyla kanıtlatır",
+          "example": "Ajanın yarım işi tamamlanmış gibi sunmasını önlemek"
+        },
+        {
+          "purpose": "Kod incelemesi ister; gelen yorumları körü körüne değil, sorgulayarak uygular",
+          "example": "Bir değişikliği ana dala almadan önce gözden geçirtmek"
+        },
+        {
+          "purpose": "İşi ayrı bir git çalışma ağacında yapar, bitince birleştirme ya da PR seçeneklerini sunar",
+          "example": "Ana kodu bozmadan yeni bir özelliği denemek"
+        },
+        {
+          "purpose": "Yeni skill yazmayı ve skill'in gerçekten işe yaradığını test etmeyi öğretir",
+          "example": "Kendi ekibin için bir kod inceleme skill'i hazırlamak"
+        }
+      ]
+    },
+    "en": {
+      "what": "A skill pack that gives coding agents an orderly way of working: brainstorming, writing a plan, and tests first",
+      "when": "You want Claude Code to plan a big job first and then carry it out step by step",
+      "contents": [
+        {
+          "purpose": "Clarifies the idea with questions before any code is written and produces a design",
+          "example": "Pinning down what you want before starting a new page or feature"
+        },
+        {
+          "purpose": "Turns the settled design into an implementation plan split into small steps",
+          "example": "Working through a multi-file job piece by piece"
+        },
+        {
+          "purpose": "Carries out the plan itself, or hands each step to a separate sub-agent and checks the result",
+          "example": "Splitting a long plan among sub-agents"
+        },
+        {
+          "purpose": "A failing test first, then the code that passes it, then cleanup",
+          "example": "Writing calculation code that can't afford mistakes"
+        },
+        {
+          "purpose": "Finds a bug through evidence-based steps instead of guesses",
+          "example": "When a bug only shows up sometimes"
+        },
+        {
+          "purpose": "Makes the agent prove with command output that the work really runs before it says \"done\"",
+          "example": "Stopping the agent from presenting half-finished work as complete"
+        },
+        {
+          "purpose": "Asks for a code review and applies the comments by questioning them, not blindly",
+          "example": "Having a change reviewed before merging it into the main branch"
+        },
+        {
+          "purpose": "Does the work in a separate git worktree and offers merge or PR options when finished",
+          "example": "Trying a new feature without breaking the main code"
+        },
+        {
+          "purpose": "Teaches how to write a new skill and test that it actually works",
+          "example": "Preparing a code review skill for your own team"
+        }
+      ]
+    },
+    "de": {
+      "what": "Skill-Paket, das Coding-Agenten eine geordnete Arbeitsweise mit Brainstorming, Planschreiben und Tests zuerst beibringt",
+      "when": "Wenn Claude Code eine große Aufgabe erst planen und dann Schritt für Schritt abarbeiten soll",
+      "contents": [
+        {
+          "purpose": "Klärt eine Idee vor dem Programmieren durch Fragen und erstellt einen Entwurf",
+          "example": "Vor einer neuen Seite oder Funktion festlegen, was du eigentlich willst"
+        },
+        {
+          "purpose": "Verwandelt den geklärten Entwurf in einen Umsetzungsplan aus kleinen Schritten",
+          "example": "Eine Aufgabe über viele Dateien Stück für Stück abarbeiten"
+        },
+        {
+          "purpose": "Setzt den Plan selbst um oder gibt jeden Schritt an einen eigenen Subagenten und prüft das Ergebnis",
+          "example": "Einen langen Plan auf Subagenten verteilen"
+        },
+        {
+          "purpose": "Erst ein fehlschlagender Test, dann der Code, der ihn besteht, dann Aufräumen",
+          "example": "Beim Schreiben einer Berechnung, die keine Fehler verzeihen darf"
+        },
+        {
+          "purpose": "Findet Fehler nicht durch Raten, sondern in Schritten, die auf Belegen beruhen",
+          "example": "Wenn ein Fehler nur manchmal auftritt"
+        },
+        {
+          "purpose": "Lässt sich vor dem „Fertig“ an der Befehlsausgabe beweisen, dass die Arbeit wirklich funktioniert",
+          "example": "Verhindern, dass der Agent halbfertige Arbeit als erledigt ausgibt"
+        },
+        {
+          "purpose": "Fordert ein Code-Review an; erhaltene Kommentare werden nicht blind übernommen, sondern hinterfragt",
+          "example": "Eine Änderung prüfen lassen, bevor sie in den Hauptzweig kommt"
+        },
+        {
+          "purpose": "Arbeitet in einem eigenen Git-Arbeitsverzeichnis und bietet am Ende Merge- oder PR-Optionen an",
+          "example": "Eine neue Funktion ausprobieren, ohne den Hauptcode zu stören"
+        },
+        {
+          "purpose": "Zeigt, wie man neue Skills schreibt und testet, ob ein Skill wirklich etwas bringt",
+          "example": "Einen Code-Review-Skill für dein eigenes Team erstellen"
+        }
+      ]
+    },
+    "es": {
+      "what": "Paquete de skills que da a los agentes de programación un método de trabajo ordenado: lluvia de ideas, redacción de planes y pruebas primero",
+      "when": "Cuando quieres que Claude Code planifique primero un trabajo grande y luego lo ejecute paso a paso",
+      "contents": [
+        {
+          "purpose": "Aclara la idea con preguntas antes de escribir código y produce un diseño",
+          "example": "Definir qué quieres antes de empezar una página o función nueva"
+        },
+        {
+          "purpose": "Convierte el diseño ya definido en un plan de implementación dividido en pasos pequeños",
+          "example": "Llevar a cabo un trabajo con muchos archivos pieza a pieza"
+        },
+        {
+          "purpose": "Ejecuta el plan por sí mismo o entrega cada paso a un subagente distinto y revisa el resultado",
+          "example": "Repartir un plan largo entre subagentes"
+        },
+        {
+          "purpose": "Primero una prueba que falla, luego el código que la hace pasar y después el refinamiento",
+          "example": "Al escribir un código de cálculo que no admite errores"
+        },
+        {
+          "purpose": "Encuentra el fallo con pasos basados en evidencia, no con suposiciones",
+          "example": "Cuando un error solo aparece a veces"
+        },
+        {
+          "purpose": "Antes de decir «terminado», exige demostrar con la salida de un comando que el trabajo funciona de verdad",
+          "example": "Evitar que el agente presente como completo un trabajo a medias"
+        },
+        {
+          "purpose": "Pide una revisión de código y aplica los comentarios recibidos cuestionándolos, no a ciegas",
+          "example": "Pedir una revisión de un cambio antes de integrarlo en la rama principal"
+        },
+        {
+          "purpose": "Hace el trabajo en un árbol de trabajo de git aparte y, al terminar, ofrece las opciones de fusión o PR",
+          "example": "Probar una función nueva sin romper el código principal"
+        },
+        {
+          "purpose": "Enseña a escribir skills nuevos y a comprobar que de verdad funcionan",
+          "example": "Preparar un skill de revisión de código para tu equipo"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Ensemble de skills qui donne aux agents de code une méthode de travail ordonnée : brainstorming, rédaction de plans, tests d'abord",
+      "when": "Quand tu veux que Claude Code planifie d'abord un gros chantier avant de l'exécuter étape par étape",
+      "contents": [
+        {
+          "purpose": "Clarifie l'idée par des questions avant d'écrire du code et produit une conception",
+          "example": "Cadrer ce que tu veux avant de démarrer une nouvelle page ou fonctionnalité"
+        },
+        {
+          "purpose": "Transforme la conception validée en plan d'exécution découpé en petites étapes",
+          "example": "Mener un chantier sur plusieurs fichiers morceau par morceau"
+        },
+        {
+          "purpose": "Exécute le plan lui-même ou confie chaque étape à un sous-agent distinct et vérifie le résultat",
+          "example": "Répartir un long plan entre des sous-agents"
+        },
+        {
+          "purpose": "D'abord un test qui échoue, puis le code qui le fait passer, puis le nettoyage",
+          "example": "Écrire un code de calcul qui ne tolère aucune erreur"
+        },
+        {
+          "purpose": "Trouve un bug par des étapes fondées sur des preuves, pas sur des suppositions",
+          "example": "Quand un bug n'apparaît que de temps en temps"
+        },
+        {
+          "purpose": "Avant de dire « terminé », exige la preuve que le travail fonctionne vraiment, avec la sortie d'une commande",
+          "example": "Empêcher l'agent de présenter un travail à moitié fait comme terminé"
+        },
+        {
+          "purpose": "Demande une revue de code ; applique les remarques reçues en les questionnant plutôt qu'à l'aveugle",
+          "example": "Faire relire une modification avant de la fusionner dans la branche principale"
+        },
+        {
+          "purpose": "Travaille dans un worktree git séparé et propose la fusion ou une PR à la fin",
+          "example": "Tester une nouvelle fonctionnalité sans casser le code principal"
+        },
+        {
+          "purpose": "Apprend à écrire de nouveaux skills et à tester qu'ils servent vraiment",
+          "example": "Préparer un skill de revue de code pour ton équipe"
+        }
+      ]
+    },
+    "ar": {
+      "what": "حزمة skills تمنح وكلاء البرمجة أسلوب عمل منظّمًا: عصف ذهني وكتابة خطط واختبار أولًا",
+      "when": "عندما تريد أن يخطط Claude Code لعمل كبير أولًا ثم ينفذه خطوة بخطوة",
+      "contents": [
+        {
+          "purpose": "يوضّح الفكرة بالأسئلة قبل كتابة الشيفرة ثم يُخرج تصميمًا",
+          "example": "تثبيت ما تريده قبل البدء بصفحة أو ميزة جديدة"
+        },
+        {
+          "purpose": "يحوّل التصميم الواضح إلى خطة تنفيذ مقسّمة إلى خطوات صغيرة",
+          "example": "تنفيذ عمل متعدد الملفات قطعة قطعة"
+        },
+        {
+          "purpose": "ينفّذ الخطة بنفسه أو يسند كل خطوة إلى وكيل فرعي منفصل ويراجع نتيجته",
+          "example": "توزيع خطة طويلة على وكلاء فرعيين"
+        },
+        {
+          "purpose": "اختبار فاشل أولًا، ثم شيفرة تجعله ينجح، ثم تحسين",
+          "example": "عند كتابة شيفرة حسابية لا تحتمل الخطأ"
+        },
+        {
+          "purpose": "يجد الخطأ بخطوات قائمة على الأدلة لا بالتخمين",
+          "example": "عندما يظهر خطأ أحيانًا فقط"
+        },
+        {
+          "purpose": "يلزم الوكيل بإثبات أن العمل يعمل فعلًا بمخرجات الأوامر قبل أن يقول «انتهيت»",
+          "example": "منع الوكيل من تقديم عمل ناقص على أنه مكتمل"
+        },
+        {
+          "purpose": "يطلب مراجعة الشيفرة ويطبّق الملاحظات الواردة بتمحيص لا بتسليم أعمى",
+          "example": "عرض تغيير على مراجعة قبل دمجه في الفرع الرئيسي"
+        },
+        {
+          "purpose": "ينجز العمل في شجرة عمل git منفصلة، وعند الانتهاء يعرض خيارات الدمج أو PR",
+          "example": "تجربة ميزة جديدة دون إفساد الشيفرة الأساسية"
+        },
+        {
+          "purpose": "يعلّمك كتابة skill جديد واختبار أنه ينفع فعلًا",
+          "example": "إعداد skill لمراجعة الشيفرة لفريقك"
+        }
+      ]
+    }
+  }
+}

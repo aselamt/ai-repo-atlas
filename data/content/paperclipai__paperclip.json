@@ -1,0 +1,244 @@
+{
+  "repo": "paperclipai/paperclip",
+  "category": "agents",
+  "parts": [
+    "README › Quickstart",
+    "server",
+    "ui",
+    "README › Heartbeats",
+    "README › Cost Control",
+    "README › Scheduled Routines",
+    "skills",
+    "docker"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Bir yapay zekâ ajan ekibine hedef, görev, bütçe ve yetki verip tek panelden yöneten açık kaynak uygulama",
+      "when": "Claude Code, Codex, OpenClaw gibi birçok ajanı aynı hedef için çalıştırıp işlerini ve maliyetlerini tek yerden takip etmek istediğinde.",
+      "contents": [
+        {
+          "purpose": "Kurulum: kodlama ajanına kurdurabilir ya da kendin kurabilirsin.",
+          "example": "Kodlama ajanına “Paperclip'i kur” demek"
+        },
+        {
+          "purpose": "Ajanları, görevleri, organizasyon şemasını ve yetkileri yöneten Node.js sunucusu.",
+          "example": "Sunucuyu kendi makinende çalıştırıp farklı ajanları ona bağlamak"
+        },
+        {
+          "purpose": "Görevleri, onayları ve maliyetleri gösteren React arayüzü; telefondan da kullanılabilir.",
+          "example": "Bir ajanın bitirdiği işi panelden inceleyip onaylamak"
+        },
+        {
+          "purpose": "Ajanlar atanan iş, gelen mesaj ya da zamanlamayla uyanır; işler organizasyon şemasında yukarı ve aşağı devredilir.",
+          "example": "CTO ajanının bir görevi mühendis ajana devretmesi"
+        },
+        {
+          "purpose": "Şirket, ajan ve proje bazında bütçe: harcama takibi, eşik uyarısı ve durdurma.",
+          "example": "Bütçesi dolan bir ajanın otomatik olarak durdurulması"
+        },
+        {
+          "purpose": "Tekrarlayan işleri zamanlamayla ya da API/webhook ile tetikleme.",
+          "example": "Her sabah rapor hazırlayan bir rutin kurmak"
+        },
+        {
+          "purpose": "Depoyla gelen, ajanların kullandığı hazır skill dosyaları.",
+          "example": "Ekip genelinde paylaşılacak bir skill'i incelemek"
+        },
+        {
+          "purpose": "Paperclip'i Docker ile çalıştırma dosyaları.",
+          "example": "Paperclip'i bir sunucuda konteyner olarak çalıştırmak"
+        }
+      ]
+    },
+    "en": {
+      "what": "An open-source app that gives a team of AI agents goals, tasks, budgets and permissions and manages them from one dashboard",
+      "when": "You want to run many agents like Claude Code, Codex and OpenClaw toward one goal and track their work and costs in one place",
+      "contents": [
+        {
+          "purpose": "Setup: you can have a coding agent install it, or install it yourself",
+          "example": "Telling a coding agent \"install Paperclip\""
+        },
+        {
+          "purpose": "A Node.js server that manages agents, tasks, the org chart and permissions",
+          "example": "Running the server on your own machine and connecting different agents to it"
+        },
+        {
+          "purpose": "A React interface showing tasks, approvals and costs; it works from a phone too",
+          "example": "Reviewing and approving an agent's finished work from the dashboard"
+        },
+        {
+          "purpose": "Agents wake on an assigned task, an incoming message or a schedule; work is delegated up and down the org chart",
+          "example": "A CTO agent handing a task to an engineer agent"
+        },
+        {
+          "purpose": "Budgets per company, agent and project: spend tracking, threshold alerts and stopping",
+          "example": "Automatically stopping an agent that has used up its budget"
+        },
+        {
+          "purpose": "Triggering recurring work with a schedule or through an API/webhook",
+          "example": "Setting up a routine that prepares a report every morning"
+        },
+        {
+          "purpose": "Ready-made skill files that come with the repo and are used by the agents",
+          "example": "Looking at a skill to share across the team"
+        },
+        {
+          "purpose": "Files for running Paperclip with Docker",
+          "example": "Running Paperclip as a container on a server"
+        }
+      ]
+    },
+    "de": {
+      "what": "Quelloffene Anwendung, die einem Team aus KI-Agenten Ziele, Aufgaben, Budget und Befugnisse gibt und es über ein einziges Dashboard verwaltet",
+      "when": "Wenn du viele Agenten wie Claude Code, Codex oder OpenClaw für dasselbe Ziel arbeiten lassen und ihre Arbeit und Kosten an einer Stelle verfolgen willst.",
+      "contents": [
+        {
+          "purpose": "Installation: Du kannst sie von einem Coding-Agenten erledigen lassen oder selbst installieren.",
+          "example": "Dem Coding-Agenten sagen: „Installiere Paperclip“"
+        },
+        {
+          "purpose": "Node.js-Server, der Agenten, Aufgaben, Organigramm und Befugnisse verwaltet.",
+          "example": "Den Server auf dem eigenen Rechner starten und verschiedene Agenten daran anbinden"
+        },
+        {
+          "purpose": "React-Oberfläche, die Aufgaben, Freigaben und Kosten zeigt; auch vom Handy nutzbar.",
+          "example": "Die fertige Arbeit eines Agenten im Dashboard prüfen und freigeben"
+        },
+        {
+          "purpose": "Agenten werden durch zugewiesene Arbeit, eingehende Nachrichten oder Zeitpläne geweckt; Aufgaben werden im Organigramm nach oben und unten delegiert.",
+          "example": "Ein CTO-Agent delegiert eine Aufgabe an einen Ingenieur-Agenten"
+        },
+        {
+          "purpose": "Budget pro Firma, Agent und Projekt: Ausgabenverfolgung, Schwellenwert-Warnung und Stopp.",
+          "example": "Einen Agenten automatisch stoppen, dessen Budget aufgebraucht ist"
+        },
+        {
+          "purpose": "Wiederkehrende Aufgaben per Zeitplan oder über API/Webhook auslösen.",
+          "example": "Eine Routine einrichten, die jeden Morgen einen Bericht erstellt"
+        },
+        {
+          "purpose": "Fertige Skill-Dateien, die mit dem Repository kommen und von den Agenten genutzt werden.",
+          "example": "Einen Skill ansehen, der im ganzen Team geteilt werden soll"
+        },
+        {
+          "purpose": "Dateien, um Paperclip mit Docker auszuführen.",
+          "example": "Paperclip als Container auf einem Server betreiben"
+        }
+      ]
+    },
+    "es": {
+      "what": "Aplicación de código abierto que da objetivos, tareas, presupuesto y permisos a un equipo de agentes de IA y los gestiona desde un solo panel",
+      "when": "Cuando quieres hacer trabajar a muchos agentes como Claude Code, Codex u OpenClaw por un mismo objetivo y seguir sus trabajos y costes en un solo lugar.",
+      "contents": [
+        {
+          "purpose": "Instalación: puedes pedir al agente de programación que la haga o hacerla tú.",
+          "example": "Decirle al agente de programación «instala Paperclip»"
+        },
+        {
+          "purpose": "Servidor Node.js que gestiona agentes, tareas, organigrama y permisos.",
+          "example": "Ejecutar el servidor en tu máquina y conectarle distintos agentes"
+        },
+        {
+          "purpose": "Interfaz en React que muestra tareas, aprobaciones y costes; también se puede usar desde el móvil.",
+          "example": "Revisar desde el panel el trabajo que terminó un agente y aprobarlo"
+        },
+        {
+          "purpose": "Los agentes se despiertan con una tarea asignada, un mensaje entrante o una programación; el trabajo se delega hacia arriba y hacia abajo en el organigrama.",
+          "example": "Que el agente CTO delegue una tarea en un agente ingeniero"
+        },
+        {
+          "purpose": "Presupuesto por empresa, agente y proyecto: seguimiento del gasto, aviso al llegar al umbral y parada.",
+          "example": "Que se detenga automáticamente un agente cuyo presupuesto se agotó"
+        },
+        {
+          "purpose": "Lanzar tareas repetitivas con una programación o mediante API/webhook.",
+          "example": "Montar una rutina que prepare un informe cada mañana"
+        },
+        {
+          "purpose": "Archivos de skills ya hechos que vienen con el repositorio y que usan los agentes.",
+          "example": "Examinar un skill que se compartirá con todo el equipo"
+        },
+        {
+          "purpose": "Archivos para ejecutar Paperclip con Docker.",
+          "example": "Ejecutar Paperclip como contenedor en un servidor"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Application open source qui donne objectif, tâches, budget et droits à une équipe d'agents IA et la gère depuis un seul tableau de bord",
+      "when": "Quand tu veux faire travailler plusieurs agents comme Claude Code, Codex ou OpenClaw vers un même objectif et suivre leur travail et leurs coûts au même endroit.",
+      "contents": [
+        {
+          "purpose": "Installation : tu peux la faire faire par un agent de code ou la faire toi-même.",
+          "example": "Dire à l'agent de code « installe Paperclip »"
+        },
+        {
+          "purpose": "Serveur Node.js qui gère les agents, les tâches, l'organigramme et les droits.",
+          "example": "Lancer le serveur sur ta machine et y connecter différents agents"
+        },
+        {
+          "purpose": "Interface React qui affiche les tâches, les validations et les coûts ; utilisable aussi depuis le téléphone.",
+          "example": "Examiner et valider depuis le tableau de bord le travail terminé par un agent"
+        },
+        {
+          "purpose": "Les agents se réveillent sur une tâche assignée, un message reçu ou un horaire ; le travail est délégué vers le haut et vers le bas dans l'organigramme.",
+          "example": "L'agent CTO délègue une tâche à l'agent ingénieur"
+        },
+        {
+          "purpose": "Budget par entreprise, agent et projet : suivi des dépenses, alerte de seuil et arrêt.",
+          "example": "Arrêter automatiquement un agent dont le budget est épuisé"
+        },
+        {
+          "purpose": "Déclencher des tâches répétitives par horaire ou par API/webhook.",
+          "example": "Mettre en place une routine qui prépare un rapport chaque matin"
+        },
+        {
+          "purpose": "Fichiers de skills prêts à l'emploi livrés avec le dépôt et utilisés par les agents.",
+          "example": "Examiner un skill à partager dans toute l'équipe"
+        },
+        {
+          "purpose": "Fichiers pour exécuter Paperclip avec Docker.",
+          "example": "Faire tourner Paperclip comme conteneur sur un serveur"
+        }
+      ]
+    },
+    "ar": {
+      "what": "تطبيق مفتوح المصدر يمنح فريق وكلاء ذكاء اصطناعي هدفًا ومهامًا وميزانية وصلاحيات ويديره من لوحة واحدة",
+      "when": "عندما تريد تشغيل عدة وكلاء مثل Claude Code وCodex وOpenClaw لهدف واحد ومتابعة أعمالهم وتكاليفهم في مكان واحد",
+      "contents": [
+        {
+          "purpose": "التثبيت: يمكنك أن تطلب من وكيل البرمجة تثبيته أو تثبته بنفسك",
+          "example": "أن تقول لوكيل البرمجة: «ثبّت Paperclip»"
+        },
+        {
+          "purpose": "خادم Node.js الذي يدير الوكلاء والمهام والهيكل التنظيمي والصلاحيات",
+          "example": "تشغيل الخادم على جهازك وربط وكلاء مختلفين به"
+        },
+        {
+          "purpose": "واجهة React تعرض المهام والموافقات والتكاليف؛ وتعمل من الهاتف أيضًا",
+          "example": "مراجعة عمل أنهاه وكيل والموافقة عليه من اللوحة"
+        },
+        {
+          "purpose": "يستيقظ الوكلاء بعمل مُسند أو رسالة واردة أو جدول زمني؛ وتُفوَّض الأعمال صعودًا وهبوطًا في الهيكل التنظيمي",
+          "example": "أن يفوّض وكيل CTO مهمة إلى وكيل مهندس"
+        },
+        {
+          "purpose": "ميزانية على مستوى الشركة والوكيل والمشروع: تتبّع الإنفاق وتنبيه عند حد معين وإيقاف",
+          "example": "إيقاف وكيل تلقائيًا عند نفاد ميزانيته"
+        },
+        {
+          "purpose": "تشغيل الأعمال المتكررة بجدول زمني أو عبر API/webhook",
+          "example": "إعداد روتين يجهّز تقريرًا كل صباح"
+        },
+        {
+          "purpose": "ملفات skills الجاهزة التي تأتي مع المستودع ويستخدمها الوكلاء",
+          "example": "فحص skill سيُشارك على مستوى الفريق"
+        },
+        {
+          "purpose": "ملفات تشغيل Paperclip بـ Docker",
+          "example": "تشغيل Paperclip كحاوية على خادم"
+        }
+      ]
+    }
+  }
+}

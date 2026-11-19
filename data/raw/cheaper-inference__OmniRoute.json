@@ -1,0 +1,483 @@
+{
+  "full_name": "cheaper-inference/OmniRoute",
+  "owner": "cheaper-inference",
+  "name": "OmniRoute",
+  "url": "https://github.com/cheaper-inference/OmniRoute",
+  "description": "Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (150+ free), 1,400+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek, MiniMax. Works with Claude Code, Codex, Cursor, OpenCode, Cline & Copilot. Quota-aware auto-fallback, RTK+Caveman compression saves 15-95% tokens, MCP/A2A, Desktop/PWA. Built by 900+ contributors",
+  "stars": 88743,
+  "language": "TypeScript",
+  "topics": [
+    "a2a",
+    "ai-agents",
+    "ai-gateway",
+    "anthropic",
+    "claude",
+    "claude-code",
+    "cline",
+    "codex",
+    "copilot",
+    "cursor",
+    "deepseek",
+    "free-ai",
+    "gemini",
+    "kimi",
+    "llm-gateway",
+    "mcp",
+    "openai",
+    "openai-proxy",
+    "qwen",
+    "token-saver"
+  ],
+  "pushed_at": "2026-11-19T06:17:40Z",
+  "updated_at": "2026-11-19T06:08:21Z",
+  "default_branch": "release/v3.8.55",
+  "homepage": "https://omniroute.online",
+  "license": "MIT",
+  "fork": false,
+  "archived": false,
+  "top_level_dirs": [
+    ".github",
+    ".husky",
+    ".vale",
+    ".vscode",
+    "@omniroute",
+    "bin",
+    "changelog.d",
+    "config",
+    "contrib",
+    "deploy",
+    "docker",
+    "docs",
+    "electron",
+    "examples",
+    "images",
+    "open-sse",
+    "packages",
+    "public",
+    "scripts",
+    "skills",
+    "src",
+    "tests"
+  ],
+  "top_level_files": [
+    ".cbmignore",
+    ".coderabbit.yaml",
+    ".dockerignore",
+    ".editorconfig",
+    ".env.devin-bridge.example",
+    ".env.example",
+    ".env.homolog.example",
+    ".env.selfhost.example",
+    ".gitattributes",
+    ".gitignore",
+    ".gitleaks.toml",
+    ".i18n-state.json",
+    ".mailmap",
+    ".markdownlint.json",
+    ".mergify.yml",
+    ".node-version",
+    ".npmignore",
+    ".npmrc",
+    ".nvmrc",
+    ".prettierignore",
+    ".size-limit.json",
+    ".trivyignore",
+    ".vale.ini",
+    ".zizmor.yml",
+    "AGENTS.md",
+    "CHANGELOG.md",
+    "CLAUDE.md",
+    "CODE_OF_CONDUCT.md",
+    "CONTRIBUTING.md",
+    "Dockerfile",
+    "Dockerfile.bun",
+    "GEMINI.md",
+    "LICENSE",
+    "Makefile",
+    "README.md",
+    "ROADMAP.md",
+    "SECURITY.md",
+    "THIRD_PARTY_NOTICES.md",
+    "codecov.yml",
+    "docker-compose.ollama-local.yml",
+    "docker-compose.prod.yml",
+    "docker-compose.selfhost.yml",
+    "docker-compose.yml",
+    "eslint.complexity-ratchets.config.mjs",
+    "eslint.complexity.config.mjs",
+    "eslint.config.mjs",
+    "eslint.sonarjs.config.mjs",
+    "flake.lock",
+    "flake.nix",
+    "fly.toml",
+    "knip.json",
+    "llm.txt",
+    "news.json",
+    "next.config.mjs",
+    "package-lock.json",
+    "package.json",
+    "playwright.config.ts",
+    "pnpm-workspace.yaml",
+    "pnpm.json",
+    "postcss.config.mjs",
+    "prettier.config.mjs",
+    "promptfooconfig.yaml",
+    "socket.yml",
+    "sonar-project.properties",
+    "source.config.ts",
+    "stryker.conf.mjs",
+    "stryker.disablebail.mjs",
+    "task-c1-report.md",
+    "task-c2-report.md",
+    "task-c3-report.md",
+    "tsconfig.build.json",
+    "tsconfig.json",
+    "tsconfig.mitm.json",
+    "tsconfig.typecheck-api.json",
+    "tsconfig.typecheck-core.json",
+    "tsconfig.typecheck-dashboard.json",
+    "tsconfig.typecheck-noimplicit-core.json",
+    "vitest.config.ts",
+    "vitest.e2e-live.config.ts",
+    "vitest.mcp.config.ts",
+    "vitest.quarantine.config.ts"
+  ],
+  "readme_headings": [
+    "🚀 OmniRoute — The Free AI Gateway",
+    "💰 ~1.62B Tokens / Month Across Third-Party Free Tiers",
+    "💬 Join the community",
+    "📈 The Gateway Keeps Growing",
+    "🧩 Available",
+    "🆓 Install, connect a provider, then route through one endpoint",
+    "💥 The Promise",
+    "🤔 Why OmniRoute?",
+    "🤝 Supported by our Open Source Friends",
+    "🎯 Combos — The Flagship",
+    "⚡ Zero-config — just use auto",
+    "🔀 Or build your own — 22 routing strategies",
+    "🧱 Resilience is built in (3 independent layers)",
+    "🏆 What Sets OmniRoute Apart",
+    "💚 Support OmniRoute",
+    "📡 OmniRoute Radar",
+    "✨ What's New",
+    "🤖 Compatible CLIs & Coding Agents",
+    "🌐 394 AI Providers — 153 Catalog-Marked Free",
+    "🏢 Every major lab — through one endpoint",
+    "🆓 Free Forever — $0, no card",
+    "🖥️ Where OmniRoute Runs — Anywhere",
+    "🧩 New: OmniRoute inside VS Code's native Copilot Chat",
+    "🎩 New: OmniRouteTray — your gateway, living in the menu bar",
+    "🔒 Private & Local-First",
+    "🔌 Full CLI + A2A & MCP",
+    "⌨️ A real CLI (not just start)",
+    "🛰️ Remote mode — run the CLI here, OmniRoute on a VPS",
+    "🤝 Connect an agent — and it controls OmniRoute itself",
+    "🗜️ Save 15–95% Tokens — Automatically",
+    "📖 How it works — pipeline, architecture & savings math",
+    "🧱 The 12-engine stack",
+    "🎚️ Beyond the engines — output styles, the adaptive dial & per-request control",
+    "⚡ Quick Start",
+    "📦 More install methods — Docker, source, pnpm, Arch",
+    "🎬 OmniRoute in Action",
+    "📹 Video Guides",
+    "📧 Community & Help",
+    "🛠️ Tech Stack",
+    "📖 Documentation",
+    "📘 Getting Started",
+    "🔧 Operations & Deployment",
+    "🧠 Features & Architecture",
+    "🤖 Protocols & APIs",
+    "📋 Project & Quality",
+    "⭐ Top Contributors",
+    "External contributors by merged pull requests",
+    "GitHub-attributed commits",
+    "💖 Sponsors",
+    "👥 1,000+ Contributors",
+    "How to Contribute",
+    "Releasing a New Version",
+    "📊 Stars",
+    "🌍 StarMapper",
+    "🙏 Acknowledgments",
+    "🧬 Lineage & gateway",
+    "🗜️ Context & token compression — engines",
+    "🧩 Compact formats, token research & code-aware tooling",
+    "🧠 Memory & RAG",
+    "🛰️ Traffic inspection, MITM & transparent proxy",
+    "📚 Model data, observability & UI",
+    "🛡️ Security",
+    "🧭 Complementary tools",
+    "📄 License",
+    "⭐ Star the repo if OMNIROUTE helped you save money and make your work easier."
+  ],
+  "readme": "<div align=\"center\">\n\n<img src=\"./docs/screenshots/MainOmniRoute.png\" alt=\"OmniRoute Dashboard\" width=\"820\"/>\n\n<br/>\n<br/>\n\n# 🚀 OmniRoute — The Free AI Gateway\n\n**Created by [Diego Souza](https://github.com/diegosouzapw)**\n\n<img src=\"./docs/diagrams/readme-hero.svg\" width=\"100%\" alt=\"OmniRoute — Never stop coding. Every AI tool → 394 providers — 150+ free — through one endpoint. Claude Code, Codex, Cursor, Cline, Copilot & Antigravity into FREE Claude / GPT / Gemini with auto-fallback. RTK + Caveman stacked compression saves 15–95% tokens (~89% avg) — never hit limits. 394 AI providers · 150+ free tiers · ~1.62B free tokens/mo · 22 routing strategies · $0 to start.\"/>\n\n</div>\n\n<div align=\"center\">\n\n## 💰 ~1.62B Tokens / Month Across Third-Party Free Tiers\n\n</div>\n\n> **Bring your own provider accounts.** This is an estimated aggregate across separately eligible third-party free tiers, not a token grant from OmniRoute. Sign up, obtain credentials where required, and connect the providers you can use; each provider controls its limits, availability, and terms.\n>\n> Stacking free tiers by hand is painful — dozens of SDKs, dozens of rate limits, and no idea how much you actually have. OmniRoute catalogs **465 free-tier entries across 34 recurring pool keys** and computes the token headline from the **17 pools with a published positive monthly budget plus five per-model Groq caps**, deduplicated by shared pool. Quotas that only open after a regional identity check (today: ModelScope) are shown apart, +~6M behind regional identity verification, and never summed into the headline. The result stays visible on the dashboard (`/dashboard/free-tiers`).\n\n<img src=\"./docs/diagrams/free-tier-budget.svg\" width=\"100%\" alt=\"OmniRoute free-tier budget card: ~1.62B free tokens per month steady, up to ~2.22B in the first month with signup credits, from 34 documented recurring pool keys covering 465 cataloged free-tier entries behind one endpoint. Honest pool-deduped math — each shared pool counted once, including 17 recurring pools with a published positive monthly token budget plus five per-model Groq caps; 12 providers are marked avoid in the terms-risk catalog so you decide. Budget bar includes Mistral 1B, Nara 210M, LLM7 150M, xKiro 150M, Groq 30M (five per-model caps) and smaller pools, plus first-month signup credits and permanently-free no-token-cap providers surfaced separately so they never inflate the headline. Live used/remaining on /dashboard/free-tiers.\"/>\n\n> Animated summary of the live `/dashboard/free-tiers` page. Full methodology (pool dedupe, credit tiers, provider terms): **[docs/reference/FREE_TIERS.md](docs/reference/FREE_TIERS.md)**.\n>\n> <sub>These figures are re-audited every two weeks against the live catalog and **move both ways** — a provider ends a free tier and the number drops; a new one lands and it climbs. We publish what the catalog actually computes, never a rounded-up best case.</sub>\n\n<br/>\n\n<div align=\"center\">\n\n<h3>\n\n⭐ Star the repo if OMNIROUTE helped you save money and make your work easier.\n\n</h3>\n\n[![Stars](https://img.shields.io/github/stars/diegosouzapw/OmniRoute?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/diegosouzapw/OmniRoute)\n<a href=\"https://trendshift.io/repositories/23589\" target=\"_blank\"><img src=\"https://trendshift.io/api/badge/repositories/23589\" alt=\"diegosouzapw%2FOmniRoute | Trendshift\" style=\"width: 250px; height: 55px;\" width=\"250\" height=\"55\"/></a>\n[![Star History Rank](https://api.star-history.com/badge?repo=diegosouzapw/OmniRoute&theme=dark)](https://www.star-history.com/diegosouzapw/omniroute)\n[![olud.ai](https://olud.ai/badge.php?tool=diegosouzapw-omniroute)](https://olud.ai/project/diegosouzapw-omniroute.html)\n\n### 💬 Join the community\n\n**👋 Follow the maintainer — get new providers, releases & tips first:**\n\n[![Follow Diego on LinkedIn](https://img.shields.io/badge/Follow_Diego_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.linkedin.com/in/diegosouzapw/)\n[![Follow @diegosouzapw on GitHub](https://img.shields.io/github/followers/diegosouzapw?style=for-the-badge&logo=github&logoColor=white&label=Follow%20on%20GitHub&color=e5ac82&labelColor=20211c)](https://github.com/diegosouzapw)\n\n[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white&color=e5ac82&labelColor=20211c)](https://discord.gg/U47eFqAXCn)\n[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&color=e5ac82&labelColor=20211c)](https://t.me/omnirouteOficial)\n[![WhatsApp Global](https://img.shields.io/badge/WhatsApp_Global-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&color=e5ac82&labelColor=20211c)](https://chat.whatsapp.com/FvuCbrpZmQ6I85n2vW5QIC?s=cl&p=a&mlu=4)\n[![WhatsApp Brasil](https://img.shields.io/badge/WhatsApp_Brasil-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&color=e5ac82&labelColor=20211c)](https://chat.whatsapp.com/KWgatljAjmbELQory59Oti?s=cl&p=a&mlu=4)\n[![Website](https://img.shields.io/badge/Website-omniroute.online-blue?logo=google-chrome&logoColor=white&color=e5ac82&labelColor=20211c)](https://omniroute.online)\n\n**Questions, provider tips, roadmap & support → [Discord](https://discord.gg/U47eFqAXCn) · [Telegram](https://t.me/omnirouteOficial) · WhatsApp [🌍 Global](https://chat.whatsapp.com/FvuCbrpZmQ6I85n2vW5QIC?s=cl&p=a&mlu=4) / [🇧🇷 Brasil](https://chat.whatsapp.com/KWgatljAjmbELQory59Oti?s=cl&p=a&mlu=4) / [📢 Official Channel](https://whatsapp.com/channel/0029VbDwC7A3wtb5PN6a5t2R) / [Portal](https://portal.sthub.com.br/communities/groups/st-hub/channels/Omniroute-World-8kRjmK)**\n\n<br/>\n\n## 📈 The Gateway Keeps Growing\n\n<div align=\"center\">\n\n|                           |          v3.8.50          | **v3.8.51** |      `v3.8.55+`       |\n| ------------------------- | :-----------------------: | :---------: | :-------------------: |\n| 🌐 Providers              |            352            |   **358**   |          394          |\n| 🧠 Unique chat model IDs  |           1320            |  **1374**   |         1491          |\n| 🖼️ Modality Bridge        | 🆕 vision + audio + video |      ✓      |           ✓           |\n| 📡 Radar free catalog     |         🆕 opt-in         |      ✓      |           ✓           |\n| ⚖️ Quota-aware scheduling |      🆕 Quota-Share       |      ✓      |           ✓           |\n| 📊 Quota telemetry        |          🆕 live          |      ✓      |           ✓           |\n| 🧰 Headless mode          |             —             |      —      | 🆕 `serve --headless` |\n| 🛤️ LTS rail infra         |             —             |      —      |  🆕 release channels  |\n| 🔎 Model discovery API    |             —             |      —      | 🆕 `/v1/models/query` |\n\n**→ [Roadmap](ROADMAP.md) — riding the rail to `v3.9.0 LTS`**\n\n</div>\n\n<br/>\n\n## 🧩 Available\n\n[![npm version](https://img.shields.io/npm/v/omniroute?color=cb3837&logo=npm)](https://www.npmjs.com/package/omniroute)\n![NPM Monthly](https://img.shields.io/npm/dm/omniroute?label=npm/month&color=cb3837&logo=npm)\n[![Docker Hub](https://img.shields.io/docker/v/cheaperinference/omniroute?label=Docker%20Hub&logo=docker&color=2496ED)](https://hub.docker.com/r/cheaperinference/omniroute)\n[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)\n![Docker Pulls](https://img.shields.io/docker/pulls/diegosouzapw/omniroute?label=docker%20pulls&logo=docker&color=2496ED)\n![Electron Downloads](https://img.shields.io/github/downloads/diegosouzapw/omniroute/total?style=flat&label=electron%20downloads&logo=electron&color=47848F)\n\n<table>\n  <tr>\n    <td align=\"right\"><b>🚀 Start</b></td>\n    <td align=\"center\"><a href=\"#-quick-start\">🚀 Quick Start</a></td>\n    <td align=\"center\"><a href=\"#-more-install-methods--docker-source-pnpm-arch\">📦 Install</a></td>\n    <td align=\"center\"><a href=\"#first-run\">🆓 Connect a provider</a></td>\n  </tr>\n  <tr>\n    <td align=\"right\"><b>💡 Learn</b></td>\n    <td align=\"center\"><a href=\"#-the-promise\">💥 The Promise</a></td>\n    <td align=\"center\"><a href=\"#-why-omniroute\">🤔 Why OmniRoute</a></td>\n    <td align=\"center\"><a href=\"#-what-sets-omniroute-apart\">🏆 What Sets Apart</a></td>\n  </tr>\n  <tr>\n    <td align=\"right\"><b>⚙️ Features</b></td>\n    <td align=\"center\"><a href=\"#-combos--the-flagship\">🎯 Combos</a></td>\n    <td align=\"center\"><a href=\"#-394-ai-providers--153-catalog-marked-free\">🌐 Providers</a></td>\n    <td align=\"center\"><a href=\"#-full-cli--a2a--mcp\">🔌 CLI &amp; MCP</a></td>\n  </tr>\n  <tr>\n    <td align=\"right\"></td>\n    <td align=\"center\"><a href=\"#%EF%B8%8F-save-1595-tokens--automatically\">🗜️ Compression</a></td>\n    <td align=\"center\"><a href=\"#%EF%B8%8F-where-omniroute-runs--anywhere\">🖥️ Where It Runs</a></td>\n    <td align=\"center\"><a href=\"#-private--local-first\">🔒 Private</a></td>\n  </tr>\n  <tr>\n    <td align=\"right\"><b>👀 See it</b></td>\n    <td align=\"center\"><a href=\"#-omniroute-in-action\">🎬 In Action</a></td>\n    <td align=\"center\"><a href=\"#-whats-new\">✨ What's New</a></td>\n    <td align=\"center\"><a href=\"#-compatible-clis--coding-agents\">🤖 Compatible CLIs</a></td>\n  </tr>\n  <tr>\n    <td align=\"right\"><b>💚 Support</b></td>\n    <td align=\"center\"><a href=\"#-support-omniroute\">💚 Support / Donate</a></td>\n    <td align=\"center\"><a href=\"#-community--help\">💬 Community</a></td>\n    <td align=\"center\"><a href=\"#-sponsors\">💖 Sponsors</a></td>\n  </tr>\n  <tr>\n    <td align=\"right\"><b>📦 Project</b></td>\n    <td align=\"center\"><a href=\"#%EF%B8%8F-tech-stack\">🛠️ Tech Stack</a></td>\n    <td align=\"center\"><a href=\"#-documentation\">📖 Docs</a></td>\n    <td align=\"center\"><a href=\"#-1000-contributors\">👥 Contributors</a></td>\n  </tr>\n</table>\n\n</div>\n\n<div align=\"center\">\n  <b>🌐 In 67 languages</b>\n  <br/><br/>\n  <a href=\"README.md\"><img src=\"docs/assets/flags/us.svg\" width=\"30\" alt=\"English (en)\" title=\"English (en)\"></a>\n  <a href=\"docs/i18n/pt-BR/README.md\"><img src=\"docs/assets/flags/br.svg\" width=\"30\" alt=\"Português — Brasil (pt-BR)\" title=\"Português — Brasil (pt-BR)\"></a>\n  <a href=\"docs/i18n/pt/README.md\"><img src=\"docs/assets/flags/pt.svg\" width=\"30\" alt=\"Português (pt)\" title=\"Português (pt)\"></a>\n  <a href=\"docs/i18n/es/README.md\"><img src=\"docs/assets/flags/es.svg\" width=\"30\" alt=\"Español (es)\" title=\"Español (es)\"></a>\n  <a href=\"docs/i18n/fr/README.md\"><img src=\"docs/assets/flags/fr.svg\" width=\"30\" alt=\"Français (fr)\" title=\"Français (fr)\"></a>\n  <a href=\"docs/i18n/it/README.md\"><img src=\"docs/assets/flags/it.svg\" width=\"30\" alt=\"Italiano (it)\" title=\"Italiano (it)\"></a>\n  <a href=\"docs/i18n/de/README.md\"><img src=\"docs/assets/flags/de.svg\" width=\"30\" alt=\"Deutsch (de)\" title=\"Deutsch (de)\"></a>\n  <a href=\"docs/i18n/nl/README.md\"><img src=\"docs/assets/flags/nl.svg\" width=\"30\" alt=\"Nederlands (nl)\" title=\"Nederlands (nl)\"></a>\n  <a href=\"docs/i18n/ru/README.md\"><img src=\"docs/assets/flags/ru.svg\" width=\"30\" alt=\"Русский (ru)\" title=\"Русский (ru)\"></a>\n  <a href=\"docs/i18n/uk-UA/README.md\"><img src=\"docs/assets/flags/ua.svg\" width=\"30\" alt=\"Українська (uk-UA)\" title=\"Українська (uk-UA)\"></a>\n  <a href=\"docs/i18n/pl/README.md\"><img src=\"docs/assets/flags/pl.svg\" width=\"30\" alt=\"Polski (pl)\" title=\"Polski (pl)\"></a>\n  <a href=\"docs/i18n/cs/README.md\"><img src=\"docs/assets/flags/cz.svg\" width=\"30\" alt=\"Čeština (cs)\" title=\"Čeština (cs)\"></a>\n  <a href=\"docs/i18n/sk/README.md\"><img src=\"docs/assets/flags/sk.svg\" width=\"30\" alt=\"Slovenčina (sk)\" title=\"Slovenčina (sk)\"></a>\n  <a href=\"docs/i18n/ro/README.md\"><img src=\"docs/assets/flags/ro.svg\" width=\"30\" alt=\"Română (ro)\" title=\"Română (ro)\"></a>\n  <a href=\"docs/i18n/hu/README.md\"><img src=\"docs/assets/flags/hu.svg\" width=\"30\" alt=\"Magyar (hu)\" title=\"Magyar (hu)\"></a>\n  <a href=\"docs/i18n/bg/README.md\"><img src=\"docs/assets/flags/bg.svg\" width=\"30\" alt=\"Български (bg)\" title=\"Български (bg)\"></a>\n  <a href=\"docs/i18n/da/README.md\"><img src=\"docs/assets/flags/dk.svg\" width=\"30\" alt=\"Dansk (da)\" title=\"Dansk (da)\"></a>\n  <a href=\"docs/i18n/fi/README.md\"><img src=\"docs/assets/flags/fi.svg\" width=\"30\" alt=\"Suomi (fi)\" title=\"Suomi (fi)\"></a>\n  <a href=\"docs/i18n/no/README.md\"><img src=\"docs/assets/flags/no.svg\" width=\"30\" alt=\"Norsk (no)\" title=\"Norsk (no)\"></a>\n  <a href=\"docs/i18n/sv/README.md\"><img src=\"docs/assets/flags/se.svg\" width=\"30\" alt=\"Svenska (sv)\" title=\"Svenska (sv)\"></a>\n  <a href=\"docs/i18n/zh-CN/README.md\"><img src=\"docs/assets/flags/cn.svg\" width=\"30\" alt=\"中文 — 简体 (zh-CN)\" title=\"中文 — 简体 (zh-CN)\"></a>\n  <a href=\"docs/i18n/zh-TW/README.md\"><img src=\"docs/assets/flags/tw.svg\" width=\"30\" alt=\"中文 — 繁體 (zh-TW)\" title=\"中文 — 繁體 (zh-TW)\"></a>\n  <a href=\"docs/i18n/ja/README.md\"><img src=\"docs/assets/flags/jp.svg\" width=\"30\" alt=\"日本語 (ja)\" title=\"日本語 (ja)\"></a>\n  <a href=\"docs/i18n/ko/README.md\"><img src=\"docs/assets/flags/kr.svg\" width=\"30\" alt=\"한국어 (ko)\" title=\"한국어 (ko)\"></a>\n  <a href=\"docs/i18n/th/README.md\"><img src=\"docs/assets/flags/th.svg\" width=\"30\" alt=\"ไทย (th)\" title=\"ไทย (th)\"></a>\n  <a href=\"docs/i18n/vi/README.md\"><img src=\"docs/assets/flags/vn.svg\" width=\"30\" alt=\"Tiếng Việt (vi)\" title=\"Tiếng Việt (vi)\"></a>\n  <a href=\"docs/i18n/id/README.md\"><img src=\"docs/assets/flags/id.svg\" width=\"30\" alt=\"Bahasa Indonesia (id)\" title=\"Bahasa Indonesia (id)\"></a>\n  <a href=\"docs/i18n/ms/README.md\"><img src=\"docs/assets/flags/my.svg\" width=\"30\" alt=\"Bahasa Melayu (ms)\" title=\"Bahasa Melayu (ms)\"></a>\n  <a href=\"docs/i18n/phi/README.md\"><img src=\"docs/assets/flags/ph.svg\" width=\"30\" alt=\"Filipino (phi)\" title=\"Filipino (phi)\"></a>\n  <a href=\"docs/i18n/hi/README.md\"><img src=\"docs/assets/flags/in.svg\" width=\"30\" alt=\"हिन्दी (hi)\" title=\"हिन्दी (hi)\"></a>\n  <a href=\"docs/i18n/gu/README.md\"><img src=\"docs/assets/flags/in.svg\" width=\"30\" alt=\"ગુજરાતી (gu)\" title=\"ગુજરાતી (gu)\"></a>\n  <a href=\"docs/i18n/mr/README.md\"><img src=\"docs/assets/flags/in.svg\" width=\"30\" alt=\"मराठी (mr)\" title=\"मराठी (mr)\"></a>\n  <a href=\"docs/i18n/ta/README.md\"><img src=\"docs/assets/flags/in.svg\" width=\"30\" alt=\"தமிழ் (ta)\" title=\"தமிழ் (ta)\"></a>\n  <a href=\"docs/i18n/te/README.md\"><img src=\"docs/assets/flags/in.svg\" width=\"30\" alt=\"తెలుగు (te)\" title=\"తెలుగు (te)\"></a>\n  <a href=\"docs/i18n/bn/README.md\"><img src=\"docs/assets/flags/bd.svg\" width=\"30\" alt=\"বাংলা (bn)\" title=\"বাংলা (bn)\"></a>\n  <a href=\"docs/i18n/ur/README.md\"><img src=\"docs/assets/flags/pk.svg\" width=\"30\" alt=\"اردو (ur)\" title=\"اردو (ur)\"></a>\n  <a href=\"docs/i18n/fa/README.md\"><img src=\"docs/assets/flags/ir.svg\" width=\"30\" alt=\"فارسی (fa)\" title=\"فارسی (fa)\"></a>\n  <a href=\"docs/i18n/ar/README.md\"><img src=\"docs/assets/flags/sa.svg\" width=\"30\" alt=\"العربية (ar)\" title=\"العربية (ar)\"></a>\n  <a href=\"docs/i18n/he/README.md\"><img src=\"docs/assets/flags/il.svg\" width=\"30\" alt=\"עברית (he)\" title=\"עברית (he)\"></a>\n  <a href=\"docs/i18n/tr/README.md\"><img src=\"docs/assets/flags/tr.svg\" width=\"30\" alt=\"Türkçe (tr)\" title=\"Türkçe (tr)\"></a>\n  <a href=\"docs/i18n/az/README.md\"><img src=\"docs/assets/flags/az.svg\" width=\"30\" alt=\"Azərbaycan (az)\" title=\"Azərbaycan (az)\"></a>\n  <a href=\"docs/i18n/sw/README.md\"><img src=\"docs/assets/flags/tz.svg\" width=\"30\" alt=\"Kiswahili (sw)\" title=\"Kiswahili (sw)\"></a>\n  <a href=\"docs/i18n/el/README.md\"><img src=\"docs/assets/flags/gr.svg\" width=\"30\" alt=\"Ελληνικά (el)\" title=\"Ελληνικά (el)\"></a>\n  <a href=\"docs/i18n/hr/README.md\"><img src=\"docs/assets/flags/hr.svg\" width=\"30\" alt=\"Hrvatski (hr)\" title=\"Hrvatski (hr)\"></a>\n  <a href=\"docs/i18n/sr/README.md\"><img src=\"docs/assets/flags/rs.svg\" width=\"30\" alt=\"Српски (sr)\" title=\"Српски (sr)\"></a>\n  <a href=\"docs/i18n/lt/README.md\"><img src=\"docs/assets/flags/lt.svg\" width=\"30\" alt=\"Lietuvių (lt)\" title=\"Lietuvių (lt)\"></a>\n  <a href=\"docs/i18n/et/README.md\"><img src=\"docs/assets/flags/ee.svg\" width=\"30\" alt=\"Eesti (et)\" title=\"Eesti (et)\"></a>\n  <a href=\"docs/i18n/lv/README.md\"><img src=\"docs/assets/flags/lv.svg\" width=\"30\" alt=\"Latviešu (lv)\" title=\"Latviešu (lv)\"></a>\n  <a href=\"docs/i18n/sl/README.md\"><img src=\"docs/assets/flags/si.svg\" width=\"30\" alt=\"Slovenščina (sl)\" title=\"Slovenščina (sl)\"></a>\n  <a href=\"docs/i18n/mt/README.md\"><img src=\"docs/assets/flags/mt.svg\" width=\"30\" alt=\"Malti (mt)\" title=\"Malti (mt)\"></a>\n  <a href=\"docs/i18n/ga/README.md\"><img src=\"docs/assets/flags/ie.svg\" width=\"30\" alt=\"Gaeilge (ga)\" title=\"Gaeilge (ga)\"></a>\n  <a href=\"docs/i18n/kn/README.md\"><img src=\"docs/assets/flags/in.svg\" width=\"30\" alt=\"ಕನ್ನಡ (kn)\" title=\"ಕನ್ನಡ (kn)\"></a>\n  <a href=\"docs/i18n/ml/README.md\"><img src=\"docs/assets/flags/in.svg\" width=\"30\" alt=\"മലയാളം (ml)\" title=\"മലയാളം (ml)\"></a>\n  <a href=\"docs/i18n/or/README.md\"><img src=\"docs/assets/flags/in.svg\" width=\"30\" alt=\"ଓଡ଼ିଆ (or)\" title=\"ଓଡ଼ିଆ (or)\"></a>\n  <a href=\"docs/i18n/pa/README.md\"><img src=\"docs/assets/flags/in.svg\" width=\"30\" alt=\"ਪੰਜਾਬੀ (pa)\" title=\"ਪੰਜਾਬੀ (pa)\"></a>\n  <a href=\"docs/i18n/ne/README.md\"><img src=\"docs/assets/flags/np.svg\" width=\"30\" alt=\"नेपाली (ne)\" title=\"नेपाली (ne)\"></a>\n  <a href=\"docs/i18n/si/README.md\"><img src=\"docs/assets/flags/lk.svg\" width=\"30\" alt=\"සිංහල (si)\" title=\"සිංහල (si)\"></a>\n  <a href=\"docs/i18n/my/README.md\"><img src=\"docs/assets/flags/mm.svg\" width=\"30\" alt=\"မြန်မာ (my)\" title=\"မြန်မာ (my)\"></a>\n  <a href=\"docs/i18n/km/README.md\"><img src=\"docs/assets/flags/kh.svg\" width=\"30\" alt=\"ខ្មែរ (km)\" title=\"ខ្មែរ (km)\"></a>\n  <a href=\"docs/i18n/ha/README.md\"><img src=\"docs/assets/flags/ng.svg\" width=\"30\" alt=\"Hausa (ha)\" title=\"Hausa (ha)\"></a>\n  <a href=\"docs/i18n/yo/README.md\"><img src=\"docs/assets/flags/ng.svg\" width=\"30\" alt=\"Yorùbá (yo)\" title=\"Yorùbá (yo)\"></a>\n  <a href=\"docs/i18n/ig/README.md\"><img src=\"docs/assets/flags/ng.svg\" width=\"30\" alt=\"Igbo (ig)\" title=\"Igbo (ig)\"></a>\n  <a href=\"docs/i18n/am/README.md\"><img src=\"docs/assets/flags/et.svg\" width=\"30\" alt=\"አማርኛ (am)\" title=\"አማርኛ (am)\"></a>\n  <a href=\"docs/i18n/uz/README.md\"><img src=\"docs/assets/flags/uz.svg\" width=\"30\" alt=\"Oʻzbekcha (uz)\" title=\"Oʻzbekcha (uz)\"></a>\n  <a href=\"docs/i18n/ka/README.md\"><img src=\"docs/assets/flags/ge.svg\" width=\"30\" alt=\"ქართული (ka)\" title=\"ქართული (ka)\"></a>\n  <a href=\"docs/i18n/hy/README.md\"><img src=\"docs/assets/flags/am.svg\" width=\"30\" alt=\"Հայերեն (hy)\" title=\"Հայերեն (hy)\"></a>\n  <a href=\"docs/i18n/bs/README.md\"><img src=\"docs/assets/flags/ba.svg\" width=\"30\" alt=\"Bosanski (bs)\" title=\"Bosanski (bs)\"></a>\n</div>\n\n<br/>\n<br/>\n\n<div align=\"center\">\n\n<a id=\"first-run\"></a>\n\n## 🆓 Install, connect a provider, then route through one endpoint\n\n</div>\n\n<img src=\"./docs/diagrams/works-zero-config.svg\" width=\"100%\" alt=\"Three steps: install and start OmniRoute, connect an eligible provider with your own account or API key, then point your tool at localhost:20128/v1 using an OmniRoute API key and model auto. Routing depends on available eligible connections and provider limits.\"/>\n\n```bash\n# After connecting a provider, copy your OmniRoute key from Dashboard → Endpoints:\ncurl http://localhost:20128/v1/chat/completions \\\n  -H \"Authorization: Bearer YOUR_OMNIROUTE_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\"model\":\"auto\",\"messages\":[{\"role\":\"user\",\"content\":\"Hello!\"}]}'\n```\n\n<sub>`auto` needs an eligible route. A fresh installation can have no eligible keyless targets, and a keyless provider may reject third-party clients. Providers marked `tos: avoid`, including Kiro, are excluded from automatic routing by default; connecting an account does not override that setting. See the [Free Tiers Guide](docs/getting-started/FREE-TIERS-GUIDE.md) before choosing a provider.</sub>\n\n<sub>📦 Copy-paste quickstart ",
+  "skills": [
+    {
+      "path": "config/quality/skill-templates/green-prs/SKILL.md",
+      "name": "green-prs",
+      "description": "Inspect and prepare the selected PR queue against its exact current base, repair authorized defects with contributor credit, and report full versus partial validation. Use for maintainer pre-greening; merging requires separate owner authorization and the shared merge gates."
+    },
+    {
+      "path": "config/quality/skill-templates/merge-batch/SKILL.md",
+      "name": "merge-batch",
+      "description": "Prepare and merge an owner-selected PR batch with contributor credit and exact-candidate admission. Use for a pasted PR list; combined focused validation is diagnostic, and every actual landing still requires its applicable checks and authorization."
+    },
+    {
+      "path": "config/quality/skill-templates/merge-prs/SKILL.md",
+      "name": "merge-prs",
+      "description": "Consume analyzed PR plans, implement authorized fixes with contributor credit, validate exact candidates, and merge only owner-selected and explicitly authorized groups through the shared gates. Requires prior review evidence; unknown or failing required checks remain HOLD."
+    },
+    {
+      "path": "config/quality/skill-templates/quality-scan/SKILL.md",
+      "name": "quality-scan",
+      "description": "Run a scoped, read-only quality scan and report exact-candidate evidence, failures and frozen debt. Use for an ad-hoc gate sweep or release preparation; a static scan is not full release acceptance."
+    },
+    {
+      "path": "config/quality/skill-templates/sweep-reds/SKILL.md",
+      "name": "sweep-reds",
+      "description": "Repair confirmed CI failures base-first, then prepare affected PRs one at a time with exact-candidate evidence. Use when asked to sweep reds or restore the queue. Never merges, closes PRs, weakens tests, or changes CI under ordinary sweep authority."
+    },
+    {
+      "path": "config/quality/skill-templates/validate-release-green/SKILL.md",
+      "name": "validate-release-green",
+      "description": "Run or inspect the local Release-Green observer for an exact base or combined PR candidate, separating hard failures, advisory drift and incomplete evidence. Use for maintainer preflight; full CI acceptance remains a separate requirement."
+    },
+    {
+      "path": "skills/cli-a2a/SKILL.md",
+      "name": "cli-a2a",
+      "description": "Interact with the OmniRoute A2A server from the CLI. Send tasks, inspect skill execution history, and test the JSON-RPC 2.0 agent-to-agent protocol interactively."
+    },
+    {
+      "path": "skills/cli-backup-sync/SKILL.md",
+      "name": "cli-backup-sync",
+      "description": "Backup and restore OmniRoute data from the CLI. Trigger incremental snapshots, sync to cloud storage, manage backup schedules, and restore from archive files."
+    },
+    {
+      "path": "skills/cli-batches/SKILL.md",
+      "name": "cli-batches",
+      "description": "Submit and monitor batch inference jobs from the CLI. Upload and manage files for batch processing, retrieve results, and integrate batch pipelines with CI/CD workflows."
+    },
+    {
+      "path": "skills/cli-chat/SKILL.md",
+      "name": "cli-chat",
+      "description": "Send chat completions, stream responses, and start an interactive REPL session from the CLI. Supports all OmniRoute providers, combo routing, and system prompt configuration."
+    },
+    {
+      "path": "skills/cli-compression/SKILL.md",
+      "name": "cli-compression",
+      "description": "Configure and test prompt compression from the CLI. Manage RTK filters, Caveman rules, stacked compression modes, and preview compression output with real prompts."
+    },
+    {
+      "path": "skills/cli-contexts/SKILL.md",
+      "name": "cli-contexts",
+      "description": "Manage context engineering configurations, RTK filter sets, and conversation sessions from the CLI. Apply context-relay settings and inspect active context pipelines."
+    },
+    {
+      "path": "skills/cli-cost-usage/SKILL.md",
+      "name": "cli-cost-usage",
+      "description": "View cost breakdowns, token usage, and call logs from the CLI. Filter by provider, model, or date range. Export usage reports and inspect per-connection spending."
+    },
+    {
+      "path": "skills/cli-eval/SKILL.md",
+      "name": "cli-eval",
+      "description": "Create and run evaluation suites, watch live benchmark progress, view scorecards, compare model performance, and integrate eval runs with CI workflows from the CLI."
+    },
+    {
+      "path": "skills/cli-health/SKILL.md",
+      "name": "cli-health",
+      "description": "Check server health, component status, and live metrics from the CLI. Run `health`, `health components`, and `health watch` for a real-time dashboard of circuit breakers and provider status."
+    },
+    {
+      "path": "skills/cli-keys/SKILL.md",
+      "name": "cli-keys",
+      "description": "Create, list, rotate, and revoke OmniRoute API keys from the CLI. Manage OAuth flows for provider authentication and inspect key scopes and expiration."
+    },
+    {
+      "path": "skills/cli-mcp/SKILL.md",
+      "name": "cli-mcp",
+      "description": "Inspect the MCP server status, list registered tools and scopes, run tool invocations, and manage MCP audit logs from the CLI."
+    },
+    {
+      "path": "skills/cli-models/SKILL.md",
+      "name": "cli-models",
+      "description": "Query available AI models, list model aliases, and browse the full model catalog from the CLI. Filter by provider, search by capability, and resolve model name variants."
+    },
+    {
+      "path": "skills/cli-plugins-skills/SKILL.md",
+      "name": "cli-plugins-skills",
+      "description": "Manage Omni Skills (list, install, test, remove), plugins (create, configure), and persistent memory (search, add, clear) from the CLI."
+    },
+    {
+      "path": "skills/cli-policy-audit/SKILL.md",
+      "name": "cli-policy-audit",
+      "description": "Inspect audit logs, manage access policies, view telemetry data, and review request history from the CLI. Filter by event type, user, or time range for compliance workflows."
+    },
+    {
+      "path": "skills/cli-providers/SKILL.md",
+      "name": "cli-providers",
+      "description": "Manage provider connections from the CLI: list available/configured providers, add, test, test-all, validate, rotate API keys, and view per-provider metrics."
+    },
+    {
+      "path": "skills/cli-resilience/SKILL.md",
+      "name": "cli-resilience",
+      "description": "Inspect and manage circuit-breaker states, connection cooldowns, quota limits, and backoff levels from the CLI. Reset stuck providers and configure resilience thresholds."
+    },
+    {
+      "path": "skills/cli-routing/SKILL.md",
+      "name": "cli-routing",
+      "description": "Create, list, update, and delete routing combos from the CLI. Test routing strategies, inspect combo metrics, and configure fallback chains interactively."
+    },
+    {
+      "path": "skills/cli-serve/SKILL.md",
+      "name": "cli-serve",
+      "description": "Start, stop, and restart the OmniRoute server from the CLI. Manage daemon mode, port configuration, auto-recovery, system tray integration, and the dashboard open shortcut."
+    },
+    {
+      "path": "skills/cli-setup/SKILL.md",
+      "name": "cli-setup",
+      "description": "Run initial setup, configure global CLI settings, manage environment variables, check for updates, and configure autostart via the CLI setup and config commands."
+    },
+    {
+      "path": "skills/cli-skill-collector/SKILL.md",
+      "name": "cli-skill-collector",
+      "description": "Detect installed CLI coding tools (Claude Code, Codex, Cursor, Copilot, Cline and more), search GitHub for matching agent skills, and install them to the detected tools via OmniRoute's built-in APIs."
+    },
+    {
+      "path": "skills/cli-tunnel/SKILL.md",
+      "name": "cli-tunnel",
+      "description": "Start and stop tunnel connections (ngrok, Cloudflare, custom) from the CLI. Inspect active tunnel URLs, configure authentication, and test external reachability."
+    },
+    {
+      "path": "skills/config-codex-cli/SKILL.md",
+      "name": "config-codex-cli",
+      "description": "Step-by-step agent workflow to configure the OpenAI Codex CLI on any machine (Linux, macOS, Windows) to use OmniRoute as an OpenAI-compatible backend. Detects OS and shell, writes config.toml and 7 named profiles, sets environment variables, and verifies the setup."
+    },
+    {
+      "path": "skills/omni-agents-a2a/SKILL.md",
+      "name": "omni-agents-a2a",
+      "description": "Interact with OmniRoute via JSON-RPC 2.0 agent-to-agent protocol. 6 built-in A2A skills: smart-routing, quota-management, provider-discovery, cost-analysis, health-report, list-capabilities."
+    },
+    {
+      "path": "skills/omni-api-keys/SKILL.md",
+      "name": "omni-api-keys",
+      "description": "Create, list, rotate, and revoke OmniRoute API keys. Control per-key scopes, spending limits, and expiration. Keys gate access to all proxy and management endpoints."
+    },
+    {
+      "path": "skills/omni-auth/SKILL.md",
+      "name": "omni-auth",
+      "description": "Manage API key authentication and session tokens. Start here to authenticate requests via Bearer token, obtain session cookies, and configure login requirements for the OmniRoute API."
+    },
+    {
+      "path": "skills/omni-budget/SKILL.md",
+      "name": "omni-budget",
+      "description": "Configure spending limits, token quotas, and rate-limit policies per API key or globally. Inspect current consumption and enforce cost controls across providers."
+    },
+    {
+      "path": "skills/omni-cache/SKILL.md",
+      "name": "omni-cache",
+      "description": "Manage the LLM response cache. View cache statistics, clear entries, configure TTL policies, and control semantic-similarity caching thresholds."
+    },
+    {
+      "path": "skills/omni-cli-tools/SKILL.md",
+      "name": "omni-cli-tools",
+      "description": "Manage CLI tool integrations exposed via the API. List, configure, and invoke CLI tool plugins that extend OmniRoute's automation surface."
+    },
+    {
+      "path": "skills/omni-combos-routing/SKILL.md",
+      "name": "omni-combos-routing",
+      "description": "Create and manage routing combos with every strategy (priority, weighted, round-robin, Auto-combo, and more). Configure fallback chains, test routing outcomes, and retrieve combo metrics."
+    },
+    {
+      "path": "skills/omni-compression/SKILL.md",
+      "name": "omni-compression",
+      "description": "Configure RTK (command output), Caveman (prose), and stacked compression modes. Manage language packs, custom rules, and test prompt compression reducing tokens by 60–90%."
+    },
+    {
+      "path": "skills/omni-context-rtk/SKILL.md",
+      "name": "omni-context-rtk",
+      "description": "Configure RTK filters, context engineering rules, and context relay settings. Test compression with real prompt samples and manage context transformation pipelines."
+    },
+    {
+      "path": "skills/omni-db-backups/SKILL.md",
+      "name": "omni-db-backups",
+      "description": "Trigger system backups, restore from backup files, and manage the SQLite database lifecycle. Supports export, import, and incremental snapshot strategies."
+    },
+    {
+      "path": "skills/omni-github-skills/SKILL.md",
+      "name": "omni-github-skills",
+      "description": "Search, score, scan, and import agent skills from GitHub repositories that contain SKILL.md, CLAUDE.md, .cursorrules, and similar agent skill files. Discover community skills across many tool and provider categories, evaluate relevance with heuristic scoring, check for malware or hardcoded secrets, and install into Hermes, Claude Code, Gemini CLI, or OpenCode agent directories."
+    },
+    {
+      "path": "skills/omni-inference/SKILL.md",
+      "name": "omni-inference",
+      "description": "The core OpenAI-compatible inference endpoints: chat completions, embeddings, images, audio (TTS/STT), moderations, rerank, and the Responses API. The primary integration surface for AI agents."
+    },
+    {
+      "path": "skills/omni-mcp/SKILL.md",
+      "name": "omni-mcp",
+      "description": "Connect to the OmniRoute MCP server (3 transports: SSE/stdio/HTTP). Covers routing, cache, compression, memory, skills, providers, and audit tools across its permission scopes."
+    },
+    {
+      "path": "skills/omni-models/SKILL.md",
+      "name": "omni-models",
+      "description": "Query available AI models across all configured providers. List models, resolve model aliases, and browse the full model catalog including provider-specific variants."
+    },
+    {
+      "path": "skills/omni-providers/SKILL.md",
+      "name": "omni-providers",
+      "description": "Manage provider connections, API keys, OAuth flows, and connection tests via the REST API. List, add, update, remove, and test AI provider integrations across OmniRoute's provider catalog."
+    },
+    {
+      "path": "skills/omni-proxies/SKILL.md",
+      "name": "omni-proxies",
+      "description": "Configure HTTP/HTTPS/SOCKS proxies for upstream provider requests. Set per-provider or global proxy rules, test connectivity, and manage proxy rotation."
+    },
+    {
+      "path": "skills/omni-resilience/SKILL.md",
+      "name": "omni-resilience",
+      "description": "Monitor provider health, circuit-breaker states, p50/p95/p99 latency metrics, and budget guard alerts. Inspect connection cooldowns and model lockouts in real time."
+    },
+    {
+      "path": "skills/omni-settings/SKILL.md",
+      "name": "omni-settings",
+      "description": "Read and update global application settings: system prompts, thinking budget, IP filters, payload rules, combo defaults, and require-login configuration."
+    },
+    {
+      "path": "skills/omni-sync-cloud/SKILL.md",
+      "name": "omni-sync-cloud",
+      "description": "Synchronise OmniRoute configuration, provider connections, and settings to/from cloud storage. Manage cloud worker authentication and remote backup targets."
+    },
+    {
+      "path": "skills/omni-tunnels/SKILL.md",
+      "name": "omni-tunnels",
+      "description": "Create and manage secure tunnels (ngrok, Cloudflare Tunnel, custom) to expose OmniRoute to the internet or share access with remote agents and CI pipelines."
+    },
+    {
+      "path": "skills/omni-usage-logs/SKILL.md",
+      "name": "omni-usage-logs",
+      "description": "Access detailed call logs and usage analytics. Filter by provider, model, time range, status, and cost. Export logs and aggregate token usage across all connections."
+    },
+    {
+      "path": "skills/omni-version-manager/SKILL.md",
+      "name": "omni-version-manager",
+      "description": "Install, start, stop, restart, and update embedded services (9Router, CLIProxyAPI). Monitor service status, retrieve logs, and configure auto-start for local-only service endpoints."
+    },
+    {
+      "path": "skills/omni-webhooks/SKILL.md",
+      "name": "omni-webhooks",
+      "description": "Register, list, test, and remove webhook endpoints. Configure event subscriptions (request.completed, request.failed, quota.exceeded, etc.) and manage delivery retries."
+    },
+    {
+      "path": "skills/ponytail/SKILL.md",
+      "name": "ponytail",
+      "description": "External agent skill (MIT, github.com/DietrichGebert/ponytail). Forces the laziest solution that actually works: question whether the task needs to exist at all (YAGNI), reuse what is already in the codebase, reach for the standard library before custom code, native platform features before dependencies, one line before fifty. Climb the ladder on every coding task — writing, adding, refactoring, f"
+    },
+    {
+      "path": "tests/fixtures/devin-bridge/e2e-workspace/.claude/skills/bridge-proof/SKILL.md",
+      "name": "bridge-proof",
+      "description": "This skill should be used when the user invokes the bridge-check command or asks to verify the isolated Devin bridge."
+    }
+  ],
+  "hash_readme": "490418fa155fd0cd",
+  "hash_tree": "d68f738b70d57e47",
+  "fetched_at": "2026-11-19T06:22:04Z"
+}

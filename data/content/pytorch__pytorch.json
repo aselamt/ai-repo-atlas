@@ -1,0 +1,244 @@
+{
+  "repo": "pytorch/pytorch",
+  "category": "models",
+  "parts": [
+    "torch",
+    "aten / c10",
+    "README › Binaries",
+    "README › From Source",
+    "README › Docker Image",
+    "functorch",
+    "docs",
+    ".agents"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "GPU hızlandırmalı tensör hesaplama ve sinir ağı kurma için Python kütüphanesi",
+      "when": "Derin öğrenme modeli eğitmek ya da çalıştırmak için temel bir kütüphane ararken.",
+      "contents": [
+        {
+          "purpose": "Python tarafı: tensörler, `torch.nn` katmanları, `torch.autograd` ile otomatik türev.",
+          "example": "`torch.randn(3, 3).cuda()` ile GPU'da tensör oluşturmak"
+        },
+        {
+          "purpose": "Tensör işlemlerinin C++ çekirdeği ve temel yardımcı kod.",
+          "example": "Bir operatörün C++ uygulamasını incelemek"
+        },
+        {
+          "purpose": "Hazır paketlerle kurulum; komutlar pytorch.org'da işletim sistemine göre verilir.",
+          "example": "`pip3 install torch`"
+        },
+        {
+          "purpose": "NVIDIA CUDA, AMD ROCm ya da Intel GPU desteğiyle kaynaktan derleme.",
+          "example": "Kendi CUDA sürümüne göre PyTorch derlemek"
+        },
+        {
+          "purpose": "Hazır Docker imajlarını kullanma ya da imajı kendin oluşturma.",
+          "example": "GPU'lu bir sunucuda hazır imajla ortam kurmak"
+        },
+        {
+          "purpose": "vmap, grad gibi fonksiyonel dönüşümler.",
+          "example": "Bir fonksiyonu `vmap` ile toplu girdiye uygulamak"
+        },
+        {
+          "purpose": "Resmi belgelerin kaynak dosyaları.",
+          "example": "Bir API'nin belgesini düzeltmek"
+        },
+        {
+          "purpose": "PyTorch'a katkı veren yapay zekâ ajanları için skill'ler: PR inceleme, issue ayıklama, belge yazma gibi.",
+          "example": "Ajana `pr-review` skill'iyle bir PR'ı inceletmek"
+        }
+      ]
+    },
+    "en": {
+      "what": "A Python library for GPU-accelerated tensor computation and building neural networks",
+      "when": "You're looking for a core library to train or run deep learning models",
+      "contents": [
+        {
+          "purpose": "The Python side: tensors, `torch.nn` layers, automatic differentiation with `torch.autograd`",
+          "example": "Creating a tensor on the GPU with `torch.randn(3, 3).cuda()`"
+        },
+        {
+          "purpose": "The C++ core of tensor operations and the basic helper code",
+          "example": "Studying the C++ implementation of an operator"
+        },
+        {
+          "purpose": "Installing with prebuilt packages; the commands are given on pytorch.org by operating system",
+          "example": "`pip3 install torch`"
+        },
+        {
+          "purpose": "Building from source with NVIDIA CUDA, AMD ROCm or Intel GPU support",
+          "example": "Building PyTorch for your own CUDA version"
+        },
+        {
+          "purpose": "Using ready-made Docker images or building the image yourself",
+          "example": "Setting up an environment on a GPU server with a ready-made image"
+        },
+        {
+          "purpose": "Functional transforms such as vmap and grad",
+          "example": "Applying a function to a batch of inputs with `vmap`"
+        },
+        {
+          "purpose": "The source files of the official docs",
+          "example": "Fixing the documentation of an API"
+        },
+        {
+          "purpose": "Skills for AI agents that contribute to PyTorch: PR review, issue triage, writing docs",
+          "example": "Having an agent review a PR with the `pr-review` skill"
+        }
+      ]
+    },
+    "de": {
+      "what": "Python-Bibliothek für GPU-beschleunigte Tensorberechnung und den Aufbau neuronaler Netze",
+      "when": "Wenn du eine grundlegende Bibliothek suchst, um Deep-Learning-Modelle zu trainieren oder auszuführen.",
+      "contents": [
+        {
+          "purpose": "Python-Seite: Tensoren, `torch.nn`-Schichten, automatische Ableitung mit `torch.autograd`.",
+          "example": "Mit `torch.randn(3, 3).cuda()` einen Tensor auf der GPU anlegen"
+        },
+        {
+          "purpose": "C++-Kern der Tensoroperationen und grundlegender Hilfscode.",
+          "example": "Die C++-Implementierung eines Operators untersuchen"
+        },
+        {
+          "purpose": "Installation mit fertigen Paketen; die Befehle stehen je nach Betriebssystem auf pytorch.org.",
+          "example": "`pip3 install torch`"
+        },
+        {
+          "purpose": "Bauen aus dem Quellcode mit Unterstützung für NVIDIA CUDA, AMD ROCm oder Intel-GPUs.",
+          "example": "PyTorch passend zu deiner eigenen CUDA-Version bauen"
+        },
+        {
+          "purpose": "Fertige Docker-Images nutzen oder das Image selbst bauen.",
+          "example": "Auf einem Server mit GPU die Umgebung mit einem fertigen Image einrichten"
+        },
+        {
+          "purpose": "Funktionale Transformationen wie vmap und grad.",
+          "example": "Eine Funktion mit `vmap` auf einen Stapel von Eingaben anwenden"
+        },
+        {
+          "purpose": "Quelldateien der offiziellen Dokumentation.",
+          "example": "Die Dokumentation einer API korrigieren"
+        },
+        {
+          "purpose": "Skills für KI-Agenten, die zu PyTorch beitragen: PR-Review, Issue-Sichtung, Dokumentation schreiben und mehr.",
+          "example": "Mit dem Skill `pr-review` einen PR vom Agenten prüfen lassen"
+        }
+      ]
+    },
+    "es": {
+      "what": "Biblioteca de Python para cálculo de tensores acelerado por GPU y para construir redes neuronales",
+      "when": "Cuando buscas una biblioteca básica para entrenar o ejecutar un modelo de aprendizaje profundo.",
+      "contents": [
+        {
+          "purpose": "La parte de Python: tensores, capas de `torch.nn` y derivación automática con `torch.autograd`.",
+          "example": "Crear un tensor en la GPU con `torch.randn(3, 3).cuda()`"
+        },
+        {
+          "purpose": "Núcleo en C++ de las operaciones con tensores y el código auxiliar básico.",
+          "example": "Examinar la implementación en C++ de un operador"
+        },
+        {
+          "purpose": "Instalación con paquetes ya hechos; los comandos están en pytorch.org según el sistema operativo.",
+          "example": "`pip3 install torch`"
+        },
+        {
+          "purpose": "Compilación desde el código fuente con soporte de NVIDIA CUDA, AMD ROCm o GPU de Intel.",
+          "example": "Compilar PyTorch para tu versión de CUDA"
+        },
+        {
+          "purpose": "Usar imágenes de Docker ya hechas o crear la imagen tú mismo.",
+          "example": "Montar el entorno en un servidor con GPU usando una imagen ya hecha"
+        },
+        {
+          "purpose": "Transformaciones funcionales como vmap y grad.",
+          "example": "Aplicar una función a un lote de entradas con `vmap`"
+        },
+        {
+          "purpose": "Archivos fuente de la documentación oficial.",
+          "example": "Corregir la documentación de una API"
+        },
+        {
+          "purpose": "Skills para los agentes de IA que contribuyen a PyTorch: revisión de PR, clasificación de issues, redacción de documentación y similares.",
+          "example": "Hacer que el agente revise un PR con el skill `pr-review`"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Bibliothèque Python de calcul de tenseurs accéléré par GPU et de construction de réseaux de neurones",
+      "when": "Quand tu cherches une bibliothèque de base pour entraîner ou exécuter un modèle de deep learning.",
+      "contents": [
+        {
+          "purpose": "Côté Python : tenseurs, couches `torch.nn`, dérivation automatique avec `torch.autograd`.",
+          "example": "Créer un tenseur sur le GPU avec `torch.randn(3, 3).cuda()`"
+        },
+        {
+          "purpose": "Noyau C++ des opérations sur les tenseurs et code utilitaire de base.",
+          "example": "Examiner l'implémentation C++ d'un opérateur"
+        },
+        {
+          "purpose": "Installation avec des paquets prêts à l'emploi ; les commandes sont données sur pytorch.org selon le système d'exploitation.",
+          "example": "`pip3 install torch`"
+        },
+        {
+          "purpose": "Compilation depuis les sources avec prise en charge de NVIDIA CUDA, AMD ROCm ou des GPU Intel.",
+          "example": "Compiler PyTorch pour ta version de CUDA"
+        },
+        {
+          "purpose": "Utiliser des images Docker prêtes à l'emploi ou construire l'image toi-même.",
+          "example": "Monter un environnement sur un serveur à GPU avec une image prête"
+        },
+        {
+          "purpose": "Transformations fonctionnelles comme vmap et grad.",
+          "example": "Appliquer une fonction à un lot d'entrées avec `vmap`"
+        },
+        {
+          "purpose": "Fichiers sources de la documentation officielle.",
+          "example": "Corriger la documentation d'une API"
+        },
+        {
+          "purpose": "Skills pour les agents IA qui contribuent à PyTorch : revue de PR, tri des issues, rédaction de documentation.",
+          "example": "Faire relire une PR par l'agent avec le skill `pr-review`"
+        }
+      ]
+    },
+    "ar": {
+      "what": "مكتبة Python للحسابات التنسورية المسرَّعة بـ GPU وبناء الشبكات العصبية",
+      "when": "عندما تبحث عن مكتبة أساسية لتدريب نموذج تعلّم عميق أو تشغيله",
+      "contents": [
+        {
+          "purpose": "جانب Python: التنسورات وطبقات torch.nn والاشتقاق التلقائي بـ torch.autograd",
+          "example": "إنشاء تنسور على GPU بـ torch.randn(3, 3).cuda()"
+        },
+        {
+          "purpose": "نواة C++ لعمليات التنسور والشيفرة المساعدة الأساسية",
+          "example": "فحص تنفيذ C++ لمُعامِل ما"
+        },
+        {
+          "purpose": "التثبيت بالحزم الجاهزة؛ والأوامر حسب نظام التشغيل على pytorch.org",
+          "example": "pip3 install torch"
+        },
+        {
+          "purpose": "البناء من المصدر بدعم NVIDIA CUDA أو AMD ROCm أو Intel GPU",
+          "example": "بناء PyTorch حسب إصدار CUDA لديك"
+        },
+        {
+          "purpose": "استخدام صور Docker الجاهزة أو بناء الصورة بنفسك",
+          "example": "تجهيز بيئة على خادم بـ GPU بصورة جاهزة"
+        },
+        {
+          "purpose": "التحويلات الوظيفية مثل vmap وgrad",
+          "example": "تطبيق دالة على دفعة مدخلات بـ vmap"
+        },
+        {
+          "purpose": "ملفات مصدر الوثائق الرسمية",
+          "example": "تصحيح وثائق API"
+        },
+        {
+          "purpose": "skills لوكلاء الذكاء الاصطناعي المساهمين في PyTorch: مراجعة PR وفرز issues وكتابة الوثائق",
+          "example": "جعل الوكيل يراجع PR بـ skill ‏pr-review"
+        }
+      ]
+    }
+  }
+}

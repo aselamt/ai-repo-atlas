@@ -1,0 +1,194 @@
+{
+  "repo": "nexu-io/open-design",
+  "category": "apps",
+  "parts": [
+    "README › Quick start",
+    "README › Use OpenDesign from your coding agent",
+    "design-systems",
+    "design-templates",
+    "plugins",
+    "README › Product videos with OpenMotion"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Ekip ve yapay zekâ ajanlarıyla prototip, site, sunum, görsel ve video tasarlanan, yerel çalışan açık kaynak çalışma alanı",
+      "when": "Kodlama ajanını kullanarak kendi tasarım sistemine uygun bir prototip ya da sunum hazırlayıp ekibinle paylaşmak istediğinde.",
+      "contents": [
+        {
+          "purpose": "Masaüstü uygulaması, ajana kurulum, Docker, Sealos ya da kaynak koddan çalıştırma seçenekleri.",
+          "example": "Masaüstü uygulamasını indirip ayar yapmadan başlamak"
+        },
+        {
+          "purpose": "Arayüz açmadan Claude Code, Codex gibi ajanlardan skill, CLI ve MCP ile kullanma.",
+          "example": "Ajana bir tasarım özeti verip prototip ürettirmek"
+        },
+        {
+          "purpose": "Marka renkleri, yazı tipleri gibi varlıkları tutan tasarım sistemleri.",
+          "example": "Kendi markanın tasarım sistemini ajanla düzenlemek"
+        },
+        {
+          "purpose": "Pano, blog yazısı, e-posta, HTML sunum gibi skill olarak yazılmış hazır şablonlar.",
+          "example": "`html-ppt-pitch-deck` şablonuyla yatırımcı sunumu hazırlamak"
+        },
+        {
+          "purpose": "Yeni yetenek ekleyen eklentiler; Plugins sayfasında Try it ile başlatılır.",
+          "example": "Bir eklentiyi denemek ya da kendi eklentini yazmak"
+        },
+        {
+          "purpose": "Ürün tanıtım videoları için hareket referansları ve uyarlama rehberleri; MP4 olarak dışa aktarılır.",
+          "example": "Bir özellik demosu için hazır bir hareket örneğinden başlamak"
+        }
+      ]
+    },
+    "en": {
+      "what": "An open-source workspace that runs locally, where teams and AI agents design prototypes, sites, slides, images and video",
+      "when": "You want to use a coding agent to prepare a prototype or presentation that fits your design system and share it with your team",
+      "contents": [
+        {
+          "purpose": "Options: a desktop app, installing into an agent, Docker, Sealos, or running from source",
+          "example": "Downloading the desktop app and starting without any setup"
+        },
+        {
+          "purpose": "Using it from agents like Claude Code and Codex through skills, CLI and MCP, without opening the interface",
+          "example": "Giving an agent a design brief and having it produce a prototype"
+        },
+        {
+          "purpose": "Design systems that hold assets such as brand colors and fonts",
+          "example": "Editing your brand's design system with an agent"
+        },
+        {
+          "purpose": "Ready-made templates written as skills: dashboard, blog post, email, HTML slides",
+          "example": "Preparing an investor deck with the `html-ppt-pitch-deck` template"
+        },
+        {
+          "purpose": "Plugins that add new abilities; started with Try it on the Plugins page",
+          "example": "Trying a plugin or writing your own"
+        },
+        {
+          "purpose": "Motion references and adaptation guides for product promo videos; exported as MP4",
+          "example": "Starting a feature demo from a ready-made motion example"
+        }
+      ]
+    },
+    "de": {
+      "what": "Quelloffener, lokal laufender Arbeitsbereich, in dem du mit Team und KI-Agenten Prototypen, Websites, Präsentationen, Bilder und Videos gestaltest",
+      "when": "Wenn du mit einem Coding-Agenten einen Prototyp oder eine Präsentation passend zu deinem Designsystem erstellen und mit dem Team teilen willst.",
+      "contents": [
+        {
+          "purpose": "Optionen: Desktop-App, Installation beim Agenten, Docker, Sealos oder Start aus dem Quellcode.",
+          "example": "Die Desktop-App herunterladen und ohne Einstellungen loslegen"
+        },
+        {
+          "purpose": "Nutzung ohne Oberfläche aus Agenten wie Claude Code und Codex über Skill, CLI und MCP.",
+          "example": "Dem Agenten ein Design-Briefing geben und einen Prototyp erzeugen lassen"
+        },
+        {
+          "purpose": "Designsysteme, die Assets wie Markenfarben und Schriften enthalten.",
+          "example": "Das Designsystem deiner Marke mit dem Agenten bearbeiten"
+        },
+        {
+          "purpose": "Fertige Vorlagen, die als Skill geschrieben sind: Dashboard, Blogbeitrag, E-Mail, HTML-Präsentation.",
+          "example": "Mit der Vorlage `html-ppt-pitch-deck` eine Präsentation für Investoren erstellen"
+        },
+        {
+          "purpose": "Plugins, die neue Fähigkeiten hinzufügen; auf der Seite Plugins mit Try it gestartet.",
+          "example": "Ein Plugin ausprobieren oder ein eigenes schreiben"
+        },
+        {
+          "purpose": "Bewegungsreferenzen und Anpassungsleitfäden für Produktvideos; der Export erfolgt als MP4.",
+          "example": "Für eine Funktionsdemo mit einem fertigen Bewegungsbeispiel beginnen"
+        }
+      ]
+    },
+    "es": {
+      "what": "Espacio de trabajo local de código abierto donde, con tu equipo y agentes de IA, diseñas prototipos, sitios, presentaciones, imágenes y vídeos",
+      "when": "Cuando quieres usar un agente de programación para preparar un prototipo o una presentación acorde con tu sistema de diseño y compartirlo con tu equipo.",
+      "contents": [
+        {
+          "purpose": "Opciones: aplicación de escritorio, instalación en el agente, Docker, Sealos o ejecución desde el código fuente.",
+          "example": "Descargar la aplicación de escritorio y empezar sin configurar nada"
+        },
+        {
+          "purpose": "Uso desde agentes como Claude Code o Codex con skills, CLI y MCP, sin abrir la interfaz.",
+          "example": "Darle al agente un resumen de diseño y hacer que genere un prototipo"
+        },
+        {
+          "purpose": "Sistemas de diseño que guardan recursos como los colores y las tipografías de la marca.",
+          "example": "Editar con el agente el sistema de diseño de tu marca"
+        },
+        {
+          "purpose": "Plantillas ya hechas, escritas como skills: panel, entrada de blog, correo, presentación HTML.",
+          "example": "Preparar una presentación para inversores con la plantilla `html-ppt-pitch-deck`"
+        },
+        {
+          "purpose": "Plugins que añaden capacidades nuevas; se inician con Try it en la página Plugins.",
+          "example": "Probar un plugin o escribir el tuyo"
+        },
+        {
+          "purpose": "Referencias de movimiento y guías de adaptación para vídeos de presentación de producto; se exportan como MP4.",
+          "example": "Partir de un ejemplo de movimiento ya hecho para la demo de una función"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Espace de travail open source, qui tourne en local, où l'on conçoit prototypes, sites, présentations, visuels et vidéos avec une équipe et des agents IA",
+      "when": "Quand tu veux préparer avec un agent de code un prototype ou une présentation conforme à ton système de design et le partager avec ton équipe.",
+      "contents": [
+        {
+          "purpose": "Options : application de bureau, installation sur l'agent, Docker, Sealos ou exécution depuis le code source.",
+          "example": "Télécharger l'application de bureau et démarrer sans réglage"
+        },
+        {
+          "purpose": "Utilisation depuis des agents comme Claude Code ou Codex, avec skill, CLI et MCP, sans ouvrir d'interface.",
+          "example": "Donner un brief de design à l'agent et lui faire produire un prototype"
+        },
+        {
+          "purpose": "Systèmes de design qui conservent des éléments comme les couleurs et les polices de la marque.",
+          "example": "Faire modifier par l'agent le système de design de ta marque"
+        },
+        {
+          "purpose": "Modèles prêts à l'emploi écrits comme des skills : tableau de bord, article de blog, e-mail, présentation HTML.",
+          "example": "Préparer une présentation pour investisseurs avec le modèle `html-ppt-pitch-deck`"
+        },
+        {
+          "purpose": "Plugins qui ajoutent de nouvelles capacités ; on les lance avec Try it sur la page Plugins.",
+          "example": "Essayer un plugin ou écrire le tien"
+        },
+        {
+          "purpose": "Références de mouvement et guides d'adaptation pour des vidéos de présentation de produit ; export en MP4.",
+          "example": "Partir d'un exemple de mouvement tout prêt pour la démo d'une fonctionnalité"
+        }
+      ]
+    },
+    "ar": {
+      "what": "مساحة عمل مفتوحة المصدر تعمل محليًا لتصميم النماذج الأولية والمواقع والعروض والصور والفيديو مع الفريق ووكلاء الذكاء الاصطناعي",
+      "when": "عندما تريد باستخدام وكيل البرمجة تجهيز نموذج أولي أو عرض يوافق نظام تصميمك ومشاركته مع فريقك",
+      "contents": [
+        {
+          "purpose": "خيارات: تطبيق سطح المكتب أو التثبيت في الوكيل أو Docker أو Sealos أو التشغيل من المصدر",
+          "example": "تنزيل تطبيق سطح المكتب والبدء دون إعداد"
+        },
+        {
+          "purpose": "الاستخدام من وكلاء مثل Claude Code وCodex دون فتح واجهة، عبر skill وCLI وMCP",
+          "example": "إعطاء الوكيل موجزًا تصميميًا وتوليد نموذج أولي"
+        },
+        {
+          "purpose": "أنظمة تصميم تحفظ أصول العلامة مثل الألوان والخطوط",
+          "example": "تعديل نظام تصميم علامتك بمساعدة الوكيل"
+        },
+        {
+          "purpose": "قوالب جاهزة مكتوبة كـ skills: لوحة ومقال مدونة وبريد وعرض HTML",
+          "example": "تجهيز عرض للمستثمرين بقالب html-ppt-pitch-deck"
+        },
+        {
+          "purpose": "إضافات تضيف قدرات جديدة؛ وتُشغَّل من صفحة Plugins بـ Try it",
+          "example": "تجربة إضافة أو كتابة إضافتك"
+        },
+        {
+          "purpose": "مراجع حركة وأدلة تكييف لفيديوهات تقديم المنتجات؛ وتُصدَّر بصيغة MP4",
+          "example": "البدء بمثال حركة جاهز لعرض ميزة"
+        }
+      ]
+    }
+  }
+}

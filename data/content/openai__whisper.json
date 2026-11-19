@@ -1,0 +1,219 @@
+{
+  "repo": "openai/whisper",
+  "category": "models",
+  "parts": [
+    "README › Setup",
+    "README › Available models and languages",
+    "README › Command-line usage",
+    "README › Python usage",
+    "whisper",
+    "notebooks",
+    "model-card.md"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "OpenAI'ın çok dilli konuşma tanıma modeli: sesi yazıya döker, İngilizceye çevirir ve konuşulan dili tanır",
+      "when": "Bir ses ya da video kaydının yazılı dökümünü kendi bilgisayarında çıkarmak istediğinde.",
+      "contents": [
+        {
+          "purpose": "Kurulum; ses dosyalarını okumak için ffmpeg de gerekir.",
+          "example": "`brew install ffmpeg` ardından `pip install -U openai-whisper`"
+        },
+        {
+          "purpose": "tiny'den large'a model boyları, gereken bellek ve hız karşılaştırması; `.en` modeller yalnızca İngilizce içindir.",
+          "example": "`turbo` modeli yaklaşık 6 GB bellekle hızlı döküm yapar"
+        },
+        {
+          "purpose": "Terminalden bir ya da birkaç dosyayı yazıya dökme.",
+          "example": "`whisper audio.mp3 --model turbo`"
+        },
+        {
+          "purpose": "Kendi Python kodunun içinden döküm alma.",
+          "example": "`whisper.load_model(\"turbo\").transcribe(\"audio.mp3\")`"
+        },
+        {
+          "purpose": "Modelin, ses işleme ve çözümleme adımlarının Python kaynak kodu.",
+          "example": "`whisper.detect_language` ile bir kaydın dilini bulmak"
+        },
+        {
+          "purpose": "Colab'da açılabilen örnek defterler.",
+          "example": "LibriSpeech defteriyle modelin doğruluğunu denemek"
+        },
+        {
+          "purpose": "Modelin eğitim verisi, başarımı ve sınırları hakkında bilgi kartı.",
+          "example": "Bir dilde ne kadar iyi sonuç verdiğini kontrol etmek"
+        }
+      ]
+    },
+    "en": {
+      "what": "OpenAI's multilingual speech recognition model: it turns audio into text, translates to English and identifies the spoken language",
+      "when": "You want a written transcript of an audio or video recording made on your own computer",
+      "contents": [
+        {
+          "purpose": "Install; you also need ffmpeg to read audio files",
+          "example": "`brew install ffmpeg` then `pip install -U openai-whisper`"
+        },
+        {
+          "purpose": "Model sizes from tiny to large, with memory needs and a speed comparison; the `.en` models are English-only",
+          "example": "The `turbo` model transcribes fast with about 6 GB of memory"
+        },
+        {
+          "purpose": "Transcribing one or more files from the terminal",
+          "example": "`whisper audio.mp3 --model turbo`"
+        },
+        {
+          "purpose": "Transcribing from inside your own Python code",
+          "example": "`whisper.load_model(\"turbo\").transcribe(\"audio.mp3\")`"
+        },
+        {
+          "purpose": "The Python source for the model, audio processing and decoding steps",
+          "example": "Finding the language of a recording with `whisper.detect_language`"
+        },
+        {
+          "purpose": "Example notebooks that can be opened in Colab",
+          "example": "Testing the model's accuracy with the LibriSpeech notebook"
+        },
+        {
+          "purpose": "A model card on the model's training data, performance and limits",
+          "example": "Checking how well it does in a given language"
+        }
+      ]
+    },
+    "de": {
+      "what": "Mehrsprachiges Spracherkennungsmodell von OpenAI: wandelt Sprache in Text um, übersetzt ins Englische und erkennt die gesprochene Sprache",
+      "when": "Wenn du von einer Audio- oder Videoaufnahme auf dem eigenen Rechner ein Transkript erstellen willst.",
+      "contents": [
+        {
+          "purpose": "Installation; zum Lesen von Audiodateien wird außerdem ffmpeg gebraucht.",
+          "example": "`brew install ffmpeg`, danach `pip install -U openai-whisper`"
+        },
+        {
+          "purpose": "Modellgrößen von tiny bis large, benötigter Speicher und Geschwindigkeitsvergleich; die `.en`-Modelle sind nur für Englisch.",
+          "example": "Das Modell `turbo` transkribiert mit etwa 6 GB Speicher schnell"
+        },
+        {
+          "purpose": "Eine oder mehrere Dateien im Terminal in Text umwandeln.",
+          "example": "`whisper audio.mp3 --model turbo`"
+        },
+        {
+          "purpose": "Transkription aus dem eigenen Python-Code.",
+          "example": "`whisper.load_model(\"turbo\").transcribe(\"audio.mp3\")`"
+        },
+        {
+          "purpose": "Python-Quellcode des Modells sowie der Schritte für Audioverarbeitung und Dekodierung.",
+          "example": "Mit `whisper.detect_language` die Sprache einer Aufnahme bestimmen"
+        },
+        {
+          "purpose": "Beispiel-Notebooks, die sich in Colab öffnen lassen.",
+          "example": "Mit dem LibriSpeech-Notebook die Genauigkeit des Modells ausprobieren"
+        },
+        {
+          "purpose": "Modellkarte mit Informationen zu Trainingsdaten, Leistung und Grenzen des Modells.",
+          "example": "Prüfen, wie gut es bei einer bestimmten Sprache abschneidet"
+        }
+      ]
+    },
+    "es": {
+      "what": "Modelo multilingüe de reconocimiento de voz de OpenAI: convierte audio en texto, lo traduce al inglés e identifica el idioma hablado",
+      "when": "Cuando quieres sacar en tu propio ordenador la transcripción escrita de una grabación de audio o de vídeo.",
+      "contents": [
+        {
+          "purpose": "Instalación; para leer archivos de audio también hace falta ffmpeg.",
+          "example": "`brew install ffmpeg` y luego `pip install -U openai-whisper`"
+        },
+        {
+          "purpose": "Comparación de tamaños de modelo, de tiny a large, con la memoria necesaria y la velocidad; los modelos `.en` son solo para inglés.",
+          "example": "El modelo `turbo` transcribe rápido con unos 6 GB de memoria"
+        },
+        {
+          "purpose": "Transcribir uno o varios archivos desde la terminal.",
+          "example": "`whisper audio.mp3 --model turbo`"
+        },
+        {
+          "purpose": "Obtener la transcripción desde tu propio código Python.",
+          "example": "`whisper.load_model(\"turbo\").transcribe(\"audio.mp3\")`"
+        },
+        {
+          "purpose": "Código fuente en Python del modelo y de los pasos de procesamiento y decodificación del audio.",
+          "example": "Averiguar el idioma de una grabación con `whisper.detect_language`"
+        },
+        {
+          "purpose": "Cuadernos de ejemplo que se pueden abrir en Colab.",
+          "example": "Probar la precisión del modelo con el cuaderno de LibriSpeech"
+        },
+        {
+          "purpose": "Ficha informativa sobre los datos de entrenamiento, el rendimiento y los límites del modelo.",
+          "example": "Comprobar qué tal funciona en un idioma"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Modèle multilingue de reconnaissance vocale d'OpenAI : transcrit la voix en texte, traduit vers l'anglais et reconnaît la langue parlée",
+      "when": "Quand tu veux obtenir sur ton propre ordinateur la transcription écrite d'un enregistrement audio ou vidéo.",
+      "contents": [
+        {
+          "purpose": "Installation ; ffmpeg est aussi nécessaire pour lire les fichiers audio.",
+          "example": "`brew install ffmpeg` puis `pip install -U openai-whisper`"
+        },
+        {
+          "purpose": "Comparaison des tailles de modèles de tiny à large, de la mémoire requise et de la vitesse ; les modèles `.en` ne servent que pour l'anglais.",
+          "example": "Le modèle `turbo` transcrit vite avec environ 6 Go de mémoire"
+        },
+        {
+          "purpose": "Transcrire un ou plusieurs fichiers depuis le terminal.",
+          "example": "`whisper audio.mp3 --model turbo`"
+        },
+        {
+          "purpose": "Obtenir une transcription depuis ton propre code Python.",
+          "example": "`whisper.load_model(\"turbo\").transcribe(\"audio.mp3\")`"
+        },
+        {
+          "purpose": "Code source Python du modèle, du traitement du son et des étapes de décodage.",
+          "example": "Trouver la langue d'un enregistrement avec `whisper.detect_language`"
+        },
+        {
+          "purpose": "Notebooks d'exemple ouvrables dans Colab.",
+          "example": "Tester la précision du modèle avec le notebook LibriSpeech"
+        },
+        {
+          "purpose": "Fiche d'information sur les données d'entraînement du modèle, ses performances et ses limites.",
+          "example": "Vérifier la qualité des résultats dans une langue donnée"
+        }
+      ]
+    },
+    "ar": {
+      "what": "نموذج OpenAI متعدد اللغات للتعرف على الكلام: يحوّل الصوت إلى نص ويترجمه إلى الإنجليزية ويتعرف على اللغة المنطوقة",
+      "when": "عندما تريد استخراج نص مكتوب من تسجيل صوتي أو فيديو على حاسوبك",
+      "contents": [
+        {
+          "purpose": "التثبيت؛ ويلزم ffmpeg أيضًا لقراءة الملفات الصوتية",
+          "example": "brew install ffmpeg ثم pip install -U openai-whisper"
+        },
+        {
+          "purpose": "أحجام النماذج من tiny إلى large ومقارنة الذاكرة والسرعة؛ والنماذج ذات .en للإنجليزية فقط",
+          "example": "نموذج turbo يفرّغ بسرعة بذاكرة تقارب 6 GB"
+        },
+        {
+          "purpose": "تفريغ ملف أو عدة ملفات إلى نص من الطرفية",
+          "example": "whisper audio.mp3 --model turbo"
+        },
+        {
+          "purpose": "التفريغ من داخل شيفرة Python الخاصة بك",
+          "example": "whisper.load_model(\"turbo\").transcribe(\"audio.mp3\")"
+        },
+        {
+          "purpose": "شيفرة Python المصدرية للنموذج ومعالجة الصوت وخطوات فك الترميز",
+          "example": "معرفة لغة تسجيل ما بـ whisper.detect_language"
+        },
+        {
+          "purpose": "دفاتر أمثلة تُفتح في Colab",
+          "example": "تجربة دقة النموذج بدفتر LibriSpeech"
+        },
+        {
+          "purpose": "بطاقة معلومات عن بيانات تدريب النموذج وأدائه وحدوده",
+          "example": "التحقق من مدى جودة نتائجه في لغة ما"
+        }
+      ]
+    }
+  }
+}

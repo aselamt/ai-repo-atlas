@@ -1,0 +1,244 @@
+{
+  "repo": "hiyouga/LlamaFactory",
+  "category": "models",
+  "parts": [
+    "README › Quickstart",
+    "README › Fine-Tuning with LLaMA Board GUI",
+    "examples",
+    "data",
+    "src",
+    "docker",
+    "README › Deploy with OpenAI-style API and vLLM",
+    "llamafactory-sft"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "100'den fazla dil ve görsel-dil modelini kod yazmadan, komut satırı ya da web arayüzüyle ince ayar yapmaya yarayan araç",
+      "when": "Açık bir modeli LoRA ya da QLoRA ile kendi verinle eğitmek ama eğitim kodunu sıfırdan yazmak istemediğinde.",
+      "contents": [
+        {
+          "purpose": "Eğitim, sohbet ve dışa aktarmayı komut satırından hazır ayar dosyalarıyla başlatma",
+          "example": "Bir YAML ayar dosyası seçip tek komutla eğitimi başlatmak"
+        },
+        {
+          "purpose": "Gradio tabanlı web arayüzü (LLaMA Board) ile tıklayarak eğitim",
+          "example": "Model, veri seti ve yöntemi arayüzden seçip eğitimi izlemek"
+        },
+        {
+          "purpose": "Farklı modeller ve eğitim yöntemleri için hazır ayar örnekleri",
+          "example": "Bir LoRA örneğini kopyalayıp yalnızca model ve veri adını değiştirmek"
+        },
+        {
+          "purpose": "Hazır veri setleri ve veri seti tanımları",
+          "example": "Kendi soru-cevap verini tanımlayıp eğitimde kullanmak"
+        },
+        {
+          "purpose": "Eğitim, değerlendirme ve sunma kodu",
+          "example": "Desteklenen bir eğitim yönteminin nasıl uygulandığını incelemek"
+        },
+        {
+          "purpose": "Docker ile kurulum ve çalıştırma dosyaları",
+          "example": "Eğitimi GPU'lu bir sunucuda konteyner içinde yapmak"
+        },
+        {
+          "purpose": "Eğitilen modeli vLLM ile OpenAI uyumlu bir API olarak sunma",
+          "example": "İnce ayarlı modeli mevcut OpenAI istemci kodunla çağırmak"
+        },
+        {
+          "purpose": "Claude Code'un LlamaFactory ile denetimli ince ayar (SFT) yapmasına yardım eden skill",
+          "example": "Ajandan bir Qwen modeli için eğitim ayarını hazırlamasını istemek"
+        }
+      ]
+    },
+    "en": {
+      "what": "Tool for fine-tuning more than 100 language and vision-language models without writing code, from the command line or a web interface",
+      "when": "When you want to train an open model on your own data with LoRA or QLoRA without writing the training code from scratch.",
+      "contents": [
+        {
+          "purpose": "Start training, chat and export from the command line with ready-made config files",
+          "example": "Pick a YAML config file and start training with one command"
+        },
+        {
+          "purpose": "A Gradio-based web interface (LLaMA Board) for training by clicking",
+          "example": "Choose the model, dataset and method in the interface and watch the training"
+        },
+        {
+          "purpose": "Ready-made config examples for different models and training methods",
+          "example": "Copy a LoRA example and change only the model and dataset names"
+        },
+        {
+          "purpose": "Ready-made datasets and dataset definitions",
+          "example": "Define your own Q&A data and use it in training"
+        },
+        {
+          "purpose": "Training, evaluation and serving code",
+          "example": "Study how a supported training method is implemented"
+        },
+        {
+          "purpose": "Files for installing and running with Docker",
+          "example": "Do the training inside a container on a server with a GPU"
+        },
+        {
+          "purpose": "Serve the trained model as an OpenAI-compatible API with vLLM",
+          "example": "Call the fine-tuned model from your existing OpenAI client code"
+        },
+        {
+          "purpose": "A skill that helps Claude Code do supervised fine-tuning (SFT) with LlamaFactory",
+          "example": "Ask the agent to prepare the training config for a Qwen model"
+        }
+      ]
+    },
+    "de": {
+      "what": "Werkzeug, mit dem man über 100 Sprach- und Vision-Sprach-Modelle per Kommandozeile oder Weboberfläche ohne Programmieren feinabstimmen kann",
+      "when": "Wenn du ein offenes Modell mit LoRA oder QLoRA mit deinen eigenen Daten trainieren willst, ohne den Trainingscode von Grund auf zu schreiben.",
+      "contents": [
+        {
+          "purpose": "Training, Chat und Export mit fertigen Konfigurationsdateien von der Kommandozeile starten",
+          "example": "Eine YAML-Konfigurationsdatei wählen und das Training mit einem Befehl starten"
+        },
+        {
+          "purpose": "Weboberfläche auf Gradio-Basis (LLaMA Board), um per Klick zu trainieren",
+          "example": "Modell, Datensatz und Methode in der Oberfläche wählen und das Training verfolgen"
+        },
+        {
+          "purpose": "Fertige Konfigurationsbeispiele für verschiedene Modelle und Trainingsmethoden",
+          "example": "Ein LoRA-Beispiel kopieren und nur Modell- und Datennamen ändern"
+        },
+        {
+          "purpose": "Fertige Datensätze und Datensatzdefinitionen",
+          "example": "Die eigenen Frage-Antwort-Daten definieren und im Training verwenden"
+        },
+        {
+          "purpose": "Code für Training, Evaluation und Bereitstellung",
+          "example": "Nachsehen, wie eine unterstützte Trainingsmethode umgesetzt ist"
+        },
+        {
+          "purpose": "Dateien für Installation und Betrieb mit Docker",
+          "example": "Das Training auf einem Server mit GPU in einem Container durchführen"
+        },
+        {
+          "purpose": "Das trainierte Modell mit vLLM als OpenAI-kompatible API bereitstellen",
+          "example": "Das feinabgestimmte Modell mit dem vorhandenen OpenAI-Client-Code aufrufen"
+        },
+        {
+          "purpose": "Skill, der Claude Code beim überwachten Fine-Tuning (SFT) mit LlamaFactory hilft",
+          "example": "Den Agenten bitten, die Trainingskonfiguration für ein Qwen-Modell vorzubereiten"
+        }
+      ]
+    },
+    "es": {
+      "what": "Herramienta para ajustar más de 100 modelos de lenguaje y de visión-lenguaje sin escribir código, con la línea de comandos o una interfaz web",
+      "when": "Cuando quieras entrenar un modelo abierto con LoRA o QLoRA y tus propios datos, sin escribir desde cero el código de entrenamiento.",
+      "contents": [
+        {
+          "purpose": "Iniciar el entrenamiento, el chat y la exportación desde la línea de comandos con archivos de configuración ya hechos",
+          "example": "Elegir un archivo de configuración YAML e iniciar el entrenamiento con un solo comando"
+        },
+        {
+          "purpose": "Interfaz web basada en Gradio (LLaMA Board) para entrenar con clics",
+          "example": "Elegir el modelo, el conjunto de datos y el método en la interfaz y seguir el entrenamiento"
+        },
+        {
+          "purpose": "Ejemplos de configuración ya hechos para distintos modelos y métodos de entrenamiento",
+          "example": "Copiar un ejemplo de LoRA y cambiar solo el nombre del modelo y de los datos"
+        },
+        {
+          "purpose": "Conjuntos de datos ya hechos y definiciones de conjuntos de datos",
+          "example": "Definir tus propios datos de preguntas y respuestas y usarlos en el entrenamiento"
+        },
+        {
+          "purpose": "Código de entrenamiento, evaluación y servicio",
+          "example": "Revisar cómo está implementado un método de entrenamiento compatible"
+        },
+        {
+          "purpose": "Archivos para instalar y ejecutar con Docker",
+          "example": "Hacer el entrenamiento dentro de un contenedor en un servidor con GPU"
+        },
+        {
+          "purpose": "Servir el modelo entrenado con vLLM como una API compatible con OpenAI",
+          "example": "Llamar al modelo ajustado con el código de cliente de OpenAI que ya tienes"
+        },
+        {
+          "purpose": "Skill que ayuda a Claude Code a hacer ajuste fino supervisado (SFT) con LlamaFactory",
+          "example": "Pedirle al agente que prepare la configuración de entrenamiento de un modelo Qwen"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Outil pour faire le fine-tuning de plus de 100 modèles de langage et de vision-langage sans écrire de code, en ligne de commande ou avec une interface web",
+      "when": "Quand tu veux entraîner un modèle ouvert avec LoRA ou QLoRA sur tes propres données sans écrire le code d'entraînement toi-même.",
+      "contents": [
+        {
+          "purpose": "Lancer l'entraînement, le chat et l'export en ligne de commande avec des fichiers de configuration prêts à l'emploi",
+          "example": "Choisir un fichier de configuration YAML et lancer l'entraînement avec une seule commande"
+        },
+        {
+          "purpose": "Interface web basée sur Gradio (LLaMA Board) pour entraîner en cliquant",
+          "example": "Choisir le modèle, le jeu de données et la méthode dans l'interface et suivre l'entraînement"
+        },
+        {
+          "purpose": "Exemples de configuration prêts à l'emploi pour différents modèles et méthodes d'entraînement",
+          "example": "Copier un exemple LoRA et changer seulement le nom du modèle et des données"
+        },
+        {
+          "purpose": "Jeux de données prêts à l'emploi et définitions de jeux de données",
+          "example": "Définir tes propres données de questions-réponses et les utiliser pour l'entraînement"
+        },
+        {
+          "purpose": "Code d'entraînement, d'évaluation et de service",
+          "example": "Étudier comment est mise en œuvre une méthode d'entraînement prise en charge"
+        },
+        {
+          "purpose": "Fichiers d'installation et d'exécution avec Docker",
+          "example": "Faire l'entraînement dans un conteneur sur un serveur équipé d'un GPU"
+        },
+        {
+          "purpose": "Servir le modèle entraîné comme API compatible OpenAI avec vLLM",
+          "example": "Appeler le modèle fine-tuné avec ton code client OpenAI existant"
+        },
+        {
+          "purpose": "Skill qui aide Claude Code à faire du fine-tuning supervisé (SFT) avec LlamaFactory",
+          "example": "Demander à l'agent de préparer la configuration d'entraînement pour un modèle Qwen"
+        }
+      ]
+    },
+    "ar": {
+      "what": "أداة لضبط أكثر من 100 نموذج لغة ونموذج رؤية-لغة دون كتابة كود، عبر سطر الأوامر أو واجهة ويب",
+      "when": "عندما تريد تدريب نموذج مفتوح بـ LoRA أو QLoRA على بياناتك دون كتابة كود التدريب من الصفر.",
+      "contents": [
+        {
+          "purpose": "بدء التدريب والدردشة والتصدير من سطر الأوامر بملفات إعداد جاهزة",
+          "example": "اختيار ملف إعداد YAML وبدء التدريب بأمر واحد"
+        },
+        {
+          "purpose": "واجهة ويب مبنية على Gradio (LLaMA Board) للتدريب بالنقر",
+          "example": "اختيار النموذج ومجموعة البيانات والطريقة من الواجهة ومتابعة التدريب"
+        },
+        {
+          "purpose": "أمثلة إعدادات جاهزة لنماذج وطرق تدريب مختلفة",
+          "example": "نسخ مثال LoRA وتغيير اسم النموذج والبيانات فقط"
+        },
+        {
+          "purpose": "مجموعات بيانات جاهزة وتعريفات مجموعات البيانات",
+          "example": "تعريف بيانات الأسئلة والأجوبة الخاصة بك واستخدامها في التدريب"
+        },
+        {
+          "purpose": "كود التدريب والتقييم والتقديم",
+          "example": "فحص كيف تُطبَّق طريقة تدريب مدعومة"
+        },
+        {
+          "purpose": "ملفات التثبيت والتشغيل بـ Docker",
+          "example": "إجراء التدريب في حاوية على خادم فيه GPU"
+        },
+        {
+          "purpose": "تقديم النموذج المدرَّب كـ API متوافق مع OpenAI بواسطة vLLM",
+          "example": "استدعاء النموذج المضبوط بكود عميل OpenAI الحالي لديك"
+        },
+        {
+          "purpose": "skill يساعد Claude Code على الضبط الدقيق الموجَّه (SFT) بـ LlamaFactory",
+          "example": "أن تطلب من الوكيل تجهيز إعداد تدريب لنموذج Qwen"
+        }
+      ]
+    }
+  }
+}

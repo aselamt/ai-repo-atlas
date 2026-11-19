@@ -1,0 +1,244 @@
+{
+  "repo": "modelcontextprotocol/servers",
+  "category": "mcp",
+  "parts": [
+    "src",
+    "README › Reference Servers",
+    "README › Archived",
+    "README › Using MCP Servers in this Repository",
+    "README › Using an MCP Client",
+    "README › Transports: stdio and Streamable HTTP",
+    "ADDITIONAL.md",
+    ".claude/skills"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Model Context Protocol (MCP) için resmi örnek sunucuları barındırır; modellere dosya, Git, web ve hafıza erişimi verir",
+      "when": "Kendi MCP sunucunu yazmadan önce çalışan örneklere bakmak ya da Claude Desktop'a hazır bir araç bağlamak istediğinde",
+      "contents": [
+        {
+          "purpose": "Her örnek sunucunun kaynak kodu: everything, fetch, filesystem, git, memory, sequentialthinking, time",
+          "example": "src/filesystem ile modele yalnızca izin verdiğin klasörlerde dosya okuma ve yazma yetkisi verirsin"
+        },
+        {
+          "purpose": "Bakımı süren yedi örnek sunucunun kısa tanıtımı",
+          "example": "Fetch sunucusu bir web sayfasını modelin rahat okuyacağı metne çevirir"
+        },
+        {
+          "purpose": "Artık bakılmayan ve servers-archived deposuna taşınan eski sunucuların listesi",
+          "example": "Brave Search için arşivdeki sürüm yerine Brave'in kendi resmi sunucusunu kullanırsın"
+        },
+        {
+          "purpose": "Sunucuları npx (TypeScript) ya da uvx/pip (Python) ile başlatma",
+          "example": "npx -y @modelcontextprotocol/server-memory"
+        },
+        {
+          "purpose": "Sunucuyu Claude Desktop gibi bir istemcinin ayar dosyasına ekleme",
+          "example": "mcpServers altına \"memory\": {\"command\": \"npx\", \"args\": [\"-y\", \"@modelcontextprotocol/server-memory\"]} yazarsın"
+        },
+        {
+          "purpose": "Sunucunun istemciyle iki konuşma yolu: alt süreç (stdio) ya da ayrı çalışan HTTP servisi",
+          "example": "Birden çok istemci aynı sunucuyu kullanacaksa http://localhost:3001/mcp gibi bir adres üzerinden bağlanırsın"
+        },
+        {
+          "purpose": "MCP sunucusu ve istemcisi yazmayı kolaylaştıran çerçeve ve kaynak listesi",
+          "example": "Kendi sunucun için hazır bir çerçeve seçerken bu listeye bakarsın"
+        },
+        {
+          "purpose": "Depoya katkı verenlerin kullandığı Claude skill'leri: test, sürüm çıkarma, PR akışı, hata ayıklama",
+          "example": "release skill'i yeni paket sürümü yayınlama adımlarını sırayla yürütür"
+        }
+      ]
+    },
+    "en": {
+      "what": "Hosts the official reference servers for the Model Context Protocol (MCP), giving models access to files, Git, the web and memory",
+      "when": "When you want to look at working examples before writing your own MCP server, or connect a ready-made tool to Claude Desktop",
+      "contents": [
+        {
+          "purpose": "Source code of each reference server: everything, fetch, filesystem, git, memory, sequentialthinking, time",
+          "example": "With src/filesystem you let the model read and write files only in folders you allow"
+        },
+        {
+          "purpose": "Short introductions to the seven servers that are still maintained",
+          "example": "The fetch server turns a web page into text the model can read easily"
+        },
+        {
+          "purpose": "A list of older servers that are no longer maintained and moved to the servers-archived repository",
+          "example": "For Brave Search you use Brave's own official server instead of the archived one"
+        },
+        {
+          "purpose": "Starting servers with npx (TypeScript) or uvx/pip (Python)",
+          "example": "npx -y @modelcontextprotocol/server-memory"
+        },
+        {
+          "purpose": "Adding a server to the settings file of a client such as Claude Desktop",
+          "example": "You add \"memory\": {\"command\": \"npx\", \"args\": [\"-y\", \"@modelcontextprotocol/server-memory\"]} under mcpServers"
+        },
+        {
+          "purpose": "Two ways for a server to talk to a client: a subprocess (stdio) or a separately running HTTP service",
+          "example": "If several clients will share one server, you connect through an address like http://localhost:3001/mcp"
+        },
+        {
+          "purpose": "A list of frameworks and resources that make writing MCP servers and clients easier",
+          "example": "You check this list when choosing a ready-made framework for your own server"
+        },
+        {
+          "purpose": "Claude skills used by contributors to the repo: testing, releasing, the PR workflow, debugging",
+          "example": "The release skill walks through the steps of publishing a new package version"
+        }
+      ]
+    },
+    "de": {
+      "what": "Enthält die offiziellen Beispielserver für das Model Context Protocol (MCP), die Modellen Zugriff auf Dateien, Git, Web und Gedächtnis geben",
+      "when": "Wenn du dir vor dem Schreiben eines eigenen MCP-Servers funktionierende Beispiele ansehen oder ein fertiges Tool an Claude Desktop anbinden willst",
+      "contents": [
+        {
+          "purpose": "Quellcode jedes Beispielservers: everything, fetch, filesystem, git, memory, sequentialthinking, time",
+          "example": "Mit src/filesystem gibst du dem Modell Lese- und Schreibrechte nur in den erlaubten Ordnern"
+        },
+        {
+          "purpose": "Kurzvorstellung der sieben weiter gepflegten Beispielserver",
+          "example": "Der Fetch-Server wandelt eine Webseite in Text um, den das Modell gut lesen kann"
+        },
+        {
+          "purpose": "Liste älterer Server, die nicht mehr gepflegt werden und in das Repository servers-archived verschoben wurden",
+          "example": "Für Brave Search nutzt du statt der archivierten Version den offiziellen Server von Brave selbst"
+        },
+        {
+          "purpose": "Server mit npx (TypeScript) oder uvx/pip (Python) starten",
+          "example": "npx -y @modelcontextprotocol/server-memory"
+        },
+        {
+          "purpose": "Den Server in die Konfigurationsdatei eines Clients wie Claude Desktop eintragen",
+          "example": "Du schreibst unter mcpServers den Eintrag \"memory\": {\"command\": \"npx\", \"args\": [\"-y\", \"@modelcontextprotocol/server-memory\"]}"
+        },
+        {
+          "purpose": "Zwei Wege, wie der Server mit dem Client spricht: als Unterprozess (stdio) oder als separat laufender HTTP-Dienst",
+          "example": "Wenn mehrere Clients denselben Server nutzen sollen, verbindest du dich über eine Adresse wie http://localhost:3001/mcp"
+        },
+        {
+          "purpose": "Frameworks und Ressourcenliste, die das Schreiben von MCP-Servern und -Clients erleichtern",
+          "example": "Beim Auswählen eines fertigen Frameworks für deinen eigenen Server schaust du in diese Liste"
+        },
+        {
+          "purpose": "Claude-Skills für Mitwirkende am Repository: Tests, Releases, PR-Ablauf, Fehlersuche",
+          "example": "Der Release-Skill führt die Schritte zur Veröffentlichung einer neuen Paketversion der Reihe nach aus"
+        }
+      ]
+    },
+    "es": {
+      "what": "Reúne los servidores de ejemplo oficiales del Model Context Protocol (MCP), que dan a los modelos acceso a archivos, Git, la web y memoria",
+      "when": "Cuando quieras ver ejemplos que funcionan antes de escribir tu propio servidor MCP, o conectar una herramienta ya hecha a Claude Desktop.",
+      "contents": [
+        {
+          "purpose": "Código fuente de cada servidor de ejemplo: everything, fetch, filesystem, git, memory, sequentialthinking, time",
+          "example": "Con src/filesystem le das al modelo permiso para leer y escribir archivos solo en las carpetas que autorices"
+        },
+        {
+          "purpose": "Presentación breve de los siete servidores de ejemplo que siguen en mantenimiento",
+          "example": "El servidor fetch convierte una página web en texto que el modelo lee con comodidad"
+        },
+        {
+          "purpose": "Lista de los servidores antiguos que ya no tienen mantenimiento y se movieron al repositorio servers-archived",
+          "example": "Para Brave Search usas el servidor oficial de Brave en lugar de la versión archivada"
+        },
+        {
+          "purpose": "Iniciar los servidores con npx (TypeScript) o uvx/pip (Python)",
+          "example": "npx -y @modelcontextprotocol/server-memory"
+        },
+        {
+          "purpose": "Añadir el servidor al archivo de configuración de un cliente como Claude Desktop",
+          "example": "Escribes bajo mcpServers: \"memory\": {\"command\": \"npx\", \"args\": [\"-y\", \"@modelcontextprotocol/server-memory\"]}"
+        },
+        {
+          "purpose": "Las dos formas en que el servidor habla con el cliente: como subproceso (stdio) o como servicio HTTP independiente",
+          "example": "Si varios clientes van a usar el mismo servidor, te conectas por una dirección como http://localhost:3001/mcp"
+        },
+        {
+          "purpose": "Lista de frameworks y recursos que facilitan escribir servidores y clientes MCP",
+          "example": "Consultas esta lista al elegir un framework ya hecho para tu servidor"
+        },
+        {
+          "purpose": "Skills de Claude que usan quienes contribuyen al repositorio: pruebas, publicación de versiones, flujo de PR, depuración",
+          "example": "La skill release recorre en orden los pasos para publicar una versión nueva del paquete"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Héberge les serveurs d'exemple officiels du Model Context Protocol (MCP), qui donnent aux modèles l'accès aux fichiers, à Git, au web et à la mémoire",
+      "when": "Quand tu veux voir des exemples qui fonctionnent avant d'écrire ton propre serveur MCP, ou brancher un outil prêt à l'emploi à Claude Desktop",
+      "contents": [
+        {
+          "purpose": "Code source de chaque serveur d'exemple : everything, fetch, filesystem, git, memory, sequentialthinking, time",
+          "example": "Avec src/filesystem, tu donnes au modèle le droit de lire et d'écrire des fichiers uniquement dans les dossiers autorisés"
+        },
+        {
+          "purpose": "Courte présentation des sept serveurs d'exemple toujours maintenus",
+          "example": "Le serveur Fetch convertit une page web en texte facile à lire pour le modèle"
+        },
+        {
+          "purpose": "Liste des anciens serveurs qui ne sont plus maintenus et ont été déplacés vers le dépôt servers-archived",
+          "example": "Pour Brave Search, tu utilises le serveur officiel de Brave plutôt que la version archivée"
+        },
+        {
+          "purpose": "Lancer les serveurs avec npx (TypeScript) ou uvx/pip (Python)",
+          "example": "npx -y @modelcontextprotocol/server-memory"
+        },
+        {
+          "purpose": "Ajouter le serveur au fichier de configuration d'un client comme Claude Desktop",
+          "example": "Tu écris \"memory\": {\"command\": \"npx\", \"args\": [\"-y\", \"@modelcontextprotocol/server-memory\"]} sous mcpServers"
+        },
+        {
+          "purpose": "Les deux façons dont le serveur parle au client : sous-processus (stdio) ou service HTTP séparé",
+          "example": "Si plusieurs clients utilisent le même serveur, tu te connectes via une adresse comme http://localhost:3001/mcp"
+        },
+        {
+          "purpose": "Liste de frameworks et de ressources pour faciliter l'écriture de serveurs et de clients MCP",
+          "example": "Tu consultes cette liste pour choisir un framework prêt à l'emploi pour ton serveur"
+        },
+        {
+          "purpose": "Skills Claude utilisés par les contributeurs du dépôt : tests, publication de versions, flux de PR, débogage",
+          "example": "Le skill release déroule dans l'ordre les étapes de publication d'une nouvelle version du paquet"
+        }
+      ]
+    },
+    "ar": {
+      "what": "يضم خوادم نموذجية رسمية لبروتوكول Model Context Protocol (MCP) تمنح النماذج الوصول إلى الملفات وGit والويب والذاكرة",
+      "when": "عندما تريد الاطلاع على أمثلة تعمل قبل كتابة خادم MCP الخاص بك أو ربط أداة جاهزة بـ Claude Desktop",
+      "contents": [
+        {
+          "purpose": "الكود المصدري لكل خادم نموذجي: everything وfetch وfilesystem وgit وmemory وsequentialthinking وtime",
+          "example": "مع src/filesystem تمنح النموذج صلاحية قراءة الملفات وكتابتها في المجلدات المسموح بها فقط"
+        },
+        {
+          "purpose": "نبذة قصيرة عن الخوادم النموذجية السبعة التي ما زالت تُصان",
+          "example": "خادم Fetch يحوّل صفحة ويب إلى نص يسهل على النموذج قراءته"
+        },
+        {
+          "purpose": "قائمة الخوادم القديمة التي لم تعد تُصان ونُقلت إلى مستودع servers-archived",
+          "example": "لـ Brave Search تستخدم خادم Brave الرسمي بدل النسخة المؤرشفة"
+        },
+        {
+          "purpose": "تشغيل الخوادم بـ npx (TypeScript) أو uvx/pip (Python)",
+          "example": "npx -y @modelcontextprotocol/server-memory"
+        },
+        {
+          "purpose": "إضافة الخادم إلى ملف إعدادات عميل مثل Claude Desktop",
+          "example": "تكتب تحت mcpServers القيمة \"memory\": {\"command\": \"npx\", \"args\": [\"-y\", \"@modelcontextprotocol/server-memory\"]}"
+        },
+        {
+          "purpose": "طريقتان للتخاطب بين الخادم والعميل: عملية فرعية (stdio) أو خدمة HTTP تعمل منفصلة",
+          "example": "إذا كان عدة عملاء سيستخدمون الخادم نفسه تتصل عبر عنوان مثل http://localhost:3001/mcp"
+        },
+        {
+          "purpose": "قائمة بأطر وموارد تسهّل كتابة خادم MCP وعميله",
+          "example": "تراجع هذه القائمة عند اختيار إطار جاهز لخادمك"
+        },
+        {
+          "purpose": "skills لـ Claude يستخدمها المساهمون في المستودع: الاختبار وإصدار النسخ وسير PR وتصحيح الأخطاء",
+          "example": "skill الـ release ينفّذ خطوات نشر إصدار جديد من الحزمة بالترتيب"
+        }
+      ]
+    }
+  }
+}

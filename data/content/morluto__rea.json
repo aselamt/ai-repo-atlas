@@ -1,0 +1,244 @@
+{
+  "repo": "morluto/rea",
+  "category": "agents",
+  "parts": [
+    "README › Quick start",
+    "src",
+    "native",
+    "reverse-engineer-anything",
+    "mcp.json / server.json",
+    "README › What you can analyze",
+    "README › Showcases",
+    "README › Build RL environments"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Yapay zekâ ajanının bir uygulamayı kaynak kodu olmadan, derlenmiş dosyalarına kadar inceleyip nasıl çalıştığını çözmesini sağlayan MCP aracı",
+      "when": "Başka bir uygulamada gördüğün bir özelliğin nasıl çalıştığını anlayıp kendi projene uyarlamak istediğinde",
+      "contents": [
+        {
+          "purpose": "Tek komutla REA'yı ajanına kaydeder ve ona uygun çalışma talimatlarını kurar",
+          "example": "npx rea-agents setup"
+        },
+        {
+          "purpose": "REA'nın ana kodu: ajanın MCP üzerinden çağırdığı inceleme araçları ve aynı işleri yapan terminal komutları",
+          "example": "Ajana bir masaüstü uygulamasının kopyala-yapıştır özelliğini inceletmek"
+        },
+        {
+          "purpose": "Derlenmiş (native) programların incelenmesiyle ilgili kod; çözümleme için kurulu Hopper, Ghidra, IDA ya da Kuna kullanılır",
+          "example": "Bir programın derlenmiş dosyasından sözde kod ve fonksiyon çağrılarını çıkarmak"
+        },
+        {
+          "purpose": "Ajana REA ile nasıl inceleme yapacağını anlatan skill: native, Electron/JavaScript, paketlenmiş ve tarayıcı hedefleri",
+          "example": "Electron tabanlı bir uygulamada bir özelliğin izini sürmek"
+        },
+        {
+          "purpose": "REA'yı ajana MCP sunucusu olarak bağlama ayarları",
+          "example": "REA araçlarını Claude Code ya da Cursor içinden çağırmak"
+        },
+        {
+          "purpose": "İncelenebilen hedefler ve gereken araçlar tablosu: native dosyalar, Go programları, GPU kodu, GGUF/safetensors model dosyaları, Unity verileri…",
+          "example": "Bir GGUF model dosyasının katman bilgilerini görmek"
+        },
+        {
+          "purpose": "Gerçek örnek incelemeler: DX-Ball'da ses hesabı, Notion'da pano köprüsü, eski bir DOS oyununda mermi hesabı",
+          "example": "Aracın neleri ortaya çıkarabildiğini örnekler üzerinden görmek"
+        },
+        {
+          "purpose": "İncelenen uygulamalardan, ajan eğitimi için pekiştirmeli öğrenme (RL) ortamı kurma bölümü",
+          "example": "Bir web uygulamasının ajanların deneme yapabileceği bir kopyasını hazırlamak"
+        }
+      ]
+    },
+    "en": {
+      "what": "An MCP tool that lets an AI agent work out how an app works by inspecting it down to its compiled files, without the source code",
+      "when": "You saw a feature in another app and want to understand how it works so you can adapt it for your own project",
+      "contents": [
+        {
+          "purpose": "Registers REA with your agent in one command and sets up the matching working instructions",
+          "example": "npx rea-agents setup"
+        },
+        {
+          "purpose": "REA's main code: the inspection tools the agent calls over MCP, plus terminal commands that do the same jobs",
+          "example": "Having the agent inspect the copy-paste feature of a desktop app"
+        },
+        {
+          "purpose": "Code for inspecting compiled (native) programs; it uses an installed Hopper, Ghidra, IDA or Kuna for the analysis",
+          "example": "Pulling pseudocode and function calls out of a program's compiled file"
+        },
+        {
+          "purpose": "Skills that teach the agent how to investigate with REA: native, Electron/JavaScript, packaged and browser targets",
+          "example": "Tracing a feature in an Electron-based app"
+        },
+        {
+          "purpose": "Settings for connecting REA to the agent as an MCP server",
+          "example": "Calling REA's tools from Claude Code or Cursor"
+        },
+        {
+          "purpose": "A table of what can be inspected and which tools are needed: native files, Go programs, GPU code, GGUF/safetensors model files, Unity data...",
+          "example": "Looking at the layer info of a GGUF model file"
+        },
+        {
+          "purpose": "Real example investigations: audio calculation in DX-Ball, a clipboard bridge in Notion, bullet math in an old DOS game",
+          "example": "Seeing what the tool can uncover through worked examples"
+        },
+        {
+          "purpose": "A section on building a reinforcement learning (RL) environment for agent training from the inspected apps",
+          "example": "Preparing a copy of a web app that agents can practice on"
+        }
+      ]
+    },
+    "de": {
+      "what": "MCP-Tool, mit dem ein KI-Agent eine Anwendung ohne Quellcode bis hinunter zu den kompilierten Dateien untersuchen und ihre Funktionsweise nachvollziehen kann",
+      "when": "Wenn du verstehen willst, wie eine Funktion einer fremden Anwendung funktioniert, um sie für dein eigenes Projekt nachzubauen",
+      "contents": [
+        {
+          "purpose": "Registriert REA mit einem Befehl bei deinem Agenten und richtet passende Arbeitsanweisungen ein",
+          "example": "npx rea-agents setup"
+        },
+        {
+          "purpose": "Der Hauptcode von REA: Analysewerkzeuge, die der Agent über MCP aufruft, und Terminalbefehle, die dasselbe tun",
+          "example": "Den Agenten die Kopieren-und-Einfügen-Funktion einer Desktop-App untersuchen lassen"
+        },
+        {
+          "purpose": "Code für die Analyse kompilierter (nativer) Programme; zur Auswertung dienen installierte Tools wie Hopper, Ghidra, IDA oder Kuna",
+          "example": "Aus der kompilierten Datei eines Programms Pseudocode und Funktionsaufrufe herauslesen"
+        },
+        {
+          "purpose": "Skill, der dem Agenten erklärt, wie er mit REA analysiert: native, Electron/JavaScript, gepackte und Browser-Ziele",
+          "example": "Einer Funktion in einer Electron-App nachspüren"
+        },
+        {
+          "purpose": "Einstellungen, um REA als MCP-Server an den Agenten anzubinden",
+          "example": "REA-Tools aus Claude Code oder Cursor heraus aufrufen"
+        },
+        {
+          "purpose": "Tabelle der analysierbaren Ziele und der nötigen Tools: native Dateien, Go-Programme, GPU-Code, GGUF-/safetensors-Modelldateien, Unity-Daten …",
+          "example": "Die Schichtinformationen einer GGUF-Modelldatei ansehen"
+        },
+        {
+          "purpose": "Echte Analysebeispiele: Soundberechnung in DX-Ball, Zwischenablage-Brücke in Notion, Geschossberechnung in einem alten DOS-Spiel",
+          "example": "An Beispielen sehen, was das Tool alles aufdecken kann"
+        },
+        {
+          "purpose": "Abschnitt dazu, aus analysierten Anwendungen eine Umgebung für Reinforcement Learning (RL) zum Training von Agenten zu bauen",
+          "example": "Eine Kopie einer Web-App vorbereiten, in der Agenten üben können"
+        }
+      ]
+    },
+    "es": {
+      "what": "Herramienta MCP que permite a un agente de IA analizar una aplicación sin su código fuente, hasta los archivos compilados, para entender cómo funciona",
+      "when": "Cuando quieres entender cómo funciona una función que viste en otra aplicación y adaptarla a tu propio proyecto",
+      "contents": [
+        {
+          "purpose": "Registra REA en tu agente con un solo comando y prepara las instrucciones de trabajo adecuadas",
+          "example": "npx rea-agents setup"
+        },
+        {
+          "purpose": "Código principal de REA: las herramientas de análisis que el agente llama por MCP y los comandos de terminal que hacen lo mismo",
+          "example": "Hacer que el agente analice la función de copiar y pegar de una aplicación de escritorio"
+        },
+        {
+          "purpose": "Código para analizar programas compilados (nativos); usa Hopper, Ghidra, IDA o Kuna si los tienes instalados",
+          "example": "Sacar pseudocódigo y llamadas a funciones del archivo compilado de un programa"
+        },
+        {
+          "purpose": "Skill que explica al agente cómo analizar con REA: objetivos nativos, Electron/JavaScript, empaquetados y de navegador",
+          "example": "Seguir el rastro de una función en una aplicación basada en Electron"
+        },
+        {
+          "purpose": "Ajustes para conectar REA al agente como servidor MCP",
+          "example": "Llamar a las herramientas de REA desde Claude Code o Cursor"
+        },
+        {
+          "purpose": "Tabla de objetivos que se pueden analizar y las herramientas necesarias: archivos nativos, programas en Go, código de GPU, modelos GGUF/safetensors, datos de Unity…",
+          "example": "Ver la información de las capas de un archivo de modelo GGUF"
+        },
+        {
+          "purpose": "Análisis reales de ejemplo: el cálculo de sonido en DX-Ball, el puente del portapapeles en Notion, el cálculo de proyectiles en un juego antiguo de DOS",
+          "example": "Ver con ejemplos qué es capaz de revelar la herramienta"
+        },
+        {
+          "purpose": "Sección sobre cómo montar, a partir de las aplicaciones analizadas, un entorno de aprendizaje por refuerzo (RL) para entrenar agentes",
+          "example": "Preparar una copia de una aplicación web donde los agentes puedan hacer pruebas"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Outil MCP qui permet à un agent IA d'analyser une application sans son code source, jusqu'à ses fichiers compilés, pour comprendre son fonctionnement",
+      "when": "Quand tu veux comprendre comment fonctionne une fonctionnalité vue dans une autre application pour l'adapter à ton propre projet",
+      "contents": [
+        {
+          "purpose": "Enregistre REA auprès de ton agent en une commande et installe les instructions de travail adaptées",
+          "example": "npx rea-agents setup"
+        },
+        {
+          "purpose": "Code principal de REA : les outils d'analyse que l'agent appelle via MCP et les commandes de terminal qui font la même chose",
+          "example": "Faire analyser par l'agent la fonction copier-coller d'une application de bureau"
+        },
+        {
+          "purpose": "Code lié à l'analyse des programmes compilés (natifs) ; l'analyse passe par Hopper, Ghidra, IDA ou Kuna, s'ils sont installés",
+          "example": "Extraire le pseudo-code et les appels de fonctions d'un fichier compilé"
+        },
+        {
+          "purpose": "Skill qui explique à l'agent comment analyser avec REA : cibles natives, Electron/JavaScript, empaquetées et navigateur",
+          "example": "Suivre la piste d'une fonctionnalité dans une application basée sur Electron"
+        },
+        {
+          "purpose": "Réglages pour brancher REA à l'agent comme serveur MCP",
+          "example": "Appeler les outils de REA depuis Claude Code ou Cursor"
+        },
+        {
+          "purpose": "Tableau des cibles analysables et des outils requis : fichiers natifs, programmes Go, code GPU, modèles GGUF/safetensors, données Unity…",
+          "example": "Consulter les informations de couches d'un modèle GGUF"
+        },
+        {
+          "purpose": "Analyses réelles en exemple : calcul du son dans DX-Ball, pont du presse-papiers dans Notion, calcul des balles dans un vieux jeu DOS",
+          "example": "Voir ce que l'outil peut révéler à travers des exemples"
+        },
+        {
+          "purpose": "Section sur la création d'un environnement d'apprentissage par renforcement (RL) à partir des applications analysées, pour entraîner des agents",
+          "example": "Préparer une copie d'une application web où les agents peuvent s'entraîner"
+        }
+      ]
+    },
+    "ar": {
+      "what": "أداة MCP تتيح لوكيل الذكاء الاصطناعي فحص تطبيق دون شيفرته المصدرية، حتى ملفاته المترجمة، وفهم طريقة عمله",
+      "when": "عندما ترى ميزة في تطبيق آخر وتريد فهم طريقة عملها لتكييفها مع مشروعك",
+      "contents": [
+        {
+          "purpose": "يسجّل REA في وكيلك بأمر واحد ويضبط له تعليمات العمل المناسبة",
+          "example": "npx rea-agents setup"
+        },
+        {
+          "purpose": "الشيفرة الرئيسية لـ REA: أدوات الفحص التي يستدعيها الوكيل عبر MCP وأوامر طرفية تؤدي المهام نفسها",
+          "example": "أن تطلب من الوكيل فحص ميزة النسخ واللصق في تطبيق مكتبي"
+        },
+        {
+          "purpose": "شيفرة فحص البرامج المترجمة (native)؛ يعتمد التحليل على Hopper أو Ghidra أو IDA أو Kuna إذا كانت مثبتة",
+          "example": "استخراج شيفرة شبه برمجية واستدعاءات الدوال من الملف المترجم لبرنامج ما"
+        },
+        {
+          "purpose": "skill يشرح للوكيل كيف يفحص بـ REA: أهداف native وElectron/JavaScript والحزم والمتصفح",
+          "example": "تتبّع أثر ميزة داخل تطبيق مبني على Electron"
+        },
+        {
+          "purpose": "إعدادات ربط REA بالوكيل كخادم MCP",
+          "example": "استدعاء أدوات REA من داخل Claude Code أو Cursor"
+        },
+        {
+          "purpose": "جدول الأهداف التي يمكن فحصها والأدوات اللازمة: ملفات native وبرامج Go وشيفرة GPU وملفات نماذج GGUF/safetensors وبيانات Unity…",
+          "example": "الاطلاع على معلومات طبقات ملف نموذج GGUF"
+        },
+        {
+          "purpose": "أمثلة فحص حقيقية: حساب الصوت في DX-Ball وجسر الحافظة في Notion وحساب الرصاص في لعبة DOS قديمة",
+          "example": "التعرف على ما تكشفه الأداة من خلال أمثلة فعلية"
+        },
+        {
+          "purpose": "قسم بناء بيئة تعلّم معزَّز (RL) لتدريب الوكلاء انطلاقًا من التطبيقات المفحوصة",
+          "example": "تجهيز نسخة من تطبيق ويب يستطيع الوكلاء التجربة عليها"
+        }
+      ]
+    }
+  }
+}

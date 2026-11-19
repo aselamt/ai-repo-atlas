@@ -1,0 +1,244 @@
+{
+  "repo": "deepseek-ai/deepseek-harness",
+  "category": "agents",
+  "parts": [
+    "README › Run",
+    "README › Developer preview",
+    "SAFETY.md",
+    "packages",
+    "office / office-docx / office-pptx / office-xlsx",
+    "apps",
+    "docs",
+    "benchmarks / BENCHMARK.md"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "DeepSeek'in açık kaynak ajan çalışma ortamı; her özelliği bir eklenti olarak eklenir ve tarayıcıdan kullanılır",
+      "when": "Eklentilerle genişletebileceğin bir yapay zekâ ajanını kendi bilgisayarında denemek istediğinde",
+      "contents": [
+        {
+          "purpose": "npm ile ya da kaynaktan çalıştırma; komut web arayüzünü 127.0.0.1:3080 adresinde açar",
+          "example": "npx @deepseek-ai/dsh web"
+        },
+        {
+          "purpose": "Proje geliştirici önizlemesinde; uyumluluğu bozan değişiklikler gelebileceği uyarısı",
+          "example": "Önemli bir işte kullanmadan önce değişiklikleri takip etmek"
+        },
+        {
+          "purpose": "Çalıştırmadan önce okunması istenen güvenlik notu",
+          "example": "Ajanın bilgisayarında neler yapabileceğini önceden bilmek"
+        },
+        {
+          "purpose": "Ajanın eklenti olarak ayrılmış paketleri",
+          "example": "İhtiyacın olan bir özelliğin hangi pakette olduğunu bulmak"
+        },
+        {
+          "purpose": "Word, PowerPoint ve Excel dosyası oluşturma, okuma ve düzenleme skill'leri",
+          "example": "Ajana bir Excel tablosunu formülleriyle birlikte düzenletmek"
+        },
+        {
+          "purpose": "Web arayüzü ve masaüstü gibi uygulamalar",
+          "example": "Ajanı tarayıcı yerine masaüstü uygulamasından kullanmak"
+        },
+        {
+          "purpose": "Web arayüzü kılavuzu, geliştirme rehberi ve mimari belgeleri",
+          "example": "Kendi eklentini yazmadan önce yapıyı anlamak"
+        },
+        {
+          "purpose": "Performans ölçüm testleri ve sonuçları",
+          "example": "Ajanın hızını ve başarısını ölçmek"
+        }
+      ]
+    },
+    "en": {
+      "what": "DeepSeek's open-source agent runtime; every feature is added as a plugin and you use it from the browser",
+      "when": "You want to try an AI agent you can extend with plugins on your own computer",
+      "contents": [
+        {
+          "purpose": "Run it with npm or from source; the command opens the web interface at 127.0.0.1:3080",
+          "example": "npx @deepseek-ai/dsh web"
+        },
+        {
+          "purpose": "The project is in developer preview, with a warning that breaking changes may come",
+          "example": "Keeping an eye on changes before relying on it for something important"
+        },
+        {
+          "purpose": "A security note you're asked to read before running it",
+          "example": "Knowing in advance what the agent can do on your computer"
+        },
+        {
+          "purpose": "The agent's packages, split out as plugins",
+          "example": "Finding which package holds a feature you need"
+        },
+        {
+          "purpose": "Skills for creating, reading and editing Word, PowerPoint and Excel files",
+          "example": "Having the agent edit an Excel sheet along with its formulas"
+        },
+        {
+          "purpose": "Apps such as the web interface and the desktop app",
+          "example": "Using the agent from the desktop app instead of the browser"
+        },
+        {
+          "purpose": "The web interface guide, development guide and architecture docs",
+          "example": "Understanding the structure before writing your own plugin"
+        },
+        {
+          "purpose": "Performance benchmark tests and their results",
+          "example": "Measuring the agent's speed and success rate"
+        }
+      ]
+    },
+    "de": {
+      "what": "Quelloffene Agenten-Laufzeitumgebung von DeepSeek; jede Funktion kommt als Plugin hinzu und wird im Browser bedient",
+      "when": "Wenn du auf deinem eigenen Rechner einen KI-Agenten ausprobieren willst, den du mit Plugins erweitern kannst",
+      "contents": [
+        {
+          "purpose": "Start über npm oder aus dem Quellcode; der Befehl öffnet die Weboberfläche unter 127.0.0.1:3080",
+          "example": "npx @deepseek-ai/dsh web"
+        },
+        {
+          "purpose": "Das Projekt ist eine Entwicklervorschau; Änderungen können die Kompatibilität brechen",
+          "example": "Änderungen verfolgen, bevor du es für etwas Wichtiges einsetzt"
+        },
+        {
+          "purpose": "Sicherheitshinweis, den man vor dem Start lesen soll",
+          "example": "Vorher wissen, was der Agent auf deinem Rechner tun kann"
+        },
+        {
+          "purpose": "Pakete des Agenten, die als Plugins ausgelagert sind",
+          "example": "Herausfinden, in welchem Paket eine benötigte Funktion steckt"
+        },
+        {
+          "purpose": "Skills zum Erstellen, Lesen und Bearbeiten von Word-, PowerPoint- und Excel-Dateien",
+          "example": "Den Agenten eine Excel-Tabelle samt Formeln bearbeiten lassen"
+        },
+        {
+          "purpose": "Anwendungen wie die Weboberfläche und eine Desktop-App",
+          "example": "Den Agenten über die Desktop-App statt im Browser nutzen"
+        },
+        {
+          "purpose": "Handbuch zur Weboberfläche, Entwicklungsleitfaden und Architekturdokumente",
+          "example": "Den Aufbau verstehen, bevor du ein eigenes Plugin schreibst"
+        },
+        {
+          "purpose": "Leistungstests und ihre Ergebnisse",
+          "example": "Tempo und Erfolgsquote des Agenten messen"
+        }
+      ]
+    },
+    "es": {
+      "what": "Entorno de trabajo de agentes de código abierto de DeepSeek; cada función se añade como extensión y se usa desde el navegador",
+      "when": "Cuando quieres probar en tu ordenador un agente de IA que puedas ampliar con extensiones",
+      "contents": [
+        {
+          "purpose": "Ejecución con npm o desde el código fuente; el comando abre la interfaz web en 127.0.0.1:3080",
+          "example": "npx @deepseek-ai/dsh web"
+        },
+        {
+          "purpose": "El proyecto está en versión preliminar para desarrolladores; avisa de que pueden llegar cambios que rompan la compatibilidad",
+          "example": "Seguir los cambios antes de usarlo en algo importante"
+        },
+        {
+          "purpose": "Nota de seguridad que se pide leer antes de ejecutarlo",
+          "example": "Saber de antemano qué puede hacer el agente en tu ordenador"
+        },
+        {
+          "purpose": "Paquetes del agente separados como extensiones",
+          "example": "Encontrar en qué paquete está la función que necesitas"
+        },
+        {
+          "purpose": "Skills para crear, leer y editar archivos de Word, PowerPoint y Excel",
+          "example": "Hacer que el agente edite una hoja de Excel con sus fórmulas"
+        },
+        {
+          "purpose": "Aplicaciones como la interfaz web y la de escritorio",
+          "example": "Usar el agente desde la aplicación de escritorio en lugar del navegador"
+        },
+        {
+          "purpose": "Guía de la interfaz web, guía de desarrollo y documentos de arquitectura",
+          "example": "Entender la estructura antes de escribir tu propia extensión"
+        },
+        {
+          "purpose": "Pruebas y resultados de medición de rendimiento",
+          "example": "Medir la velocidad y el éxito del agente"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Environnement d'agent open source de DeepSeek ; chaque fonctionnalité s'ajoute comme extension et on l'utilise depuis le navigateur",
+      "when": "Quand tu veux essayer sur ton ordinateur un agent IA que tu peux étendre avec des extensions",
+      "contents": [
+        {
+          "purpose": "Lancement via npm ou depuis les sources ; la commande ouvre l'interface web à l'adresse 127.0.0.1:3080",
+          "example": "npx @deepseek-ai/dsh web"
+        },
+        {
+          "purpose": "Le projet est en préversion développeur ; avertissement : des changements peuvent casser la compatibilité",
+          "example": "Suivre les changements avant de l'utiliser pour un travail important"
+        },
+        {
+          "purpose": "Note de sécurité à lire avant de lancer",
+          "example": "Savoir à l'avance ce que l'agent peut faire sur ton ordinateur"
+        },
+        {
+          "purpose": "Paquets de l'agent séparés sous forme d'extensions",
+          "example": "Trouver dans quel paquet se trouve une fonctionnalité dont tu as besoin"
+        },
+        {
+          "purpose": "Skills pour créer, lire et modifier des fichiers Word, PowerPoint et Excel",
+          "example": "Faire modifier par l'agent un tableau Excel avec ses formules"
+        },
+        {
+          "purpose": "Applications comme l'interface web et le bureau",
+          "example": "Utiliser l'agent depuis l'application de bureau plutôt que le navigateur"
+        },
+        {
+          "purpose": "Guide de l'interface web, guide de développement et documents d'architecture",
+          "example": "Comprendre la structure avant d'écrire ta propre extension"
+        },
+        {
+          "purpose": "Tests de performance et leurs résultats",
+          "example": "Mesurer la vitesse et la réussite de l'agent"
+        }
+      ]
+    },
+    "ar": {
+      "what": "بيئة تشغيل وكلاء مفتوحة المصدر من DeepSeek، تُضاف كل ميزة فيها كإضافة وتُستخدم من المتصفح",
+      "when": "عندما تريد تجربة وكيل ذكاء اصطناعي قابل للتوسيع بالإضافات على حاسوبك",
+      "contents": [
+        {
+          "purpose": "التشغيل عبر npm أو من المصدر؛ يفتح الأمر واجهة الويب على العنوان 127.0.0.1:3080",
+          "example": "npx @deepseek-ai/dsh web"
+        },
+        {
+          "purpose": "المشروع في مرحلة معاينة للمطورين؛ تحذير من احتمال تغييرات تكسر التوافق",
+          "example": "متابعة التغييرات قبل استخدامه في عمل مهم"
+        },
+        {
+          "purpose": "ملاحظة أمان يُطلب قراءتها قبل التشغيل",
+          "example": "معرفة ما يستطيع الوكيل فعله على حاسوبك مسبقًا"
+        },
+        {
+          "purpose": "الحزم المفصولة كإضافات للوكيل",
+          "example": "معرفة أي حزمة تحوي الميزة التي تحتاجها"
+        },
+        {
+          "purpose": "skills لإنشاء ملفات Word وPowerPoint وExcel وقراءتها وتعديلها",
+          "example": "أن تطلب من الوكيل تعديل جدول Excel مع صيغه"
+        },
+        {
+          "purpose": "تطبيقات مثل واجهة الويب وتطبيق سطح المكتب",
+          "example": "استخدام الوكيل من تطبيق سطح المكتب بدل المتصفح"
+        },
+        {
+          "purpose": "دليل واجهة الويب ودليل التطوير ووثائق البنية",
+          "example": "فهم البنية قبل كتابة إضافتك الخاصة"
+        },
+        {
+          "purpose": "اختبارات قياس الأداء ونتائجها",
+          "example": "قياس سرعة الوكيل ونجاحه"
+        }
+      ]
+    }
+  }
+}

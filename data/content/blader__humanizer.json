@@ -1,0 +1,194 @@
+{
+  "repo": "blader/humanizer",
+  "category": "skills",
+  "parts": [
+    "SKILL.md",
+    "README › Installation",
+    ".claude-plugin",
+    "README › The five strongest tells",
+    "README › The 26 patterns",
+    "README › Match your voice"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Metindeki yapay zekâ yazısı izlerini silip anlamı değiştirmeden insan yazmış gibi yeniden yazan ajan skill'i",
+      "when": "Yapay zekâyla yazdığın bir duyurunun ya da yazının yapay ve abartılı durmasını istemediğinde; yapay zekâ dedektörlerini atlatmak için tasarlanmamıştır.",
+      "contents": [
+        {
+          "purpose": "Skill'in kendisi: 26 yapay zekâ yazısı kalıbını tanıyıp düzelten talimatlar",
+          "example": "`/humanizer` yazıp metni yapıştırmak"
+        },
+        {
+          "purpose": "Claude Code, Codex, pi, Claude.ai ve diğer ajanlara kurulum",
+          "example": "`npx skills add blader/humanizer --global --agent codex`"
+        },
+        {
+          "purpose": "Claude Code eklentisi olarak kurulum tanımı",
+          "example": "`/plugin marketplace add blader/humanizer` ardından `/plugin install humanizer@humanizer`"
+        },
+        {
+          "purpose": "En güçlü beş yapay zekâ izi (ör. 'X değil, Y' kalıbı, tek satırlık kapanışlar)",
+          "example": "'Bir düşünün!' gibi kapanış cümlelerini metinden ayıklamak"
+        },
+        {
+          "purpose": "Altı gruba ayrılmış 26 kalıbın tamamı",
+          "example": "Kural gereği konmuş gereksiz madde işaretlerini düz yazıya çevirtmek"
+        },
+        {
+          "purpose": "Metni kendi üslubuna uydurma",
+          "example": "Önceki bir yazını örnek verip yeni metni o tonda yeniden yazdırmak"
+        }
+      ]
+    },
+    "en": {
+      "what": "Agent skill that removes AI-writing traces from text and rewrites it to sound human-written without changing the meaning",
+      "when": "When you do not want an announcement or text you wrote with AI to sound artificial and overblown; it is not designed to get past AI detectors.",
+      "contents": [
+        {
+          "purpose": "The skill itself: instructions that recognize and fix 26 AI-writing patterns",
+          "example": "Type `/humanizer` and paste the text"
+        },
+        {
+          "purpose": "Installation for Claude Code, Codex, pi, Claude.ai and other agents",
+          "example": "`npx skills add blader/humanizer --global --agent codex`"
+        },
+        {
+          "purpose": "The definition for installing it as a Claude Code plugin",
+          "example": "`/plugin marketplace add blader/humanizer`, then `/plugin install humanizer@humanizer`"
+        },
+        {
+          "purpose": "The five strongest AI tells (for example the 'not X, but Y' pattern, one-line closers)",
+          "example": "Strip closing lines like 'Just think about it!' out of the text"
+        },
+        {
+          "purpose": "All 26 patterns, split into six groups",
+          "example": "Have needless bullet points added by habit turned back into plain prose"
+        },
+        {
+          "purpose": "Adapting the text to your own style",
+          "example": "Give an earlier piece of your writing as an example and have the new text rewritten in that tone"
+        }
+      ]
+    },
+    "de": {
+      "what": "Agent-Skill, der Spuren von KI-Schreibstil aus Texten entfernt und sie ohne Bedeutungsänderung so umschreibt, als hätte ein Mensch sie geschrieben",
+      "when": "Wenn eine mit KI geschriebene Ankündigung oder ein Text nicht künstlich und übertrieben klingen soll; er ist nicht dafür gedacht, KI-Detektoren zu umgehen.",
+      "contents": [
+        {
+          "purpose": "Der Skill selbst: Anweisungen, die 26 KI-Schreibmuster erkennen und korrigieren",
+          "example": "`/humanizer` eingeben und den Text einfügen"
+        },
+        {
+          "purpose": "Installation für Claude Code, Codex, pi, Claude.ai und andere Agenten",
+          "example": "`npx skills add blader/humanizer --global --agent codex`"
+        },
+        {
+          "purpose": "Installationsdefinition als Claude-Code-Plugin",
+          "example": "`/plugin marketplace add blader/humanizer`, danach `/plugin install humanizer@humanizer`"
+        },
+        {
+          "purpose": "Die fünf stärksten KI-Spuren (z. B. das Muster „nicht X, sondern Y“, einzeilige Schlusssätze)",
+          "example": "Schlusssätze wie „Stell dir das nur vor!“ aus dem Text entfernen"
+        },
+        {
+          "purpose": "Alle 26 Muster, in sechs Gruppen eingeteilt",
+          "example": "Unnötige, nur der Form halber gesetzte Aufzählungspunkte in Fließtext umwandeln lassen"
+        },
+        {
+          "purpose": "Den Text an den eigenen Stil anpassen",
+          "example": "Einen früheren eigenen Text als Beispiel angeben und den neuen Text in diesem Ton umschreiben lassen"
+        }
+      ]
+    },
+    "es": {
+      "what": "Skill de agente que elimina los rastros de escritura de IA de un texto y lo reescribe como si lo hubiera escrito una persona, sin cambiar el significado",
+      "when": "Cuando no quieras que un anuncio o un texto escrito con IA suene artificial y exagerado; no está pensado para burlar detectores de IA.",
+      "contents": [
+        {
+          "purpose": "La skill en sí: instrucciones que reconocen y corrigen 26 patrones de escritura de IA",
+          "example": "Escribir `/humanizer` y pegar el texto"
+        },
+        {
+          "purpose": "Instalación en Claude Code, Codex, pi, Claude.ai y otros agentes",
+          "example": "`npx skills add blader/humanizer --global --agent codex`"
+        },
+        {
+          "purpose": "Definición para instalarla como plugin de Claude Code",
+          "example": "`/plugin marketplace add blader/humanizer` y después `/plugin install humanizer@humanizer`"
+        },
+        {
+          "purpose": "Los cinco rastros de IA más marcados (por ejemplo, el patrón «no es X, sino Y» y los cierres de una sola línea)",
+          "example": "Quitar del texto frases de cierre como «¡Piénsalo!»"
+        },
+        {
+          "purpose": "Los 26 patrones completos, agrupados en seis categorías",
+          "example": "Hacer que las viñetas innecesarias, puestas solo por costumbre, pasen a texto corrido"
+        },
+        {
+          "purpose": "Adaptar el texto a tu propio estilo",
+          "example": "Darle un texto tuyo anterior como ejemplo y pedir que reescriba el texto nuevo con ese tono"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Skill d'agent qui efface les traces d'écriture d'IA d'un texte et le réécrit comme s'il avait été écrit par un humain, sans en changer le sens",
+      "when": "Quand tu ne veux pas qu'une annonce ou un texte écrit avec l'IA paraisse artificiel et exagéré ; il n'est pas conçu pour contourner les détecteurs d'IA.",
+      "contents": [
+        {
+          "purpose": "Le skill lui-même : instructions qui repèrent et corrigent 26 schémas typiques de l'écriture d'IA",
+          "example": "Taper `/humanizer` et coller le texte"
+        },
+        {
+          "purpose": "Installation sur Claude Code, Codex, pi, Claude.ai et d'autres agents",
+          "example": "`npx skills add blader/humanizer --global --agent codex`"
+        },
+        {
+          "purpose": "Définition de l'installation comme plugin Claude Code",
+          "example": "`/plugin marketplace add blader/humanizer` puis `/plugin install humanizer@humanizer`"
+        },
+        {
+          "purpose": "Les cinq traces d'IA les plus marquées (par ex. la tournure « pas X, mais Y », les chutes d'une seule ligne)",
+          "example": "Retirer du texte les phrases de conclusion du genre « Imaginez un peu ! »"
+        },
+        {
+          "purpose": "Les 26 schémas au complet, répartis en six groupes",
+          "example": "Faire transformer en prose simple les puces inutiles mises par réflexe"
+        },
+        {
+          "purpose": "Adapter le texte à ton propre style",
+          "example": "Donner un de tes anciens textes en exemple et faire réécrire le nouveau dans ce ton"
+        }
+      ]
+    },
+    "ar": {
+      "what": "skill للوكلاء يزيل آثار الكتابة الآلية من النص ويعيد صياغته كأن كاتبًا بشريًا كتبه دون تغيير المعنى",
+      "when": "عندما لا تريد أن يبدو إعلان أو نص كتبته بالذكاء الاصطناعي مصطنعًا ومبالغًا فيه؛ وهو غير مصمم لخداع كواشف الذكاء الاصطناعي.",
+      "contents": [
+        {
+          "purpose": "الـ skill نفسه: تعليمات تتعرف على 26 نمطًا من أنماط الكتابة الآلية وتصحّحها",
+          "example": "كتابة `/humanizer` ولصق النص"
+        },
+        {
+          "purpose": "التثبيت في Claude Code وCodex وpi وClaude.ai وغيرها من الوكلاء",
+          "example": "`npx skills add blader/humanizer --global --agent codex`"
+        },
+        {
+          "purpose": "تعريف التثبيت كإضافة لـ Claude Code",
+          "example": "`/plugin marketplace add blader/humanizer` ثم `/plugin install humanizer@humanizer`"
+        },
+        {
+          "purpose": "أقوى خمس علامات للكتابة الآلية (مثل نمط «ليس X بل Y» والخواتيم من سطر واحد)",
+          "example": "حذف جمل ختامية مثل «تخيّل ذلك!» من النص"
+        },
+        {
+          "purpose": "الأنماط الـ 26 كلها مقسمة إلى ست مجموعات",
+          "example": "تحويل النقاط الزائدة الموضوعة بحكم العادة إلى نص متصل"
+        },
+        {
+          "purpose": "مواءمة النص مع أسلوبك الخاص",
+          "example": "إعطاء نص سابق لك مثالًا ليُعاد كتابة النص الجديد بنبرته"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "repo": "Graphify-Labs/graphify",
+  "category": "rag",
+  "parts": [
+    "graphify",
+    "README › Install",
+    "README › What it does",
+    "README › What's in the report",
+    "README › See it in action",
+    "BENCHMARKS.md",
+    "ARCHITECTURE.md"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Kod tabanını, belgeleri, SQL şemalarını ve PDF'leri ajanların sorgulayabildiği bir bilgi grafiğine çeviren araç ve /graphify skill'i",
+      "when": "Büyük bir projede neyin neye bağlı olduğunu dosyaları tek tek aratmadan ajana sordurmak istediğinde",
+      "contents": [
+        {
+          "purpose": "Ana araç: kodu yerelde tree-sitter ile ayrıştırıp grafiğe çevirir, sorgu komutlarını sunar",
+          "example": "graphify explain \"APIRouter\" ile bir kavramın bağlantılarını görmek"
+        },
+        {
+          "purpose": "Kurulum ve skill'i ajana kaydetme",
+          "example": "uv tool install graphifyy, ardından graphify install"
+        },
+        {
+          "purpose": "Sunduğu özellikler: en çok bağlantılı kavramlar, alt sistemler, dosyalar arası bağlar, belge ve PDF desteği",
+          "example": "Projenin hangi parçalarının merkezde olduğunu görmek"
+        },
+        {
+          "purpose": "Oluşan çıktılar: tıklanabilir graph.html, özet GRAPH_REPORT.md ve tam graph.json",
+          "example": "graph.html dosyasını tarayıcıda açıp proje haritasında gezinmek"
+        },
+        {
+          "purpose": "Gerçek bir kod tabanında örnek sorgu çıktıları",
+          "example": "graphify path A B ile iki parça arasındaki yolu izlemek"
+        },
+        {
+          "purpose": "Doğruluk ve maliyet ölçümleri",
+          "example": "Başka bellek ve arama yöntemleriyle karşılaştırmak"
+        },
+        {
+          "purpose": "Aracın iç yapısının açıklaması",
+          "example": "Aracı kendi ihtiyacına uyarlamadan önce nasıl çalıştığını anlamak"
+        }
+      ]
+    },
+    "en": {
+      "what": "A tool and /graphify skill that turn a codebase, documents, SQL schemas and PDFs into a knowledge graph agents can query",
+      "when": "You want to ask an agent what depends on what in a big project, without making it search file by file",
+      "contents": [
+        {
+          "purpose": "The main tool: parses code locally with tree-sitter, turns it into a graph and provides query commands",
+          "example": "Seeing a concept's connections with graphify explain \"APIRouter\""
+        },
+        {
+          "purpose": "Installing it and registering the skill with your agent",
+          "example": "uv tool install graphifyy, then graphify install"
+        },
+        {
+          "purpose": "What it offers: the most connected concepts, subsystems, links between files, and support for documents and PDFs",
+          "example": "Seeing which parts of the project sit at the center"
+        },
+        {
+          "purpose": "The outputs it produces: a clickable graph.html, a summary GRAPH_REPORT.md and the full graph.json",
+          "example": "Opening graph.html in the browser and moving around the project map"
+        },
+        {
+          "purpose": "Sample query outputs on a real codebase",
+          "example": "Tracing the path between two parts with graphify path A B"
+        },
+        {
+          "purpose": "Accuracy and cost measurements",
+          "example": "Comparing it with other memory and search methods"
+        },
+        {
+          "purpose": "An explanation of the tool's internals",
+          "example": "Understanding how it works before adapting it to your needs"
+        }
+      ]
+    },
+    "de": {
+      "what": "Tool und /graphify-Skill, die eine Codebasis, Dokumente, SQL-Schemas und PDFs in einen Wissensgraphen verwandeln, den Agenten abfragen können",
+      "when": "Wenn du in einem großen Projekt den Agenten fragen willst, was womit zusammenhängt, statt Dateien einzeln durchsuchen zu lassen",
+      "contents": [
+        {
+          "purpose": "Hauptwerkzeug: zerlegt Code lokal mit tree-sitter, wandelt ihn in einen Graphen um und bietet Abfragebefehle",
+          "example": "Mit graphify explain \"APIRouter\" die Verbindungen eines Begriffs ansehen"
+        },
+        {
+          "purpose": "Installation und Registrierung des Skills beim Agenten",
+          "example": "uv tool install graphifyy, danach graphify install"
+        },
+        {
+          "purpose": "Angebotene Funktionen: am stärksten vernetzte Begriffe, Teilsysteme, dateiübergreifende Verbindungen, Unterstützung für Dokumente und PDFs",
+          "example": "Sehen, welche Teile des Projekts im Zentrum stehen"
+        },
+        {
+          "purpose": "Erzeugte Ergebnisse: anklickbare graph.html, Zusammenfassung GRAPH_REPORT.md und vollständige graph.json",
+          "example": "Die Datei graph.html im Browser öffnen und durch die Projektkarte navigieren"
+        },
+        {
+          "purpose": "Beispielabfragen mit Ausgaben an einer echten Codebasis",
+          "example": "Mit graphify path A B den Weg zwischen zwei Teilen verfolgen"
+        },
+        {
+          "purpose": "Messungen zu Genauigkeit und Kosten",
+          "example": "Mit anderen Gedächtnis- und Suchmethoden vergleichen"
+        },
+        {
+          "purpose": "Erklärung des inneren Aufbaus des Tools",
+          "example": "Verstehen, wie es funktioniert, bevor du es an deine Bedürfnisse anpasst"
+        }
+      ]
+    },
+    "es": {
+      "what": "Herramienta y skill /graphify que convierte una base de código, documentos, esquemas SQL y PDF en un grafo de conocimiento que los agentes pueden consultar",
+      "when": "Cuando quieres preguntarle al agente qué depende de qué en un proyecto grande, sin hacerle buscar archivo por archivo",
+      "contents": [
+        {
+          "purpose": "Herramienta principal: analiza el código en local con tree-sitter, lo convierte en grafo y ofrece los comandos de consulta",
+          "example": "Ver las conexiones de un concepto con graphify explain \"APIRouter\""
+        },
+        {
+          "purpose": "Instalación y registro del skill en el agente",
+          "example": "uv tool install graphifyy y luego graphify install"
+        },
+        {
+          "purpose": "Funciones que ofrece: conceptos más conectados, subsistemas, vínculos entre archivos, soporte de documentos y PDF",
+          "example": "Ver qué partes del proyecto son las centrales"
+        },
+        {
+          "purpose": "Salidas que genera: graph.html con clics, el resumen GRAPH_REPORT.md y el graph.json completo",
+          "example": "Abrir graph.html en el navegador y recorrer el mapa del proyecto"
+        },
+        {
+          "purpose": "Ejemplos de consultas y sus resultados en una base de código real",
+          "example": "Seguir con graphify path A B el camino entre dos piezas"
+        },
+        {
+          "purpose": "Mediciones de precisión y de coste",
+          "example": "Compararlo con otros métodos de memoria y búsqueda"
+        },
+        {
+          "purpose": "Explicación de la estructura interna de la herramienta",
+          "example": "Entender cómo funciona antes de adaptarla a tus necesidades"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Outil et skill /graphify qui transforme une base de code, des documents, des schémas SQL et des PDF en graphe de connaissances que les agents peuvent interroger",
+      "when": "Quand tu veux demander à l'agent ce qui dépend de quoi dans un gros projet, sans lui faire chercher les fichiers un par un",
+      "contents": [
+        {
+          "purpose": "Outil principal : analyse le code en local avec tree-sitter, le convertit en graphe et fournit les commandes de requête",
+          "example": "Voir les liens d'un concept avec graphify explain \"APIRouter\""
+        },
+        {
+          "purpose": "Installation et enregistrement du skill auprès de l'agent",
+          "example": "uv tool install graphifyy, puis graphify install"
+        },
+        {
+          "purpose": "Fonctions proposées : concepts les plus connectés, sous-systèmes, liens entre fichiers, prise en charge des documents et des PDF",
+          "example": "Voir quelles parties du projet sont au centre"
+        },
+        {
+          "purpose": "Fichiers produits : graph.html cliquable, résumé GRAPH_REPORT.md et graph.json complet",
+          "example": "Ouvrir graph.html dans le navigateur et se promener sur la carte du projet"
+        },
+        {
+          "purpose": "Exemples de résultats de requêtes sur une vraie base de code",
+          "example": "Suivre le chemin entre deux éléments avec graphify path A B"
+        },
+        {
+          "purpose": "Mesures de précision et de coût",
+          "example": "Comparer avec d'autres méthodes de mémoire et de recherche"
+        },
+        {
+          "purpose": "Explication de la structure interne de l'outil",
+          "example": "Comprendre comment il fonctionne avant de l'adapter à tes besoins"
+        }
+      ]
+    },
+    "ar": {
+      "what": "أداة وskill باسم /graphify تحوّل قاعدة الشيفرة والمستندات ومخططات SQL وملفات PDF إلى رسم معرفة يستطيع الوكلاء الاستعلام عنه",
+      "when": "عندما تريد أن تسأل الوكيل عمّا يرتبط بماذا في مشروع كبير دون البحث في الملفات واحدًا واحدًا",
+      "contents": [
+        {
+          "purpose": "الأداة الرئيسية: تحلّل الشيفرة محليًا بـ tree-sitter وتحوّلها إلى رسم وتوفّر أوامر الاستعلام",
+          "example": "رؤية روابط مفهوم ما بالأمر graphify explain \"APIRouter\""
+        },
+        {
+          "purpose": "التثبيت وتسجيل الـ skill في الوكيل",
+          "example": "uv tool install graphifyy ثم graphify install"
+        },
+        {
+          "purpose": "الميزات: أكثر المفاهيم ارتباطًا والأنظمة الفرعية والروابط بين الملفات ودعم المستندات وPDF",
+          "example": "معرفة أي أجزاء المشروع في مركزه"
+        },
+        {
+          "purpose": "المخرجات: graph.html القابل للنقر وملخص GRAPH_REPORT.md وgraph.json الكامل",
+          "example": "فتح graph.html في المتصفح والتنقل في خريطة المشروع"
+        },
+        {
+          "purpose": "أمثلة مخرجات استعلام على قاعدة شيفرة حقيقية",
+          "example": "تتبّع الطريق بين جزأين بالأمر graphify path A B"
+        },
+        {
+          "purpose": "قياسات الدقة والتكلفة",
+          "example": "المقارنة بطرق الذاكرة والبحث الأخرى"
+        },
+        {
+          "purpose": "شرح البنية الداخلية للأداة",
+          "example": "فهم طريقة عملها قبل تكييفها مع حاجتك"
+        }
+      ]
+    }
+  }
+}

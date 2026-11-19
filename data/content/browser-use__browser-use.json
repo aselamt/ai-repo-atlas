@@ -1,0 +1,219 @@
+{
+  "repo": "browser-use/browser-use",
+  "category": "agents",
+  "parts": [
+    "browser_use",
+    "README › Path 1: Fully Hosted Cloud",
+    "README › Path 2: CLI",
+    "README › Path 3: Python Library",
+    "skills",
+    "examples",
+    "docker"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Yapay zekâ ajanlarına web tarayıcısını insan gibi kullandıran açık kaynak Python kütüphanesi ve komut satırı aracı",
+      "when": "Bir ajana sitede gezinme, form doldurma ya da sayfadan bilgi toplama gibi işler yaptırmak istediğinde",
+      "contents": [
+        {
+          "purpose": "Python kütüphanesi: ajan ve tarayıcı kontrolü",
+          "example": "Agent('...').run_sync() ile ajana bir siteden bilgi buldurmak"
+        },
+        {
+          "purpose": "Barındırılan bulut ajanı ve tarayıcılar",
+          "example": "Çok sayıda tarayıcı görevini bulutta çalıştırmak"
+        },
+        {
+          "purpose": "Kodlama ajanına kurulan komut satırı aracı ve skill",
+          "example": "browser-use skill install ile Claude Code'a tarayıcı yeteneği eklemek"
+        },
+        {
+          "purpose": "Ajanı kendi Python kodundan çalıştırma",
+          "example": "uv add 'browser-use==1.0.6' ile projeye eklemek"
+        },
+        {
+          "purpose": "Ajanlar için skill'ler: tarayıcı kullanımı, bulut, test (QA), uzak tarayıcı",
+          "example": "qa skill'iyle bir web uygulamasını tarayıcıda test ettirmek"
+        },
+        {
+          "purpose": "Örnek görev betikleri",
+          "example": "Hazır bir örnekle ilk görevi çalıştırmak"
+        },
+        {
+          "purpose": "Docker ile çalıştırma dosyaları",
+          "example": "Ajanı bir sunucuda çalıştırmak"
+        }
+      ]
+    },
+    "en": {
+      "what": "An open-source Python library and command-line tool that lets AI agents use a web browser like a person",
+      "when": "You want an agent to browse a site, fill in forms or collect information from a page",
+      "contents": [
+        {
+          "purpose": "The Python library: the agent and browser control",
+          "example": "Having the agent find information on a site with Agent('...').run_sync()"
+        },
+        {
+          "purpose": "A hosted cloud agent and browsers",
+          "example": "Running lots of browser tasks in the cloud"
+        },
+        {
+          "purpose": "A command-line tool and skill installed into a coding agent",
+          "example": "Adding browser ability to Claude Code with browser-use skill install"
+        },
+        {
+          "purpose": "Running the agent from your own Python code",
+          "example": "Adding it to a project with uv add 'browser-use==1.0.6'"
+        },
+        {
+          "purpose": "Skills for agents: browser use, cloud, testing (QA), remote browser",
+          "example": "Having it test a web app in the browser with the qa skill"
+        },
+        {
+          "purpose": "Example task scripts",
+          "example": "Running your first task from a ready-made example"
+        },
+        {
+          "purpose": "Files for running it with Docker",
+          "example": "Running the agent on a server"
+        }
+      ]
+    },
+    "de": {
+      "what": "Quelloffene Python-Bibliothek und Kommandozeilentool, mit denen KI-Agenten den Webbrowser wie ein Mensch bedienen",
+      "when": "Wenn ein Agent auf einer Website navigieren, Formulare ausfüllen oder Informationen von einer Seite sammeln soll",
+      "contents": [
+        {
+          "purpose": "Python-Bibliothek: Agent und Browsersteuerung",
+          "example": "Mit Agent('...').run_sync() den Agenten Informationen auf einer Website finden lassen"
+        },
+        {
+          "purpose": "Gehosteter Cloud-Agent und Browser",
+          "example": "Viele Browseraufgaben in der Cloud ausführen"
+        },
+        {
+          "purpose": "Kommandozeilentool und Skill, die in einem Coding-Agenten installiert werden",
+          "example": "Mit browser-use skill install Claude Code die Fähigkeit geben, einen Browser zu bedienen"
+        },
+        {
+          "purpose": "Den Agenten aus dem eigenen Python-Code ausführen",
+          "example": "Mit uv add 'browser-use==1.0.6' zum Projekt hinzufügen"
+        },
+        {
+          "purpose": "Skills für Agenten: Browsernutzung, Cloud, Tests (QA), Remote-Browser",
+          "example": "Mit dem Skill qa eine Web-Anwendung im Browser testen lassen"
+        },
+        {
+          "purpose": "Beispielskripte für Aufgaben",
+          "example": "Mit einem fertigen Beispiel die erste Aufgabe ausführen"
+        },
+        {
+          "purpose": "Dateien zum Ausführen mit Docker",
+          "example": "Den Agenten auf einem Server betreiben"
+        }
+      ]
+    },
+    "es": {
+      "what": "Biblioteca de Python de código abierto y herramienta de línea de comandos que hace que los agentes de IA usen el navegador web como una persona",
+      "when": "Cuando quieres que un agente navegue por un sitio, rellene formularios o recopile información de una página",
+      "contents": [
+        {
+          "purpose": "Biblioteca de Python: agente y control del navegador",
+          "example": "Hacer que el agente busque información en un sitio con Agent('...').run_sync()"
+        },
+        {
+          "purpose": "Agente y navegadores alojados en la nube",
+          "example": "Ejecutar en la nube muchas tareas de navegador"
+        },
+        {
+          "purpose": "Herramienta de línea de comandos y skill que se instalan en el agente de programación",
+          "example": "Dar capacidad de navegador a Claude Code con browser-use skill install"
+        },
+        {
+          "purpose": "Ejecutar el agente desde tu propio código de Python",
+          "example": "Añadirlo al proyecto con uv add 'browser-use==1.0.6'"
+        },
+        {
+          "purpose": "Skills para agentes: uso del navegador, nube, pruebas (QA), navegador remoto",
+          "example": "Hacer que el skill qa pruebe una aplicación web en el navegador"
+        },
+        {
+          "purpose": "Scripts de tareas de ejemplo",
+          "example": "Ejecutar la primera tarea con un ejemplo ya hecho"
+        },
+        {
+          "purpose": "Archivos para ejecutar con Docker",
+          "example": "Ejecutar el agente en un servidor"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Bibliothèque Python open source et outil en ligne de commande qui permettent aux agents IA d'utiliser un navigateur web comme un humain",
+      "when": "Quand tu veux qu'un agent navigue sur un site, remplisse des formulaires ou collecte des informations sur une page",
+      "contents": [
+        {
+          "purpose": "Bibliothèque Python : agent et contrôle du navigateur",
+          "example": "Faire trouver une information sur un site à l'agent avec Agent('...').run_sync()"
+        },
+        {
+          "purpose": "Agent cloud hébergé et navigateurs",
+          "example": "Exécuter dans le cloud un grand nombre de tâches de navigateur"
+        },
+        {
+          "purpose": "Outil en ligne de commande et skill installés sur l'agent de code",
+          "example": "Ajouter la capacité de navigation à Claude Code avec browser-use skill install"
+        },
+        {
+          "purpose": "Exécuter l'agent depuis ton propre code Python",
+          "example": "L'ajouter au projet avec uv add 'browser-use==1.0.6'"
+        },
+        {
+          "purpose": "Skills pour les agents : utilisation du navigateur, cloud, tests (QA), navigateur distant",
+          "example": "Faire tester une application web dans le navigateur avec le skill qa"
+        },
+        {
+          "purpose": "Scripts de tâches d'exemple",
+          "example": "Lancer une première tâche avec un exemple tout prêt"
+        },
+        {
+          "purpose": "Fichiers pour l'exécuter avec Docker",
+          "example": "Faire tourner l'agent sur un serveur"
+        }
+      ]
+    },
+    "ar": {
+      "what": "مكتبة Python وأداة سطر أوامر مفتوحتا المصدر تجعلان وكلاء الذكاء الاصطناعي يستخدمون متصفح الويب كالبشر",
+      "when": "عندما تريد أن ينجز وكيل أعمالًا مثل التصفح في موقع أو تعبئة نموذج أو جمع معلومات من صفحة",
+      "contents": [
+        {
+          "purpose": "مكتبة Python: الوكيل والتحكم في المتصفح",
+          "example": "جعل الوكيل يجد معلومة من موقع بـ Agent('...').run_sync()"
+        },
+        {
+          "purpose": "وكيل سحابي مستضاف ومتصفحات",
+          "example": "تشغيل عدد كبير من مهام المتصفح في السحابة"
+        },
+        {
+          "purpose": "أداة سطر أوامر وskill تُثبَّتان في وكيل البرمجة",
+          "example": "إضافة قدرة المتصفح إلى Claude Code بـ browser-use skill install"
+        },
+        {
+          "purpose": "تشغيل الوكيل من شيفرة Python الخاصة بك",
+          "example": "إضافته إلى المشروع بـ uv add 'browser-use==1.0.6'"
+        },
+        {
+          "purpose": "skills للوكلاء: استخدام المتصفح والسحابة والاختبار (QA) والمتصفح البعيد",
+          "example": "اختبار تطبيق ويب في المتصفح بـ skill ‏qa"
+        },
+        {
+          "purpose": "سكربتات مهام نموذجية",
+          "example": "تشغيل أول مهمة بمثال جاهز"
+        },
+        {
+          "purpose": "ملفات التشغيل بـ Docker",
+          "example": "تشغيل الوكيل على خادم"
+        }
+      ]
+    }
+  }
+}

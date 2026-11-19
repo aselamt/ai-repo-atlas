@@ -1,0 +1,219 @@
+{
+  "repo": "n8n-io/n8n",
+  "category": "automation",
+  "parts": [
+    "README › Quick Start",
+    "README › Key Capabilities",
+    "packages",
+    "workflow-builder / agent-builder / debugging-executions",
+    "n8n-cli",
+    "docker",
+    "security / SECURITY.md"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Kutuları bağlayarak iş akışı kurduğun, yapay zekâ adımları ve kod eklenebilen, 400'den fazla bağlantılı otomasyon platformu",
+      "when": "“Yeni e-posta gelince tabloya yaz, Telegram'a bildir” gibi otomasyonları kod yazmadan kurmak istediğinde",
+      "contents": [
+        {
+          "purpose": "Tek komutla deneme ya da Docker ile kalıcı kurulum",
+          "example": "npx n8n"
+        },
+        {
+          "purpose": "Özet: görsel kurucu ile kod birlikte, yapay zekâ ajanları, kendi sunucunda ya da bulutta çalışma, 400+ bağlantı",
+          "example": "n8n'in senin işine uyup uymadığına karar vermek"
+        },
+        {
+          "purpose": "Platformun tüm paketleri: editör, çalışma motoru ve hazır bağlantı düğümleri",
+          "example": "Gelen e-postayı Google Sheets'e satır olarak yazan bir akış kurmak"
+        },
+        {
+          "purpose": "n8n içindeki yapay zekâ yardımcısının iş akışı kurarken, ajan oluştururken ve hatalı çalıştırmaları incelerken kullandığı skill'ler",
+          "example": "Yardımcıya “her pazartesi rapor gönderen bir akış kur” demek"
+        },
+        {
+          "purpose": "n8n komut satırı aracını kullanmayı anlatan skill: iş akışları, kimlik bilgileri ve çalıştırmalar",
+          "example": "Bir iş akışını terminalden başka bir n8n sunucusuna taşımak"
+        },
+        {
+          "purpose": "Docker ile kendi sunucuna kurulum dosyaları",
+          "example": "n8n'i kendi bilgisayarında ya da sunucunda çalıştırmak"
+        },
+        {
+          "purpose": "Güvenlik ayarları ve açık bildirme politikası",
+          "example": "Kendi sunucuna kurduğun n8n'i dışarıya açmadan önce kontrol etmek"
+        }
+      ]
+    },
+    "en": {
+      "what": "An automation platform where you build workflows by connecting boxes, with AI steps, room for code and more than 400 integrations",
+      "when": "You want to build automations like \"when a new email arrives, write it to a spreadsheet and notify me on Telegram\" without writing code",
+      "contents": [
+        {
+          "purpose": "Try it with one command, or install it permanently with Docker",
+          "example": "npx n8n"
+        },
+        {
+          "purpose": "A summary: a visual builder together with code, AI agents, running on your own server or in the cloud, 400+ integrations",
+          "example": "Deciding whether n8n fits your needs"
+        },
+        {
+          "purpose": "All the platform's packages: the editor, the execution engine and ready-made integration nodes",
+          "example": "Building a flow that writes incoming email into Google Sheets as rows"
+        },
+        {
+          "purpose": "Skills that n8n's built-in AI assistant uses when building workflows, creating agents and inspecting failed runs",
+          "example": "Telling the assistant \"build a flow that sends a report every Monday\""
+        },
+        {
+          "purpose": "A skill explaining how to use the n8n command-line tool: workflows, credentials and executions",
+          "example": "Moving a workflow from the terminal to another n8n server"
+        },
+        {
+          "purpose": "Files for installing on your own server with Docker",
+          "example": "Running n8n on your own computer or server"
+        },
+        {
+          "purpose": "Security settings and the vulnerability disclosure policy",
+          "example": "Checking your self-hosted n8n before exposing it to the outside"
+        }
+      ]
+    },
+    "de": {
+      "what": "Automatisierungsplattform mit über 400 Anbindungen, in der du Workflows aus verbundenen Kästchen baust und KI-Schritte sowie Code hinzufügen kannst",
+      "when": "Wenn du Automatisierungen wie „Bei neuer E-Mail in die Tabelle schreiben und per Telegram melden“ ohne Programmieren bauen willst",
+      "contents": [
+        {
+          "purpose": "Ausprobieren mit einem Befehl oder dauerhafte Installation mit Docker",
+          "example": "npx n8n"
+        },
+        {
+          "purpose": "Überblick: visueller Editor plus Code, KI-Agenten, Betrieb auf eigenem Server oder in der Cloud, 400+ Anbindungen",
+          "example": "Entscheiden, ob n8n zu deinen Aufgaben passt"
+        },
+        {
+          "purpose": "Alle Pakete der Plattform: Editor, Ausführungs-Engine und fertige Anbindungs-Knoten",
+          "example": "Einen Ablauf bauen, der eingehende E-Mails als Zeile in Google Sheets schreibt"
+        },
+        {
+          "purpose": "Skills, die der KI-Assistent in n8n beim Bauen von Workflows, Erstellen von Agenten und Prüfen fehlerhafter Ausführungen nutzt",
+          "example": "Dem Assistenten sagen: „Baue einen Ablauf, der jeden Montag einen Bericht schickt“"
+        },
+        {
+          "purpose": "Skill, der die Nutzung des n8n-Kommandozeilentools erklärt: Workflows, Zugangsdaten und Ausführungen",
+          "example": "Einen Workflow vom Terminal auf einen anderen n8n-Server übertragen"
+        },
+        {
+          "purpose": "Dateien für die Installation auf deinem eigenen Server mit Docker",
+          "example": "n8n auf dem eigenen Rechner oder Server betreiben"
+        },
+        {
+          "purpose": "Sicherheitseinstellungen und Richtlinie zum Melden von Sicherheitslücken",
+          "example": "Eine selbst gehostete n8n-Instanz prüfen, bevor du sie nach außen öffnest"
+        }
+      ]
+    },
+    "es": {
+      "what": "Plataforma de automatización con más de 400 conexiones, donde montas flujos de trabajo uniendo cajas y puedes añadir pasos de IA y código",
+      "when": "Cuando quieres montar automatizaciones como «cuando llegue un correo, anótalo en una tabla y avisa por Telegram» sin escribir código",
+      "contents": [
+        {
+          "purpose": "Prueba con un solo comando o instalación permanente con Docker",
+          "example": "npx n8n"
+        },
+        {
+          "purpose": "Resumen: constructor visual junto con código, agentes de IA, ejecución en tu servidor o en la nube, más de 400 conexiones",
+          "example": "Decidir si n8n encaja con lo que necesitas"
+        },
+        {
+          "purpose": "Todos los paquetes de la plataforma: editor, motor de ejecución y nodos de conexión ya preparados",
+          "example": "Montar un flujo que escriba cada correo recibido como una fila en Google Sheets"
+        },
+        {
+          "purpose": "Skills que usa el asistente de IA dentro de n8n al construir flujos, crear agentes y revisar ejecuciones con errores",
+          "example": "Decirle al asistente «crea un flujo que envíe un informe cada lunes»"
+        },
+        {
+          "purpose": "Skill que explica cómo usar la herramienta de línea de comandos de n8n: flujos de trabajo, credenciales y ejecuciones",
+          "example": "Pasar un flujo desde la terminal a otro servidor n8n"
+        },
+        {
+          "purpose": "Archivos para instalarlo en tu propio servidor con Docker",
+          "example": "Ejecutar n8n en tu ordenador o en tu servidor"
+        },
+        {
+          "purpose": "Ajustes de seguridad y política de notificación de vulnerabilidades",
+          "example": "Revisar tu n8n autoalojado antes de exponerlo a internet"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Plateforme d'automatisation avec plus de 400 intégrations, où l'on construit des workflows en reliant des blocs, avec des étapes d'IA et du code possible",
+      "when": "Quand tu veux mettre en place sans coder des automatisations du type « à chaque nouvel e-mail, écrire dans un tableau et prévenir sur Telegram »",
+      "contents": [
+        {
+          "purpose": "Essai en une commande ou installation durable avec Docker",
+          "example": "npx n8n"
+        },
+        {
+          "purpose": "Résumé : constructeur visuel et code ensemble, agents IA, exécution sur ton serveur ou dans le cloud, plus de 400 intégrations",
+          "example": "Décider si n8n convient à ton besoin"
+        },
+        {
+          "purpose": "Tous les paquets de la plateforme : éditeur, moteur d'exécution et nœuds de connexion prêts à l'emploi",
+          "example": "Construire un flux qui écrit les e-mails reçus comme lignes dans Google Sheets"
+        },
+        {
+          "purpose": "Skills que l'assistant IA intégré à n8n utilise pour construire des workflows, créer des agents et examiner les exécutions en erreur",
+          "example": "Dire à l'assistant « crée un flux qui envoie un rapport chaque lundi »"
+        },
+        {
+          "purpose": "Skill qui explique l'outil en ligne de commande de n8n : workflows, identifiants et exécutions",
+          "example": "Transférer un workflow vers un autre serveur n8n depuis le terminal"
+        },
+        {
+          "purpose": "Fichiers d'installation sur ton propre serveur avec Docker",
+          "example": "Faire tourner n8n sur ton ordinateur ou ton serveur"
+        },
+        {
+          "purpose": "Réglages de sécurité et politique de signalement des failles",
+          "example": "Vérifier ton n8n auto-hébergé avant de l'exposer à l'extérieur"
+        }
+      ]
+    },
+    "ar": {
+      "what": "منصة أتمتة تبني فيها سير العمل بوصل الصناديق، وتضيف خطوات ذكاء اصطناعي وشيفرة، مع أكثر من 400 تكامل",
+      "when": "عندما تريد إعداد أتمتة مثل «عند وصول بريد جديد اكتبه في جدول وأبلغني على Telegram» دون كتابة شيفرة",
+      "contents": [
+        {
+          "purpose": "تجربة بأمر واحد أو تثبيت دائم عبر Docker",
+          "example": "npx n8n"
+        },
+        {
+          "purpose": "ملخص: منشئ مرئي مع الشيفرة، ووكلاء ذكاء اصطناعي، والعمل على خادمك أو في السحابة، وأكثر من 400 تكامل",
+          "example": "تقرير هل n8n مناسب لعملك"
+        },
+        {
+          "purpose": "كل حزم المنصة: المحرّر ومحرك التشغيل وعُقد الربط الجاهزة",
+          "example": "بناء سير عمل يكتب البريد الوارد كصفوف في Google Sheets"
+        },
+        {
+          "purpose": "skills يستخدمها مساعد الذكاء الاصطناعي داخل n8n عند بناء سير العمل وإنشاء الوكلاء وفحص عمليات التشغيل الخاطئة",
+          "example": "أن تقول للمساعد: «ابنِ سير عمل يرسل تقريرًا كل اثنين»"
+        },
+        {
+          "purpose": "skill يشرح استخدام أداة n8n بسطر الأوامر: سير العمل وبيانات الاعتماد وعمليات التشغيل",
+          "example": "نقل سير عمل من الطرفية إلى خادم n8n آخر"
+        },
+        {
+          "purpose": "ملفات التثبيت على خادمك عبر Docker",
+          "example": "تشغيل n8n على حاسوبك أو خادمك"
+        },
+        {
+          "purpose": "إعدادات الأمان وسياسة الإبلاغ عن الثغرات",
+          "example": "الفحص قبل إتاحة n8n المثبّت على خادمك للإنترنت"
+        }
+      ]
+    }
+  }
+}

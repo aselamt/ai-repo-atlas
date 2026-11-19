@@ -1,0 +1,244 @@
+{
+  "repo": "microsoft/AI-For-Beginners",
+  "category": "learning",
+  "parts": [
+    "lessons",
+    "README › New to AI? Start Here!",
+    "README › Full Curriculum Setup",
+    "environment.yml / requirements.txt",
+    "binder / .devcontainer",
+    "translations",
+    "README › Quizzes",
+    "data"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Microsoft'un yeni başlayanlar için 12 haftalık, 24 derslik yapay zekâ müfredatı; TensorFlow ve PyTorch ile uygulamalı",
+      "when": "Sinir ağları, bilgisayarlı görü ve doğal dil işleme temellerini düzenli bir ders sırasıyla öğrenmek istediğinde.",
+      "contents": [
+        {
+          "purpose": "Konulara ayrılmış dersler; uygulamalı not defterleri ve laboratuvarlarla",
+          "example": "Bilgisayarlı görü dersinde bir görüntü sınıflandırıcı eğitmek"
+        },
+        {
+          "purpose": "Yapay zekâya hiç bulaşmamış olanlar için başlangıç yönlendirmesi",
+          "example": "İlk haftayı hangi dersle başlatacağını öğrenmek"
+        },
+        {
+          "purpose": "Tüm müfredat için ortam kurulumu",
+          "example": "Depoyu klonlayıp not defterlerini kendi bilgisayarında çalıştırmak"
+        },
+        {
+          "purpose": "Conda ya da pip ile gerekli paketleri kurma dosyaları",
+          "example": "`conda env create -f environment.yml` ile ortamı hazırlamak"
+        },
+        {
+          "purpose": "Not defterlerini kurulum yapmadan Binder'da ya da devcontainer içinde açma",
+          "example": "Tarayıcıda Binder'la bir dersi doğrudan çalıştırmak"
+        },
+        {
+          "purpose": "Türkçe dahil onlarca dile çeviriler",
+          "example": "translations/tr altındaki Türkçe README'den derslere ulaşmak"
+        },
+        {
+          "purpose": "Dersleri pekiştiren kısa sınavlar",
+          "example": "Bir dersi bitirince sınavla ne öğrendiğini ölçmek"
+        },
+        {
+          "purpose": "Derslerde kullanılan veri dosyaları",
+          "example": "Bir laboratuvarda hazır veri dosyasını yükleyip çalışmak"
+        }
+      ]
+    },
+    "en": {
+      "what": "Microsoft's 12-week, 24-lesson AI curriculum for beginners, hands-on with TensorFlow and PyTorch",
+      "when": "When you want to learn the basics of neural networks, computer vision and natural language processing in an organized lesson order.",
+      "contents": [
+        {
+          "purpose": "Lessons split by topic, with hands-on notebooks and labs",
+          "example": "Train an image classifier in the computer vision lesson"
+        },
+        {
+          "purpose": "A starting guide for people who have never touched AI",
+          "example": "Find out which lesson to start the first week with"
+        },
+        {
+          "purpose": "Environment setup for the whole curriculum",
+          "example": "Clone the repo and run the notebooks on your own computer"
+        },
+        {
+          "purpose": "Files for installing the required packages with Conda or pip",
+          "example": "Prepare the environment with `conda env create -f environment.yml`"
+        },
+        {
+          "purpose": "Opening the notebooks in Binder or a devcontainer without installing anything",
+          "example": "Run a lesson directly in the browser with Binder"
+        },
+        {
+          "purpose": "Translations into dozens of languages, including Turkish",
+          "example": "Reach the lessons from the Turkish README under translations/tr"
+        },
+        {
+          "purpose": "Short quizzes that reinforce the lessons",
+          "example": "Check what you learned with the quiz after finishing a lesson"
+        },
+        {
+          "purpose": "Data files used in the lessons",
+          "example": "Load the ready-made data file and work through a lab"
+        }
+      ]
+    },
+    "de": {
+      "what": "Microsofts KI-Lehrplan für Einsteiger mit 12 Wochen und 24 Lektionen; praxisnah mit TensorFlow und PyTorch",
+      "when": "Wenn du die Grundlagen von neuronalen Netzen, Computer Vision und Natural Language Processing in einer geordneten Lektionsfolge lernen willst.",
+      "contents": [
+        {
+          "purpose": "Nach Themen gegliederte Lektionen mit praktischen Notebooks und Labs",
+          "example": "In der Lektion zu Computer Vision einen Bildklassifikator trainieren"
+        },
+        {
+          "purpose": "Einstiegshilfe für alle, die noch nie mit KI zu tun hatten",
+          "example": "Herausfinden, mit welcher Lektion man die erste Woche beginnt"
+        },
+        {
+          "purpose": "Einrichtung der Umgebung für den gesamten Lehrplan",
+          "example": "Das Repo klonen und die Notebooks auf dem eigenen Rechner ausführen"
+        },
+        {
+          "purpose": "Dateien, um die nötigen Pakete mit Conda oder pip zu installieren",
+          "example": "Mit `conda env create -f environment.yml` die Umgebung vorbereiten"
+        },
+        {
+          "purpose": "Die Notebooks ohne Installation in Binder oder in einem Devcontainer öffnen",
+          "example": "Eine Lektion direkt im Browser mit Binder ausführen"
+        },
+        {
+          "purpose": "Übersetzungen in Dutzende Sprachen, darunter Türkisch",
+          "example": "Über die türkische README unter translations/tr zu den Lektionen gelangen"
+        },
+        {
+          "purpose": "Kurze Tests, die die Lektionen festigen",
+          "example": "Nach einer Lektion mit dem Quiz prüfen, was man gelernt hat"
+        },
+        {
+          "purpose": "In den Lektionen verwendete Datendateien",
+          "example": "In einem Lab die fertige Datendatei laden und damit arbeiten"
+        }
+      ]
+    },
+    "es": {
+      "what": "Currículo de IA de Microsoft para principiantes, de 12 semanas y 24 lecciones, con práctica en TensorFlow y PyTorch",
+      "when": "Cuando quieras aprender los fundamentos de las redes neuronales, la visión por computador y el procesamiento del lenguaje natural con una secuencia ordenada de lecciones.",
+      "contents": [
+        {
+          "purpose": "Lecciones divididas por temas, con cuadernos prácticos y laboratorios",
+          "example": "En la lección de visión por computador, entrenar un clasificador de imágenes"
+        },
+        {
+          "purpose": "Orientación inicial para quienes nunca han tocado la IA",
+          "example": "Saber con qué lección empezar la primera semana"
+        },
+        {
+          "purpose": "Preparación del entorno para todo el currículo",
+          "example": "Clonar el repositorio y ejecutar los cuadernos en tu propio equipo"
+        },
+        {
+          "purpose": "Archivos para instalar los paquetes necesarios con Conda o pip",
+          "example": "Preparar el entorno con `conda env create -f environment.yml`"
+        },
+        {
+          "purpose": "Abrir los cuadernos en Binder o en un devcontainer, sin instalar nada",
+          "example": "Ejecutar una lección directamente en el navegador con Binder"
+        },
+        {
+          "purpose": "Traducciones a decenas de idiomas, incluido el español",
+          "example": "Llegar a las lecciones desde el README en español dentro de translations"
+        },
+        {
+          "purpose": "Cuestionarios cortos que refuerzan las lecciones",
+          "example": "Al terminar una lección, medir con el cuestionario lo que has aprendido"
+        },
+        {
+          "purpose": "Archivos de datos usados en las lecciones",
+          "example": "En un laboratorio, cargar el archivo de datos ya preparado y trabajar con él"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Programme de Microsoft en 12 semaines et 24 leçons d'intelligence artificielle pour débutants ; pratique avec TensorFlow et PyTorch",
+      "when": "Quand tu veux apprendre les bases des réseaux de neurones, de la vision par ordinateur et du traitement du langage naturel dans un ordre de leçons structuré.",
+      "contents": [
+        {
+          "purpose": "Leçons organisées par thèmes, avec notebooks pratiques et laboratoires",
+          "example": "Entraîner un classificateur d'images dans la leçon de vision par ordinateur"
+        },
+        {
+          "purpose": "Orientation de départ pour ceux qui n'ont jamais touché à l'IA",
+          "example": "Savoir par quelle leçon commencer la première semaine"
+        },
+        {
+          "purpose": "Mise en place de l'environnement pour tout le programme",
+          "example": "Cloner le dépôt et exécuter les notebooks sur ton ordinateur"
+        },
+        {
+          "purpose": "Fichiers pour installer les paquets nécessaires avec Conda ou pip",
+          "example": "Préparer l'environnement avec `conda env create -f environment.yml`"
+        },
+        {
+          "purpose": "Ouvrir les notebooks sans installation, dans Binder ou dans un devcontainer",
+          "example": "Exécuter directement une leçon dans le navigateur avec Binder"
+        },
+        {
+          "purpose": "Traductions dans des dizaines de langues, dont le turc",
+          "example": "Accéder aux leçons depuis le README turc sous translations/tr"
+        },
+        {
+          "purpose": "Courts quiz qui consolident les leçons",
+          "example": "Mesurer ce que tu as appris avec le quiz à la fin d'une leçon"
+        },
+        {
+          "purpose": "Fichiers de données utilisés dans les leçons",
+          "example": "Charger le fichier de données fourni et travailler dessus dans un laboratoire"
+        }
+      ]
+    },
+    "ar": {
+      "what": "منهج Microsoft للذكاء الاصطناعي للمبتدئين: 12 أسبوعًا و24 درسًا، تطبيقي بـ TensorFlow وPyTorch",
+      "when": "عندما تريد تعلّم أساسيات الشبكات العصبية والرؤية الحاسوبية ومعالجة اللغة الطبيعية بتسلسل دروس منظم.",
+      "contents": [
+        {
+          "purpose": "دروس مقسمة إلى مواضيع مع دفاتر ومختبرات تطبيقية",
+          "example": "تدريب مصنِّف صور في درس الرؤية الحاسوبية"
+        },
+        {
+          "purpose": "توجيه للبداية لمن لم يقترب من الذكاء الاصطناعي قط",
+          "example": "معرفة بأي درس تبدأ الأسبوع الأول"
+        },
+        {
+          "purpose": "إعداد البيئة للمنهج كله",
+          "example": "نسخ المستودع (clone) وتشغيل الدفاتر على حاسوبك"
+        },
+        {
+          "purpose": "ملفات تثبيت الحزم المطلوبة بـ Conda أو pip",
+          "example": "تجهيز البيئة بالأمر `conda env create -f environment.yml`"
+        },
+        {
+          "purpose": "فتح الدفاتر على Binder أو داخل devcontainer دون تثبيت",
+          "example": "تشغيل درس مباشرة في المتصفح عبر Binder"
+        },
+        {
+          "purpose": "ترجمات إلى عشرات اللغات منها التركية",
+          "example": "الوصول إلى الدروس من README التركي تحت translations/tr"
+        },
+        {
+          "purpose": "اختبارات قصيرة تثبّت الدروس",
+          "example": "قياس ما تعلمته باختبار بعد إنهاء الدرس"
+        },
+        {
+          "purpose": "ملفات البيانات المستخدمة في الدروس",
+          "example": "تحميل ملف بيانات جاهز والعمل عليه في مختبر"
+        }
+      ]
+    }
+  }
+}

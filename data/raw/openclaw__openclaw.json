@@ -1,0 +1,550 @@
+{
+  "full_name": "openclaw/openclaw",
+  "owner": "openclaw",
+  "name": "openclaw",
+  "url": "https://github.com/openclaw/openclaw",
+  "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+  "stars": 394779,
+  "language": "TypeScript",
+  "topics": [
+    "ai",
+    "assistant",
+    "crustacean",
+    "molty",
+    "openclaw",
+    "own-your-data",
+    "personal"
+  ],
+  "pushed_at": "2026-11-19T06:19:52Z",
+  "updated_at": "2026-11-19T06:07:18Z",
+  "default_branch": "main",
+  "homepage": "https://openclaw.ai",
+  "license": "MIT",
+  "fork": false,
+  "archived": false,
+  "skills_total": 141,
+  "top_level_dirs": [
+    ".agents",
+    ".claude",
+    ".github",
+    ".openclaw",
+    ".vscode",
+    "CHANGELOG",
+    "apps",
+    "config",
+    "crates",
+    "custodian-skills",
+    "deploy",
+    "docs",
+    "examples",
+    "extensions",
+    "git-hooks",
+    "packages",
+    "patches",
+    "qa",
+    "scripts",
+    "security",
+    "skills",
+    "src",
+    "test",
+    "tools",
+    "ui"
+  ],
+  "top_level_files": [
+    ".ci-policy.md",
+    ".crabbox.yaml",
+    ".dockerignore",
+    ".env.example",
+    ".gitattributes",
+    ".gitignore",
+    ".npmrc",
+    ".oxfmtrc.jsonc",
+    ".oxlintrc.json",
+    ".pre-commit-config.yaml",
+    ".semgrepignore",
+    "AGENTS.md",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md",
+    "Dockerfile",
+    "LICENSE",
+    "README.md",
+    "SECURITY.md",
+    "THIRD_PARTY_NOTICES.md",
+    "VISION.md",
+    "appcast-arm64.xml",
+    "appcast-x86_64.xml",
+    "appcast.xml",
+    "cli-invocation.d.mts",
+    "cli-invocation.mjs",
+    "cli-parent-lifetime.d.mts",
+    "cli-parent-lifetime.mjs",
+    "cli-root-options.d.mts",
+    "cli-root-options.mjs",
+    "docker-compose.yml",
+    "docker-entrypoint.mjs",
+    "fly.toml",
+    "gateway-prewarm.mjs",
+    "gateway-run-argv.d.mts",
+    "gateway-run-argv.mjs",
+    "gateway-shutdown-budget.d.mts",
+    "gateway-shutdown-budget.mjs",
+    "node-compile-cache.d.mts",
+    "node-compile-cache.mjs",
+    "node-host-launcher.mjs",
+    "node-runtime-env.d.mts",
+    "node-runtime-env.mjs",
+    "node-runtime-recovery.d.mts",
+    "node-runtime-recovery.mjs",
+    "node-runtime-update.d.mts",
+    "node-runtime-update.mjs",
+    "node-sqlite-capabilities.d.mts",
+    "node-sqlite-capabilities.mjs",
+    "node-sqlite.d.mts",
+    "node-sqlite.mjs",
+    "node-version.d.mts",
+    "node-version.mjs",
+    "openclaw.mjs",
+    "package.json",
+    "pnpm-lock.yaml",
+    "pnpm-workspace.yaml",
+    "render.yaml",
+    "runtime-process-bootstrap.generated.d.mts",
+    "runtime-process-bootstrap.generated.mjs",
+    "runtime-process-scripts.generated.d.mts",
+    "runtime-process-scripts.generated.mjs",
+    "standalone-runtime-profile.d.mts",
+    "standalone-runtime-profile.mjs",
+    "taxonomy.yaml",
+    "tsconfig.core.json",
+    "tsconfig.extensions.json",
+    "tsconfig.extensions.projects.json",
+    "tsconfig.json",
+    "tsconfig.packages.json",
+    "tsconfig.scripts.json",
+    "tsconfig.ui.json",
+    "tsdown.ai.config.ts",
+    "tsdown.config.ts",
+    "vitest.config.ts",
+    "worker-heap-flag.mjs"
+  ],
+  "readme_headings": [
+    "OpenClaw 🦞 — Your assistant, on your devices, in your chats",
+    "Install",
+    "Quick start",
+    "How it fits together",
+    "Security",
+    "Documentation",
+    "Development",
+    "Governance",
+    "Community",
+    "Donors and sponsors",
+    "Contributors",
+    "License"
+  ],
+  "readme": "# OpenClaw 🦞 — Your assistant, on your devices, in your chats\n\n<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: light)\" srcset=\"https://raw.githubusercontent.com/openclaw/openclaw/main/docs/assets/openclaw-banner-light.png\">\n    <img src=\"https://raw.githubusercontent.com/openclaw/openclaw/main/docs/assets/openclaw-banner-dark.png\" alt=\"OpenClaw — EXFOLIATE! EXFOLIATE! Your AI assistant, running on your own devices.\">\n  </picture>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/openclaw/openclaw/actions/workflows/ci.yml\"><img src=\"https://img.shields.io/github/actions/workflow/status/openclaw/openclaw/ci.yml?branch=main&style=flat-square&label=ci\" alt=\"CI status\"></a>\n  <a href=\"https://www.npmjs.com/package/openclaw\"><img src=\"https://img.shields.io/npm/v/openclaw?style=flat-square&label=npm\" alt=\"npm version\"></a>\n  <a href=\"https://nodejs.org\"><img src=\"https://img.shields.io/node/v/openclaw?style=flat-square\" alt=\"Node.js version\"></a>\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-MIT-green?style=flat-square\" alt=\"License: MIT\"></a>\n  <a href=\"https://openclaw.ai/discord?from=github-openclaw-readme-badge\"><img src=\"https://img.shields.io/discord/1456350064065904867?label=discord&logo=discord&logoColor=white&color=5865F2&style=flat-square\" alt=\"Discord\"></a>\n</p>\n\nOpenClaw is an open-source AI assistant that runs on your own computer and meets you in the channels you already use: Discord, iMessage, Slack, Teams, Telegram, WhatsApp, and 20+ more, plus native apps for macOS, iOS, Android, Windows, and Linux. One Gateway runs it as a personal claw on a laptop or as a shared [multiplayer claw](https://docs.openclaw.ai/start/multiplayer); configuration is the only difference.\n\n**Yours, with no catch.** State, memory, and credentials live on your hardware. Models and agent harnesses (Claude, Codex, local models) are plugins you can swap without changing anything else. Your prompts go to the model provider and chat platforms you configure, plus any diagnostics export you enable yourself; by default OpenClaw itself phones home for nothing but a daily version check, anonymous feature statistics are opt-in, and `update.checkOnStart: false` disables both ([what OpenClaw sends](https://docs.openclaw.ai/gateway/telemetry)). OpenClaw is stewarded by the [OpenClaw Foundation](https://openclaw.org), an independent 501(c)(3), and has no paid tier, hosted service, or token. The architecture case — trusted gateway, untrusted execution, policy enforced by code — is in [Why OpenClaw](https://docs.openclaw.ai/start/why-openclaw).\n\n[Website](https://openclaw.ai) · [Docs](https://docs.openclaw.ai) · [Getting started](https://docs.openclaw.ai/start/getting-started) · [Why OpenClaw](https://docs.openclaw.ai/start/why-openclaw) · [FAQ](https://docs.openclaw.ai/help/faq) · [Vision](VISION.md) · [DeepWiki](https://deepwiki.com/openclaw/openclaw)\n\n## Install\n\nThe installer supports macOS, Linux, and Windows. It provisions a supported Node.js runtime when needed.\n\n```bash\n# macOS / Linux / WSL2\ncurl -fsSL https://openclaw.ai/install.sh | bash\n```\n\n```powershell\n# Windows PowerShell\niwr -useb https://openclaw.ai/install.ps1 | iex\n```\n\nAlready manage Node.js? Install the published package instead (Node 24.16.0+ on 24.x or 26.1.0+; 24.22.1+/26.12.1+ strongly recommended for security):\n\n```bash\nnpm install -g openclaw@latest --allow-scripts=openclaw\n```\n\nThat command is for npm 12 or npm 11.16+. On npm 11.15 and earlier, omit\n`--allow-scripts=openclaw`. See the\n[installation guide](https://docs.openclaw.ai/install) for the lifecycle script\ncontract, Docker, Nix, and other deployment paths.\n\n## Quick start\n\nOn a fresh install, the installer scripts start onboarding automatically.\nComplete the wizard they open. If you installed the package directly with npm,\npnpm, or Bun, run:\n\n```bash\nopenclaw onboard --install-daemon\n```\n\nAfter onboarding:\n\n```bash\nopenclaw gateway status\nopenclaw dashboard\n```\n\nOnboarding verifies model access, creates the workspace, and configures the Gateway. The last command opens the Control UI; send a message there to confirm the assistant is working. See the [getting started guide](https://docs.openclaw.ai/start/getting-started) for channel setup and troubleshooting.\n\n## How it fits together\n\n- The [Gateway](https://docs.openclaw.ai/gateway) is the local control plane for sessions, tools, events, and channel connections.\n- The [Control UI](https://docs.openclaw.ai/web/control-ui), CLI, and [TUI](https://docs.openclaw.ai/web/tui) connect to the Gateway.\n- [Channels](https://docs.openclaw.ai/channels) bring the assistant to WhatsApp, Telegram, Slack, Discord, Google Chat, Signal, iMessage, and other messaging services.\n- [Companion apps and nodes](https://docs.openclaw.ai/platforms) add voice, Canvas, camera, screen, and device-local actions on supported platforms.\n\nOpenClaw works with hosted and local [model providers](https://docs.openclaw.ai/concepts/model-providers). Its [tools](https://docs.openclaw.ai/tools), [skills](https://docs.openclaw.ai/tools/skills), and [plugins](https://docs.openclaw.ai/plugins) extend what an assistant can do.\n\n## Security\n\nTreat inbound messages as untrusted input. DM-capable channels pair unknown senders by default; approve a pairing request with `openclaw pairing approve <channel> <code>`.\n\nTools run on the host for the main session unless you configure sandboxing. Read the [security guide](https://docs.openclaw.ai/gateway/security), [exposure runbook](https://docs.openclaw.ai/gateway/security/exposure-runbook), and [sandboxing guide](https://docs.openclaw.ai/gateway/sandboxing) before connecting other users or exposing the Gateway remotely.\n\n## Documentation\n\n| Goal                             | Start here                                                                                                                                                                                                                                                           |\n| -------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |\n| Configure models and auth        | [Models](https://docs.openclaw.ai/concepts/models) · [Model providers](https://docs.openclaw.ai/concepts/model-providers)                                                                                                                                            |\n| Connect a messaging service      | [Channels](https://docs.openclaw.ai/channels)                                                                                                                                                                                                                        |\n| Add tools, skills, and plugins   | [Tools](https://docs.openclaw.ai/tools) · [Skills](https://docs.openclaw.ai/tools/skills) · [Plugins](https://docs.openclaw.ai/plugins) · [ClawHub](https://clawhub.ai)                                                                                              |\n| Run apps and device nodes        | [Platforms](https://docs.openclaw.ai/platforms) · [Nodes](https://docs.openclaw.ai/nodes)                                                                                                                                                                            |\n| Use the CLI and chat commands    | [CLI reference](https://docs.openclaw.ai/cli) · [Slash commands](https://docs.openclaw.ai/tools/slash-commands)                                                                                                                                                      |\n| Configure or operate the Gateway | [Configuration](https://docs.openclaw.ai/gateway/configuration) · [Architecture](https://docs.openclaw.ai/concepts/architecture) · [Updating](https://docs.openclaw.ai/install/updating) · [Release channels](https://docs.openclaw.ai/install/development-channels) |\n\n## Development\n\nThe repository is a pnpm workspace. Plain `npm install` at the repository root is not supported.\n\n```bash\ngit clone https://github.com/openclaw/openclaw.git\ncd openclaw\npnpm install\npnpm build\npnpm ui:build\n```\n\nSee [CONTRIBUTING.md](CONTRIBUTING.md) for the contribution workflow and the [source setup guide](https://docs.openclaw.ai/start/setup) for the development loop.\n\n## Governance\n\nOpenClaw is developed in the open by the [OpenClaw Foundation](https://openclaw.org), an independent 501(c)(3). The Foundation employs the core team and signs releases. Donors and infrastructure sponsors support the Foundation; none of them own or direct the project. OpenAI is a donor, not an owner.\n\n## Community\n\nSee [CONTRIBUTING.md](CONTRIBUTING.md) for maintainers and contribution guidelines; AI-assisted PRs are welcome.\n\nUse the [issue chooser](https://github.com/openclaw/openclaw/issues/new/choose) for bugs and feature requests, get official OpenClaw support at [community.openclaw.ai](https://community.openclaw.ai/), and report vulnerabilities through [SECURITY.md](SECURITY.md). New capabilities usually belong in plugins built on the [plugin SDK](https://docs.openclaw.ai/plugins/building-plugins) and shared through [ClawHub](https://clawhub.ai).\n\nOpenClaw was built for **Molty**, a space lobster AI assistant, by Peter Steinberger and the community. Explore the [project lore](https://docs.openclaw.ai/start/lore), [soul.md](https://soul.md), [Peter's site](https://steipete.me), [Star History](https://www.star-history.com/#openclaw/openclaw&type=date&legend=top-left), and [@openclaw](https://x.com/openclaw).\n\nSpecial thanks to [Mario Zechner](https://mariozechner.at/) for his support and for [pi](https://github.com/earendil-works/pi), and to Adam Doppelt for the lobster.bot domain.\n\n## Donors and sponsors\n\nThe Foundation is funded by donors including Amazon, Lobster Computer Company, Offline Holdings, OpenAI, Red Hat, and the University of Michigan, with infrastructure support from Blacksmith, Convex, GitHub, NVIDIA, and Vercel.\n\n<table>\n  <tr>\n    <td align=\"center\"><a href=\"https://blacksmith.sh/\"><picture><source media=\"(prefers-color-scheme: light)\" srcset=\"https://raw.githubusercontent.com/openclaw/openclaw/main/docs/assets/sponsors/blacksmith-light.svg\"><img src=\"https://raw.githubusercontent.com/openclaw/openclaw/main/docs/assets/sponsors/blacksmith.svg\" alt=\"Blacksmith\" height=\"28\"></picture></a></td>\n    <td align=\"center\"><a href=\"https://www.convex.dev/\"><picture><source media=\"(prefers-color-scheme: light)\" srcset=\"https://raw.githubusercontent.com/openclaw/openclaw/main/docs/assets/sponsors/convex-light.svg\"><img src=\"https://raw.githubusercontent.com/openclaw/openclaw/main/docs/assets/sponsors/convex.svg\" alt=\"Convex\" height=\"24\"></picture></a></td>\n    <td align=\"center\"><a href=\"https://github.com/\"><picture><source media=\"(prefers-color-scheme: light)\" srcset=\"https://raw.githubusercontent.com/openclaw/openclaw/main/docs/assets/sponsors/github-light.svg\"><img src=\"https://raw.githubusercontent.com/openclaw/openclaw/main/docs/assets/sponsors/github.svg\" alt=\"GitHub\" height=\"28\"></picture></a></td>\n    <td align=\"center\"><a href=\"https://www.nvidia.com/\"><picture><source media=\"(prefers-color-scheme: light)\" srcset=\"https://raw.githubusercontent.com/openclaw/openclaw/main/docs/assets/sponsors/nvidia.svg\"><img src=\"https://raw.githubusercontent.com/openclaw/openclaw/main/docs/assets/sponsors/nvidia-dark.svg\" alt=\"NVIDIA\" height=\"28\"></picture></a></td>\n    <td align=\"center\"><a href=\"https://github.com/openai\"><picture><source media=\"(prefers-color-scheme: light)\" srcset=\"https://raw.githubusercontent.com/openclaw/openclaw/main/docs/assets/sponsors/openai-light.svg\"><img src=\"https://raw.githubusercontent.com/openclaw/openclaw/main/docs/assets/sponsors/openai.svg\" alt=\"OpenAI\" height=\"28\"></picture></a></td>\n    <td align=\"center\"><a href=\"https://www.redhat.com/\"><picture><source media=\"(prefers-color-scheme: light)\" srcset=\"docs/assets/sponsors/redhat-light.svg\"><img src=\"docs/assets/sponsors/redhat.svg\" alt=\"Red Hat\" height=\"28\"></picture></a></td>\n    <td align=\"center\"><a href=\"https://vercel.com/\"><picture><source media=\"(prefers-color-scheme: light)\" srcset=\"https://raw.githubusercontent.com/openclaw/openclaw/main/docs/assets/sponsors/vercel-light.svg\"><img src=\"https://raw.githubusercontent.com/openclaw/openclaw/main/docs/assets/sponsors/vercel.svg\" alt=\"Vercel\" height=\"24\"></picture></a></td>\n  </tr>\n</table>\n\n## Contributors\n\nThanks to all clawtributors:\n\n<!-- clawtributors:start -->\n\n<a href=\"https://github.com/steipete\"><img src=\"https://avatars.githubusercontent.com/u/58493?v=4&s=48\" width=\"48\" height=\"48\" alt=\"steipete\"></a> <a href=\"https://github.com/vincentkoc\"><img src=\"https://avatars.githubusercontent.com/u/25068?v=4&s=48\" width=\"48\" height=\"48\" alt=\"vincentkoc\"></a> <a href=\"https://github.com/Takhoffman\"><img src=\"https://avatars.githubusercontent.com/u/781889?v=4&s=48\" width=\"48\" height=\"48\" alt=\"Takhoffman\"></a> <a href=\"https://github.com/obviyus\"><img src=\"https://avatars.githubusercontent.com/u/22031114?v=4&s=48\" width=\"48\" height=\"48\" alt=\"obviyus\"></a> <a href=\"https://github.com/gumadeiras\"><img src=\"https://avatars.githubusercontent.com/u/5599352?v=4&s=48\" width=\"48\" height=\"48\" alt=\"gumadeiras\"></a> <a href=\"https://github.com/mbelinky\"><img src=\"https://avatars.githubusercontent.com/u/132747814?v=4&s=48\" width=\"48\" height=\"48\" alt=\"Mariano Belinky\"></a> <a href=\"https://github.com/vignesh07\"><img src=\"https://avatars.githubusercontent.com/u/1436853?v=4&s=48\" width=\"48\" height=\"48\" alt=\"vignesh07\"></a> <a href=\"https://github.com/joshavant\"><img src=\"https://avatars.githubusercontent.com/u/830519?v=4&s=48\" width=\"48\" height=\"48\" alt=\"joshavant\"></a> <a href=\"https://github.com/scoootscooob\"><img src=\"https://avatars.githubusercontent.com/u/167050519?v=4&s=48\" width=\"48\" height=\"48\" alt=\"scoootscooob\"></a> <a href=\"https://github.com/jacobtomlinson\"><img src=\"https://avatars.githubusercontent.com/u/1610850?v=4&s=48\" width=\"48\" height=\"48\" alt=\"jacobtomlinson\"></a>\n<a href=\"https://github.com/shakkernerd\"><img src=\"https://avatars.githubusercontent.com/u/165377636?v=4&s=48\" width=\"48\" height=\"48\" alt=\"shakkernerd\"></a> <a href=\"https://github.com/sebslight\"><img src=\"https://avatars.githubusercontent.com/u/19554889?v=4&s=48\" width=\"48\" height=\"48\" alt=\"sebslight\"></a> <a href=\"https://github.com/tyler6204\"><img src=\"https://avatars.githubusercontent.com/u/64381258?v=4&s=48\" width=\"48\" height=\"48\" alt=\"tyler6204\"></a> <a href=\"https://github.com/ngutman\"><img src=\"https://avatars.githubusercontent.com/u/1540134?v=4&s=48\" width=\"48\" height=\"48\" alt=\"ngutman\"></a> <a href=\"https://github.com/thewilloftheshadow\"><img src=\"https://avatars.githubusercontent.com/u/35580099?v=4&s=48\" width=\"48\" height=\"48\" alt=\"thewilloftheshadow\"></a> <a href=\"https://github.com/Sid-Qin\"><img src=\"https://avatars.githubusercontent.com/u/201593046?v=4&s=48\" width=\"48\" height=\"48\" alt=\"Sid-Qin\"></a> <a href=\"https://github.com/mcaxtr\"><img src=\"https://avatars.githubusercontent.com/u/7562095?v=4&s=48\" width=\"48\" height=\"48\" alt=\"mcaxtr\"></a> <a href=\"https://github.com/eleqtrizit\"><img src=\"https://avatars.githubusercontent.com/u/31522568?v=4&s=48\" width=\"48\" height=\"48\" alt=\"eleqtrizit\"></a> <a href=\"https://github.com/BunsDev\"><img src=\"https://avatars.githubusercontent.com/u/68980965?v=4&s=48\" width=\"48\" height=\"48\" alt=\"BunsDev\"></a> <a href=\"https://github.com/cpojer\"><img src=\"https://avatars.githubusercontent.com/u/13352?v=4&s=48\" width=\"48\" height=\"48\" alt=\"cpojer\"></a>\n<a href=\"https://github.com/Glucksberg\"><img src=\"https://avatars.githubusercontent.com/u/80581902?v=4&s=48\" width=\"48\" height=\"48\" alt=\"Glucksberg\"></a> <a href=\"https://github.com/osolmaz\"><img src=\"https://avatars.githubusercontent.com/u/2453968?v=4&s=48\" width=\"48\" height=\"48\" alt=\"osolmaz\"></a> <a href=\"https://github.com/bmendonca3\"><img src=\"https://avatars.githubusercontent.com/u/208517100?v=4&s=48\" width=\"48\" height=\"48\" alt=\"bmendonca3\"></a> <a href=\"https://github.com/jalehman\"><img src=\"https://avatars.githubusercontent.com/u/550978?v=4&s=48\" width=\"48\" height=\"48\" alt=\"jalehman\"></a> <a href=\"https://github.com/huntharo\"><img src=\"https://avatars.githubusercontent.com/u/5617868?v=4&s=48\" width=\"48\" height=\"48\" alt=\"huntharo\"></a> <a href=\"https://github.com/neeravmakwana\"><img src=\"https://avatars.githubusercontent.com/u/261249544?v=4&s=48\" width=\"48\" height=\"48\" alt=\"neeravmakwana\"></a> <a href=\"https://github.com/openperf\"><img src=\"https://avatars.githubusercontent.com/u/80630709?v=4&s=48\" width=\"48\" height=\"48\" alt=\"openperf\"></a> <a href=\"https://github.com/joshp123\"><img src=\"https://avatars.githubusercontent.com/u/1497361?v=4&s=48\" width=\"48\" height=\"48\" alt=\"joshp123\"></a> <a href=\"https://github.com/pgondhi987\"><img src=\"https://avatars.githubusercontent.com/u/270720687?v=4&s=48\" width=\"48\" height=\"48\" alt=\"pgondhi987\"></a> <a href=\"https://github.com/altaywtf\"><img src=\"https://avatars.githubusercontent.com/u/9790196?v=4&s=48\" width=\"48\" height=\"48\" alt=\"altaywtf\"></a>\n<a href=\"https://github.com/quotentiroler\"><img src=\"https://avatars.githubusercontent.com/u/40643627?v=4&s=48\" width=\"48\" height=\"48\" alt=\"quotentiroler\"></a> <a href=\"https://github.com/liuxiaopai-ai\"><img src=\"https://avatars.githubusercontent.com/u/73659136?v=4&s=48\" width=\"48\" height=\"48\" alt=\"liuxiaopai-ai\"></a> <a href=\"https://github.com/rodrigouroz\"><img src=\"https://avatars.githubusercontent.com/u/384037?v=4&s=48\" width=\"48\" height=\"48\" alt=\"rodrigouroz\"></a> <a href=\"https://github.com/frankekn\"><img src=\"https://avatars.githubusercontent.com/u/4488090?v=4&s=48\" width=\"48\" height=\"48\" alt=\"frankekn\"></a> <a href=\"https://github.com/drobison00\"><img src=\"https://avatars.githubusercontent.com/u/5256797?v=4&s=48\" width=\"48\" height=\"48\" alt=\"drobison00\"></a> <a href=\"https://github.com/zerone0x\"><img src=\"https://avatars.githubusercontent.com/u/39543393?v=4&s=48\" width=\"48\" height=\"48\" alt=\"zerone0x\"></a> <a href=\"https://github.com/onutc\"><img src=\"https://avatars.githubusercontent.com/u/152018508?v=4&s=48\" width=\"48\" height=\"48\" alt=\"onutc\"></a> <a href=\"https://github.com/ademczuk\"><img src=\"https://avatars.githubusercontent.com/u/5212682?v=4&s=48\" width=\"48\" height=\"48\" alt=\"ademczuk\"></a> <a href=\"https://github.com/ImLukeF\"><img src=\"https://avatars.githubusercontent.com/u/92253590?v=4&s=48\" width=\"48\" height=\"48\" alt=\"ImLukeF\"></a> <a href=\"https://github.com/hydro13\"><img src=\"https://avatars.githubusercontent.com/u/6640526?v=4&s=48\" width=\"48\" height=\"48\" alt=\"hydro13\"></a>\n<a href=\"https://github.com/hxy91819\"><img src=\"https://avatars.githubusercontent.com/u/8814856?v=4&s=48\" width=\"48\" height=\"48\" alt=\"hxy91819\"></a> <a href=\"https://github.com/coygeek\"><img src=\"https://avatars.githubusercontent.com/u/65363919?v=4&s=48\" width=\"48\" height=\"48\" alt=\"coygeek\"></a> <a href=\"https://github.com/dutifulbob\"><img src=\"https://avatars.githubusercontent.com/u/261991368?v=4&s=48\" width=\"48\" height=\"48\" alt=\"dutifulbob\"></a> <a href=\"https://github.com/sliverp\"><img src=\"https://avatars.githubusercontent.com/u/38134380?v=4&s=48\" width=\"48\" height=\"48\" alt=\"sliverp\"></a> <a href=\"https://github.com/0xRaini\"><img src=\"https://avatars.githubusercontent.com/u/190923101?v=4&s=48\" width=\"48\" height=\"48\" alt=\"Elonito\"></a> <a href=\"https://github.com/robbyczgw-cla\"><img src=\"https://avatars.githubusercontent.com/u/239660374?v=4&s=48\" width=\"48\" height=\"48\" alt=\"robbyczgw-cla\"></a> <a href=\"https://github.com/joelnishanth\"><img src=\"https://avatars.githubusercontent.com/u/140015627?v=4&s=48\" width=\"48\" height=\"48\" alt=\"joelnishanth\"></a> <a href=\"https://github.com/echoVic\"><img src=\"https://avatars.githubusercontent.com/u/16428813?v=4&s=48\" width=\"48\" height=\"48\" alt=\"echoVic\"></a> <a href=\"https://github.com/sallyom\"><img src=\"https://avatars.githubusercontent.com/u/11166065?v=4&s=48\" width=\"48\" height=\"48\" alt=\"sallyom\"></a> <a href=\"https://github.com/yinghaosang\"><img src=\"https://avatars.githubusercontent.com/u/261132136?v=4&s=48\" width=\"48\" height=\"48\" alt=\"yinghaosang\"></a>\n<a href=\"https://github.com/BradGroux\"><img src=\"https://avatars.githubusercontent.com/u/3053586?v=4&s=48\" width",
+  "skills": [
+    {
+      "path": ".agents/skills/agent-transcript/SKILL.md",
+      "name": "agent-transcript",
+      "description": "Requested GitHub PR/issue agent transcripts: redact, trim, preview, and insert safely."
+    },
+    {
+      "path": ".agents/skills/auto-qa/SKILL.md",
+      "name": "auto-qa",
+      "description": "Run OpenClaw-wide autonomous QA and live/stress campaigns across independent subsystem lanes, with verified fixes and a resumable evidence report."
+    },
+    {
+      "path": ".agents/skills/autoreview/SKILL.md",
+      "name": "autoreview",
+      "description": "Structured code review through the shared OpenClaw agent-skills installation."
+    },
+    {
+      "path": ".agents/skills/channel-message-flows/SKILL.md",
+      "name": "channel-message-flows",
+      "description": "Use when running QA Lab channel message flow evidence."
+    },
+    {
+      "path": ".agents/skills/claw-score/SKILL.md",
+      "name": "claw-score",
+      "description": "Audit or refresh OpenClaw maturity scorecard docs from root taxonomy, maturity scores, and QA evidence artifacts without using maintainer discrawl data or committed inventory reports."
+    },
+    {
+      "path": ".agents/skills/clawdtributor/SKILL.md",
+      "name": "clawdtributor",
+      "description": "Clawtributor PRs here, last week or another window: discover conversation refs, recheck GitHub, rank by impact."
+    },
+    {
+      "path": ".agents/skills/clawsweeper/SKILL.md",
+      "name": "clawsweeper",
+      "description": "Inspect ClawSweeper reports, request reviews, diagnose queue or dispatch health, and identify retired commands."
+    },
+    {
+      "path": ".agents/skills/control-ui-e2e/SKILL.md",
+      "name": "control-ui-e2e",
+      "description": "Control UI browser tests, visual reviews and recordings, interaction performance audits, and Run Inspector evidence."
+    },
+    {
+      "path": ".agents/skills/crabbox/SKILL.md",
+      "name": "crabbox",
+      "description": "Crabbox remote testing with Boat and Blacksmith Testbox: isolation, cross-platform E2E, diagnostics, cleanup."
+    },
+    {
+      "path": ".agents/skills/discord-clawd/SKILL.md",
+      "name": "discord-clawd",
+      "description": "Use to talk to the Discord-backed OpenClaw agent/session; not for archive search."
+    },
+    {
+      "path": ".agents/skills/discord-e2e/SKILL.md",
+      "name": "discord-e2e",
+      "description": "Test Discord with Convex-leased QA bots: check credentials without a Gateway, exercise owned messages, or prove OpenClaw replies, files, threads, reactions, streaming, and typing. Distinguish API and Gateway evidence from manual user interactions."
+    },
+    {
+      "path": ".agents/skills/discord-user-post/SKILL.md",
+      "name": "discord-user-post",
+      "description": "Post an approved message as the logged-in Discord user through the Discord desktop app. Use for release announcements or other direct user-authored Discord posts; not for OpenClaw channel sends, bots, webhooks, relays, agent sessions, or archive search."
+    },
+    {
+      "path": ".agents/skills/discrawl/SKILL.md",
+      "name": "discrawl",
+      "description": "Discord archive: search, sync freshness, DMs, summaries, TUI, repo/release work."
+    },
+    {
+      "path": ".agents/skills/gitcrawl/SKILL.md",
+      "name": "gitcrawl",
+      "description": "GitHub archive: issue/PR search, sync freshness, duplicate clusters, current GitHub handoff, and Gitcrawl repo work."
+    },
+    {
+      "path": ".agents/skills/graincrawl/SKILL.md",
+      "name": "graincrawl",
+      "description": "Granola archive: search, sync freshness, notes, transcripts, panels, SQL counts, and Graincrawl repo work."
+    },
+    {
+      "path": ".agents/skills/ios-e2e/SKILL.md",
+      "name": "ios-e2e",
+      "description": "iOS app on the simulator - build, run, pair with an isolated Gateway, drive the UI, screenshots, logs and crashes, focused tests, and end-to-end proof."
+    },
+    {
+      "path": ".agents/skills/labs-graduation/SKILL.md",
+      "name": "labs-graduation",
+      "description": "Move a feature out of Control UI Labs, either on by default or still off by default. Use when asked to promote, graduate or ship a Labs feature."
+    },
+    {
+      "path": ".agents/skills/notcrawl/SKILL.md",
+      "name": "notcrawl",
+      "description": "Notion archive: search, sync freshness, pages/databases, Markdown exports, SQL counts, and Notcrawl repo work."
+    },
+    {
+      "path": ".agents/skills/openclaw-changelog-update/SKILL.md",
+      "name": "openclaw-changelog-update",
+      "description": "Regenerate OpenClaw release changelog sections from git history before beta, stable, or extended-stable releases."
+    },
+    {
+      "path": ".agents/skills/openclaw-ci-limits/SKILL.md",
+      "name": "openclaw-ci-limits",
+      "description": "Manage OpenClaw GitHub Actions, Boat and Blacksmith CI capacity, runner-registration budgets, fanout caps, main-push single-flight, shard sizing, hosted-runner offload, queue health, and safe ramp-down/ramp-up changes. Use when tuning `.github/workflows/*`, `docs/ci.md`, CI runner labels, matrix `max-parallel`, provider burst protection, CodeQL runner placement, or investigating slow/queued OpenCl"
+    },
+    {
+      "path": ".agents/skills/openclaw-debugging/SKILL.md",
+      "name": "openclaw-debugging",
+      "description": "Debug OpenClaw model/provider/tool-surface/code-mode/streaming and live/Crabbox behavior; choose logs, probes, proof path before code changes; fetch stored sessions, transcripts, attachments as evidence."
+    },
+    {
+      "path": ".agents/skills/openclaw-docker-e2e-authoring/SKILL.md",
+      "name": "openclaw-docker-e2e-authoring",
+      "description": "Author OpenClaw Docker E2E and live provider Docker lanes."
+    },
+    {
+      "path": ".agents/skills/openclaw-ghsa-maintainer/SKILL.md",
+      "name": "openclaw-ghsa-maintainer",
+      "description": "Inspect, patch, validate, publish, or confirm OpenClaw GHSA security advisories and private-fork state."
+    },
+    {
+      "path": ".agents/skills/openclaw-live-updater/SKILL.md",
+      "name": "openclaw-live-updater",
+      "description": "Maintain the canonical live OpenClaw main checkout, macOS LaunchAgent-managed Gateway, local macOS app, exact-head main CI, and recurring full release validation. Use for fast-forward update heartbeats, post-update runtime verification, attributable CI repair and repo-native landing, or non-publishing Full Release Validation of current main. Do not use on Linux systemd Gateways."
+    },
+    {
+      "path": ".agents/skills/openclaw-parallels-smoke/SKILL.md",
+      "name": "openclaw-parallels-smoke",
+      "description": "Prepare, snapshot, run, rerun, debug, or interpret OpenClaw Parallels guest install, onboarding, gateway smoke, and upgrade checks across macOS, Windows, and Linux."
+    },
+    {
+      "path": ".agents/skills/openclaw-performance/SKILL.md",
+      "name": "openclaw-performance",
+      "description": "Performance work in OpenClaw: a slow or heavy flow (latency, CPU, memory, SQL, RPC, renders), writing or reviewing a perf PR, or adding a cache. Count the work, delete waste first, cache last."
+    },
+    {
+      "path": ".agents/skills/openclaw-pr-maintainer/SKILL.md",
+      "name": "openclaw-pr-maintainer",
+      "description": "Review, triage, repair, or land OpenClaw issues and pull requests with current-source evidence and the native maintainer workflow."
+    },
+    {
+      "path": ".agents/skills/openclaw-qa-testing/SKILL.md",
+      "name": "openclaw-qa-testing",
+      "description": "Run, watch, debug, extend, or explain OpenClaw qa-lab and qa-channel scenarios, artifacts, and live lanes."
+    },
+    {
+      "path": ".agents/skills/openclaw-refactor-docs/SKILL.md",
+      "name": "openclaw-refactor-docs",
+      "description": "Refactor an existing OpenClaw docs page with source-audited preservation, restructuring, and verification."
+    },
+    {
+      "path": ".agents/skills/openclaw-release-validation/SKILL.md",
+      "name": "openclaw-release-validation",
+      "description": "Guide human release testing on an isolated OCM copy or approved in-place gateway, collect feedback, or refresh the release campaign."
+    },
+    {
+      "path": ".agents/skills/openclaw-repair-sweep/SKILL.md",
+      "name": "openclaw-repair-sweep",
+      "description": "Run scoped OpenClaw issue/PR repair campaigns: coordinate workers, prove root causes, and land or close verified work under the requested authority."
+    },
+    {
+      "path": ".agents/skills/openclaw-secret-scanning-maintainer/SKILL.md",
+      "name": "openclaw-secret-scanning-maintainer",
+      "description": "Triage, redact, clean up, and resolve OpenClaw GitHub Secret Scanning alerts in issues or PRs."
+    },
+    {
+      "path": ".agents/skills/openclaw-test-heap-leaks/SKILL.md",
+      "name": "openclaw-test-heap-leaks",
+      "description": "Investigate OpenClaw pnpm test memory growth, Vitest OOMs, RSS spikes, and heap snapshot deltas."
+    },
+    {
+      "path": ".agents/skills/openclaw-test-performance/SKILL.md",
+      "name": "openclaw-test-performance",
+      "description": "Benchmark, diagnose, and optimize OpenClaw test and plugin-suite runtime, import hotspots, CPU/RSS, heap growth, and slow coverage paths."
+    },
+    {
+      "path": ".agents/skills/openclaw-testing/SKILL.md",
+      "name": "openclaw-testing",
+      "description": "Choose proportional OpenClaw tests/checks, diagnose failures, route environment-sensitive or release proof to its owner."
+    },
+    {
+      "path": ".agents/skills/openclaw-update/SKILL.md",
+      "name": "openclaw-update",
+      "description": "Route routine updates of an existing local or remote OpenClaw Gateway to its installation owner, with automatic session recovery. Defer to deployment-specific skills when available."
+    },
+    {
+      "path": ".agents/skills/parallels-discord-roundtrip/SKILL.md",
+      "name": "parallels-discord-roundtrip",
+      "description": "Run macOS Parallels smoke with Discord send, host verification, host reply, and guest readback proof."
+    },
+    {
+      "path": ".agents/skills/plugin-sdk-impact/SKILL.md",
+      "name": "plugin-sdk-impact",
+      "description": "Count Plugin SDK consumers across live ClawHub releases and bundled OpenClaw plugins before deprecation, removal, or behavior changes; supports public release-date filters."
+    },
+    {
+      "path": ".agents/skills/pr-simplify/SKILL.md",
+      "name": "pr-simplify",
+      "description": "Simplify your own change to its smallest complete fix. Use before opening a PR, before pushing large repairs to one, or when asked to shrink a PR or clean up slop."
+    },
+    {
+      "path": ".agents/skills/proof-video/SKILL.md",
+      "name": "proof-video",
+      "description": "Capture and annotate PR screenshots and videos with measured arrows, outlines, alignment guides, spacing brackets, captions, zoom, and speed cues."
+    },
+    {
+      "path": ".agents/skills/prototype-openclaw-tui/SKILL.md",
+      "name": "prototype-openclaw-tui",
+      "description": "Build throwaway, fixture-driven OpenClaw Clack or Pi TUI prototypes and compare multiple interactive variants side by side in tmux without running the full application or touching live state."
+    },
+    {
+      "path": ".agents/skills/release-openclaw-announcement/SKILL.md",
+      "name": "release-openclaw-announcement",
+      "description": "Draft or post OpenClaw beta, stable, or extended-stable Discord release announcements from changelog, tag, registry, and validation evidence. Use when announcing a release, release candidate, or asking what users should test after an OpenClaw release."
+    },
+    {
+      "path": ".agents/skills/release-openclaw-ci/SKILL.md",
+      "name": "release-openclaw-ci",
+      "description": "Run, watch, debug, and summarize OpenClaw full release CI, release checks, live provider gates, install/update proofs, and release-secret preflights."
+    },
+    {
+      "path": ".agents/skills/release-openclaw-mac/SKILL.md",
+      "name": "release-openclaw-mac",
+      "description": "Run or recover OpenClaw macOS release signing, notarization, appcast, and asset promotion."
+    },
+    {
+      "path": ".agents/skills/release-openclaw-maintainer/SKILL.md",
+      "name": "release-openclaw-maintainer",
+      "description": "Manage one OpenClaw release or orchestrate release owners across beta, stable, and extended-stable: preparation, fix-inclusion tracing, hotfix routing, publication, handoff, and closeout."
+    },
+    {
+      "path": ".agents/skills/release-openclaw-plugin-testing/SKILL.md",
+      "name": "release-openclaw-plugin-testing",
+      "description": "Plan and run pre-release OpenClaw plugin validation across bundled plugins, package artifacts, lifecycle commands, doctor/fix, config round-trip, gateway startup, SDK compatibility, Docker E2E, Package Acceptance, and Testbox proof."
+    },
+    {
+      "path": ".agents/skills/security-triage/SKILL.md",
+      "name": "security-triage",
+      "description": "Triage OpenClaw security advisories, drafts, and GHSA reports with shipped-tag and trust-model proof."
+    },
+    {
+      "path": ".agents/skills/slack-e2e/SKILL.md",
+      "name": "slack-e2e",
+      "description": "Test Slack with Convex-leased user OAuth or QA bots; check credentials, exercise owned messages, prove Gateway behavior, and distinguish API evidence from real Slack client interactions."
+    },
+    {
+      "path": ".agents/skills/slacrawl/SKILL.md",
+      "name": "slacrawl",
+      "description": "Slack archive: search, sync freshness, threads/DMs, SQL counts, and Slacrawl repo work."
+    },
+    {
+      "path": ".agents/skills/solid/SKILL.md",
+      "name": "solid",
+      "description": "Write, refactor, review, or test Solid 2 UI in OpenClaw (Control UI, plugin views, Canvas hosts), including state ownership, native custom elements, overlays, testing, performance, and lessons learned."
+    },
+    {
+      "path": ".agents/skills/tag-duplicate-prs-issues/SKILL.md",
+      "name": "tag-duplicate-prs-issues",
+      "description": "Use gitcrawl to search duplicate OpenClaw PRs/issues, group related work in prtags, and sync duplicate state to GitHub."
+    },
+    {
+      "path": ".agents/skills/technical-documentation/SKILL.md",
+      "name": "technical-documentation",
+      "description": "Build and review high-quality technical docs as well as agent instruction files in your repository."
+    },
+    {
+      "path": ".agents/skills/telegram-e2e-userbot/SKILL.md",
+      "name": "telegram-e2e-userbot",
+      "description": "Prove user-visible OpenClaw Telegram behavior on Telegram's Test Server with Convex-leased team credentials; drive real-user turns and record messages, edits, deletions, reactions, typing, or rich content."
+    },
+    {
+      "path": ".agents/skills/test-audit/SKILL.md",
+      "name": "test-audit",
+      "description": "Writing/changing/reviewing/sweeping tests: reject duplicate or implementation-coupled proof; remove test-only production seams."
+    },
+    {
+      "path": ".agents/skills/update-team-server/SKILL.md",
+      "name": "update-team-server",
+      "description": "Update the operator-configured Team server through its canonical owner; trust native validation and acceptance without duplicate checks or schedulers."
+    },
+    {
+      "path": ".agents/skills/verify-release/SKILL.md",
+      "name": "verify-release",
+      "description": "Verify regular or extended-stable OpenClaw releases against the exact publication surfaces, workflow identities, package provenance, and published CLI smoke tests expected for that release track."
+    },
+    {
+      "path": "custodian-skills/add-model-provider/SKILL.md",
+      "name": "add-model-provider",
+      "description": "Add and live-prove a model provider with non-interactive config one-liners, without exposing credentials."
+    },
+    {
+      "path": "custodian-skills/cloud-image-bake/SKILL.md",
+      "name": "cloud-image-bake",
+      "description": "Bake, select, prove, and safely retire a Cloud Worker image with crabbox and config one-liners."
+    },
+    {
+      "path": "custodian-skills/configure-channel/SKILL.md",
+      "name": "configure-channel",
+      "description": "Configure and prove a chat channel with non-interactive one-liners; secrets only as SecretRefs."
+    },
+    {
+      "path": "custodian-skills/diagnose-gateway/SKILL.md",
+      "name": "diagnose-gateway",
+      "description": "Diagnose Gateway, config, secrets, channels, and port failures with read-only one-liners."
+    },
+    {
+      "path": "extensions/acpx/skills/acp-router/SKILL.md",
+      "name": "acp-router",
+      "description": "Route plain-language requests for Claude Code, Cursor, Copilot, OpenClaw ACP, OpenCode, Gemini CLI, Grok Build, Qwen, Kiro, Kimi, iFlow, Factory Droid, Kilocode, or explicit ACP harness work into either OpenClaw ACP runtime sessions or direct acpx-driven sessions (\"telephone game\" flow). For coding-agent thread requests, read this skill first, then use only `sessions_spawn` for thread creation. Co"
+    },
+    {
+      "path": "extensions/browser/skills/browser-automation/SKILL.md",
+      "name": "browser-automation",
+      "description": "Use when controlling web pages with the OpenClaw browser tool, especially multi-step flows, login checks, tab management, or recovery from stale refs/timeouts."
+    },
+    {
+      "path": "extensions/canvas/skills/canvas/SKILL.md",
+      "name": "canvas",
+      "description": "Present hosted widget documents on a connected macOS panel and control panel visibility or navigation."
+    },
+    {
+      "path": "extensions/crabbox/skills/crabbox-apps/SKILL.md",
+      "name": "crabbox-apps",
+      "description": "Use when asked to open, run, test, or show an app in Crabbox, including native desktops, web previews, and computer use on a temporary machine."
+    },
+    {
+      "path": "extensions/diffs/skills/diffs/SKILL.md",
+      "name": "diffs",
+      "description": "Use the diffs tool to produce real, shareable diffs (viewer URL, file artifact, or both) instead of manual edit summaries."
+    },
+    {
+      "path": "extensions/discord/skills/discord/SKILL.md",
+      "name": "discord",
+      "description": "Discord messaging workflows through OpenClaw's message tool."
+    },
+    {
+      "path": "extensions/facetime/skills/facetime/SKILL.md",
+      "name": "facetime",
+      "description": "Inspect FaceTime internal stages, place an approved call to a configured owner handle, and request hangup through facetime_call."
+    },
+    {
+      "path": "extensions/feishu/skills/feishu-doc/SKILL.md",
+      "name": "feishu-doc",
+      "description": "|"
+    },
+    {
+      "path": "extensions/feishu/skills/feishu-drive/SKILL.md",
+      "name": "feishu-drive",
+      "description": "|"
+    },
+    {
+      "path": "extensions/feishu/skills/feishu-perm/SKILL.md",
+      "name": "feishu-perm",
+      "description": "|"
+    },
+    {
+      "path": "extensions/feishu/skills/feishu-wiki/SKILL.md",
+      "name": "feishu-wiki",
+      "description": "|"
+    },
+    {
+      "path": "extensions/imessage/skills/imsg/SKILL.md",
+      "name": "imsg",
+      "description": "Use the imsg CLI from OpenClaw agents for iMessage/SMS DMs, groups, replies, reactions, polls, watching, and private-API actions."
+    },
+    {
+      "path": "extensions/knowledge/skills/knowledge-automation/SKILL.md",
+      "name": "knowledge-automation",
+      "description": "Create scheduled Knowledge ingestion automations with a verified worker, private-vault authority, and an end-to-end scheduled run. Use when asked to schedule or repair recurring ingestion from any source."
+    },
+    {
+      "path": "extensions/knowledge/skills/knowledge-capture/SKILL.md",
+      "name": "knowledge-capture",
+      "description": "Save durable preferences, decisions, project facts, commitments, and lessons cheaply with knowledge_remember, keep the subject page's State current, or save short notes and page updates with attribution and readback. Use for explicit saves or agent-driven remembering when Knowledge is the selected memory provider."
+    },
+    {
+      "path": "extensions/knowledge/skills/knowledge-claim-consolidation/SKILL.md",
+      "name": "knowledge-claim-consolidation",
+      "description": "Review and consolidate Knowledge claims over a chosen scope - the unlinked residue after relinking, the claims on one hub or over-budget page, or the claims about one subject since a date. File claims on their most specific subject page, create pages for substantial subjects, retire duplicates, supersede status snapshots and replaced claims by an existing claim, and review pages so each reads as a"
+    },
+    {
+      "path": "extensions/knowledge/skills/knowledge-correct/SKILL.md",
+      "name": "knowledge-correct",
+      "description": "Correct or withdraw specific saved Knowledge claims, explicit relationships, or pages at the user's request, preserving provenance and inspecting affected knowledge. Use for “that's wrong”, “retract that”, or a Knowledge chat reference; not automatic contradiction resolution or physical erasure."
+    },
+    {
+      "path": "extensions/knowledge/skills/knowledge-entities/SKILL.md",
+      "name": "knowledge-entities",
+      "description": "Resolve and enrich Knowledge people, companies, projects, and concepts during an authorized ingestion or entity update, with sourced State, source notes, and links. Read-only identity questions do not authorize writes."
+    },
+    {
+      "path": "extensions/knowledge/skills/knowledge-ingest/SKILL.md",
+      "name": "knowledge-ingest",
+      "description": "Ingest documents, articles, conversations, or supplied text into Knowledge with retained originals, sourced claims, entity updates, source notes, and cross-links; also learn durable lessons from a set of conversations, transcripts, or past sessions (/learn), including the Learn from conversations and Learn from Memory scribes. Routes meetings to knowledge-meeting-ingest and short thoughts to knowl"
+    },
+    {
+      "path": "extensions/knowledge/skills/knowledge-meeting-ingest/SKILL.md",
+      "name": "knowledge-meeting-ingest",
+      "description": "Ingest meeting transcripts from any recorder into Knowledge with attendee enrichment, source notes, supported decisions and commitments, and verification of substance and sequence. Summary-only input is not a verified meeting ingestion."
+    },
+    {
+      "path": "extensions/knowledge/skills/knowledge-recall/SKILL.md",
+      "name": "knowledge-recall",
+      "description": "Find and answer from saved Knowledge vault pages with source citations. Use for questions about stored documents, meetings, people, or projects; not for recalling conversation history or searching the web."
+    }
+  ],
+  "hash_readme": "c1e6995debaac000",
+  "hash_tree": "c758da3283e7c642",
+  "fetched_at": "2026-11-19T06:21:04Z"
+}

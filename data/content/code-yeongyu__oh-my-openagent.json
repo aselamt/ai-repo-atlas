@@ -1,0 +1,244 @@
+{
+  "repo": "code-yeongyu/oh-my-openagent",
+  "category": "coding-agents",
+  "parts": [
+    "README › Install",
+    "README › Why OmO",
+    "README › Configuration",
+    "packages",
+    "ulw-loop",
+    "crates",
+    ".agents",
+    "docs"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "OmO: pi tabanlı, tek `omo` komutuyla araştırma, sunum ve kod gibi işleri birden çok modelle yürüten terminal ajanı",
+      "when": "Terminalde farklı model sağlayıcılarını tek bir ajan oturumunda kullanarak uzun bir kodlama işini sonuna kadar götürtmek istediğinde.",
+      "contents": [
+        {
+          "purpose": "Kurulum betiği ya da npm/bun paketiyle kurulum",
+          "example": "`npm i -g omo-ai` ile kurup proje klasöründe `omo` yazmak"
+        },
+        {
+          "purpose": "OmO'nun neler sunduğunu anlatan bölüm (bellek sistemi, çoklu model, yerleşik araçlar)",
+          "example": "Bir işin hangi özelliklerle yürütüleceğini önceden görmek"
+        },
+        {
+          "purpose": "Sağlayıcı, model ve davranış ayarları",
+          "example": "OpenCode sürümünden gelince `omo setup` ile eski ayarları taşımak"
+        },
+        {
+          "purpose": "OmO'nun paketleri; ör. lsp, teammode ve ulw-loop skill'lerini içeren omo-codex eklentisi",
+          "example": "Codex içinde OmO bileşenlerini kullanmak"
+        },
+        {
+          "purpose": "İşi bitene kadar sürdüren 'ultrawork' döngüsü skill'i",
+          "example": "İstemine 'ulw' ekleyerek uzun bir görevi yarıda bırakmadan yürütmek"
+        },
+        {
+          "purpose": "Rust ile yazılmış bileşenler",
+          "example": "Yerel ikili dosyanın Rust kısmını kaynaktan derlemek"
+        },
+        {
+          "purpose": "Proje geliştiricilerinin kullandığı skill'ler (github-triage, pre-publish-review, security-research vb.)",
+          "example": "github-triage skill'iyle gelen issue'ları sınıflandırmak"
+        },
+        {
+          "purpose": "Belgeler",
+          "example": "Kurulum ve komutların ayrıntılarına bakmak"
+        }
+      ]
+    },
+    "en": {
+      "what": "OmO: a pi-based terminal agent that runs jobs like research, presentations and code with several models from a single `omo` command",
+      "when": "When you want to use different model providers in one agent session in the terminal and carry a long coding job through to the end.",
+      "contents": [
+        {
+          "purpose": "Install with the install script or the npm/bun package",
+          "example": "Install with `npm i -g omo-ai` and type `omo` in the project folder"
+        },
+        {
+          "purpose": "A section on what OmO offers (memory system, multiple models, built-in tools)",
+          "example": "See in advance which features a job will run with"
+        },
+        {
+          "purpose": "Provider, model and behavior settings",
+          "example": "When coming from the OpenCode version, move your old settings with `omo setup`"
+        },
+        {
+          "purpose": "OmO's packages; for example the omo-codex plugin, which includes the lsp, teammode and ulw-loop skills",
+          "example": "Use OmO components inside Codex"
+        },
+        {
+          "purpose": "The 'ultrawork' loop skill that keeps going until the job is done",
+          "example": "Add 'ulw' to your prompt to carry a long task through without stopping halfway"
+        },
+        {
+          "purpose": "Components written in Rust",
+          "example": "Build the Rust part of the native binary from source"
+        },
+        {
+          "purpose": "Skills used by the project's developers (github-triage, pre-publish-review, security-research and more)",
+          "example": "Sort incoming issues with the github-triage skill"
+        },
+        {
+          "purpose": "Documentation",
+          "example": "Look up the details of installation and commands"
+        }
+      ]
+    },
+    "de": {
+      "what": "OmO: Terminal-Agent auf Basis von pi, der mit dem einen Befehl `omo` Aufgaben wie Recherche, Präsentationen und Code mit mehreren Modellen erledigt",
+      "when": "Wenn du im Terminal verschiedene Modellanbieter in einer einzigen Agentensitzung nutzen und eine lange Coding-Aufgabe bis zum Ende durchziehen lassen willst.",
+      "contents": [
+        {
+          "purpose": "Installation über ein Installationsskript oder das npm-/bun-Paket",
+          "example": "Mit `npm i -g omo-ai` installieren und im Projektordner `omo` eingeben"
+        },
+        {
+          "purpose": "Abschnitt dazu, was OmO bietet (Speichersystem, mehrere Modelle, eingebaute Tools)",
+          "example": "Vorab sehen, mit welchen Funktionen eine Aufgabe ausgeführt wird"
+        },
+        {
+          "purpose": "Einstellungen für Anbieter, Modell und Verhalten",
+          "example": "Beim Umstieg von der OpenCode-Version mit `omo setup` die alten Einstellungen übernehmen"
+        },
+        {
+          "purpose": "Die Pakete von OmO, z. B. das Plugin omo-codex mit den Skills lsp, teammode und ulw-loop",
+          "example": "Die OmO-Komponenten innerhalb von Codex nutzen"
+        },
+        {
+          "purpose": "Skill mit der „Ultrawork“-Schleife, die so lange weiterarbeitet, bis die Aufgabe erledigt ist",
+          "example": "Dem Prompt „ulw“ hinzufügen, damit eine lange Aufgabe nicht auf halbem Weg abbricht"
+        },
+        {
+          "purpose": "In Rust geschriebene Komponenten",
+          "example": "Den Rust-Teil der lokalen Binärdatei aus dem Quellcode bauen"
+        },
+        {
+          "purpose": "Skills der Projektentwickler (github-triage, pre-publish-review, security-research usw.)",
+          "example": "Mit dem Skill github-triage eingehende Issues einordnen"
+        },
+        {
+          "purpose": "Dokumentation",
+          "example": "Details zu Installation und Befehlen nachlesen"
+        }
+      ]
+    },
+    "es": {
+      "what": "OmO: agente de terminal basado en pi que, con un solo comando `omo`, lleva adelante tareas como investigación, presentaciones y código con varios modelos",
+      "when": "Cuando quieras usar varios proveedores de modelos en una misma sesión de agente en la terminal y llevar hasta el final una tarea larga de programación.",
+      "contents": [
+        {
+          "purpose": "Instalación con un script o con un paquete de npm/bun",
+          "example": "Instalarlo con `npm i -g omo-ai` y escribir `omo` en la carpeta del proyecto"
+        },
+        {
+          "purpose": "Sección que explica qué ofrece OmO (sistema de memoria, varios modelos, herramientas integradas)",
+          "example": "Ver de antemano con qué funciones se llevará a cabo una tarea"
+        },
+        {
+          "purpose": "Ajustes de proveedor, modelo y comportamiento",
+          "example": "Si vienes de la versión de OpenCode, trasladar los ajustes antiguos con `omo setup`"
+        },
+        {
+          "purpose": "Los paquetes de OmO; por ejemplo el plugin omo-codex, que incluye las skills lsp, teammode y ulw-loop",
+          "example": "Usar los componentes de OmO dentro de Codex"
+        },
+        {
+          "purpose": "Skill del bucle «ultrawork», que sigue hasta terminar el trabajo",
+          "example": "Añadir «ulw» al prompt para llevar una tarea larga sin dejarla a medias"
+        },
+        {
+          "purpose": "Componentes escritos en Rust",
+          "example": "Compilar desde el código fuente la parte en Rust del binario local"
+        },
+        {
+          "purpose": "Skills que usan quienes desarrollan el proyecto (github-triage, pre-publish-review, security-research, etc.)",
+          "example": "Con la skill github-triage clasificar los issues que llegan"
+        },
+        {
+          "purpose": "Documentación",
+          "example": "Consultar los detalles de la instalación y de los comandos"
+        }
+      ]
+    },
+    "fr": {
+      "what": "OmO : agent de terminal basé sur pi qui mène avec plusieurs modèles, depuis une seule commande `omo`, des tâches comme la recherche, les présentations et le code",
+      "when": "Quand tu veux utiliser différents fournisseurs de modèles dans une même session d'agent au terminal pour mener à bout une longue tâche de code.",
+      "contents": [
+        {
+          "purpose": "Installation avec le script d'installation ou le paquet npm/bun",
+          "example": "L'installer avec `npm i -g omo-ai` et taper `omo` dans le dossier du projet"
+        },
+        {
+          "purpose": "Partie qui présente ce qu'offre OmO (système de mémoire, multi-modèles, outils intégrés)",
+          "example": "Voir à l'avance avec quelles fonctions une tâche sera menée"
+        },
+        {
+          "purpose": "Réglages des fournisseurs, des modèles et du comportement",
+          "example": "En venant de la version OpenCode, migrer les anciens réglages avec `omo setup`"
+        },
+        {
+          "purpose": "Les paquets d'OmO ; par ex. le plugin omo-codex qui contient les skills lsp, teammode et ulw-loop",
+          "example": "Utiliser les composants d'OmO dans Codex"
+        },
+        {
+          "purpose": "Skill de boucle « ultrawork » qui continue jusqu'à ce que la tâche soit finie",
+          "example": "Ajouter « ulw » à ton prompt pour mener une longue tâche sans l'abandonner en route"
+        },
+        {
+          "purpose": "Composants écrits en Rust",
+          "example": "Compiler depuis les sources la partie Rust du binaire local"
+        },
+        {
+          "purpose": "Skills utilisés par les développeurs du projet (github-triage, pre-publish-review, security-research, etc.)",
+          "example": "Trier les issues entrantes avec le skill github-triage"
+        },
+        {
+          "purpose": "Documentation",
+          "example": "Consulter les détails de l'installation et des commandes"
+        }
+      ]
+    },
+    "ar": {
+      "what": "OmO: وكيل طرفية مبني على pi، بأمر `omo` واحد ينفّذ أعمالًا مثل البحث والعروض والكود بعدة نماذج",
+      "when": "عندما تريد استخدام مزوّدي نماذج مختلفين في جلسة وكيل واحدة في الطرفية لإنجاز عمل برمجي طويل حتى نهايته.",
+      "contents": [
+        {
+          "purpose": "التثبيت بسكربت التثبيت أو بحزمة npm/bun",
+          "example": "تثبيته بـ `npm i -g omo-ai` وكتابة `omo` في مجلد المشروع"
+        },
+        {
+          "purpose": "قسم يشرح ما يقدمه OmO (نظام الذاكرة، وتعدد النماذج، والأدوات المدمجة)",
+          "example": "معرفة الميزات التي سيُنجَز بها العمل مسبقًا"
+        },
+        {
+          "purpose": "إعدادات المزوّد والنموذج والسلوك",
+          "example": "عند الانتقال من إصدار OpenCode نقل الإعدادات القديمة بالأمر `omo setup`"
+        },
+        {
+          "purpose": "حزم OmO؛ مثل إضافة omo-codex التي تضم skills مثل lsp وteammode وulw-loop",
+          "example": "استخدام مكونات OmO داخل Codex"
+        },
+        {
+          "purpose": "skill حلقة «ultrawork» التي تستمر حتى انتهاء العمل",
+          "example": "إضافة 'ulw' إلى أمرك لتنفيذ مهمة طويلة دون أن تتوقف في منتصفها"
+        },
+        {
+          "purpose": "مكونات مكتوبة بـ Rust",
+          "example": "بناء جزء Rust من الملف الثنائي المحلي من المصدر"
+        },
+        {
+          "purpose": "skills يستخدمها مطورو المشروع (github-triage وpre-publish-review وsecurity-research وغيرها)",
+          "example": "تصنيف issues الواردة بـ skill الـ github-triage"
+        },
+        {
+          "purpose": "الوثائق",
+          "example": "مراجعة تفاصيل التثبيت والأوامر"
+        }
+      ]
+    }
+  }
+}

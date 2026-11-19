@@ -1,0 +1,12 @@
+[
+  {"id": "agents", "tr": "Ajanlar", "en": "Agents", "de": "Agenten", "es": "Agentes", "fr": "Agents", "ar": "الوكلاء"},
+  {"id": "coding-agents", "tr": "Kodlama ajanları", "en": "Coding agents", "de": "Coding-Agenten", "es": "Agentes de programación", "fr": "Agents de code", "ar": "وكلاء البرمجة"},
+  {"id": "skills", "tr": "Skill ve eklentiler", "en": "Skills and plugins", "de": "Skills und Plugins", "es": "Skills y complementos", "fr": "Skills et plugins", "ar": "المهارات والإضافات"},
+  {"id": "mcp", "tr": "MCP ve araç bağlantıları", "en": "MCP and tool integrations", "de": "MCP und Tool-Anbindungen", "es": "MCP e integraciones de herramientas", "fr": "MCP et intégrations d'outils", "ar": "MCP وربط الأدوات"},
+  {"id": "models", "tr": "Modeller ve çalıştırma", "en": "Models and inference", "de": "Modelle und Ausführung", "es": "Modelos e inferencia", "fr": "Modèles et inférence", "ar": "النماذج وتشغيلها"},
+  {"id": "apps", "tr": "Uygulamalar ve arayüzler", "en": "Apps and interfaces", "de": "Apps und Oberflächen", "es": "Aplicaciones e interfaces", "fr": "Applications et interfaces", "ar": "التطبيقات والواجهات"},
+  {"id": "automation", "tr": "Otomasyon ve iş akışı", "en": "Automation and workflows", "de": "Automatisierung und Workflows", "es": "Automatización y flujos de trabajo", "fr": "Automatisation et workflows", "ar": "الأتمتة وسير العمل"},
+  {"id": "rag", "tr": "RAG ve veri", "en": "RAG and data", "de": "RAG und Daten", "es": "RAG y datos", "fr": "RAG et données", "ar": "RAG والبيانات"},
+  {"id": "media", "tr": "Görsel, ses ve video üretimi", "en": "Image, audio and video generation", "de": "Bild-, Audio- und Videogenerierung", "es": "Generación de imagen, audio y vídeo", "fr": "Génération d'images, d'audio et de vidéo", "ar": "توليد الصور والصوت والفيديو"},
+  {"id": "learning", "tr": "Öğrenme kaynakları ve listeler", "en": "Learning resources and lists", "de": "Lernressourcen und Listen", "es": "Recursos de aprendizaje y listas", "fr": "Ressources d'apprentissage et listes", "ar": "مصادر التعلم والقوائم"}
+]

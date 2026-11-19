@@ -1,0 +1,269 @@
+{
+  "repo": "shareAI-lab/learn-claude-code",
+  "category": "learning",
+  "parts": [
+    "README › Core Pattern",
+    "s01_agent_loop",
+    "s02_tool_use / s03_permission / s04_hooks",
+    "s06_subagent / s07_skill_loading",
+    "s08_context_compact / s09_memory",
+    "s13_agent_teams / s14_mcp_plugin",
+    "s15_integrated_harness",
+    "README › Learning Path",
+    "skills"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Claude Code benzeri bir kodlama ajanının altyapısını Python ile sıfırdan, 17 küçük derste adım adım kurduran eğitim deposu",
+      "when": "Bir kodlama ajanının içeride nasıl çalıştığını, araç çağırmadan hafızaya kadar kendi elinle yazarak öğrenmek istediğinde",
+      "contents": [
+        {
+          "purpose": "Her ajanın temelindeki döngü: modele sor, araç çağrısı varsa çalıştır, sonucu geri ver",
+          "example": "agent_loop fonksiyonunu okuyup kendi ilk ajanını birkaç satırda yazarsın"
+        },
+        {
+          "purpose": "İlk ders: en basit ajan döngüsü",
+          "example": "Bu klasördeki betiği çalıştırıp modelin bash komutu çalıştırmasını izlersin"
+        },
+        {
+          "purpose": "Araç kullanımı, izin denetimi ve kancalar",
+          "example": "Ajana dosya silmeden önce onay sorduran bir izin katmanı eklersin"
+        },
+        {
+          "purpose": "Alt ajan başlatma ve skill dosyalarını yükleme",
+          "example": "Büyük bir işi alt ajana devreden bir yapı kurarsın"
+        },
+        {
+          "purpose": "Uzun sohbetleri özetleyerek sığdırma ve oturumlar arası hafıza",
+          "example": "Bağlam dolunca eski mesajları özetleyen bir sıkıştırma adımı yazarsın"
+        },
+        {
+          "purpose": "Birlikte çalışan ajan ekipleri ve MCP eklentileri",
+          "example": "Ajanına bir MCP sunucusu bağlayıp yeni araçlar kazandırırsın"
+        },
+        {
+          "purpose": "Önceki derslerin hepsini birleştiren tam ajan altyapısı",
+          "example": "Tüm parçaları bir arada çalıştırıp kendi küçük Claude Code'unu denersin"
+        },
+        {
+          "purpose": "Derslerin hangi sırayla okunacağını gösteren yol haritası",
+          "example": "Önce eylem, sonra hafıza, sonra ekip çalışması sırasıyla ilerlersin"
+        },
+        {
+          "purpose": "Derslerde kullanılan örnek skill'ler: agent-builder, code-review, mcp-builder, pdf",
+          "example": "mcp-builder skill'ini okuyup bir skill dosyasının nasıl yazıldığını görürsün"
+        }
+      ]
+    },
+    "en": {
+      "what": "Tutorial repo that has you build a Claude Code-style coding agent's infrastructure from scratch in Python, in 17 small lessons",
+      "when": "When you want to learn how a coding agent works inside, from tool calls to memory, by writing it yourself",
+      "contents": [
+        {
+          "purpose": "The loop at the core of every agent: ask the model, run any tool call, feed the result back",
+          "example": "You read the agent_loop function and write your own first agent in a few lines"
+        },
+        {
+          "purpose": "The first lesson: the simplest agent loop",
+          "example": "You run the script in this folder and watch the model run a bash command"
+        },
+        {
+          "purpose": "Tool use, permission checks and hooks",
+          "example": "You add a permission layer that asks for approval before the agent deletes a file"
+        },
+        {
+          "purpose": "Spawning sub-agents and loading skill files",
+          "example": "You build a structure that hands a big job to a sub-agent"
+        },
+        {
+          "purpose": "Fitting long chats in by summarizing them, and memory across sessions",
+          "example": "You write a compaction step that summarizes old messages when the context fills up"
+        },
+        {
+          "purpose": "Teams of agents working together and MCP plugins",
+          "example": "You connect an MCP server to your agent to give it new tools"
+        },
+        {
+          "purpose": "A complete agent infrastructure that combines all earlier lessons",
+          "example": "You run all the pieces together and try your own small Claude Code"
+        },
+        {
+          "purpose": "A roadmap showing the order to read the lessons in",
+          "example": "You go in order: first action, then memory, then teamwork"
+        },
+        {
+          "purpose": "Example skills used in the lessons: agent-builder, code-review, mcp-builder, pdf",
+          "example": "You read the mcp-builder skill to see how a skill file is written"
+        }
+      ]
+    },
+    "de": {
+      "what": "Lern-Repository, in dem du die Infrastruktur eines Coding-Agenten im Stil von Claude Code in 17 kleinen Lektionen Schritt für Schritt in Python nachbaust",
+      "when": "Wenn du lernen willst, wie ein Coding-Agent innen funktioniert, vom Tool-Aufruf bis zum Gedächtnis, indem du ihn selbst schreibst",
+      "contents": [
+        {
+          "purpose": "Die Schleife, die jedem Agenten zugrunde liegt: Modell fragen, Tool-Aufruf ausführen, Ergebnis zurückgeben",
+          "example": "Du liest die Funktion agent_loop und schreibst deinen ersten Agenten in wenigen Zeilen"
+        },
+        {
+          "purpose": "Erste Lektion: die einfachste Agenten-Schleife",
+          "example": "Du führst das Skript in diesem Ordner aus und siehst zu, wie das Modell einen Bash-Befehl ausführt"
+        },
+        {
+          "purpose": "Tool-Nutzung, Berechtigungsprüfung und Hooks",
+          "example": "Du baust dem Agenten eine Berechtigungsebene ein, die vor dem Löschen von Dateien nachfragt"
+        },
+        {
+          "purpose": "Sub-Agenten starten und Skill-Dateien laden",
+          "example": "Du baust eine Struktur, die eine große Aufgabe an einen Sub-Agenten abgibt"
+        },
+        {
+          "purpose": "Lange Unterhaltungen durch Zusammenfassen unterbringen und Gedächtnis über Sitzungen hinweg",
+          "example": "Du schreibst einen Komprimierungsschritt, der alte Nachrichten zusammenfasst, wenn der Kontext voll ist"
+        },
+        {
+          "purpose": "Zusammenarbeitende Agententeams und MCP-Plugins",
+          "example": "Du bindest einen MCP-Server an deinen Agenten an und gibst ihm neue Tools"
+        },
+        {
+          "purpose": "Die vollständige Agenten-Infrastruktur, die alle früheren Lektionen zusammenführt",
+          "example": "Du lässt alle Teile zusammen laufen und probierst dein eigenes kleines Claude Code aus"
+        },
+        {
+          "purpose": "Roadmap, die zeigt, in welcher Reihenfolge die Lektionen gelesen werden",
+          "example": "Du gehst der Reihe nach vor: erst Handeln, dann Gedächtnis, dann Teamarbeit"
+        },
+        {
+          "purpose": "In den Lektionen verwendete Beispiel-Skills: agent-builder, code-review, mcp-builder, pdf",
+          "example": "Du liest den Skill mcp-builder und siehst, wie eine Skill-Datei geschrieben wird"
+        }
+      ]
+    },
+    "es": {
+      "what": "Repositorio de aprendizaje que enseña, en 17 lecciones breves y paso a paso, a construir desde cero con Python la infraestructura de un agente de programación al estilo de Claude Code",
+      "when": "Cuando quieras aprender escribiendo tú mismo cómo funciona por dentro un agente de programación, desde la llamada a herramientas hasta la memoria.",
+      "contents": [
+        {
+          "purpose": "El bucle en la base de todo agente: preguntar al modelo, ejecutar la llamada a herramienta si la hay y devolver el resultado",
+          "example": "Lees la función agent_loop y escribes tu primer agente en unas pocas líneas"
+        },
+        {
+          "purpose": "Primera lección: el bucle de agente más simple",
+          "example": "Ejecutas el script de esta carpeta y ves cómo el modelo corre un comando bash"
+        },
+        {
+          "purpose": "Uso de herramientas, control de permisos y hooks",
+          "example": "Añades una capa de permisos que le pide confirmación al agente antes de borrar un archivo"
+        },
+        {
+          "purpose": "Lanzar subagentes y cargar archivos de skill",
+          "example": "Montas una estructura que delega un trabajo grande en un subagente"
+        },
+        {
+          "purpose": "Resumir conversaciones largas para que quepan y memoria entre sesiones",
+          "example": "Escribes un paso de compresión que resume los mensajes antiguos cuando se llena el contexto"
+        },
+        {
+          "purpose": "Equipos de agentes que trabajan juntos y plugins MCP",
+          "example": "Conectas un servidor MCP a tu agente para darle herramientas nuevas"
+        },
+        {
+          "purpose": "Infraestructura de agente completa que reúne todas las lecciones anteriores",
+          "example": "Ejecutas todas las piezas juntas y pruebas tu propio Claude Code en pequeño"
+        },
+        {
+          "purpose": "Hoja de ruta que muestra en qué orden leer las lecciones",
+          "example": "Avanzas en este orden: primero acción, luego memoria y después trabajo en equipo"
+        },
+        {
+          "purpose": "Skills de ejemplo usadas en las lecciones: agent-builder, code-review, mcp-builder, pdf",
+          "example": "Lees la skill mcp-builder para ver cómo se escribe un archivo de skill"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Dépôt pédagogique qui fait construire en Python, de zéro et en 17 petites leçons, l'infrastructure d'un agent de code de type Claude Code",
+      "when": "Quand tu veux comprendre le fonctionnement interne d'un agent de code, de l'appel d'outils à la mémoire, en l'écrivant toi-même",
+      "contents": [
+        {
+          "purpose": "La boucle au cœur de tout agent : interroger le modèle, exécuter l'appel d'outil s'il y en a un, renvoyer le résultat",
+          "example": "En lisant la fonction agent_loop, tu écris ton premier agent en quelques lignes"
+        },
+        {
+          "purpose": "Première leçon : la boucle d'agent la plus simple",
+          "example": "Tu exécutes le script de ce dossier et tu regardes le modèle lancer une commande bash"
+        },
+        {
+          "purpose": "Utilisation d'outils, contrôle des permissions et hooks",
+          "example": "Tu ajoutes une couche de permissions qui demande confirmation à l'agent avant de supprimer un fichier"
+        },
+        {
+          "purpose": "Lancer des sous-agents et charger des fichiers de skill",
+          "example": "Tu construis une structure qui confie une grosse tâche à un sous-agent"
+        },
+        {
+          "purpose": "Faire tenir de longues conversations en les résumant, et mémoire entre les sessions",
+          "example": "Tu écris une étape de compression qui résume les anciens messages quand le contexte est plein"
+        },
+        {
+          "purpose": "Équipes d'agents qui travaillent ensemble et plugins MCP",
+          "example": "Tu relies un serveur MCP à ton agent pour lui donner de nouveaux outils"
+        },
+        {
+          "purpose": "Infrastructure d'agent complète qui réunit toutes les leçons précédentes",
+          "example": "Tu fais tourner toutes les pièces ensemble pour essayer ton propre petit Claude Code"
+        },
+        {
+          "purpose": "Feuille de route qui indique dans quel ordre lire les leçons",
+          "example": "Tu avances dans l'ordre : action d'abord, puis mémoire, puis travail d'équipe"
+        },
+        {
+          "purpose": "Skills d'exemple utilisés dans les leçons : agent-builder, code-review, mcp-builder, pdf",
+          "example": "En lisant le skill mcp-builder, tu vois comment s'écrit un fichier de skill"
+        }
+      ]
+    },
+    "ar": {
+      "what": "مستودع تعليمي يبني معك بنية وكيل برمجة شبيه بـ Claude Code من الصفر بـ Python في 17 درسًا صغيرًا خطوة بخطوة",
+      "when": "عندما تريد أن تتعلم بكتابة الكود بنفسك كيف يعمل وكيل البرمجة من الداخل، من استدعاء الأدوات إلى الذاكرة",
+      "contents": [
+        {
+          "purpose": "الحلقة التي يقوم عليها كل وكيل: اسأل النموذج، ونفّذ استدعاء الأداة إن وُجد، وأعد النتيجة",
+          "example": "تقرأ دالة agent_loop وتكتب وكيلك الأول في بضعة أسطر"
+        },
+        {
+          "purpose": "الدرس الأول: أبسط حلقة وكيل",
+          "example": "تشغّل السكربت في هذا المجلد وتشاهد النموذج ينفّذ أمر bash"
+        },
+        {
+          "purpose": "استخدام الأدوات وفحص الأذونات والخطافات",
+          "example": "تضيف طبقة أذونات تجعل الوكيل يطلب موافقتك قبل حذف ملف"
+        },
+        {
+          "purpose": "تشغيل وكلاء فرعيين وتحميل ملفات skill",
+          "example": "تبني هيكلًا يسند عملًا كبيرًا إلى وكيل فرعي"
+        },
+        {
+          "purpose": "تلخيص المحادثات الطويلة لتتسع، وذاكرة بين الجلسات",
+          "example": "تكتب خطوة ضغط تلخّص الرسائل القديمة عندما يمتلئ السياق"
+        },
+        {
+          "purpose": "فرق وكلاء تعمل معًا وإضافات MCP",
+          "example": "تربط خادم MCP بوكيلك فيكتسب أدوات جديدة"
+        },
+        {
+          "purpose": "بنية الوكيل الكاملة التي تجمع كل الدروس السابقة",
+          "example": "تشغّل كل الأجزاء معًا وتجرّب «Claude Code» الصغير الخاص بك"
+        },
+        {
+          "purpose": "خريطة طريق تبيّن بأي ترتيب تُقرأ الدروس",
+          "example": "تتقدم بالترتيب: الفعل أولًا ثم الذاكرة ثم العمل الجماعي"
+        },
+        {
+          "purpose": "skills نموذجية مستخدمة في الدروس: agent-builder وcode-review وmcp-builder وpdf",
+          "example": "تقرأ skill الـ mcp-builder لترى كيف يُكتب ملف skill"
+        }
+      ]
+    }
+  }
+}

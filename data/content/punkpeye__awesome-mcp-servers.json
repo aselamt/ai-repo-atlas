@@ -1,0 +1,119 @@
+{
+  "repo": "punkpeye/awesome-mcp-servers",
+  "category": "learning",
+  "parts": [
+    "README.md",
+    "README-zh.md / README-ja.md / README-ko.md / README-pt_BR.md",
+    "CONTRIBUTING.md"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Topluluk tarafından derlenen MCP sunucuları listesi",
+      "when": "Ajanını bir veritabanına, servise ya da araca bağlayacak hazır bir MCP sunucusu ararken.",
+      "contents": [
+        {
+          "purpose": "Ana liste: MCP sunucularının bağlantıları ve kısa açıklamaları.",
+          "example": "Kullandığın bir servis için hazır MCP sunucusu var mı diye bakmak"
+        },
+        {
+          "purpose": "Listenin Çince, Japonca, Korece ve Portekizce çevirileri; Farsça ve Tayca sürümler de var.",
+          "example": "Listeyi Japonca okumak"
+        },
+        {
+          "purpose": "Listeye yeni sunucu ekleme kuralları.",
+          "example": "Kendi MCP sunucunu eklemek için PR açmak"
+        }
+      ]
+    },
+    "en": {
+      "what": "Community-curated list of MCP servers",
+      "when": "When you are looking for a ready-made MCP server to connect your agent to a database, service or tool.",
+      "contents": [
+        {
+          "purpose": "Main list: links to MCP servers with short descriptions.",
+          "example": "Check whether a ready-made MCP server exists for a service you use"
+        },
+        {
+          "purpose": "Chinese, Japanese, Korean and Portuguese translations of the list; Persian and Thai versions also exist.",
+          "example": "Read the list in Japanese"
+        },
+        {
+          "purpose": "Rules for adding a new server to the list.",
+          "example": "Open a PR to add your own MCP server"
+        }
+      ]
+    },
+    "de": {
+      "what": "Von der Community zusammengestellte Liste von MCP-Servern",
+      "when": "Wenn du einen fertigen MCP-Server suchst, um deinen Agenten mit einer Datenbank, einem Dienst oder einem Tool zu verbinden.",
+      "contents": [
+        {
+          "purpose": "Hauptliste: Links zu MCP-Servern mit kurzen Beschreibungen.",
+          "example": "Nachsehen, ob es für einen Dienst, den du nutzt, schon einen MCP-Server gibt"
+        },
+        {
+          "purpose": "Übersetzungen der Liste ins Chinesische, Japanische, Koreanische und Portugiesische; es gibt auch persische und thailändische Fassungen.",
+          "example": "Die Liste auf Japanisch lesen"
+        },
+        {
+          "purpose": "Regeln, um der Liste einen neuen Server hinzuzufügen.",
+          "example": "Einen Pull Request öffnen, um den eigenen MCP-Server einzutragen"
+        }
+      ]
+    },
+    "es": {
+      "what": "Lista de servidores MCP recopilada por la comunidad",
+      "when": "Cuando busques un servidor MCP ya hecho para conectar tu agente a una base de datos, un servicio o una herramienta.",
+      "contents": [
+        {
+          "purpose": "Lista principal: enlaces a servidores MCP con una descripción breve.",
+          "example": "Ver si existe un servidor MCP listo para un servicio que usas"
+        },
+        {
+          "purpose": "Traducciones de la lista al chino, japonés, coreano y portugués; también hay versiones en persa y tailandés.",
+          "example": "Leer la lista en japonés"
+        },
+        {
+          "purpose": "Reglas para añadir un servidor nuevo a la lista.",
+          "example": "Abrir un PR para añadir tu propio servidor MCP"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Liste de serveurs MCP réunis par la communauté",
+      "when": "Quand tu cherches un serveur MCP prêt à l'emploi pour connecter ton agent à une base de données, un service ou un outil.",
+      "contents": [
+        {
+          "purpose": "Liste principale : liens vers les serveurs MCP avec une courte description.",
+          "example": "Vérifier s'il existe un serveur MCP prêt pour un service que tu utilises"
+        },
+        {
+          "purpose": "Traductions de la liste en chinois, japonais, coréen et portugais ; des versions en persan et en thaï existent aussi.",
+          "example": "Lire la liste en japonais"
+        },
+        {
+          "purpose": "Règles pour ajouter un nouveau serveur à la liste.",
+          "example": "Ouvrir une PR pour ajouter ton propre serveur MCP"
+        }
+      ]
+    },
+    "ar": {
+      "what": "قائمة بخوادم MCP يجمعها المجتمع",
+      "when": "عندما تبحث عن خادم MCP جاهز لربط وكيلك بقاعدة بيانات أو خدمة أو أداة.",
+      "contents": [
+        {
+          "purpose": "القائمة الرئيسية: روابط خوادم MCP مع أوصاف قصيرة.",
+          "example": "الاطلاع على وجود خادم MCP جاهز للخدمة التي تستخدمها"
+        },
+        {
+          "purpose": "ترجمات القائمة إلى الصينية واليابانية والكورية والبرتغالية، وتوجد أيضًا نسخ بالفارسية والتايلاندية.",
+          "example": "قراءة القائمة باليابانية"
+        },
+        {
+          "purpose": "قواعد إضافة خادم جديد إلى القائمة.",
+          "example": "فتح PR لإضافة خادم MCP الخاص بك"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "repo": "rohitg00/ai-engineering-from-scratch",
+  "category": "learning",
+  "parts": [
+    "phases (20)",
+    "skills",
+    "learning-paths",
+    "projects",
+    "certifications",
+    "interviews",
+    "cheatsheets / glossary",
+    "README › Choose how to learn"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Model iç yapısından veri arama hatlarına ve ajanlara kadar yapay zekâ mühendisliğini sıfırdan kod yazarak öğreten 542 derslik ücretsiz kurs",
+      "when": "Yapay zekâ mühendisliğini hazır kütüphanelere yaslanmadan, parçaları kendin kodlayıp test ederek öğrenmek istediğinde.",
+      "contents": [
+        {
+          "purpose": "20 aşamaya bölünmüş dersler; Python, TypeScript, Rust, Julia ve Go ile",
+          "example": "Phase 0: Setup & Tooling ile geliştirme ortamını kurmak"
+        },
+        {
+          "purpose": "Kodlama ajanını öğretmene çeviren skill'ler (start-learning, learn, course-guide, check-understanding)",
+          "example": "`npx skills add rohitg00/ai-engineering-from-scratch` sonrası Claude Code'da `/start-learning` yazmak"
+        },
+        {
+          "purpose": "Konuya göre hazır öğrenme yolları",
+          "example": "Yalnızca MCP konusunu `/learn-mcp` ile baştan sona izlemek"
+        },
+        {
+          "purpose": "Öğrenileni uygulatan proje görevleri (ör. skill-router, skill-scanner)",
+          "example": "skill-scanner projesinde bir skill dosyasını riskli içeriğe karşı tarayan aracı yazmak"
+        },
+        {
+          "purpose": "Claude ve MCP sertifikalarına hazırlık dersleri",
+          "example": "claude-certification skill'iyle sınav konularını çalışmak"
+        },
+        {
+          "purpose": "İş görüşmesine hazırlık malzemeleri",
+          "example": "interview-prep skill'iyle yapay zekâ mühendisliği mülakatı provası yapmak"
+        },
+        {
+          "purpose": "Kısa özet kartları ve terimler sözlüğü",
+          "example": "Bir terimin anlamına derse dönmeden hızlıca bakmak"
+        },
+        {
+          "purpose": "Web sitesinden, ajan öğretmenle ya da yerel kod çalıştırarak öğrenme seçenekleri",
+          "example": "Hiçbir şey kurmadan aiengineeringfromscratch.com'da bir derse başlamak"
+        }
+      ]
+    },
+    "en": {
+      "what": "Free 542-lesson course that teaches AI engineering from scratch by writing code, from model internals to retrieval pipelines and agents",
+      "when": "When you want to learn AI engineering by coding and testing the pieces yourself, without leaning on ready-made libraries.",
+      "contents": [
+        {
+          "purpose": "Lessons split into 20 phases, in Python, TypeScript, Rust, Julia and Go",
+          "example": "Set up your development environment with Phase 0: Setup & Tooling"
+        },
+        {
+          "purpose": "Skills that turn your coding agent into a teacher (start-learning, learn, course-guide, check-understanding)",
+          "example": "After `npx skills add rohitg00/ai-engineering-from-scratch`, type `/start-learning` in Claude Code"
+        },
+        {
+          "purpose": "Ready-made learning paths by topic",
+          "example": "Follow just the MCP topic from start to finish with `/learn-mcp`"
+        },
+        {
+          "purpose": "Project tasks that make you apply what you learned (for example skill-router, skill-scanner)",
+          "example": "In the skill-scanner project, write a tool that scans a skill file for risky content"
+        },
+        {
+          "purpose": "Lessons for preparing for Claude and MCP certifications",
+          "example": "Study the exam topics with the claude-certification skill"
+        },
+        {
+          "purpose": "Materials for job interview preparation",
+          "example": "Rehearse an AI engineering interview with the interview-prep skill"
+        },
+        {
+          "purpose": "Short summary cards and a glossary of terms",
+          "example": "Look up the meaning of a term quickly without going back to the lesson"
+        },
+        {
+          "purpose": "Options to learn from the website, with an agent teacher, or by running code locally",
+          "example": "Start a lesson on aiengineeringfromscratch.com without installing anything"
+        }
+      ]
+    },
+    "de": {
+      "what": "Kostenloser Kurs mit 542 Lektionen, der KI-Engineering vom Modellaufbau über Suchpipelines bis zu Agenten durch Programmieren von Grund auf lehrt",
+      "when": "Wenn du KI-Engineering ohne fertige Bibliotheken lernen willst, indem du die Teile selbst programmierst und testest.",
+      "contents": [
+        {
+          "purpose": "In 20 Phasen aufgeteilte Lektionen; mit Python, TypeScript, Rust, Julia und Go",
+          "example": "Mit Phase 0: Setup & Tooling die Entwicklungsumgebung einrichten"
+        },
+        {
+          "purpose": "Skills, die den Coding-Agenten in einen Lehrer verwandeln (start-learning, learn, course-guide, check-understanding)",
+          "example": "Nach `npx skills add rohitg00/ai-engineering-from-scratch` in Claude Code `/start-learning` eingeben"
+        },
+        {
+          "purpose": "Fertige Lernpfade nach Thema",
+          "example": "Nur das Thema MCP mit `/learn-mcp` von Anfang bis Ende durcharbeiten"
+        },
+        {
+          "purpose": "Projektaufgaben, mit denen du das Gelernte anwendest (z. B. skill-router, skill-scanner)",
+          "example": "Im Projekt skill-scanner ein Tool schreiben, das eine Skill-Datei auf riskante Inhalte prüft"
+        },
+        {
+          "purpose": "Lektionen zur Vorbereitung auf Claude- und MCP-Zertifizierungen",
+          "example": "Mit dem Skill claude-certification die Prüfungsthemen lernen"
+        },
+        {
+          "purpose": "Material zur Vorbereitung auf Vorstellungsgespräche",
+          "example": "Mit dem Skill interview-prep ein Vorstellungsgespräch im KI-Engineering üben"
+        },
+        {
+          "purpose": "Kurze Zusammenfassungskarten und ein Glossar",
+          "example": "Die Bedeutung eines Begriffs schnell nachschlagen, ohne zur Lektion zurückzugehen"
+        },
+        {
+          "purpose": "Möglichkeiten zum Lernen über die Website, mit einem Agenten als Lehrer oder durch lokales Ausführen von Code",
+          "example": "Ohne Installation auf aiengineeringfromscratch.com mit einer Lektion beginnen"
+        }
+      ]
+    },
+    "es": {
+      "what": "Curso gratuito de 542 lecciones que enseña ingeniería de IA desde cero escribiendo código, desde el interior de los modelos hasta los pipelines de búsqueda de datos y los agentes",
+      "when": "Cuando quieras aprender ingeniería de IA sin apoyarte en bibliotecas ya hechas, programando y probando tú mismo cada pieza.",
+      "contents": [
+        {
+          "purpose": "Lecciones divididas en 20 fases, con Python, TypeScript, Rust, Julia y Go",
+          "example": "Preparar el entorno de desarrollo con Phase 0: Setup & Tooling"
+        },
+        {
+          "purpose": "Skills que convierten al agente de programación en profesor (start-learning, learn, course-guide, check-understanding)",
+          "example": "Después de `npx skills add rohitg00/ai-engineering-from-scratch`, escribir `/start-learning` en Claude Code"
+        },
+        {
+          "purpose": "Rutas de aprendizaje ya preparadas por tema",
+          "example": "Seguir solo el tema de MCP de principio a fin con `/learn-mcp`"
+        },
+        {
+          "purpose": "Tareas de proyecto para poner en práctica lo aprendido (por ejemplo skill-router, skill-scanner)",
+          "example": "En el proyecto skill-scanner, escribir una herramienta que analice un archivo de skill en busca de contenido de riesgo"
+        },
+        {
+          "purpose": "Lecciones de preparación para las certificaciones de Claude y MCP",
+          "example": "Estudiar los temas del examen con la skill claude-certification"
+        },
+        {
+          "purpose": "Materiales de preparación para entrevistas de trabajo",
+          "example": "Ensayar una entrevista de ingeniería de IA con la skill interview-prep"
+        },
+        {
+          "purpose": "Tarjetas de resumen breves y glosario de términos",
+          "example": "Consultar rápido el significado de un término sin volver a la lección"
+        },
+        {
+          "purpose": "Opciones para aprender desde el sitio web, con el agente como profesor o ejecutando código en local",
+          "example": "Empezar una lección en aiengineeringfromscratch.com sin instalar nada"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Cours gratuit de 542 leçons qui enseigne l'ingénierie de l'IA en écrivant le code depuis zéro, de la structure interne des modèles aux pipelines de recherche de données et aux agents",
+      "when": "Quand tu veux apprendre l'ingénierie de l'IA sans t'appuyer sur des bibliothèques toutes faites, en codant et en testant les pièces toi-même.",
+      "contents": [
+        {
+          "purpose": "Leçons réparties en 20 phases ; avec Python, TypeScript, Rust, Julia et Go",
+          "example": "Préparer l'environnement de développement avec Phase 0: Setup & Tooling"
+        },
+        {
+          "purpose": "Skills qui transforment l'agent de code en enseignant (start-learning, learn, course-guide, check-understanding)",
+          "example": "Après `npx skills add rohitg00/ai-engineering-from-scratch`, taper `/start-learning` dans Claude Code"
+        },
+        {
+          "purpose": "Parcours d'apprentissage prêts à l'emploi par thème",
+          "example": "Suivre le thème MCP seul, du début à la fin, avec `/learn-mcp`"
+        },
+        {
+          "purpose": "Tâches de projet pour mettre en pratique ce qui est appris (par ex. skill-router, skill-scanner)",
+          "example": "Dans le projet skill-scanner, écrire l'outil qui analyse un fichier de skill à la recherche de contenu risqué"
+        },
+        {
+          "purpose": "Leçons de préparation aux certifications Claude et MCP",
+          "example": "Réviser les sujets de l'examen avec le skill claude-certification"
+        },
+        {
+          "purpose": "Supports de préparation aux entretiens d'embauche",
+          "example": "Faire une répétition d'entretien en ingénierie de l'IA avec le skill interview-prep"
+        },
+        {
+          "purpose": "Fiches de synthèse courtes et glossaire",
+          "example": "Vérifier vite le sens d'un terme sans revenir à la leçon"
+        },
+        {
+          "purpose": "Options d'apprentissage : depuis le site web, avec un enseignant agent ou en exécutant le code en local",
+          "example": "Commencer une leçon sur aiengineeringfromscratch.com sans rien installer"
+        }
+      ]
+    },
+    "ar": {
+      "what": "دورة مجانية من 542 درسًا تعلّمك هندسة الذكاء الاصطناعي من الصفر بكتابة الكود، من بنية النموذج الداخلية إلى خطوط البحث عن البيانات والوكلاء",
+      "when": "عندما تريد تعلّم هندسة الذكاء الاصطناعي بكتابة الأجزاء واختبارها بنفسك دون الاعتماد على مكتبات جاهزة.",
+      "contents": [
+        {
+          "purpose": "دروس مقسمة إلى 20 مرحلة، بلغات Python وTypeScript وRust وJulia وGo",
+          "example": "إعداد بيئة التطوير مع Phase 0: Setup & Tooling"
+        },
+        {
+          "purpose": "skills تحوّل وكيل البرمجة إلى معلم (start-learning وlearn وcourse-guide وcheck-understanding)",
+          "example": "كتابة `/start-learning` في Claude Code بعد `npx skills add rohitg00/ai-engineering-from-scratch`"
+        },
+        {
+          "purpose": "مسارات تعلّم جاهزة بحسب الموضوع",
+          "example": "متابعة موضوع MCP وحده من البداية إلى النهاية بالأمر `/learn-mcp`"
+        },
+        {
+          "purpose": "مهام مشاريع تطبّق ما تعلمته (مثل skill-router وskill-scanner)",
+          "example": "في مشروع skill-scanner كتابة أداة تفحص ملف skill بحثًا عن محتوى خطير"
+        },
+        {
+          "purpose": "دروس التحضير لشهادات Claude وMCP",
+          "example": "دراسة مواضيع الامتحان بـ skill الـ claude-certification"
+        },
+        {
+          "purpose": "مواد التحضير للمقابلات الوظيفية",
+          "example": "التدرب على مقابلة هندسة الذكاء الاصطناعي بـ skill الـ interview-prep"
+        },
+        {
+          "purpose": "بطاقات ملخصة قصيرة وقاموس مصطلحات",
+          "example": "الاطلاع السريع على معنى مصطلح دون العودة إلى الدرس"
+        },
+        {
+          "purpose": "خيارات التعلّم من الموقع أو مع وكيل معلم أو بتشغيل الكود محليًا",
+          "example": "بدء درس في aiengineeringfromscratch.com دون تثبيت أي شيء"
+        }
+      ]
+    }
+  }
+}

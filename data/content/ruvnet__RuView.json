@@ -1,0 +1,244 @@
+{
+  "repo": "ruvnet/RuView",
+  "category": "apps",
+  "parts": [
+    "README › How It Works",
+    "firmware",
+    "docker",
+    "README › Edge Module Catalog",
+    "integrations",
+    "README › Pretrained model on Hugging Face",
+    "README › Claude Code & Codex Plugin",
+    "README › Beta software"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Sıradan WiFi sinyallerinden kamera kullanmadan varlık, hareket, nefes ve kalp atışı algılayan platform",
+      "when": "Kamera takmadan bir odada kimse var mı, biri düştü mü ya da uzun süre hareketsiz mi diye izlemek istediğinde.",
+      "contents": [
+        {
+          "purpose": "İnsan hareketinin WiFi dalgalarında yarattığı bozulmaları (CSI) ucuz ESP32 sensörlerle okuyup anlamlı veriye çevirir.",
+          "example": "Duvarın arkasındaki odada kaç kişi olduğunu saymak"
+        },
+        {
+          "purpose": "ESP32 kartlara yüklenen sensör yazılımı.",
+          "example": "`esptool` ile bir ESP32-S3 karta yazılım yüklemek"
+        },
+        {
+          "purpose": "Donanım olmadan simüle veriyle denemek için Docker kurulumu.",
+          "example": "`docker run -p 127.0.0.1:3000:3000 -e RUVIEW_API_TOKEN ruvnet/wifi-densepose:latest`"
+        },
+        {
+          "purpose": "Sağlık, güvenlik, bina, perakende, endüstri gibi alanlar için hazır modüller.",
+          "example": "Uyku sırasında nefes hızını izleyen bir sağlık modülü"
+        },
+        {
+          "purpose": "Home Assistant, Apple Home, Google Home ve Alexa bağlantıları.",
+          "example": "`--mqtt` bayrağıyla RuView'u Home Assistant'a eklemek"
+        },
+        {
+          "purpose": "Varlık algılama için 8 KB'lık önceden eğitilmiş küçük model.",
+          "example": "`ruvnet/wifi-densepose-pretrained` modelini indirmek"
+        },
+        {
+          "purpose": "Claude Code ve Codex için eklenti; oda kalibrasyonu, düğüm kurulumu gibi skill'ler içerir.",
+          "example": "Ajana yeni bir sensör düğümü kurdurmak"
+        },
+        {
+          "purpose": "Yazılım beta aşamasında; sonuçlar ortama göre değişebilir.",
+          "example": "Gerçek kullanıma geçmeden önce kendi evinde denemek"
+        }
+      ]
+    },
+    "en": {
+      "what": "A platform that detects presence, movement, breathing and heartbeat from ordinary WiFi signals, without a camera",
+      "when": "You want to monitor whether anyone is in a room, whether someone fell or has been still for a long time, without installing a camera",
+      "contents": [
+        {
+          "purpose": "Reads the distortions human movement causes in WiFi waves (CSI) with cheap ESP32 sensors and turns them into meaningful data",
+          "example": "Counting how many people are in a room behind a wall"
+        },
+        {
+          "purpose": "The sensor firmware loaded onto ESP32 boards",
+          "example": "Flashing firmware onto an ESP32-S3 board with `esptool`"
+        },
+        {
+          "purpose": "A Docker setup for trying it with simulated data when you have no hardware",
+          "example": "`docker run -p 127.0.0.1:3000:3000 -e RUVIEW_API_TOKEN ruvnet/wifi-densepose:latest`"
+        },
+        {
+          "purpose": "Ready-made modules for areas like health, security, buildings, retail and industry",
+          "example": "A health module that tracks breathing rate during sleep"
+        },
+        {
+          "purpose": "Connections to Home Assistant, Apple Home, Google Home and Alexa",
+          "example": "Adding RuView to Home Assistant with the `--mqtt` flag"
+        },
+        {
+          "purpose": "A small 8 KB pretrained model for presence detection",
+          "example": "Downloading the `ruvnet/wifi-densepose-pretrained` model"
+        },
+        {
+          "purpose": "A plugin for Claude Code and Codex; it includes skills such as room calibration and node setup",
+          "example": "Having an agent set up a new sensor node"
+        },
+        {
+          "purpose": "The software is in beta; results can vary by environment",
+          "example": "Trying it at home before moving to real use"
+        }
+      ]
+    },
+    "de": {
+      "what": "Plattform, die aus gewöhnlichen WLAN-Signalen ohne Kamera Anwesenheit, Bewegung, Atmung und Herzschlag erkennt",
+      "when": "Wenn du ohne Kamera überwachen willst, ob jemand im Raum ist, ob jemand gestürzt ist oder sich lange nicht bewegt hat.",
+      "contents": [
+        {
+          "purpose": "Liest die Störungen, die menschliche Bewegung in WLAN-Wellen verursacht (CSI), mit günstigen ESP32-Sensoren aus und wandelt sie in aussagekräftige Daten um.",
+          "example": "Zählen, wie viele Personen im Raum hinter der Wand sind"
+        },
+        {
+          "purpose": "Sensor-Software, die auf ESP32-Boards geladen wird.",
+          "example": "Mit `esptool` Software auf ein ESP32-S3-Board laden"
+        },
+        {
+          "purpose": "Docker-Installation, um ohne Hardware mit simulierten Daten zu testen.",
+          "example": "`docker run -p 127.0.0.1:3000:3000 -e RUVIEW_API_TOKEN ruvnet/wifi-densepose:latest`"
+        },
+        {
+          "purpose": "Fertige Module für Bereiche wie Gesundheit, Sicherheit, Gebäude, Einzelhandel und Industrie.",
+          "example": "Ein Gesundheitsmodul, das die Atemfrequenz im Schlaf überwacht"
+        },
+        {
+          "purpose": "Anbindungen an Home Assistant, Apple Home, Google Home und Alexa.",
+          "example": "Mit dem Flag `--mqtt` RuView zu Home Assistant hinzufügen"
+        },
+        {
+          "purpose": "Kleines, vortrainiertes Modell mit 8 KB zur Anwesenheitserkennung.",
+          "example": "Das Modell `ruvnet/wifi-densepose-pretrained` herunterladen"
+        },
+        {
+          "purpose": "Plugin für Claude Code und Codex; enthält Skills wie Raumkalibrierung und Einrichtung von Knoten.",
+          "example": "Den Agenten einen neuen Sensorknoten einrichten lassen"
+        },
+        {
+          "purpose": "Die Software befindet sich in der Beta-Phase; Ergebnisse können je nach Umgebung variieren.",
+          "example": "Zu Hause selbst ausprobieren, bevor du sie im Ernst einsetzt"
+        }
+      ]
+    },
+    "es": {
+      "what": "Plataforma que detecta presencia, movimiento, respiración y latidos del corazón a partir de señales WiFi corrientes, sin usar cámara",
+      "when": "Cuando quieres vigilar sin instalar cámaras si hay alguien en una habitación, si alguien se ha caído o si lleva mucho tiempo inmóvil.",
+      "contents": [
+        {
+          "purpose": "Lee con sensores ESP32 baratos las alteraciones que el movimiento humano provoca en las ondas WiFi (CSI) y las convierte en datos con sentido.",
+          "example": "Contar cuántas personas hay en la habitación al otro lado de la pared"
+        },
+        {
+          "purpose": "Firmware de sensor que se carga en las placas ESP32.",
+          "example": "Cargar el firmware en una placa ESP32-S3 con `esptool`"
+        },
+        {
+          "purpose": "Instalación con Docker para probar con datos simulados, sin hardware.",
+          "example": "`docker run -p 127.0.0.1:3000:3000 -e RUVIEW_API_TOKEN ruvnet/wifi-densepose:latest`"
+        },
+        {
+          "purpose": "Módulos ya hechos para áreas como salud, seguridad, edificios, comercio e industria.",
+          "example": "Un módulo de salud que vigila el ritmo de la respiración durante el sueño"
+        },
+        {
+          "purpose": "Conexiones con Home Assistant, Apple Home, Google Home y Alexa.",
+          "example": "Añadir RuView a Home Assistant con la opción `--mqtt`"
+        },
+        {
+          "purpose": "Pequeño modelo preentrenado de 8 KB para la detección de presencia.",
+          "example": "Descargar el modelo `ruvnet/wifi-densepose-pretrained`"
+        },
+        {
+          "purpose": "Plugin para Claude Code y Codex; incluye skills como la calibración de la habitación y la instalación de nodos.",
+          "example": "Hacer que el agente instale un nuevo nodo sensor"
+        },
+        {
+          "purpose": "El software está en fase beta; los resultados pueden variar según el entorno.",
+          "example": "Probarlo en tu propia casa antes de pasar a un uso real"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Plateforme qui détecte la présence, le mouvement, la respiration et le rythme cardiaque à partir de simples signaux WiFi, sans caméra",
+      "when": "Quand tu veux savoir s'il y a quelqu'un dans une pièce, si quelqu'un est tombé ou immobile depuis longtemps, sans installer de caméra.",
+      "contents": [
+        {
+          "purpose": "Lit avec des capteurs ESP32 bon marché les perturbations (CSI) que le mouvement humain crée dans les ondes WiFi et les convertit en données exploitables.",
+          "example": "Compter combien de personnes sont dans la pièce derrière un mur"
+        },
+        {
+          "purpose": "Logiciel de capteur chargé sur les cartes ESP32.",
+          "example": "Flasher une carte ESP32-S3 avec `esptool`"
+        },
+        {
+          "purpose": "Installation Docker pour essayer avec des données simulées, sans matériel.",
+          "example": "`docker run -p 127.0.0.1:3000:3000 -e RUVIEW_API_TOKEN ruvnet/wifi-densepose:latest`"
+        },
+        {
+          "purpose": "Modules prêts à l'emploi pour la santé, la sécurité, le bâtiment, le commerce, l'industrie.",
+          "example": "Un module santé qui suit la fréquence respiratoire pendant le sommeil"
+        },
+        {
+          "purpose": "Connexions avec Home Assistant, Apple Home, Google Home et Alexa.",
+          "example": "Ajouter RuView à Home Assistant avec l'option `--mqtt`"
+        },
+        {
+          "purpose": "Petit modèle préentraîné de 8 Ko pour la détection de présence.",
+          "example": "Télécharger le modèle `ruvnet/wifi-densepose-pretrained`"
+        },
+        {
+          "purpose": "Plugin pour Claude Code et Codex ; contient des skills comme le calibrage de la pièce et l'installation des nœuds.",
+          "example": "Faire installer un nouveau nœud capteur par l'agent"
+        },
+        {
+          "purpose": "Le logiciel est en bêta ; les résultats peuvent varier selon l'environnement.",
+          "example": "L'essayer chez toi avant de passer à un usage réel"
+        }
+      ]
+    },
+    "ar": {
+      "what": "منصة تكتشف الحضور والحركة والتنفس ونبض القلب من إشارات WiFi العادية دون كاميرا",
+      "when": "عندما تريد مراقبة هل في الغرفة أحد أو سقط شخص أو بقي دون حركة طويلًا بدون تركيب كاميرا",
+      "contents": [
+        {
+          "purpose": "يقرأ تشوّهات موجات WiFi التي تسببها حركة الإنسان (CSI) بحساسات ESP32 رخيصة ويحوّلها إلى بيانات مفهومة",
+          "example": "عدّ الأشخاص في غرفة خلف الجدار"
+        },
+        {
+          "purpose": "برنامج الحساسات الذي يُرفع على لوحات ESP32",
+          "example": "رفع البرنامج إلى لوحة ESP32-S3 بـ esptool"
+        },
+        {
+          "purpose": "إعداد Docker للتجربة ببيانات محاكاة دون عتاد",
+          "example": "docker run -p 127.0.0.1:3000:3000 -e RUVIEW_API_TOKEN ruvnet/wifi-densepose:latest"
+        },
+        {
+          "purpose": "وحدات جاهزة لمجالات الصحة والأمان والمباني والتجزئة والصناعة",
+          "example": "وحدة صحية تراقب معدل التنفس أثناء النوم"
+        },
+        {
+          "purpose": "ربط مع Home Assistant وApple Home وGoogle Home وAlexa",
+          "example": "إضافة RuView إلى Home Assistant بالخيار --mqtt"
+        },
+        {
+          "purpose": "نموذج صغير مدرَّب مسبقًا بحجم 8 KB لاكتشاف الحضور",
+          "example": "تنزيل النموذج ruvnet/wifi-densepose-pretrained"
+        },
+        {
+          "purpose": "إضافة لـ Claude Code وCodex تضم skills مثل معايرة الغرفة وإعداد العقد",
+          "example": "جعل الوكيل يركّب عقدة حساس جديدة"
+        },
+        {
+          "purpose": "البرنامج في مرحلة بيتا؛ وقد تختلف النتائج حسب البيئة",
+          "example": "تجربته في بيتك قبل الاستخدام الفعلي"
+        }
+      ]
+    }
+  }
+}

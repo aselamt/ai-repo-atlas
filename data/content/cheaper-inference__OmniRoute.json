@@ -1,0 +1,269 @@
+{
+  "repo": "cheaper-inference/OmniRoute",
+  "category": "models",
+  "parts": [
+    "README › Install, connect a provider, then route through one endpoint",
+    "README › Combos — The Flagship",
+    "README › Resilience is built in",
+    "README › Compatible CLIs & Coding Agents",
+    "README › Save 15–95% Tokens — Automatically",
+    "README › Full CLI + A2A & MCP",
+    "skills",
+    "docker / docker-compose.yml",
+    "electron"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Yüzlerce yapay zekâ sağlayıcısını tek bir OpenAI uyumlu adres arkasında toplayan, kota bitince başka modele geçen ağ geçidi",
+      "when": "Claude Code, Cursor ya da Codex gibi araçları ücretsiz kotalarla ve kesintisiz kullanmak istediğinde",
+      "contents": [
+        {
+          "purpose": "Kurup bir sağlayıcı bağladıktan sonra tüm istekleri tek adresten gönderme",
+          "example": "curl http://localhost:20128/v1/chat/completions isteğinde model olarak \"auto\" yazarsın"
+        },
+        {
+          "purpose": "Modelleri sıralı gruplar (combo) hâlinde birleştirip hangi sırayla deneneceğini belirleme",
+          "example": "Önce ücretsiz bir model, kotası biterse ücretli bir model denenecek şekilde combo kurarsın"
+        },
+        {
+          "purpose": "Hata ya da kota dolması durumunda otomatik olarak başka sağlayıcıya geçme katmanları",
+          "example": "Bir sağlayıcı yanıt vermediğinde istek kendiliğinden sıradaki sağlayıcıya gider"
+        },
+        {
+          "purpose": "Claude Code, Codex, Cursor, Cline, Copilot gibi uyumlu kodlama araçları",
+          "example": "Claude Code'un adresini OmniRoute'a çevirip farklı modellerle çalıştırırsın"
+        },
+        {
+          "purpose": "İstekleri sıkıştırarak (RTK, Caveman) gönderilen token sayısını azaltma",
+          "example": "Uzun komut çıktıları modele gitmeden kısaltılır, faturan düşer"
+        },
+        {
+          "purpose": "Komut satırı aracı, uzak mod ve ajanların OmniRoute'u MCP/A2A ile yönetmesi",
+          "example": "CLI'yi kendi bilgisayarında, OmniRoute'u bir VPS'te çalıştırırsın"
+        },
+        {
+          "purpose": "OmniRoute'u ajanlara öğreten 40'tan fazla skill: yönlendirme, anahtarlar, bütçe, sıkıştırma, MCP",
+          "example": "omni-budget skill'iyle ajana harcama sınırı koydurursun"
+        },
+        {
+          "purpose": "Docker ile kendi sunucunda çalıştırma ayarları",
+          "example": "docker compose up -d ile ağ geçidini başlatırsın"
+        },
+        {
+          "purpose": "Masaüstü uygulaması",
+          "example": "Ağ geçidini ayrı bir masaüstü penceresinden yönetirsin"
+        }
+      ]
+    },
+    "en": {
+      "what": "Gateway that puts hundreds of AI providers behind a single OpenAI-compatible address and switches to another model when a quota runs out",
+      "when": "When you want to use tools like Claude Code, Cursor or Codex on free quotas without interruptions",
+      "contents": [
+        {
+          "purpose": "After installing and connecting a provider, send all requests to one address",
+          "example": "In a curl http://localhost:20128/v1/chat/completions request you write \"auto\" as the model"
+        },
+        {
+          "purpose": "Combine models into ordered groups (combos) and decide the order they are tried in",
+          "example": "You set up a combo that tries a free model first and a paid one if its quota runs out"
+        },
+        {
+          "purpose": "Fallback layers that automatically switch to another provider on errors or when a quota is full",
+          "example": "When one provider does not respond, the request goes to the next one on its own"
+        },
+        {
+          "purpose": "Compatible coding tools such as Claude Code, Codex, Cursor, Cline and Copilot",
+          "example": "You point Claude Code at OmniRoute and run it with different models"
+        },
+        {
+          "purpose": "Compressing requests (RTK, Caveman) to reduce the number of tokens sent",
+          "example": "Long command outputs are shortened before they reach the model, so your bill goes down"
+        },
+        {
+          "purpose": "A command-line tool, remote mode, and agents managing OmniRoute through MCP/A2A",
+          "example": "You run the CLI on your own computer and OmniRoute on a VPS"
+        },
+        {
+          "purpose": "More than 40 skills that teach agents about OmniRoute: routing, keys, budgets, compression, MCP",
+          "example": "With the omni-budget skill you have the agent set a spending limit"
+        },
+        {
+          "purpose": "Settings for running it on your own server with Docker",
+          "example": "You start the gateway with docker compose up -d"
+        },
+        {
+          "purpose": "Desktop app",
+          "example": "You manage the gateway from its own desktop window"
+        }
+      ]
+    },
+    "de": {
+      "what": "Gateway, das Hunderte KI-Anbieter hinter einer einzigen OpenAI-kompatiblen Adresse bündelt und bei aufgebrauchtem Kontingent auf ein anderes Modell wechselt",
+      "when": "Wenn du Tools wie Claude Code, Cursor oder Codex mit kostenlosen Kontingenten und ohne Unterbrechung nutzen willst",
+      "contents": [
+        {
+          "purpose": "Nach Installation und Anbindung eines Anbieters alle Anfragen über eine einzige Adresse senden",
+          "example": "In der Anfrage curl http://localhost:20128/v1/chat/completions schreibst du als Modell \"auto\""
+        },
+        {
+          "purpose": "Modelle zu geordneten Gruppen (Combos) zusammenfassen und festlegen, in welcher Reihenfolge sie probiert werden",
+          "example": "Du richtest eine Combo ein, die zuerst ein kostenloses Modell probiert und bei erschöpftem Kontingent ein kostenpflichtiges"
+        },
+        {
+          "purpose": "Ebenen für den automatischen Wechsel zu einem anderen Anbieter bei Fehlern oder erschöpftem Kontingent",
+          "example": "Antwortet ein Anbieter nicht, geht die Anfrage von selbst an den nächsten in der Reihe"
+        },
+        {
+          "purpose": "Kompatible Coding-Tools wie Claude Code, Codex, Cursor, Cline und Copilot",
+          "example": "Du stellst die Adresse von Claude Code auf OmniRoute um und arbeitest mit verschiedenen Modellen"
+        },
+        {
+          "purpose": "Anfragen komprimieren (RTK, Caveman), um die Zahl der gesendeten Tokens zu senken",
+          "example": "Lange Befehlsausgaben werden gekürzt, bevor sie ans Modell gehen, und deine Rechnung sinkt"
+        },
+        {
+          "purpose": "Kommandozeilen-Tool, Remote-Modus und die Verwaltung von OmniRoute durch Agenten per MCP/A2A",
+          "example": "Du betreibst die CLI auf deinem Rechner und OmniRoute auf einem VPS"
+        },
+        {
+          "purpose": "Über 40 Skills, die Agenten den Umgang mit OmniRoute beibringen: Routing, Schlüssel, Budget, Komprimierung, MCP",
+          "example": "Mit dem Skill omni-budget lässt du den Agenten ein Ausgabenlimit setzen"
+        },
+        {
+          "purpose": "Einstellungen, um es mit Docker auf dem eigenen Server zu betreiben",
+          "example": "Mit docker compose up -d startest du das Gateway"
+        },
+        {
+          "purpose": "Desktop-App",
+          "example": "Du verwaltest das Gateway in einem eigenen Desktop-Fenster"
+        }
+      ]
+    },
+    "es": {
+      "what": "Puerta de enlace que reúne cientos de proveedores de IA tras una sola dirección compatible con OpenAI y cambia a otro modelo cuando se agota la cuota",
+      "when": "Cuando quieras usar herramientas como Claude Code, Cursor o Codex con cuotas gratuitas y sin interrupciones.",
+      "contents": [
+        {
+          "purpose": "Tras instalarlo y conectar un proveedor, envías todas las peticiones a una única dirección",
+          "example": "En la petición curl http://localhost:20128/v1/chat/completions pones \"auto\" como modelo"
+        },
+        {
+          "purpose": "Combinar modelos en grupos ordenados (combo) y definir en qué orden se prueban",
+          "example": "Armas un combo que primero prueba un modelo gratuito y, si se agota la cuota, uno de pago"
+        },
+        {
+          "purpose": "Capas para pasar automáticamente a otro proveedor cuando hay un error o se llena la cuota",
+          "example": "Si un proveedor no responde, la petición pasa sola al siguiente de la lista"
+        },
+        {
+          "purpose": "Herramientas de programación compatibles, como Claude Code, Codex, Cursor, Cline y Copilot",
+          "example": "Apuntas Claude Code a OmniRoute y lo usas con distintos modelos"
+        },
+        {
+          "purpose": "Reducir los tokens enviados comprimiendo las peticiones (RTK, Caveman)",
+          "example": "Las salidas largas de comandos se acortan antes de llegar al modelo y tu factura baja"
+        },
+        {
+          "purpose": "Herramienta de línea de comandos, modo remoto y gestión de OmniRoute por parte de los agentes mediante MCP/A2A",
+          "example": "Ejecutas la CLI en tu equipo y OmniRoute en un VPS"
+        },
+        {
+          "purpose": "Más de 40 skills que enseñan OmniRoute a los agentes: enrutamiento, claves, presupuesto, compresión, MCP",
+          "example": "Con la skill omni-budget haces que el agente ponga un límite de gasto"
+        },
+        {
+          "purpose": "Ajustes para ejecutarlo en tu propio servidor con Docker",
+          "example": "Inicias la puerta de enlace con docker compose up -d"
+        },
+        {
+          "purpose": "Aplicación de escritorio",
+          "example": "Gestionas la puerta de enlace desde una ventana de escritorio aparte"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Passerelle qui regroupe des centaines de fournisseurs d'IA derrière une seule adresse compatible OpenAI et bascule sur un autre modèle quand le quota est épuisé",
+      "when": "Quand tu veux utiliser des outils comme Claude Code, Cursor ou Codex avec des quotas gratuits et sans interruption",
+      "contents": [
+        {
+          "purpose": "Après l'installation et la connexion d'un fournisseur, envoyer toutes les requêtes à une seule adresse",
+          "example": "Dans la requête curl http://localhost:20128/v1/chat/completions, tu mets « auto » comme modèle"
+        },
+        {
+          "purpose": "Regrouper des modèles en groupes ordonnés (combo) et définir dans quel ordre les essayer",
+          "example": "Tu crées un combo qui essaie d'abord un modèle gratuit, puis un modèle payant si le quota est épuisé"
+        },
+        {
+          "purpose": "Niveaux de basculement automatique vers un autre fournisseur en cas d'erreur ou de quota épuisé",
+          "example": "Quand un fournisseur ne répond pas, la requête passe d'elle-même au suivant"
+        },
+        {
+          "purpose": "Outils de code compatibles comme Claude Code, Codex, Cursor, Cline, Copilot",
+          "example": "Tu pointes Claude Code vers OmniRoute pour travailler avec différents modèles"
+        },
+        {
+          "purpose": "Réduire le nombre de tokens envoyés en compressant les requêtes (RTK, Caveman)",
+          "example": "Les longues sorties de commandes sont raccourcies avant d'arriver au modèle, ta facture baisse"
+        },
+        {
+          "purpose": "Outil en ligne de commande, mode distant et pilotage d'OmniRoute par les agents via MCP/A2A",
+          "example": "Tu lances la CLI sur ton ordinateur et OmniRoute sur un VPS"
+        },
+        {
+          "purpose": "Plus de 40 skills qui apprennent OmniRoute aux agents : routage, clés, budget, compression, MCP",
+          "example": "Avec le skill omni-budget, tu fais fixer une limite de dépenses par l'agent"
+        },
+        {
+          "purpose": "Réglages pour l'exécuter sur ton propre serveur avec Docker",
+          "example": "Tu démarres la passerelle avec docker compose up -d"
+        },
+        {
+          "purpose": "Application de bureau",
+          "example": "Tu gères la passerelle depuis une fenêtre de bureau à part"
+        }
+      ]
+    },
+    "ar": {
+      "what": "بوابة تجمع مئات مزوّدي الذكاء الاصطناعي خلف عنوان واحد متوافق مع OpenAI، وتنتقل إلى نموذج آخر عند نفاد الحصة",
+      "when": "عندما تريد استخدام أدوات مثل Claude Code أو Cursor أو Codex بحصص مجانية ودون انقطاع",
+      "contents": [
+        {
+          "purpose": "بعد التثبيت وربط مزوّد واحد ترسل كل الطلبات من عنوان واحد",
+          "example": "في طلب curl http://localhost:20128/v1/chat/completions تكتب \"auto\" اسمًا للنموذج"
+        },
+        {
+          "purpose": "جمع النماذج في مجموعات مرتبة (combo) وتحديد ترتيب تجربتها",
+          "example": "تبني combo يجرّب نموذجًا مجانيًا أولًا ثم نموذجًا مدفوعًا إذا نفدت حصته"
+        },
+        {
+          "purpose": "طبقات الانتقال التلقائي إلى مزوّد آخر عند الخطأ أو امتلاء الحصة",
+          "example": "عندما لا يستجيب مزوّد ينتقل الطلب تلقائيًا إلى المزوّد التالي"
+        },
+        {
+          "purpose": "أدوات برمجة متوافقة مثل Claude Code وCodex وCursor وCline وCopilot",
+          "example": "تغيّر عنوان Claude Code إلى OmniRoute وتشغّله بنماذج مختلفة"
+        },
+        {
+          "purpose": "ضغط الطلبات (RTK، Caveman) لتقليل عدد الرموز (tokens) المرسلة",
+          "example": "تُقصَّر مخرجات الأوامر الطويلة قبل وصولها إلى النموذج فتنخفض فاتورتك"
+        },
+        {
+          "purpose": "أداة سطر الأوامر والوضع البعيد وإدارة الوكلاء لـ OmniRoute عبر MCP/A2A",
+          "example": "تشغّل CLI على حاسوبك وOmniRoute على VPS"
+        },
+        {
+          "purpose": "أكثر من 40 skill تعلّم الوكلاء استخدام OmniRoute: التوجيه والمفاتيح والميزانية والضغط وMCP",
+          "example": "بـ skill الـ omni-budget تجعل الوكيل يضع حدًا للإنفاق"
+        },
+        {
+          "purpose": "إعدادات التشغيل على خادمك بواسطة Docker",
+          "example": "تشغّل البوابة بالأمر docker compose up -d"
+        },
+        {
+          "purpose": "تطبيق سطح المكتب",
+          "example": "تدير البوابة من نافذة سطح مكتب مستقلة"
+        }
+      ]
+    }
+  }
+}

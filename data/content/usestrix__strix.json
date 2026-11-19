@@ -1,0 +1,244 @@
+{
+  "repo": "usestrix/strix",
+  "category": "agents",
+  "parts": [
+    "README › Installation & First Scan",
+    "strix",
+    "containers",
+    "skills (9)",
+    "README › Graph of Agents",
+    "README › Headless Mode",
+    "README › CI/CD (GitHub Actions)",
+    "benchmarks"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Uygulamanı bir saldırgan gibi çalıştırıp güvenlik açıklarını bulan, çalışan kanıtla doğrulayan ve düzeltme öneren yapay zekâ ajanları",
+      "when": "Kendi uygulamanda ya da kodunda güvenlik açığı olup olmadığını elle sızma testi yaptırmadan kontrol etmek istediğinde (yalnızca test etme iznin olan sistemlerde kullan).",
+      "contents": [
+        {
+          "purpose": "Kurulum, model sağlayıcısı ayarı ve ilk tarama; çalışan Docker ve bir LLM API anahtarı gerekir",
+          "example": "`strix --target ./app-directory` ile bir proje klasörünü taramak"
+        },
+        {
+          "purpose": "Ajanların, test araçlarının ve komut satırı programının Python kaynak kodu",
+          "example": "Bir tarama aracının nasıl çalıştığını inceleyip kendi ihtiyacına göre değiştirmek"
+        },
+        {
+          "purpose": "Ajanların içinde çalıştığı yalıtılmış Docker ortamının (sandbox) dosyaları",
+          "example": "İlk çalıştırmada sandbox imajının kendiliğinden indirilmesi"
+        },
+        {
+          "purpose": "Kodlama ajanından Strix kullanmak için skill'ler (OWASP Top 10, API güvenliği, açık düzeltme vb.)",
+          "example": "owasp-top-10-testing skill'iyle bir web uygulamasını yaygın açıklara karşı test ettirmek"
+        },
+        {
+          "purpose": "Birlikte çalışan çok sayıda test ajanının düzeni",
+          "example": "Bir ajan keşif yaparken diğerinin bulunan açığı doğrulaması"
+        },
+        {
+          "purpose": "Arayüz açmadan, otomatik çalıştırma kipi",
+          "example": "Taramayı bir betikten başlatıp sonuçları strix_runs/ klasöründen almak"
+        },
+        {
+          "purpose": "Her pull request'te taramayı GitHub Actions ile çalıştırma",
+          "example": "Güvensiz kod içeren bir PR'ı birleştirilmeden önce durdurmak"
+        },
+        {
+          "purpose": "Strix'in başarımını ölçen kıyaslama testleri",
+          "example": "Farklı modellerle bulunan açık sayısını karşılaştırmak"
+        }
+      ]
+    },
+    "en": {
+      "what": "AI agents that run your app like an attacker would, find security holes, confirm them with working proof and suggest fixes",
+      "when": "When you want to check your own app or code for security holes without a manual penetration test (use it only on systems you have permission to test).",
+      "contents": [
+        {
+          "purpose": "Installation, model provider setup and the first scan; needs a running Docker and an LLM API key",
+          "example": "Scan a project folder with `strix --target ./app-directory`"
+        },
+        {
+          "purpose": "Python source code of the agents, the testing tools and the command-line program",
+          "example": "Study how a scanning tool works and change it to fit your needs"
+        },
+        {
+          "purpose": "Files for the isolated Docker environment (sandbox) the agents run in",
+          "example": "The sandbox image is downloaded automatically on first run"
+        },
+        {
+          "purpose": "Skills for using Strix from a coding agent (OWASP Top 10, API security, fixing holes and more)",
+          "example": "Test a web app against common vulnerabilities with the owasp-top-10-testing skill"
+        },
+        {
+          "purpose": "How many testing agents work together",
+          "example": "One agent does reconnaissance while another verifies a hole that was found"
+        },
+        {
+          "purpose": "A non-interactive, automated run mode with no interface",
+          "example": "Start the scan from a script and take the results from the strix_runs/ folder"
+        },
+        {
+          "purpose": "Running the scan on every pull request with GitHub Actions",
+          "example": "Stop a PR that contains insecure code before it is merged"
+        },
+        {
+          "purpose": "Benchmarks that measure how well Strix performs",
+          "example": "Compare the number of holes found with different models"
+        }
+      ]
+    },
+    "de": {
+      "what": "KI-Agenten, die deine Anwendung wie ein Angreifer ausführen, Sicherheitslücken finden, mit funktionierenden Beweisen bestätigen und Korrekturen vorschlagen",
+      "when": "Wenn du die eigene Anwendung oder den eigenen Code ohne manuellen Penetrationstest auf Sicherheitslücken prüfen willst (nur bei Systemen nutzen, die du testen darfst).",
+      "contents": [
+        {
+          "purpose": "Installation, Einrichtung des Modellanbieters und erster Scan; benötigt laufendes Docker und einen LLM-API-Schlüssel",
+          "example": "Mit `strix --target ./app-directory` einen Projektordner scannen"
+        },
+        {
+          "purpose": "Python-Quellcode der Agenten, der Testwerkzeuge und des Kommandozeilenprogramms",
+          "example": "Nachvollziehen, wie ein Scan-Tool arbeitet, und es an den eigenen Bedarf anpassen"
+        },
+        {
+          "purpose": "Dateien der isolierten Docker-Umgebung (Sandbox), in der die Agenten laufen",
+          "example": "Beim ersten Start wird das Sandbox-Image automatisch heruntergeladen"
+        },
+        {
+          "purpose": "Skills, um Strix aus einem Coding-Agenten zu nutzen (OWASP Top 10, API-Sicherheit, Lückenbehebung usw.)",
+          "example": "Mit dem Skill owasp-top-10-testing eine Webanwendung auf gängige Lücken testen lassen"
+        },
+        {
+          "purpose": "Aufbau der vielen zusammenarbeitenden Testagenten",
+          "example": "Ein Agent erkundet, ein anderer bestätigt die gefundene Lücke"
+        },
+        {
+          "purpose": "Automatischer Modus ohne Oberfläche",
+          "example": "Den Scan aus einem Skript starten und die Ergebnisse aus dem Ordner strix_runs/ holen"
+        },
+        {
+          "purpose": "Den Scan bei jedem Pull Request mit GitHub Actions ausführen",
+          "example": "Einen PR mit unsicherem Code stoppen, bevor er gemergt wird"
+        },
+        {
+          "purpose": "Benchmarks, die die Leistung von Strix messen",
+          "example": "Die Zahl der gefundenen Lücken mit verschiedenen Modellen vergleichen"
+        }
+      ]
+    },
+    "es": {
+      "what": "Agentes de IA que atacan tu aplicación como lo haría un atacante, encuentran vulnerabilidades, las verifican con una prueba que funciona y proponen la corrección",
+      "when": "Cuando quieras comprobar si tu aplicación o tu código tiene vulnerabilidades sin encargar una prueba de penetración manual (úsalo solo en sistemas que tengas permiso para probar).",
+      "contents": [
+        {
+          "purpose": "Instalación, ajuste del proveedor de modelos y primer análisis; requiere Docker en ejecución y una clave de API de un LLM",
+          "example": "Analizar la carpeta de un proyecto con `strix --target ./app-directory`"
+        },
+        {
+          "purpose": "Código fuente en Python de los agentes, las herramientas de prueba y el programa de línea de comandos",
+          "example": "Revisar cómo funciona una herramienta de análisis y modificarla según lo que necesites"
+        },
+        {
+          "purpose": "Archivos del entorno aislado de Docker (sandbox) en el que se ejecutan los agentes",
+          "example": "La imagen del sandbox se descarga sola la primera vez que se ejecuta"
+        },
+        {
+          "purpose": "Skills para usar Strix desde un agente de programación (OWASP Top 10, seguridad de APIs, corrección de vulnerabilidades, etc.)",
+          "example": "Con la skill owasp-top-10-testing probar una aplicación web frente a las vulnerabilidades más comunes"
+        },
+        {
+          "purpose": "Organización de muchos agentes de prueba que trabajan juntos",
+          "example": "Mientras un agente explora, otro verifica la vulnerabilidad encontrada"
+        },
+        {
+          "purpose": "Modo de ejecución automática, sin abrir la interfaz",
+          "example": "Lanzar el análisis desde un script y recoger los resultados de la carpeta strix_runs/"
+        },
+        {
+          "purpose": "Ejecutar el análisis con GitHub Actions en cada pull request",
+          "example": "Detener un PR con código inseguro antes de que se fusione"
+        },
+        {
+          "purpose": "Pruebas comparativas que miden el rendimiento de Strix",
+          "example": "Comparar cuántas vulnerabilidades se encuentran con distintos modelos"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Agents IA qui attaquent ton application comme le ferait un pirate, trouvent les failles, les confirment par une preuve fonctionnelle et proposent des correctifs",
+      "when": "Quand tu veux vérifier si ton application ou ton code a des failles de sécurité sans faire faire un test d'intrusion à la main (à utiliser uniquement sur des systèmes que tu as le droit de tester).",
+      "contents": [
+        {
+          "purpose": "Installation, réglage du fournisseur de modèle et premier scan ; Docker en marche et une clé d'API LLM sont nécessaires",
+          "example": "Scanner un dossier de projet avec `strix --target ./app-directory`"
+        },
+        {
+          "purpose": "Code source Python des agents, des outils de test et du programme en ligne de commande",
+          "example": "Étudier le fonctionnement d'un outil de scan et le modifier selon ton besoin"
+        },
+        {
+          "purpose": "Fichiers de l'environnement Docker isolé (sandbox) dans lequel tournent les agents",
+          "example": "L'image du sandbox est téléchargée automatiquement au premier lancement"
+        },
+        {
+          "purpose": "Skills pour utiliser Strix depuis un agent de code (OWASP Top 10, sécurité des API, correction de failles, etc.)",
+          "example": "Faire tester une application web contre les failles courantes avec le skill owasp-top-10-testing"
+        },
+        {
+          "purpose": "Organisation de nombreux agents de test qui travaillent ensemble",
+          "example": "Un agent fait la reconnaissance pendant qu'un autre confirme la faille trouvée"
+        },
+        {
+          "purpose": "Mode d'exécution automatique, sans interface",
+          "example": "Lancer le scan depuis un script et récupérer les résultats dans le dossier strix_runs/"
+        },
+        {
+          "purpose": "Lancer le scan à chaque pull request avec GitHub Actions",
+          "example": "Bloquer une PR contenant du code non sûr avant la fusion"
+        },
+        {
+          "purpose": "Tests de référence qui mesurent les performances de Strix",
+          "example": "Comparer le nombre de failles trouvées avec différents modèles"
+        }
+      ]
+    },
+    "ar": {
+      "what": "وكلاء ذكاء اصطناعي يشغّلون تطبيقك كما يفعل مهاجم، فيجدون الثغرات الأمنية ويثبتونها بدليل عملي ويقترحون الإصلاح",
+      "when": "عندما تريد التحقق من وجود ثغرات أمنية في تطبيقك أو كودك دون اختبار اختراق يدوي (استخدمه فقط على أنظمة مأذون لك باختبارها).",
+      "contents": [
+        {
+          "purpose": "التثبيت وضبط مزوّد النموذج وأول فحص؛ يلزم Docker قيد التشغيل ومفتاح API لنموذج لغة",
+          "example": "فحص مجلد مشروع بـ `strix --target ./app-directory`"
+        },
+        {
+          "purpose": "الكود المصدري بـ Python للوكلاء وأدوات الاختبار وبرنامج سطر الأوامر",
+          "example": "فحص كيف تعمل أداة فحص وتعديلها بحسب حاجتك"
+        },
+        {
+          "purpose": "ملفات بيئة Docker المعزولة (sandbox) التي يعمل فيها الوكلاء",
+          "example": "تنزيل صورة الـ sandbox تلقائيًا عند التشغيل الأول"
+        },
+        {
+          "purpose": "skills لاستخدام Strix من وكيل البرمجة (OWASP Top 10 وأمان API وإصلاح الثغرات وغيرها)",
+          "example": "اختبار تطبيق ويب ضد الثغرات الشائعة بـ skill الـ owasp-top-10-testing"
+        },
+        {
+          "purpose": "تنظيم عدد كبير من وكلاء الاختبار العاملين معًا",
+          "example": "وكيل يستكشف بينما يتحقق آخر من ثغرة وُجدت"
+        },
+        {
+          "purpose": "وضع التشغيل الآلي دون فتح واجهة",
+          "example": "بدء الفحص من سكربت وأخذ النتائج من مجلد strix_runs/"
+        },
+        {
+          "purpose": "تشغيل الفحص عند كل pull request بواسطة GitHub Actions",
+          "example": "إيقاف PR فيه كود غير آمن قبل دمجه"
+        },
+        {
+          "purpose": "اختبارات قياس أداء Strix",
+          "example": "مقارنة عدد الثغرات التي تجدها نماذج مختلفة"
+        }
+      ]
+    }
+  }
+}

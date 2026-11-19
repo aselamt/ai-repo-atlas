@@ -1,0 +1,194 @@
+{
+  "repo": "Significant-Gravitas/AutoGPT",
+  "category": "agents",
+  "parts": [
+    "README › One conversation. The right expertise.",
+    "README › Self-host AutoGPT",
+    "README › Workflows when you need more control",
+    "autogpt_platform",
+    "classic",
+    "docs"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Otto adlı koordinatörün yönettiği yapay zekâ uzmanlarıyla içerik, satış, araştırma ve tekrar eden işleri yürüten ajan platformu",
+      "when": "Tekrarlayan bir işi düz yazıyla anlatıp birkaç uzman ajana paylaştırmak istediğinde",
+      "contents": [
+        {
+          "purpose": "Otto'ya işi anlatırsın, o uygun uzmanları (SEO içerik, satış, yönetici asistanı…) devreye sokar",
+          "example": "Bir lansman için makale, müşteri araştırması ve toplantı özetini birlikte hazırlatmak"
+        },
+        {
+          "purpose": "Tek Docker konteyneriyle kendi sunucunda çalıştırma; model anahtarlarını sen sağlarsın",
+          "example": "docker run ile kurup localhost:3000'de hesap açmak"
+        },
+        {
+          "purpose": "Görsel kurucu, hazır iş akışı pazarı, entegrasyonlar ile API ve MCP sunucusu",
+          "example": "Adımları kutularla belirleyerek tekrarlanabilir bir iş akışı kurmak"
+        },
+        {
+          "purpose": "Platformun kaynak kodu ve geliştirme kurulumu",
+          "example": "Platformu kaynaktan çalıştırıp değiştirmek"
+        },
+        {
+          "purpose": "Eski, ilk ünlü otonom AutoGPT ajanı",
+          "example": "İlk otonom ajan örneklerinden birini incelemek"
+        },
+        {
+          "purpose": "Kurulum ve kullanım belgeleri",
+          "example": "Kendi sunucunda kayıtları kapatma ve yedekleme ayarlarını öğrenmek"
+        }
+      ]
+    },
+    "en": {
+      "what": "An agent platform where AI specialists run by a coordinator called Otto handle content, sales, research and recurring work",
+      "when": "You want to describe a recurring job in plain writing and hand it off to a few specialist agents",
+      "contents": [
+        {
+          "purpose": "You describe the job to Otto, and it brings in the right specialists (SEO content, sales, executive assistant...)",
+          "example": "Having an article, customer research and a meeting summary prepared together for a launch"
+        },
+        {
+          "purpose": "Running it on your own server with a single Docker container; you provide the model keys",
+          "example": "Installing it with docker run and creating an account at localhost:3000"
+        },
+        {
+          "purpose": "A visual builder, a marketplace of ready-made workflows, integrations, plus an API and MCP server",
+          "example": "Setting up a repeatable workflow by laying out the steps as boxes"
+        },
+        {
+          "purpose": "The platform's source code and development setup",
+          "example": "Running the platform from source and modifying it"
+        },
+        {
+          "purpose": "The old, first famous autonomous AutoGPT agent",
+          "example": "Studying one of the earliest examples of autonomous agents"
+        },
+        {
+          "purpose": "Install and usage docs",
+          "example": "Learning how to turn off sign-ups and set up backups on your own server"
+        }
+      ]
+    },
+    "de": {
+      "what": "Agentenplattform, auf der KI-Spezialisten unter der Leitung des Koordinators Otto Inhalte, Vertrieb, Recherche und wiederkehrende Aufgaben erledigen",
+      "when": "Wenn du eine wiederkehrende Aufgabe in einfachem Text beschreiben und auf mehrere Spezial-Agenten verteilen willst",
+      "contents": [
+        {
+          "purpose": "Du beschreibst Otto die Aufgabe, und er setzt passende Spezialisten ein (SEO-Inhalte, Vertrieb, Assistenz für die Chefetage …)",
+          "example": "Einen Artikel, eine Kundenrecherche und eine Besprechungszusammenfassung für einen Launch gemeinsam erstellen lassen"
+        },
+        {
+          "purpose": "Betrieb auf dem eigenen Server mit einem einzigen Docker-Container; die Modellschlüssel stellst du selbst bereit",
+          "example": "Mit docker run installieren und unter localhost:3000 ein Konto anlegen"
+        },
+        {
+          "purpose": "Visueller Builder, Marktplatz für fertige Workflows, Integrationen sowie API und MCP-Server",
+          "example": "Einen wiederholbaren Workflow bauen, indem du die Schritte als Kästchen festlegst"
+        },
+        {
+          "purpose": "Quellcode der Plattform und Entwicklungsumgebung",
+          "example": "Die Plattform aus dem Quellcode starten und anpassen"
+        },
+        {
+          "purpose": "Der ältere, erste berühmte autonome AutoGPT-Agent",
+          "example": "Eines der ersten Beispiele autonomer Agenten untersuchen"
+        },
+        {
+          "purpose": "Dokumentation zu Installation und Nutzung",
+          "example": "Lernen, wie du auf dem eigenen Server die Registrierung abschaltest und Backups einrichtest"
+        }
+      ]
+    },
+    "es": {
+      "what": "Plataforma de agentes que, con un coordinador llamado Otto y varios especialistas de IA, se encarga de contenido, ventas, investigación y tareas repetitivas",
+      "when": "Cuando quieres describir en lenguaje llano una tarea repetitiva y repartirla entre varios agentes especialistas",
+      "contents": [
+        {
+          "purpose": "Le describes el trabajo a Otto y él pone en marcha a los especialistas adecuados (contenido SEO, ventas, asistente ejecutivo…)",
+          "example": "Pedir que preparen juntos un artículo, una investigación de clientes y el resumen de una reunión para un lanzamiento"
+        },
+        {
+          "purpose": "Ejecución en tu propio servidor con un solo contenedor de Docker; las claves de los modelos las aportas tú",
+          "example": "Instalarlo con docker run y crear una cuenta en localhost:3000"
+        },
+        {
+          "purpose": "Constructor visual, mercado de flujos de trabajo ya hechos, integraciones, y una API y un servidor MCP",
+          "example": "Montar un flujo repetible definiendo los pasos con cajas"
+        },
+        {
+          "purpose": "Código fuente de la plataforma y configuración de desarrollo",
+          "example": "Ejecutar la plataforma desde el código fuente y modificarla"
+        },
+        {
+          "purpose": "El antiguo agente autónomo AutoGPT, el primero que se hizo famoso",
+          "example": "Examinar uno de los primeros ejemplos de agente autónomo"
+        },
+        {
+          "purpose": "Documentación de instalación y uso",
+          "example": "Aprender a desactivar los registros y configurar las copias de seguridad en tu servidor"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Plateforme d'agents où un coordinateur nommé Otto dirige des experts IA pour mener des tâches de contenu, de vente, de recherche et des tâches répétitives",
+      "when": "Quand tu veux décrire en langage courant une tâche répétitive et la répartir entre plusieurs agents spécialisés",
+      "contents": [
+        {
+          "purpose": "Tu décris le travail à Otto, qui mobilise les bons experts (contenu SEO, vente, assistant de direction…)",
+          "example": "Faire préparer ensemble un article de lancement, une étude clients et un compte rendu de réunion"
+        },
+        {
+          "purpose": "Exécution sur ton propre serveur avec un seul conteneur Docker ; tu fournis toi-même les clés des modèles",
+          "example": "Installer avec docker run et créer un compte sur localhost:3000"
+        },
+        {
+          "purpose": "Constructeur visuel, marketplace de workflows prêts à l'emploi, intégrations, plus une API et un serveur MCP",
+          "example": "Construire un workflow reproductible en définissant les étapes avec des blocs"
+        },
+        {
+          "purpose": "Code source de la plateforme et mise en place pour le développement",
+          "example": "Lancer la plateforme depuis les sources et la modifier"
+        },
+        {
+          "purpose": "L'ancien agent autonome AutoGPT, le premier à être devenu célèbre",
+          "example": "Examiner l'un des tout premiers exemples d'agent autonome"
+        },
+        {
+          "purpose": "Documentation d'installation et d'utilisation",
+          "example": "Apprendre à désactiver les inscriptions et à régler les sauvegardes sur ton serveur"
+        }
+      ]
+    },
+    "ar": {
+      "what": "منصة وكلاء تنجز المحتوى والمبيعات والبحث والأعمال المتكررة عبر خبراء ذكاء اصطناعي ينسّق بينهم منسّق اسمه Otto",
+      "when": "عندما تريد وصف عمل متكرر بنص عادي وتوزيعه على عدة وكلاء متخصصين",
+      "contents": [
+        {
+          "purpose": "تشرح العمل لـ Otto فيستدعي الخبراء المناسبين (محتوى SEO والمبيعات ومساعد تنفيذي…)",
+          "example": "تجهيز مقال ودراسة عملاء وملخص اجتماع معًا لإطلاق منتج"
+        },
+        {
+          "purpose": "التشغيل على خادمك بحاوية Docker واحدة؛ وتوفّر أنت مفاتيح النماذج",
+          "example": "التثبيت بـ docker run وفتح حساب على localhost:3000"
+        },
+        {
+          "purpose": "منشئ مرئي وسوق لسير العمل الجاهز وتكاملات وخادم API وMCP",
+          "example": "بناء سير عمل قابل للتكرار بتحديد الخطوات بالصناديق"
+        },
+        {
+          "purpose": "الشيفرة المصدرية للمنصة وإعداد التطوير",
+          "example": "تشغيل المنصة من المصدر وتعديلها"
+        },
+        {
+          "purpose": "وكيل AutoGPT المستقل القديم الذي اشتهر أولًا",
+          "example": "فحص أحد أوائل نماذج الوكلاء المستقلين"
+        },
+        {
+          "purpose": "وثائق التثبيت والاستخدام",
+          "example": "معرفة كيف تغلق التسجيل على خادمك وتضبط النسخ الاحتياطي"
+        }
+      ]
+    }
+  }
+}

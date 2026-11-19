@@ -1,0 +1,62 @@
+{
+  "full_name": "opencv/opencv",
+  "owner": "opencv",
+  "name": "opencv",
+  "url": "https://github.com/opencv/opencv",
+  "description": "Open Source Computer Vision Library",
+  "stars": 91637,
+  "language": "C++",
+  "topics": [
+    "c-plus-plus",
+    "computer-vision",
+    "deep-learning",
+    "image-processing",
+    "opencv"
+  ],
+  "pushed_at": "2026-11-19T05:44:27Z",
+  "updated_at": "2026-11-19T06:15:05Z",
+  "default_branch": "5.x",
+  "homepage": "https://opencv.org",
+  "license": "Apache-2.0",
+  "fork": false,
+  "archived": false,
+  "top_level_dirs": [
+    ".github",
+    "3rdparty",
+    "apps",
+    "cmake",
+    "doc",
+    "docs_sphinx",
+    "hal",
+    "include",
+    "modules",
+    "platforms",
+    "samples"
+  ],
+  "top_level_files": [
+    ".editorconfig",
+    ".gitattributes",
+    ".gitignore",
+    "AGENTS.md",
+    "AI_POLICY.md",
+    "CMakeLists.txt",
+    "CONTRIBUTING.md",
+    "COPYRIGHT",
+    "LICENSE",
+    "README.md",
+    "SECURITY.md",
+    "supporters.txt"
+  ],
+  "readme_headings": [
+    "OpenCV: Open Source Computer Vision Library",
+    "Resources",
+    "Contributing",
+    "Summary of the guidelines:",
+    "Additional Resources"
+  ],
+  "readme": "## OpenCV: Open Source Computer Vision Library\n\n\n### Resources\n\n* Homepage: <https://opencv.org>\n  * Courses: <https://opencv.org/courses>\n* Docs: <https://docs.opencv.org/5.x/>\n* Q&A forum: <https://forum.opencv.org>\n  * previous forum (read only): <http://answers.opencv.org>\n* Issue tracking: <https://github.com/opencv/opencv/issues>\n* Additional OpenCV functionality: <https://github.com/opencv/opencv_contrib>\n* Donate to OpenCV: <https://opencv.org/support/>\n\n\n### Contributing\n\nPlease read the [contribution guidelines](https://github.com/opencv/opencv/wiki/How_to_contribute) before starting work on a pull request.\n\n#### Summary of the guidelines:\n\n* One pull request per issue;\n* Choose the right base branch;\n* Include tests and documentation;\n* Clean up \"oops\" commits before submitting;\n* Follow the [coding style guide](https://github.com/opencv/opencv/wiki/Coding_Style_Guide).\n\n### Additional Resources\n\n* [Submit your OpenCV-based project](https://form.jotform.com/233105358823151) for inclusion in Community Friday on opencv.org\n* [Subscribe to the OpenCV YouTube Channel](https://youtube.com/@opencvofficial) featuring OpenCV Live, an hour-long streaming show\n* [Follow OpenCV on LinkedIn](https://linkedin.com/company/opencv/) for daily posts showing the state-of-the-art in computer vision & AI\n* [Apply to be an OpenCV Volunteer](https://form.jotform.com/232745316792159) to help organize events and online campaigns as well as amplify them\n* [Follow OpenCV on Mastodon](https://mastodon.social/@opencv) in the Fediverse\n* [Follow OpenCV on X](https://x.com/opencvofficial)\n* [OpenCV.ai](https://opencv.ai): Computer Vision and AI development services from the OpenCV team.\n",
+  "skills": [],
+  "hash_readme": "a894f3aaef865eaf",
+  "hash_tree": "95935c6cd649f253",
+  "fetched_at": "2026-11-19T06:21:36Z"
+}

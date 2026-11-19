@@ -1,0 +1,194 @@
+{
+  "repo": "Panniantong/Agent-Reach",
+  "category": "mcp",
+  "parts": [
+    "agent_reach",
+    "README › 支持的平台 (Desteklenen platformlar)",
+    "README › 快速上手 (Hızlı başlangıç)",
+    "README › 装好之后怎么管 (Kurulumdan sonra yönetim)",
+    "README › 安全性 (Güvenlik)",
+    "docs"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Yapay zekâ ajanına Twitter, Reddit, YouTube, GitHub, Bilibili, Xiaohongshu gibi siteleri arama ve okuma yeteneği veren komut satırı aracı",
+      "when": "Ajanının giriş isteyen sitelere, video altyazılarına ya da Çin platformlarına ücretli API kullanmadan erişmesi gerektiğinde.",
+      "contents": [
+        {
+          "purpose": "`agent-reach` komutunun Python kaynak kodu; her platform için sırayla denenen yedekli araç listeleri burada.",
+          "example": "`agent-reach read https://www.v2ex.com/t/123` ile bağlantıya göre doğru kanalı seçtirmek"
+        },
+        {
+          "purpose": "Hangi platformun varsayılan, isteğe bağlı ya da deneysel olduğunu ve ne gerektirdiğini gösteren tablo.",
+          "example": "YouTube altyazısı giriş istemez; ses-yazı dönüşümü için Groq ya da OpenAI anahtarı gerekir"
+        },
+        {
+          "purpose": "Kurulum: ajana install.md bağlantısını vermek yeterli. PyPI'daki aynı adlı paket bu proje değildir.",
+          "example": "Ajana “Agent Reach'i kur” deyip GitHub'daki docs/install.md bağlantısını vermek"
+        },
+        {
+          "purpose": "Kanal ekleme, kaldırma, güncelleme ve durum kontrolünü ajana düz bir cümleyle yaptırma; her şey `~/.agent-reach/` klasöründe durur.",
+          "example": "“Agent Reach durumunu göster” ya da “Reddit'i ekle” demek"
+        },
+        {
+          "purpose": "Giriş gereken siteler ayrı bir tarayıcıda çalışır; Chrome'daki oturum kopyalanır, şifreler okunmaz. Ana hesap yerine ikinci hesap önerilir.",
+          "example": "Xiaohongshu için ana hesap yerine yedek bir hesapla giriş yapmak"
+        },
+        {
+          "purpose": "İngilizce README, kurulum ve sorun giderme belgeleri.",
+          "example": "`docs/troubleshooting.md` dosyasından bir hatanın çözümüne bakmak"
+        }
+      ]
+    },
+    "en": {
+      "what": "A command-line tool that gives an AI agent the ability to search and read sites like Twitter, Reddit, YouTube, GitHub, Bilibili and Xiaohongshu",
+      "when": "Your agent needs to reach sites that require login, video subtitles or Chinese platforms without using a paid API",
+      "contents": [
+        {
+          "purpose": "The Python source of the `agent-reach` command; the fallback tool lists tried in order for each platform live here",
+          "example": "Having it pick the right channel from a link with `agent-reach read https://www.v2ex.com/t/123`"
+        },
+        {
+          "purpose": "A table showing which platforms are default, optional or experimental, and what each needs",
+          "example": "YouTube subtitles need no login; speech-to-text needs a Groq or OpenAI key"
+        },
+        {
+          "purpose": "Setup: just give the agent the install.md link. The package of the same name on PyPI is not this project",
+          "example": "Telling the agent \"install Agent Reach\" and giving it the docs/install.md link on GitHub"
+        },
+        {
+          "purpose": "Adding, removing, updating channels and checking status by asking the agent in a plain sentence; everything lives in the `~/.agent-reach/` folder",
+          "example": "Saying \"show Agent Reach status\" or \"add Reddit\""
+        },
+        {
+          "purpose": "Sites that need login run in a separate browser; the session from Chrome is copied and passwords are not read. A second account is recommended over your main one",
+          "example": "Logging in to Xiaohongshu with a spare account instead of your main one"
+        },
+        {
+          "purpose": "The English README, install and troubleshooting docs",
+          "example": "Looking up the fix for an error in `docs/troubleshooting.md`"
+        }
+      ]
+    },
+    "de": {
+      "what": "Kommandozeilentool, das einem KI-Agenten die Fähigkeit gibt, Seiten wie Twitter, Reddit, YouTube, GitHub, Bilibili und Xiaohongshu zu durchsuchen und zu lesen",
+      "when": "Wenn dein Agent ohne kostenpflichtige API auf Seiten mit Anmeldung, auf Videountertitel oder auf chinesische Plattformen zugreifen muss.",
+      "contents": [
+        {
+          "purpose": "Python-Quellcode des Befehls `agent-reach`; hier stehen die Listen von Ausweich-Tools, die für jede Plattform der Reihe nach probiert werden.",
+          "example": "Mit `agent-reach read https://www.v2ex.com/t/123` den passenden Kanal anhand des Links wählen lassen"
+        },
+        {
+          "purpose": "Tabelle, die zeigt, welche Plattform Standard, optional oder experimentell ist und was sie braucht.",
+          "example": "YouTube-Untertitel brauchen keine Anmeldung; für die Umwandlung von Sprache in Text ist ein Groq- oder OpenAI-Schlüssel nötig"
+        },
+        {
+          "purpose": "Installation: Es genügt, dem Agenten den Link zur install.md zu geben. Das gleichnamige Paket auf PyPI ist nicht dieses Projekt.",
+          "example": "Dem Agenten „Installiere Agent Reach“ sagen und den Link zu docs/install.md auf GitHub geben"
+        },
+        {
+          "purpose": "Kanäle hinzufügen, entfernen, aktualisieren und den Status prüfen, indem du dem Agenten einen einfachen Satz sagst; alles liegt im Ordner `~/.agent-reach/`.",
+          "example": "„Zeig den Status von Agent Reach“ oder „Füge Reddit hinzu“ sagen"
+        },
+        {
+          "purpose": "Seiten mit Anmeldung laufen in einem separaten Browser; die Sitzung aus Chrome wird kopiert, Passwörter werden nicht gelesen. Statt des Hauptkontos wird ein Zweitkonto empfohlen.",
+          "example": "Für Xiaohongshu mit einem Ersatzkonto statt des Hauptkontos anmelden"
+        },
+        {
+          "purpose": "Englische README, Installations- und Fehlersuche-Dokumente.",
+          "example": "In der Datei `docs/troubleshooting.md` die Lösung für einen Fehler nachsehen"
+        }
+      ]
+    },
+    "es": {
+      "what": "Herramienta de línea de comandos que da al agente de IA la capacidad de buscar y leer sitios como Twitter, Reddit, YouTube, GitHub, Bilibili o Xiaohongshu",
+      "when": "Cuando tu agente necesita acceder, sin usar una API de pago, a sitios que piden inicio de sesión, a subtítulos de vídeos o a plataformas chinas.",
+      "contents": [
+        {
+          "purpose": "Código fuente en Python del comando `agent-reach`; aquí están las listas de herramientas de respaldo que se prueban en orden para cada plataforma.",
+          "example": "Hacer que elija el canal adecuado según el enlace con `agent-reach read https://www.v2ex.com/t/123`"
+        },
+        {
+          "purpose": "Tabla que muestra qué plataformas son predeterminadas, opcionales o experimentales y qué requieren.",
+          "example": "Los subtítulos de YouTube no piden inicio de sesión; para pasar audio a texto hace falta una clave de Groq o de OpenAI"
+        },
+        {
+          "purpose": "Instalación: basta con darle al agente el enlace de install.md. El paquete del mismo nombre en PyPI no es este proyecto.",
+          "example": "Decirle al agente «instala Agent Reach» y darle el enlace docs/install.md de GitHub"
+        },
+        {
+          "purpose": "Añadir, quitar y actualizar canales y comprobar su estado diciéndoselo al agente en una frase sencilla; todo se guarda en la carpeta `~/.agent-reach/`.",
+          "example": "Decir «muestra el estado de Agent Reach» o «añade Reddit»"
+        },
+        {
+          "purpose": "Los sitios que requieren inicio de sesión funcionan en un navegador aparte; se copia la sesión de Chrome y no se leen las contraseñas. Se recomienda una segunda cuenta en lugar de la principal.",
+          "example": "Iniciar sesión en Xiaohongshu con una cuenta de reserva en lugar de la principal"
+        },
+        {
+          "purpose": "README en inglés, documentos de instalación y de solución de problemas.",
+          "example": "Buscar la solución de un error en el archivo `docs/troubleshooting.md`"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Outil en ligne de commande qui donne à un agent IA la capacité de chercher et de lire des sites comme Twitter, Reddit, YouTube, GitHub, Bilibili ou Xiaohongshu",
+      "when": "Quand ton agent doit accéder à des sites avec connexion, à des sous-titres de vidéos ou à des plateformes chinoises sans passer par une API payante.",
+      "contents": [
+        {
+          "purpose": "Code source Python de la commande `agent-reach` ; les listes d'outils de secours essayés tour à tour pour chaque plateforme se trouvent ici.",
+          "example": "Faire choisir le bon canal selon le lien avec `agent-reach read https://www.v2ex.com/t/123`"
+        },
+        {
+          "purpose": "Tableau indiquant quelles plateformes sont par défaut, optionnelles ou expérimentales et ce qu'elles exigent.",
+          "example": "Les sous-titres YouTube n'exigent pas de connexion ; la transcription audio nécessite une clé Groq ou OpenAI"
+        },
+        {
+          "purpose": "Installation : il suffit de donner à l'agent le lien vers install.md. Le paquet du même nom sur PyPI n'est pas ce projet.",
+          "example": "Dire à l'agent « installe Agent Reach » en lui donnant le lien docs/install.md sur GitHub"
+        },
+        {
+          "purpose": "Ajouter, supprimer, mettre à jour un canal et vérifier l'état en le demandant à l'agent par une simple phrase ; tout est stocké dans le dossier `~/.agent-reach/`.",
+          "example": "Dire « montre l'état d'Agent Reach » ou « ajoute Reddit »"
+        },
+        {
+          "purpose": "Les sites qui exigent une connexion tournent dans un navigateur séparé ; la session de Chrome est copiée, les mots de passe ne sont pas lus. Un deuxième compte est conseillé plutôt que le compte principal.",
+          "example": "Se connecter à Xiaohongshu avec un compte de secours plutôt que le compte principal"
+        },
+        {
+          "purpose": "README en anglais, documents d'installation et de dépannage.",
+          "example": "Chercher la solution d'une erreur dans `docs/troubleshooting.md`"
+        }
+      ]
+    },
+    "ar": {
+      "what": "أداة سطر أوامر تمنح وكيل الذكاء الاصطناعي القدرة على البحث والقراءة في مواقع مثل Twitter وReddit وYouTube وGitHub وBilibili وXiaohongshu",
+      "when": "عندما يحتاج وكيلك إلى مواقع تتطلب تسجيل الدخول أو ترجمات الفيديو أو المنصات الصينية دون استخدام API مدفوع",
+      "contents": [
+        {
+          "purpose": "شيفرة Python المصدرية للأمر agent-reach؛ وفيها قوائم الأدوات الاحتياطية التي تُجرَّب بالتتابع لكل منصة",
+          "example": "جعل الأمر يختار القناة الصحيحة حسب الرابط بـ agent-reach read https://www.v2ex.com/t/123"
+        },
+        {
+          "purpose": "جدول يبيّن أي منصة افتراضية أو اختيارية أو تجريبية وما تتطلبه",
+          "example": "ترجمة YouTube لا تتطلب تسجيل دخول؛ أما تحويل الصوت إلى نص فيحتاج مفتاح Groq أو OpenAI"
+        },
+        {
+          "purpose": "التثبيت: يكفي أن تعطي الوكيل رابط install.md؛ والحزمة التي تحمل الاسم نفسه على PyPI ليست هذا المشروع",
+          "example": "أن تقول للوكيل «ثبّت Agent Reach» وتعطيه رابط docs/install.md على GitHub"
+        },
+        {
+          "purpose": "إضافة القنوات وإزالتها وتحديثها وفحص الحالة بجملة بسيطة للوكيل؛ وكل شيء في المجلد ~/.agent-reach/",
+          "example": "أن تقول «اعرض حالة Agent Reach» أو «أضف Reddit»"
+        },
+        {
+          "purpose": "المواقع التي تتطلب دخولًا تعمل في متصفح منفصل؛ تُنسخ الجلسة من Chrome ولا تُقرأ كلمات المرور. يُنصح بحساب ثانٍ بدل الحساب الرئيسي",
+          "example": "الدخول إلى Xiaohongshu بحساب احتياطي بدل الحساب الرئيسي"
+        },
+        {
+          "purpose": "README بالإنجليزية ووثائق التثبيت وحل المشكلات",
+          "example": "مراجعة حل خطأ في docs/troubleshooting.md"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "repo": "FoundationAgents/MetaGPT",
+  "category": "agents",
+  "parts": [
+    "README › Installation",
+    "README › Configuration",
+    "README › Usage",
+    "README › Software Company as Multi-Agent System",
+    "metagpt",
+    "examples",
+    "config"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Ürün yöneticisi, mimar, mühendis gibi rollere ayrılmış yapay zekâ ajanlarıyla tek satırlık bir istekten yazılım projesi üreten çok ajanlı çatı",
+      "when": "Tek cümlelik bir fikirden gereksinim belgesi, tasarım ve kod çıkaran bir ajan ekibini denemek istediğinde.",
+      "contents": [
+        {
+          "purpose": "Kurulum; Python 3.9–3.11 ile Node ve pnpm gerekir",
+          "example": "`pip install --upgrade metagpt`"
+        },
+        {
+          "purpose": "Model ve API anahtarının yazıldığı ayar dosyasını oluşturma",
+          "example": "`metagpt --init-config` ile ~/.metagpt/config2.yaml dosyasını oluşturup düzenlemek"
+        },
+        {
+          "purpose": "Komut satırından ya da Python kütüphanesi olarak kullanım",
+          "example": "`metagpt \"Create a 2048 game\"` ile ./workspace altında proje üretmek"
+        },
+        {
+          "purpose": "Bir yazılım şirketinin iş akışını (SOP) ajanlarla nasıl taklit ettiğini anlatan bölüm",
+          "example": "Kullanıcı hikâyesi, rakip analizi, API tasarımı gibi çıktıların nereden geldiğini görmek"
+        },
+        {
+          "purpose": "Roller, eylemler ve ekip mantığının kaynak kodu",
+          "example": "Kendi rolünü tanımlayıp ekibe eklemek"
+        },
+        {
+          "purpose": "Örnek senaryolar ve SPO, AOT gibi makalelerin kodu",
+          "example": "Hazır bir örneği çalıştırıp ajanların nasıl konuştuğunu izlemek"
+        },
+        {
+          "purpose": "Örnek ayar dosyaları",
+          "example": "Ollama ya da Azure kullanmak için `api_type` değerini değiştirmek"
+        }
+      ]
+    },
+    "en": {
+      "what": "Multi-agent framework that produces a software project from a one-line request using AI agents split into roles such as product manager, architect and engineer",
+      "when": "When you want to try an agent team that produces a requirements document, a design and code from a one-sentence idea.",
+      "contents": [
+        {
+          "purpose": "Installation; needs Python 3.9–3.11 plus Node and pnpm",
+          "example": "`pip install --upgrade metagpt`"
+        },
+        {
+          "purpose": "Creating the config file where you write the model and API key",
+          "example": "Create ~/.metagpt/config2.yaml with `metagpt --init-config` and edit it"
+        },
+        {
+          "purpose": "Use from the command line or as a Python library",
+          "example": "Generate a project under ./workspace with `metagpt \"Create a 2048 game\"`"
+        },
+        {
+          "purpose": "A section on how it imitates a software company's workflow (SOP) with agents",
+          "example": "See where outputs such as user stories, competitor analysis and API design come from"
+        },
+        {
+          "purpose": "Source code of the roles, actions and team logic",
+          "example": "Define your own role and add it to the team"
+        },
+        {
+          "purpose": "Example scenarios and the code of papers such as SPO and AOT",
+          "example": "Run a ready-made example and watch how the agents talk"
+        },
+        {
+          "purpose": "Example config files",
+          "example": "Change the `api_type` value to use Ollama or Azure"
+        }
+      ]
+    },
+    "de": {
+      "what": "Multi-Agenten-Framework, das mit KI-Agenten in Rollen wie Produktmanager, Architekt und Ingenieur aus einer einzigen Zeile ein Softwareprojekt erzeugt",
+      "when": "Wenn du ein Agententeam ausprobieren willst, das aus einer Ein-Satz-Idee Anforderungsdokument, Entwurf und Code erstellt.",
+      "contents": [
+        {
+          "purpose": "Installation; benötigt Python 3.9–3.11 sowie Node und pnpm",
+          "example": "`pip install --upgrade metagpt`"
+        },
+        {
+          "purpose": "Die Konfigurationsdatei mit Modell und API-Schlüssel erstellen",
+          "example": "Mit `metagpt --init-config` die Datei ~/.metagpt/config2.yaml anlegen und bearbeiten"
+        },
+        {
+          "purpose": "Nutzung über die Kommandozeile oder als Python-Bibliothek",
+          "example": "Mit `metagpt \"Create a 2048 game\"` ein Projekt unter ./workspace erzeugen"
+        },
+        {
+          "purpose": "Abschnitt dazu, wie der Arbeitsablauf (SOP) einer Softwarefirma mit Agenten nachgebildet wird",
+          "example": "Sehen, woher Ergebnisse wie User Story, Konkurrenzanalyse und API-Entwurf stammen"
+        },
+        {
+          "purpose": "Quellcode der Rollen, Aktionen und der Team-Logik",
+          "example": "Eine eigene Rolle definieren und dem Team hinzufügen"
+        },
+        {
+          "purpose": "Beispielszenarien und Code zu Papern wie SPO und AOT",
+          "example": "Ein fertiges Beispiel ausführen und beobachten, wie die Agenten miteinander kommunizieren"
+        },
+        {
+          "purpose": "Beispiel-Konfigurationsdateien",
+          "example": "Den Wert von `api_type` ändern, um Ollama oder Azure zu verwenden"
+        }
+      ]
+    },
+    "es": {
+      "what": "Marco de varios agentes que genera un proyecto de software a partir de una petición de una sola línea, con agentes de IA repartidos en roles como gerente de producto, arquitecto e ingeniero",
+      "when": "Cuando quieras probar un equipo de agentes que saque documento de requisitos, diseño y código a partir de una idea de una sola frase.",
+      "contents": [
+        {
+          "purpose": "Instalación; requiere Python 3.9–3.11, además de Node y pnpm",
+          "example": "`pip install --upgrade metagpt`"
+        },
+        {
+          "purpose": "Crear el archivo de configuración donde se escriben el modelo y la clave de API",
+          "example": "Con `metagpt --init-config` crear y editar el archivo ~/.metagpt/config2.yaml"
+        },
+        {
+          "purpose": "Uso desde la línea de comandos o como biblioteca de Python",
+          "example": "Con `metagpt \"Create a 2048 game\"` generar un proyecto en ./workspace"
+        },
+        {
+          "purpose": "Sección que explica cómo imita con agentes el flujo de trabajo (SOP) de una empresa de software",
+          "example": "Ver de dónde salen resultados como historias de usuario, análisis de competidores y diseño de API"
+        },
+        {
+          "purpose": "Código fuente de los roles, las acciones y la lógica del equipo",
+          "example": "Definir tu propio rol y añadirlo al equipo"
+        },
+        {
+          "purpose": "Escenarios de ejemplo y código de artículos como SPO y AOT",
+          "example": "Ejecutar un ejemplo ya hecho y ver cómo conversan los agentes"
+        },
+        {
+          "purpose": "Archivos de configuración de ejemplo",
+          "example": "Cambiar el valor de `api_type` para usar Ollama o Azure"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Cadre multi-agents qui produit un projet logiciel à partir d'une demande d'une seule ligne, avec des agents IA répartis en rôles comme chef de produit, architecte, ingénieur",
+      "when": "Quand tu veux essayer une équipe d'agents qui tire un cahier des charges, une conception et du code d'une idée d'une seule phrase.",
+      "contents": [
+        {
+          "purpose": "Installation ; Python 3.9–3.11 avec Node et pnpm est nécessaire",
+          "example": "`pip install --upgrade metagpt`"
+        },
+        {
+          "purpose": "Créer le fichier de configuration où l'on écrit le modèle et la clé d'API",
+          "example": "Créer le fichier ~/.metagpt/config2.yaml avec `metagpt --init-config` et le modifier"
+        },
+        {
+          "purpose": "Utilisation en ligne de commande ou comme bibliothèque Python",
+          "example": "Générer un projet sous ./workspace avec `metagpt \"Create a 2048 game\"`"
+        },
+        {
+          "purpose": "Partie qui explique comment le flux de travail d'une entreprise de logiciel (SOP) est imité par les agents",
+          "example": "Voir d'où viennent les livrables comme les user stories, l'analyse de la concurrence ou la conception d'API"
+        },
+        {
+          "purpose": "Code source des rôles, des actions et de la logique d'équipe",
+          "example": "Définir ton propre rôle et l'ajouter à l'équipe"
+        },
+        {
+          "purpose": "Scénarios d'exemple et code d'articles comme SPO, AOT",
+          "example": "Lancer un exemple prêt à l'emploi et observer comment les agents dialoguent"
+        },
+        {
+          "purpose": "Exemples de fichiers de configuration",
+          "example": "Changer la valeur de `api_type` pour utiliser Ollama ou Azure"
+        }
+      ]
+    },
+    "ar": {
+      "what": "إطار متعدد الوكلاء يبني مشروع برمجيات من طلب بسطر واحد بوكلاء ذكاء اصطناعي موزعين على أدوار مثل مدير المنتج والمعماري والمهندس",
+      "when": "عندما تريد تجربة فريق وكلاء يستخرج وثيقة المتطلبات والتصميم والكود من فكرة بجملة واحدة.",
+      "contents": [
+        {
+          "purpose": "التثبيت؛ يتطلب Python 3.9–3.11 وNode وpnpm",
+          "example": "`pip install --upgrade metagpt`"
+        },
+        {
+          "purpose": "إنشاء ملف الإعداد الذي يُكتب فيه النموذج ومفتاح API",
+          "example": "إنشاء الملف ~/.metagpt/config2.yaml وتعديله بالأمر `metagpt --init-config`"
+        },
+        {
+          "purpose": "الاستخدام من سطر الأوامر أو كمكتبة Python",
+          "example": "إنشاء مشروع تحت ./workspace بالأمر `metagpt \"Create a 2048 game\"`"
+        },
+        {
+          "purpose": "قسم يشرح كيف تحاكي الوكلاء سير عمل شركة برمجيات (SOP)",
+          "example": "معرفة مصدر المخرجات مثل قصة المستخدم وتحليل المنافسين وتصميم API"
+        },
+        {
+          "purpose": "الكود المصدري للأدوار والأفعال ومنطق الفريق",
+          "example": "تعريف دورك الخاص وإضافته إلى الفريق"
+        },
+        {
+          "purpose": "سيناريوهات نموذجية وأكواد أبحاث مثل SPO وAOT",
+          "example": "تشغيل مثال جاهز ومشاهدة كيف يتحاور الوكلاء"
+        },
+        {
+          "purpose": "ملفات إعداد نموذجية",
+          "example": "تغيير قيمة `api_type` لاستخدام Ollama أو Azure"
+        }
+      ]
+    }
+  }
+}

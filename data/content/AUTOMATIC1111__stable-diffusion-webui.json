@@ -1,0 +1,244 @@
+{
+  "repo": "AUTOMATIC1111/stable-diffusion-webui",
+  "category": "media",
+  "parts": [
+    "README › Installation and Running",
+    "README › Features",
+    "models",
+    "extensions / extensions-builtin",
+    "modules",
+    "embeddings / textual_inversion_templates",
+    "localizations",
+    "webui-user.sh / webui-user.bat"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Stable Diffusion ile kendi bilgisayarında yazıdan ya da resimden görsel üretmek için tarayıcıda açılan arayüz",
+      "when": "Kendi ekran kartınla, internete bağlı bir hizmete ihtiyaç duymadan görsel üretmek istediğinde",
+      "contents": [
+        {
+          "purpose": "Windows (NVIDIA), Linux ve Apple Silicon için kurulum; webui.bat ya da webui.sh ile başlatma",
+          "example": "./webui.sh"
+        },
+        {
+          "purpose": "txt2img, img2img, inpainting, outpainting, büyütme, yüz düzeltme, X/Y/Z karşılaştırma gibi özelliklerin listesi",
+          "example": "Fotoğraftaki bir nesneyi silip yerine yenisini çizdirmek"
+        },
+        {
+          "purpose": "İndirdiğin model dosyalarını (checkpoint, LoRA, VAE…) koyduğun klasör",
+          "example": "Yeni bir çizim tarzı modeli eklemek"
+        },
+        {
+          "purpose": "Topluluk eklentileri ve hazır gelen eklentiler",
+          "example": "Arayüze ek bir özellik eklemek"
+        },
+        {
+          "purpose": "Görsel üretme, düzenleme ve büyütme özelliklerinin kodu",
+          "example": "Bir özelliğin nasıl çalıştığını incelemek"
+        },
+        {
+          "purpose": "Textual Inversion ile modele yeni bir kavram ya da tarz öğretme dosyaları",
+          "example": "Modele kendi karakterini öğretmek"
+        },
+        {
+          "purpose": "Arayüz çevirileri",
+          "example": "Arayüzü başka bir dilde kullanmak"
+        },
+        {
+          "purpose": "Başlatma ayarlarını değiştirdiğin dosyalar",
+          "example": "Düşük bellekli ekran kartı için başlatma seçeneği eklemek"
+        }
+      ]
+    },
+    "en": {
+      "what": "A browser-based interface for generating images from text or from other images on your own computer with Stable Diffusion",
+      "when": "You want to generate images with your own graphics card, without relying on an online service",
+      "contents": [
+        {
+          "purpose": "Install for Windows (NVIDIA), Linux and Apple Silicon; start it with webui.bat or webui.sh",
+          "example": "./webui.sh"
+        },
+        {
+          "purpose": "A list of features: txt2img, img2img, inpainting, outpainting, upscaling, face restoration, X/Y/Z comparison and more",
+          "example": "Removing an object from a photo and having a new one drawn in its place"
+        },
+        {
+          "purpose": "The folder where you put the model files you download (checkpoint, LoRA, VAE...)",
+          "example": "Adding a model with a new drawing style"
+        },
+        {
+          "purpose": "Community extensions and the extensions that come built in",
+          "example": "Adding an extra feature to the interface"
+        },
+        {
+          "purpose": "The code for generating, editing and upscaling images",
+          "example": "Studying how a feature works"
+        },
+        {
+          "purpose": "Files for teaching the model a new concept or style with Textual Inversion",
+          "example": "Teaching the model your own character"
+        },
+        {
+          "purpose": "Interface translations",
+          "example": "Using the interface in another language"
+        },
+        {
+          "purpose": "The files where you change startup settings",
+          "example": "Adding a startup option for a low-memory graphics card"
+        }
+      ]
+    },
+    "de": {
+      "what": "Im Browser geöffnete Oberfläche, mit der du mit Stable Diffusion auf dem eigenen Rechner Bilder aus Text oder aus anderen Bildern erzeugst",
+      "when": "Wenn du mit deiner eigenen Grafikkarte Bilder erzeugen willst, ohne einen Online-Dienst zu brauchen",
+      "contents": [
+        {
+          "purpose": "Installation für Windows (NVIDIA), Linux und Apple Silicon; Start mit webui.bat oder webui.sh",
+          "example": "./webui.sh"
+        },
+        {
+          "purpose": "Liste der Funktionen wie txt2img, img2img, Inpainting, Outpainting, Hochskalieren, Gesichtskorrektur und X/Y/Z-Vergleich",
+          "example": "Ein Objekt auf einem Foto entfernen und durch ein neues ersetzen lassen"
+        },
+        {
+          "purpose": "Ordner, in den du heruntergeladene Modelldateien (Checkpoint, LoRA, VAE …) legst",
+          "example": "Ein neues Modell für einen anderen Zeichenstil hinzufügen"
+        },
+        {
+          "purpose": "Erweiterungen aus der Community und mitgelieferte Erweiterungen",
+          "example": "Der Oberfläche eine zusätzliche Funktion hinzufügen"
+        },
+        {
+          "purpose": "Code der Funktionen zum Erzeugen, Bearbeiten und Hochskalieren von Bildern",
+          "example": "Untersuchen, wie eine Funktion arbeitet"
+        },
+        {
+          "purpose": "Dateien, mit denen du dem Modell per Textual Inversion ein neues Konzept oder einen Stil beibringst",
+          "example": "Dem Modell deine eigene Figur beibringen"
+        },
+        {
+          "purpose": "Übersetzungen der Oberfläche",
+          "example": "Die Oberfläche in einer anderen Sprache nutzen"
+        },
+        {
+          "purpose": "Dateien, in denen du die Starteinstellungen änderst",
+          "example": "Eine Startoption für eine Grafikkarte mit wenig Speicher hinzufügen"
+        }
+      ]
+    },
+    "es": {
+      "what": "Interfaz que se abre en el navegador para generar imágenes a partir de texto o de otra imagen con Stable Diffusion en tu propio ordenador",
+      "when": "Cuando quieres generar imágenes con tu propia tarjeta gráfica, sin depender de un servicio en línea",
+      "contents": [
+        {
+          "purpose": "Instalación para Windows (NVIDIA), Linux y Apple Silicon; se inicia con webui.bat o webui.sh",
+          "example": "./webui.sh"
+        },
+        {
+          "purpose": "Lista de funciones: txt2img, img2img, inpainting, outpainting, ampliación, corrección de rostros, comparación X/Y/Z…",
+          "example": "Borrar un objeto de una foto y hacer que dibuje otro en su lugar"
+        },
+        {
+          "purpose": "Carpeta donde pones los archivos de modelo que descargas (checkpoint, LoRA, VAE…)",
+          "example": "Añadir un nuevo modelo de estilo de dibujo"
+        },
+        {
+          "purpose": "Extensiones de la comunidad y extensiones incluidas",
+          "example": "Añadir una función extra a la interfaz"
+        },
+        {
+          "purpose": "Código de las funciones de generación, edición y ampliación de imágenes",
+          "example": "Examinar cómo funciona una función"
+        },
+        {
+          "purpose": "Archivos para enseñar al modelo un concepto o estilo nuevo con Textual Inversion",
+          "example": "Enseñar al modelo tu propio personaje"
+        },
+        {
+          "purpose": "Traducciones de la interfaz",
+          "example": "Usar la interfaz en otro idioma"
+        },
+        {
+          "purpose": "Archivos donde cambias los ajustes de arranque",
+          "example": "Añadir una opción de arranque para una tarjeta gráfica con poca memoria"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Interface qui s'ouvre dans le navigateur pour générer des images à partir de texte ou d'images avec Stable Diffusion, sur ton propre ordinateur",
+      "when": "Quand tu veux générer des images avec ta propre carte graphique, sans service en ligne",
+      "contents": [
+        {
+          "purpose": "Installation pour Windows (NVIDIA), Linux et Apple Silicon ; lancement avec webui.bat ou webui.sh",
+          "example": "./webui.sh"
+        },
+        {
+          "purpose": "Liste des fonctions : txt2img, img2img, inpainting, outpainting, agrandissement, correction de visages, comparaison X/Y/Z…",
+          "example": "Effacer un objet sur une photo et faire dessiner autre chose à la place"
+        },
+        {
+          "purpose": "Dossier où tu mets les fichiers de modèles téléchargés (checkpoint, LoRA, VAE…)",
+          "example": "Ajouter un nouveau modèle de style de dessin"
+        },
+        {
+          "purpose": "Extensions de la communauté et extensions fournies d'office",
+          "example": "Ajouter une fonctionnalité à l'interface"
+        },
+        {
+          "purpose": "Code des fonctions de génération, de retouche et d'agrandissement d'images",
+          "example": "Examiner comment fonctionne une fonctionnalité"
+        },
+        {
+          "purpose": "Fichiers pour apprendre au modèle un nouveau concept ou style avec Textual Inversion",
+          "example": "Apprendre au modèle ton propre personnage"
+        },
+        {
+          "purpose": "Traductions de l'interface",
+          "example": "Utiliser l'interface dans une autre langue"
+        },
+        {
+          "purpose": "Fichiers où tu modifies les réglages de démarrage",
+          "example": "Ajouter une option de lancement pour une carte graphique à faible mémoire"
+        }
+      ]
+    },
+    "ar": {
+      "what": "واجهة تُفتح في المتصفح لتوليد الصور من النص أو من صورة بـ Stable Diffusion على حاسوبك",
+      "when": "عندما تريد توليد صور ببطاقة الرسوميات لديك دون خدمة متصلة بالإنترنت",
+      "contents": [
+        {
+          "purpose": "التثبيت لأنظمة Windows (NVIDIA) وLinux وApple Silicon؛ والتشغيل بـ webui.bat أو webui.sh",
+          "example": "./webui.sh"
+        },
+        {
+          "purpose": "قائمة الميزات: txt2img وimg2img وinpainting وoutpainting والتكبير وإصلاح الوجوه ومقارنة X/Y/Z",
+          "example": "حذف عنصر من صورة ورسم عنصر جديد مكانه"
+        },
+        {
+          "purpose": "المجلد الذي تضع فيه ملفات النماذج التي تنزّلها (checkpoint وLoRA وVAE…)",
+          "example": "إضافة نموذج بأسلوب رسم جديد"
+        },
+        {
+          "purpose": "إضافات المجتمع والإضافات الجاهزة",
+          "example": "إضافة ميزة جديدة إلى الواجهة"
+        },
+        {
+          "purpose": "شيفرة ميزات توليد الصور وتعديلها وتكبيرها",
+          "example": "فحص كيف تعمل ميزة ما"
+        },
+        {
+          "purpose": "ملفات تعليم النموذج مفهومًا أو أسلوبًا جديدًا عبر Textual Inversion",
+          "example": "تعليم النموذج شخصيتك الخاصة"
+        },
+        {
+          "purpose": "ترجمات الواجهة",
+          "example": "استخدام الواجهة بلغة أخرى"
+        },
+        {
+          "purpose": "الملفان اللذان تغيّر فيهما إعدادات التشغيل",
+          "example": "إضافة خيار تشغيل لبطاقة رسوميات ذات ذاكرة قليلة"
+        }
+      ]
+    }
+  }
+}

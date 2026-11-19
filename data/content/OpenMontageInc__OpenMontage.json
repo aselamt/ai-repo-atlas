@@ -1,0 +1,269 @@
+{
+  "repo": "OpenMontageInc/OpenMontage",
+  "category": "media",
+  "parts": [
+    "README › Install & Run",
+    "README › What You Get With Zero API Keys",
+    "README › Try These Prompts",
+    "README › Watch It Happen — The Backlot Living Storyboard",
+    "pipeline_defs",
+    "skills",
+    "remotion-composer",
+    "tools",
+    "README › Supported Providers"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Yapay zekâ kodlama asistanını araştırma, senaryo, seslendirme ve kurguyu yapan bir video yapım stüdyosuna çeviren açık kaynak sistem",
+      "when": "Düz bir cümleyle anlatarak animasyonlu açıklama videosu ya da gerçek görüntülerden belgesel kurgu yaptırmak istediğinde",
+      "contents": [
+        {
+          "purpose": "Depoyu indirip kurulumu yapma ve asistana videoyu tarif etme",
+          "example": "make setup, ardından \"sinir ağlarının nasıl öğrendiğini anlatan 60 saniyelik animasyon yap\" dersin"
+        },
+        {
+          "purpose": "Ücretli anahtar olmadan gelen araçlar: Piper ile seslendirme, açık arşiv görüntüleri, Remotion ile birleştirme",
+          "example": "Hiç para harcamadan NASA ve Wikimedia görüntülerinden bir belgesel parçası yaparsın"
+        },
+        {
+          "purpose": "Farklı bütçe seviyeleri için örnek istemler",
+          "example": "Görsel sağlayıcı bağlıysa birkaç dolara mal olan bir tanıtım istemi denersin"
+        },
+        {
+          "purpose": "Yapım ilerledikçe kendini dolduran yerel pano: aşamalar, senaryo, sahne kartları ve harcama",
+          "example": "backlot open ile o anki yapımın hangi aşamada olduğunu görürsün"
+        },
+        {
+          "purpose": "Video türlerine göre yapım akışlarının tanımları",
+          "example": "Açıklama videosu akışını seçip adımlarını kendi ihtiyacına göre değiştirirsin"
+        },
+        {
+          "purpose": "Görüntü, ses ve video sağlayıcıları ile animasyon kütüphaneleri için skill'ler",
+          "example": "elevenlabs skill'iyle seslendirmeyi ElevenLabs'e yaptırırsın"
+        },
+        {
+          "purpose": "Sahneleri Remotion ile tek videoda birleştiren bileşen",
+          "example": "Altyazılı ve müzikli son videoyu buradan çıkarırsın"
+        },
+        {
+          "purpose": "Ajanın kullandığı yapım araçları",
+          "example": "Yeni bir görsel üretim servisini araç olarak eklersin"
+        },
+        {
+          "purpose": "Desteklenen görsel, ses ve video sağlayıcıları",
+          "example": "Hangi servisin anahtarını eklersen hangi aracın açılacağını buradan görürsün"
+        }
+      ]
+    },
+    "en": {
+      "what": "Open-source system that turns an AI coding assistant into a video production studio that handles research, scripting, voiceover and editing",
+      "when": "When you want to describe a video in a plain sentence and get an animated explainer or a documentary edit from real footage",
+      "contents": [
+        {
+          "purpose": "Download the repo, run the setup and describe the video to the assistant",
+          "example": "You run make setup, then say \"make a 60-second animation about how neural networks learn\""
+        },
+        {
+          "purpose": "Tools that come without paid keys: voiceover with Piper, open-archive footage, assembly with Remotion",
+          "example": "You make a documentary piece from NASA and Wikimedia footage without spending any money"
+        },
+        {
+          "purpose": "Example prompts for different budget levels",
+          "example": "If an image provider is connected, you try a promo prompt that costs a few dollars"
+        },
+        {
+          "purpose": "A local dashboard that fills in as production progresses: stages, script, scene cards and spending",
+          "example": "With backlot open you see which stage the current production is at"
+        },
+        {
+          "purpose": "Definitions of production workflows by video type",
+          "example": "You pick the explainer video workflow and change its steps to fit your needs"
+        },
+        {
+          "purpose": "Skills for image, audio and video providers and animation libraries",
+          "example": "With the elevenlabs skill you have ElevenLabs do the voiceover"
+        },
+        {
+          "purpose": "A component that combines scenes into a single video with Remotion",
+          "example": "You produce the final video with captions and music from here"
+        },
+        {
+          "purpose": "The production tools the agent uses",
+          "example": "You add a new image generation service as a tool"
+        },
+        {
+          "purpose": "The supported image, audio and video providers",
+          "example": "You see here which tool opens up when you add which service's key"
+        }
+      ]
+    },
+    "de": {
+      "what": "Open-Source-System, das einen KI-Coding-Assistenten in ein Videostudio verwandelt, das recherchiert, Drehbuch schreibt, vertont und schneidet",
+      "when": "Wenn du mit einem einfachen Satz ein animiertes Erklärvideo oder einen Dokumentarschnitt aus echtem Filmmaterial erstellen lassen willst",
+      "contents": [
+        {
+          "purpose": "Das Repository herunterladen, installieren und dem Assistenten das Video beschreiben",
+          "example": "Nach make setup sagst du: „Mach eine 60-sekündige Animation, die erklärt, wie neuronale Netze lernen“"
+        },
+        {
+          "purpose": "Tools, die ohne bezahlte Schlüssel mitkommen: Vertonung mit Piper, Archivmaterial aus offenen Quellen, Zusammenbau mit Remotion",
+          "example": "Ganz ohne Geld baust du einen Dokumentarausschnitt aus NASA- und Wikimedia-Material"
+        },
+        {
+          "purpose": "Beispiel-Prompts für verschiedene Budgetstufen",
+          "example": "Mit angebundenem Bildanbieter probierst du einen Promo-Prompt aus, der ein paar Dollar kostet"
+        },
+        {
+          "purpose": "Lokales Dashboard, das sich im Lauf der Produktion füllt: Phasen, Drehbuch, Szenenkarten und Ausgaben",
+          "example": "Mit backlot open siehst du, in welcher Phase die aktuelle Produktion steckt"
+        },
+        {
+          "purpose": "Definitionen der Produktionsabläufe je nach Videotyp",
+          "example": "Du wählst den Ablauf für Erklärvideos und änderst seine Schritte nach Bedarf"
+        },
+        {
+          "purpose": "Skills für Bild-, Audio- und Videoanbieter sowie Animationsbibliotheken",
+          "example": "Mit dem Skill elevenlabs lässt du die Vertonung von ElevenLabs erstellen"
+        },
+        {
+          "purpose": "Komponente, die Szenen mit Remotion in einem Video zusammenfügt",
+          "example": "Das fertige Video mit Untertiteln und Musik erzeugst du hier"
+        },
+        {
+          "purpose": "Produktionstools, die der Agent verwendet",
+          "example": "Du fügst einen neuen Dienst zur Bilderzeugung als Tool hinzu"
+        },
+        {
+          "purpose": "Unterstützte Bild-, Audio- und Videoanbieter",
+          "example": "Hier siehst du, welches Tool freigeschaltet wird, wenn du den Schlüssel eines Dienstes hinzufügst"
+        }
+      ]
+    },
+    "es": {
+      "what": "Sistema de código abierto que convierte a tu asistente de programación con IA en un estudio de vídeo que se encarga de la investigación, el guion, la locución y el montaje",
+      "when": "Cuando quieras describir con una frase sencilla un vídeo explicativo animado o un montaje documental con imágenes reales.",
+      "contents": [
+        {
+          "purpose": "Descargar el repositorio, instalarlo y describirle el vídeo al asistente",
+          "example": "make setup y luego dices «haz una animación de 60 segundos que explique cómo aprenden las redes neuronales»"
+        },
+        {
+          "purpose": "Herramientas que vienen sin claves de pago: locución con Piper, imágenes de archivos abiertos, montaje con Remotion",
+          "example": "Haces un fragmento de documental con imágenes de NASA y Wikimedia sin gastar nada"
+        },
+        {
+          "purpose": "Prompts de ejemplo para distintos niveles de presupuesto",
+          "example": "Si tienes conectado un proveedor de imágenes, pruebas un prompt de presentación que cuesta unos pocos dólares"
+        },
+        {
+          "purpose": "Panel local que se va completando según avanza la producción: fases, guion, tarjetas de escena y gasto",
+          "example": "Con backlot open ves en qué fase está la producción actual"
+        },
+        {
+          "purpose": "Definiciones de los flujos de producción según el tipo de vídeo",
+          "example": "Eliges el flujo del vídeo explicativo y cambias sus pasos según lo que necesites"
+        },
+        {
+          "purpose": "Skills para proveedores de imagen, audio y vídeo y para bibliotecas de animación",
+          "example": "Con la skill elevenlabs haces que la locución la haga ElevenLabs"
+        },
+        {
+          "purpose": "Componente que une las escenas en un solo vídeo con Remotion",
+          "example": "De aquí sacas el vídeo final con subtítulos y música"
+        },
+        {
+          "purpose": "Herramientas de producción que usa el agente",
+          "example": "Añades como herramienta un nuevo servicio de generación de imágenes"
+        },
+        {
+          "purpose": "Proveedores de imagen, audio y vídeo compatibles",
+          "example": "Aquí ves qué herramienta se activa según la clave de servicio que añadas"
+        }
+      ]
+    },
+    "fr": {
+      "what": "Système open source qui transforme ton assistant de code IA en studio de production vidéo : recherche, scénario, voix off et montage",
+      "when": "Quand tu veux, en une simple phrase, faire créer une vidéo explicative animée ou un montage documentaire à partir d'images réelles",
+      "contents": [
+        {
+          "purpose": "Télécharger le dépôt, faire l'installation et décrire la vidéo à l'assistant",
+          "example": "make setup, puis tu dis « fais une animation de 60 secondes qui explique comment apprennent les réseaux de neurones »"
+        },
+        {
+          "purpose": "Outils fournis sans clé payante : voix off avec Piper, images d'archives libres, assemblage avec Remotion",
+          "example": "Tu réalises un extrait de documentaire à partir d'images de la NASA et de Wikimedia sans dépenser un centime"
+        },
+        {
+          "purpose": "Exemples de prompts pour différents niveaux de budget",
+          "example": "Si un fournisseur d'images est connecté, tu essaies un prompt de présentation qui coûte quelques dollars"
+        },
+        {
+          "purpose": "Tableau de bord local qui se remplit au fil de la production : étapes, scénario, cartes de scènes et dépenses",
+          "example": "Avec backlot open, tu vois à quelle étape en est la production en cours"
+        },
+        {
+          "purpose": "Définitions des flux de production selon les types de vidéo",
+          "example": "Tu choisis le flux de vidéo explicative et tu modifies ses étapes selon ton besoin"
+        },
+        {
+          "purpose": "Skills pour les fournisseurs d'images, de sons et de vidéos et pour les bibliothèques d'animation",
+          "example": "Avec le skill elevenlabs, tu fais réaliser la voix off par ElevenLabs"
+        },
+        {
+          "purpose": "Composant qui assemble les scènes en une seule vidéo avec Remotion",
+          "example": "Tu en sors la vidéo finale avec sous-titres et musique"
+        },
+        {
+          "purpose": "Outils de production utilisés par l'agent",
+          "example": "Tu ajoutes comme outil un nouveau service de génération d'images"
+        },
+        {
+          "purpose": "Fournisseurs d'images, de sons et de vidéos pris en charge",
+          "example": "Tu vois ici quel outil s'active selon la clé de service que tu ajoutes"
+        }
+      ]
+    },
+    "ar": {
+      "what": "نظام مفتوح المصدر يحوّل مساعد البرمجة بالذكاء الاصطناعي إلى استوديو لإنتاج الفيديو يتولى البحث والسيناريو والتعليق الصوتي والمونتاج",
+      "when": "عندما تريد أن تصف بجملة بسيطة فيديو شرح متحركًا أو مونتاج فيلم وثائقي من لقطات حقيقية فيُنفَّذ لك",
+      "contents": [
+        {
+          "purpose": "تنزيل المستودع وإجراء التثبيت ثم وصف الفيديو للمساعد",
+          "example": "make setup ثم تقول «اصنع رسمًا متحركًا من 60 ثانية يشرح كيف تتعلم الشبكات العصبية»"
+        },
+        {
+          "purpose": "أدوات تأتي دون مفاتيح مدفوعة: تعليق صوتي بـ Piper ولقطات أرشيف مفتوحة ودمج بـ Remotion",
+          "example": "تصنع مقطعًا وثائقيًا من لقطات NASA وWikimedia دون إنفاق أي مال"
+        },
+        {
+          "purpose": "أوامر نموذجية لمستويات ميزانية مختلفة",
+          "example": "تجرّب أمر عرض ترويجي لا يكلف سوى بضعة دولارات إذا ربطت مزوّد صور"
+        },
+        {
+          "purpose": "لوحة محلية تمتلئ تلقائيًا مع تقدم الإنتاج: المراحل والسيناريو وبطاقات المشاهد والإنفاق",
+          "example": "بالأمر backlot open ترى في أي مرحلة وصل إنتاجك الحالي"
+        },
+        {
+          "purpose": "تعريفات تدفقات الإنتاج بحسب أنواع الفيديو",
+          "example": "تختار تدفق فيديو الشرح وتعدّل خطواته حسب حاجتك"
+        },
+        {
+          "purpose": "skills لمزوّدي الصور والصوت والفيديو ومكتبات الرسوم المتحركة",
+          "example": "بـ skill الـ elevenlabs تجعل ElevenLabs يتولى التعليق الصوتي"
+        },
+        {
+          "purpose": "مكوّن يدمج المشاهد في فيديو واحد بواسطة Remotion",
+          "example": "تُخرج من هنا الفيديو النهائي بالترجمة والموسيقى"
+        },
+        {
+          "purpose": "أدوات الإنتاج التي يستخدمها الوكيل",
+          "example": "تضيف خدمة جديدة لتوليد الصور كأداة"
+        },
+        {
+          "purpose": "مزوّدو الصور والصوت والفيديو المدعومون",
+          "example": "ترى هنا أي أداة ستُفتح إذا أضفت مفتاح أي خدمة"
+        }
+      ]
+    }
+  }
+}
