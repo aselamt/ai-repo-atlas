@@ -25,20 +25,13 @@ Kurallar `docs/content-guide.md` içinde; önce onu oku.
   python3 scripts/merge_translations.py
   ```
 
-## 2b. Seçki sayfasını yenile
-`/design/` seçkisinin (data/collections/) yıldız sayılarını güncelle:
-```bash
-python3 scripts/fetch_collections.py
-```
-Çıktıda "UYARI: arşivlenmiş" çıkan depo varsa kullanıcıya bildir. Seçkideki depoların metinleri elle yazılır; kullanıcı yeni depo eklemek isterse `design-ui.json`'a 6 dilde senaryo ve kullanım ekle.
-
 ## 3. Doğrula, derle, kontrol et
 ```bash
 python3 scripts/validate.py
 python3 scripts/build.py
 ```
 Hata kalmayana kadar düzelt. Sonra sayfayı yerelde aç (`.claude/launch.json` içindeki `site` sunucusu, `python3 -m http.server 8765`). Şunları kontrol et:
-- tr, en ve ar sayfaları açılıyor; ana sayfadaki "Tasarım ve arayüz seçkisi" bağlantısı ve `/design/` sayfası (3 grup, 11 kart) açılıyor
+- tr, en ve ar sayfaları açılıyor
 - kartlar görünüyor, detay penceresi açılıp Esc ile kapanıyor
 - arama ve kategori süzgeci çalışıyor
 - konsolda hata yok

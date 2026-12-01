@@ -3,13 +3,11 @@
 
 Denetlenenler:
   - listedeki her deponun içerik dosyası var mı, fazladan dosya var mı
-  - şema doğru mu, tüm dillerde tüm alanlar dolu mu
+  - şema doğru mu, tüm dillerde tüm alanlar dolu mu (isteğe bağlı 'scenario'/'usage' alanları varsa dolu mu)
   - kategori sabit listede mi
   - içindekiler 3-9 satır mı
   - her parça adı deponun üst düzey klasör/dosya listesinde, SKILL.md yollarında
     ya da README başlıklarında gerçekten geçiyor mu
-  - data/collections/*.json seçkileri: tüm dillerde dolu mu, her depo bir grupta mı,
-    _meta.json'da (fetch_collections.py çıktısı) yıldız bilgisi var mı
 
 Kullanım: python3 scripts/validate.py   (hata varsa çıkış kodu 1)
 """
@@ -75,47 +73,6 @@ def filled(v):
     return isinstance(v, str) and v.strip() != ""
 
 
-def check_collections(errors):
-    cdir = ROOT / "data" / "collections"
-    files = [f for f in sorted(cdir.glob("*.json")) if not f.name.startswith("_")]
-    if not files:
-        return
-    meta_file = cdir / "_meta.json"
-    meta = json.loads(meta_file.read_text(encoding="utf-8")).get("repos", {}) if meta_file.exists() else {}
-    if not meta_file.exists():
-        errors.append("seçki: data/collections/_meta.json yok (python3 scripts/fetch_collections.py çalıştır)")
-    for f in files:
-        where = "seçki {}".format(f.name)
-        try:
-            doc = json.loads(f.read_text(encoding="utf-8"))
-        except json.JSONDecodeError as e:
-            errors.append("{}: geçersiz JSON ({})".format(where, e))
-            continue
-        for key in ("title", "intro", "note"):
-            for lang in LANGS:
-                if not filled((doc.get(key) or {}).get(lang)):
-                    errors.append("{} [{}]: '{}' boş".format(where, lang, key))
-        grouped = []
-        for g in doc.get("groups", []):
-            for lang in LANGS:
-                if not filled((g.get("title") or {}).get(lang)):
-                    errors.append("{} [{}]: grup '{}' başlığı boş".format(where, lang, g.get("id")))
-            grouped += g.get("repos", [])
-        repos = doc.get("repos", {})
-        if len(grouped) != len(set(grouped)):
-            errors.append("{}: aynı depo birden fazla grupta".format(where))
-        if set(grouped) != set(repos):
-            errors.append("{}: gruplardaki depolar ile 'repos' anahtarları uyuşmuyor: {}".format(
-                where, ", ".join(sorted(set(grouped) ^ set(repos)))))
-        for full, tx in repos.items():
-            if full not in meta:
-                errors.append("{}: {} için _meta.json bilgisi yok".format(where, full))
-            for key in ("scenario", "usage"):
-                for lang in LANGS:
-                    if not filled((tx.get(key) or {}).get(lang)):
-                        errors.append("{} {} [{}]: '{}' boş".format(where, full, lang, key))
-
-
 def main():
     errors = []
     state = json.loads((RAW / "_state.json").read_text(encoding="utf-8"))
@@ -159,6 +116,9 @@ def main():
             for key in ("what", "when"):
                 if not filled(block.get(key)):
                     errors.append("{} [{}]: '{}' boş".format(where, lang, key))
+            for key in ("scenario", "usage"):
+                if key in block and not filled(block[key]):
+                    errors.append("{} [{}]: '{}' boş".format(where, lang, key))
             rows = block.get("contents")
             if not isinstance(rows, list) or len(rows) != len(parts):
                 errors.append("{} [{}]: 'contents' {} satır olmalı".format(where, lang, len(parts)))
@@ -169,8 +129,6 @@ def main():
         extra = set(i18n) - set(LANGS)
         if extra:
             errors.append("{}: ayarlarda olmayan diller: {}".format(where, ", ".join(sorted(extra))))
-
-    check_collections(errors)
 
     if errors:
         print("Doğrulama HATALI ({} sorun):".format(len(errors)))

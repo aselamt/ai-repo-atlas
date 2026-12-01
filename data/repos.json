@@ -2745,7 +2745,9 @@
        "purpose": "Boş skill şablonu ve skill biçiminin şartnamesi",
        "example": "Sıfırdan doğru biçimde bir skill yazmak"
       }
-     ]
+     ],
+     "scenario": "Claude Code'a \"Bana bir SaaS açılış sayfası yap\" dediğinde çoğu zaman birbirine benzeyen, mor gradyanlı standart bir şablon çıkar.",
+     "usage": "`frontend-design` skill'ini etkinleştirirsen Claude kod yazmadan önce bir tasarım yönü seçer (ör. yüksek kontrastlı, Swiss ızgaralı, editorial tipografili bir B2B finans arayüzü) ve ona uygun, özgün bir arayüz kodlar."
     },
     "en": {
      "what": "Anthropic's official skills repo: ready-made skills for Word, PDF, Excel, slides, design, testing and writing skills",
@@ -2787,7 +2789,9 @@
        "purpose": "An empty skill template and the specification of the skill format",
        "example": "Writing a skill from scratch in the correct format"
       }
-     ]
+     ],
+     "scenario": "You ask Claude Code for \"a SaaS landing page\" and often get the same generic purple-gradient template.",
+     "usage": "Turn on the `frontend-design` skill and Claude picks a design direction before writing code (say, a high-contrast, Swiss-grid, editorial-typography B2B finance interface), then builds an original interface to match."
     },
     "de": {
      "what": "Offizielles Skill-Repository von Anthropic mit fertigen Skills für Word, PDF, Excel, Präsentationen, Design, Tests und das Schreiben von Skills",
@@ -2829,7 +2833,9 @@
        "purpose": "Leere Skill-Vorlage und Spezifikation des Skill-Formats",
        "example": "Einen Skill von Grund auf im richtigen Format schreiben"
       }
-     ]
+     ],
+     "scenario": "Du bittest Claude Code um \"eine SaaS-Landingpage\" und bekommst oft dieselbe austauschbare Vorlage mit lila Farbverlauf.",
+     "usage": "Aktivierst du den Skill `frontend-design`, wählt Claude vor dem Programmieren eine Designrichtung (z. B. eine kontrastreiche B2B-Finanzoberfläche mit Swiss-Raster und redaktioneller Typografie) und baut dazu eine eigenständige Oberfläche."
     },
     "es": {
      "what": "Repositorio oficial de skills de Anthropic: skills listos para Word, PDF, Excel, presentaciones, diseño, pruebas y para escribir skills",
@@ -2871,7 +2877,9 @@
        "purpose": "Plantilla de skill vacía y la especificación del formato de skills",
        "example": "Escribir un skill desde cero con el formato correcto"
       }
-     ]
+     ],
+     "scenario": "Le pides a Claude Code \"una landing page de SaaS\" y muchas veces sale la misma plantilla genérica con degradado morado.",
+     "usage": "Si activas el skill `frontend-design`, Claude elige una dirección de diseño antes de programar (por ejemplo, una interfaz B2B de finanzas con alto contraste, rejilla suiza y tipografía editorial) y crea una interfaz original acorde."
     },
     "fr": {
      "what": "Dépôt officiel de skills d'Anthropic : skills prêts à l'emploi pour Word, PDF, Excel, présentations, design, tests et rédaction de skills",
@@ -2913,7 +2921,9 @@
        "purpose": "Modèle de skill vide et spécification du format d'un skill",
        "example": "Écrire un skill dans le bon format depuis zéro"
       }
-     ]
+     ],
+     "scenario": "Tu demandes à Claude Code « une landing page SaaS » et tu obtiens souvent le même modèle générique à dégradé violet.",
+     "usage": "Si tu actives le skill `frontend-design`, Claude choisit une direction de design avant de coder (par exemple une interface B2B de finance très contrastée, en grille suisse et typographie éditoriale), puis réalise une interface originale en conséquence."
     },
     "ar": {
      "what": "مستودع skills الرسمي من Anthropic: skills جاهزة لـ Word وPDF وExcel والعروض والتصميم والاختبار وكتابة الـ skills",
@@ -2955,7 +2965,9 @@
        "purpose": "قالب skill فارغ ومواصفات صيغة الـ skill",
        "example": "كتابة skill من الصفر بالصيغة الصحيحة"
       }
-     ]
+     ],
+     "scenario": "تطلب من Claude Code \"صفحة هبوط لخدمة SaaS\" فتحصل غالبًا على القالب العام نفسه بتدرّج لوني بنفسجي.",
+     "usage": "عند تفعيل مهارة `frontend-design` يختار Claude اتجاهًا تصميميًا قبل كتابة الشيفرة (مثل واجهة مالية B2B عالية التباين بشبكة سويسرية وخطوط تحريرية) ثم يبني واجهة أصلية تناسبه."
     }
    }
   },
@@ -6071,7 +6083,9 @@
        "purpose": "Stil galerisi ve örnek ekran görüntüleri",
        "example": "Skill'in ne tür sonuç verdiğini görmek"
       }
-     ]
+     ],
+     "scenario": "Yapay zekâya \"Bir çocuk gelişimi mobil uygulaması tasarla\" diyorsun ama renklerin çocuklara uygun, yazı tiplerinin okunaklı olmasını istiyorsun.",
+     "usage": "Bu skill projenin sektörünü analiz eder; kütüphanesindeki renk paletleri ve yazı tipi eşleşmeleri arasından yumuşak pastel tonları ve yuvarlak hatlı fontları seçerek yapay zekânın yanlış tasarım kararları vermesini önler."
     },
     "en": {
      "what": "A skill that lets coding agents design professional interfaces using a database of styles, color palettes, fonts and UX rules",
@@ -6105,7 +6119,9 @@
        "purpose": "A style gallery and sample screenshots",
        "example": "Seeing the kind of results the skill gives"
       }
-     ]
+     ],
+     "scenario": "You ask AI to \"design a child-development mobile app\" but want colors that suit children and fonts that are easy to read.",
+     "usage": "The skill analyzes your project's sector and picks soft pastel tones and rounded fonts from its library of color palettes and font pairings, so the AI avoids poor design choices."
     },
     "de": {
      "what": "Skill, mit dem Coding-Agenten dank einer Datenbank aus Stilen, Farbpaletten, Schriften und UX-Regeln professionelle Oberflächen entwerfen",
@@ -6139,7 +6155,9 @@
        "purpose": "Stilgalerie und Beispiel-Screenshots",
        "example": "Sehen, welche Art von Ergebnissen der Skill liefert"
       }
-     ]
+     ],
+     "scenario": "Du bittest die KI, \"eine Mobil-App zur Kindesentwicklung zu gestalten\", willst aber kindgerechte Farben und gut lesbare Schriften.",
+     "usage": "Der Skill analysiert die Branche deines Projekts und wählt aus seiner Bibliothek an Farbpaletten und Schriftkombinationen weiche Pastelltöne und runde Schriften aus, damit die KI keine schlechten Designentscheidungen trifft."
     },
     "es": {
      "what": "Skill que hace que los agentes de programación diseñen interfaces profesionales usando una base de datos de estilos, paletas de colores, tipografías y reglas de UX",
@@ -6173,7 +6191,9 @@
        "purpose": "Galería de estilos y capturas de pantalla de ejemplo",
        "example": "Ver qué tipo de resultado da el skill"
       }
-     ]
+     ],
+     "scenario": "Le pides a la IA \"diseña una app móvil de desarrollo infantil\", pero quieres colores adecuados para niños y tipografías legibles.",
+     "usage": "El skill analiza el sector de tu proyecto y elige, de su biblioteca de paletas de color y combinaciones de fuentes, tonos pastel suaves y fuentes redondeadas, para que la IA no tome malas decisiones de diseño."
     },
     "fr": {
      "what": "Skill qui permet aux agents de code de concevoir des interfaces professionnelles grâce à une base de styles, palettes, polices et règles d'UX",
@@ -6207,7 +6227,9 @@
        "purpose": "Galerie de styles et captures d'écran d'exemple",
        "example": "Voir le genre de résultats que donne le skill"
       }
-     ]
+     ],
+     "scenario": "Tu demandes à l'IA de « concevoir une appli mobile sur le développement de l'enfant », mais tu veux des couleurs adaptées aux enfants et des polices lisibles.",
+     "usage": "Le skill analyse le secteur de ton projet et choisit, dans sa bibliothèque de palettes et d'associations de polices, des tons pastel doux et des polices arrondies, pour éviter à l'IA de mauvaises décisions de design."
     },
     "ar": {
      "what": "skill يجعل وكلاء البرمجة يصمّمون واجهات احترافية بقاعدة بيانات للأنماط وألوان اللوحات والخطوط وقواعد تجربة المستخدم",
@@ -6241,7 +6263,9 @@
        "purpose": "معرض الأنماط ولقطات الشاشة النموذجية",
        "example": "رؤية نوع النتائج التي يعطيها الـ skill"
       }
-     ]
+     ],
+     "scenario": "تطلب من الذكاء الاصطناعي \"تصميم تطبيق جوال لنمو الأطفال\" وتريد ألوانًا مناسبة للأطفال وخطوطًا مقروءة.",
+     "usage": "تحلّل المهارة قطاع مشروعك وتختار من مكتبتها للوحات الألوان وأزواج الخطوط درجات باستيل ناعمة وخطوطًا مستديرة، فلا يتخذ الذكاء الاصطناعي قرارات تصميم خاطئة."
     }
    }
   },
@@ -8335,6 +8359,230 @@
        "example": "إضافة بنية نموذج جديدة بـ skill ‏add-new-model"
       }
      ]
+    }
+   }
+  },
+  {
+   "repo": "VoltAgent/awesome-design-md",
+   "owner": "VoltAgent",
+   "name": "awesome-design-md",
+   "url": "https://github.com/VoltAgent/awesome-design-md",
+   "stars": 130144,
+   "gain": null,
+   "language": null,
+   "topics": [
+    "awesome-list",
+    "design-md",
+    "design-system",
+    "design-tokens",
+    "figma",
+    "landing-page",
+    "vibe-coding",
+    "vibe-design",
+    "vibecoding"
+   ],
+   "pushed_at": "2026-10-28T15:45:40Z",
+   "category": "learning",
+   "parts": [
+    "design-md",
+    "README › What is DESIGN.md?",
+    "README › Collection",
+    "README › What's Inside Each DESIGN.md",
+    "README › How to Use",
+    "README › Request a DESIGN.md"
+   ],
+   "i18n": {
+    "tr": {
+     "what": "Tanınmış sitelerin tasarım dilini anlatan, yapay zekâ ajanlarının okuyabileceği hazır DESIGN.md dosyaları derlemesi",
+     "when": "Kodlama ajanına bilinen bir sitenin görünümüne benzeyen tutarlı bir arayüz yaptırmak istediğinde",
+     "contents": [
+      {
+       "purpose": "Her site için DESIGN.md ile açık ve koyu renkli önizleme sayfaları (preview.html, preview-dark.html)",
+       "example": "Bir sitenin renk ve yazı ölçeğini preview.html'de görmek"
+      },
+      {
+       "purpose": "DESIGN.md'nin ne olduğunu anlatır: ajanların okuduğu düz metin bir tasarım sistemi belgesi",
+       "example": "AGENTS.md ile DESIGN.md arasındaki farkı öğrenmek"
+      },
+      {
+       "purpose": "Yapay zekâ platformları, geliştirici araçları, fintek, e-ticaret gibi gruplara ayrılmış site listesi",
+       "example": "Claude ya da başka bir yapay zekâ ürününün tasarım dosyasını bulmak"
+      },
+      {
+       "purpose": "Her dosyadaki 9 bölüm: renk paleti, yazı kuralları, bileşenler, boşluk, gölge, yapılır/yapılmaz listesi, duyarlı düzen, ajan için hazır istemler",
+       "example": "Kendi DESIGN.md dosyanı aynı başlıklarla yazmak"
+      },
+      {
+       "purpose": "Kullanım iki adımdır: dosyayı proje köküne kopyala, ajana onu kullanmasını söyle",
+       "example": "Ajana \"bu sayfayı DESIGN.md'deki gibi yap\" demek"
+      },
+      {
+       "purpose": "Listede olmayan bir site için DESIGN.md isteme yolu",
+       "example": "Beğendiğin bir sitenin tasarım dosyasını talep etmek"
+      }
+     ],
+     "scenario": "Geliştirdiğin yapay zekâ video düzenleme aracının arayüzünün Runway ya da Linear gibi modern ve profesyonel görünmesini istiyorsun.",
+     "usage": "İlgili markanın DESIGN.md dosyasını projenin kök klasörüne koyarsın. Ajana \"Yeni zaman çizelgesi bileşenini DESIGN.md kurallarına göre kodla\" dediğinde bileşen o tasarım dilindeki gölge, kenarlık ve koyu mod tonlarıyla çıkar."
+    },
+    "en": {
+     "what": "A collection of ready-made DESIGN.md files, readable by AI agents, that describe the design language of well-known websites",
+     "when": "You want a coding agent to build a consistent interface that looks like a site you already know",
+     "contents": [
+      {
+       "purpose": "DESIGN.md for each site, plus light and dark preview pages (preview.html, preview-dark.html)",
+       "example": "See a site's colors and type scale in preview.html"
+      },
+      {
+       "purpose": "Explains what DESIGN.md is: a plain-text design system document that agents read",
+       "example": "Learn how AGENTS.md differs from DESIGN.md"
+      },
+      {
+       "purpose": "A list of sites grouped into AI platforms, developer tools, fintech, e-commerce and more",
+       "example": "Find the design file for Claude or another AI product"
+      },
+      {
+       "purpose": "The 9 sections in every file: color palette, typography rules, components, spacing, shadows, do's and don'ts, responsive layout, ready-made prompts for agents",
+       "example": "Write your own DESIGN.md with the same headings"
+      },
+      {
+       "purpose": "Usage takes two steps: copy the file to your project root, then tell the agent to use it",
+       "example": "Tell the agent \"make this page look like the one in DESIGN.md\""
+      },
+      {
+       "purpose": "How to request a DESIGN.md for a site that is not on the list",
+       "example": "Request the design file of a site you like"
+      }
+     ],
+     "scenario": "You are building an AI video-editing tool and want its interface to look as modern and professional as Runway or Linear.",
+     "usage": "Drop that brand's DESIGN.md into your project root. Ask the agent to \"build the new timeline component following DESIGN.md\" and it comes out with that design language's shadows, borders and dark-mode tones."
+    },
+    "de": {
+     "what": "Sammlung fertiger DESIGN.md-Dateien, die den Designstil bekannter Websites beschreiben und die KI-Agenten lesen können",
+     "when": "Wenn du einen Coding-Agenten eine Oberfläche bauen lassen willst, die so aussieht wie eine bekannte Website",
+     "contents": [
+      {
+       "purpose": "Pro Website eine DESIGN.md plus Vorschauseiten in hell und dunkel (preview.html, preview-dark.html)",
+       "example": "Farben und Schriftgrößen einer Website in preview.html ansehen"
+      },
+      {
+       "purpose": "Erklärt, was eine DESIGN.md ist: ein einfaches Textdokument zum Designsystem, das Agenten lesen",
+       "example": "Den Unterschied zwischen AGENTS.md und DESIGN.md verstehen"
+      },
+      {
+       "purpose": "Website-Liste, gegliedert in Gruppen wie KI-Plattformen, Entwickler-Tools, Fintech und E-Commerce",
+       "example": "Die Design-Datei von Claude oder einem anderen KI-Produkt finden"
+      },
+      {
+       "purpose": "Die 9 Abschnitte jeder Datei: Farbpalette, Schriftregeln, Komponenten, Abstände, Schatten, Do's und Don'ts, responsives Layout, fertige Prompts für Agenten",
+       "example": "Eine eigene DESIGN.md mit denselben Überschriften schreiben"
+      },
+      {
+       "purpose": "Die Nutzung hat zwei Schritte: Datei ins Projektverzeichnis kopieren und den Agenten anweisen, sie zu verwenden",
+       "example": "Dem Agenten sagen: \"Gestalte diese Seite wie in der DESIGN.md\""
+      },
+      {
+       "purpose": "So bittest du um eine DESIGN.md für eine Website, die noch nicht in der Liste steht",
+       "example": "Die Design-Datei einer Website anfordern, die dir gefällt"
+      }
+     ],
+     "scenario": "Du entwickelst ein KI-Videoschnittwerkzeug und möchtest, dass die Oberfläche so modern und professionell aussieht wie Runway oder Linear.",
+     "usage": "Lege die DESIGN.md der gewünschten Marke in das Hauptverzeichnis deines Projekts. Bittest du den Agenten, \"die neue Timeline-Komponente nach der DESIGN.md zu bauen\", übernimmt sie Schatten, Rahmen und Dark-Mode-Farben dieser Designsprache."
+    },
+    "es": {
+     "what": "Colección de archivos DESIGN.md listos, legibles por agentes de IA, que describen el lenguaje de diseño de sitios conocidos",
+     "when": "Cuando quieres que un agente de programación cree una interfaz coherente con el aspecto de un sitio conocido",
+     "contents": [
+      {
+       "purpose": "DESIGN.md de cada sitio, con páginas de vista previa en claro y oscuro (preview.html, preview-dark.html)",
+       "example": "Ver los colores y la escala tipográfica de un sitio en preview.html"
+      },
+      {
+       "purpose": "Explica qué es DESIGN.md: un documento de sistema de diseño en texto plano que leen los agentes",
+       "example": "Entender la diferencia entre AGENTS.md y DESIGN.md"
+      },
+      {
+       "purpose": "Lista de sitios agrupados en plataformas de IA, herramientas para desarrolladores, fintech, comercio electrónico y más",
+       "example": "Encontrar el archivo de diseño de Claude o de otro producto de IA"
+      },
+      {
+       "purpose": "Las 9 secciones de cada archivo: paleta de colores, reglas tipográficas, componentes, espaciado, sombras, qué hacer y qué no, diseño adaptable, prompts listos para el agente",
+       "example": "Escribir tu propio DESIGN.md con los mismos apartados"
+      },
+      {
+       "purpose": "El uso son dos pasos: copiar el archivo en la raíz del proyecto y pedirle al agente que lo use",
+       "example": "Decirle al agente \"haz esta página como en el DESIGN.md\""
+      },
+      {
+       "purpose": "Cómo pedir un DESIGN.md de un sitio que no está en la lista",
+       "example": "Solicitar el archivo de diseño de un sitio que te gusta"
+      }
+     ],
+     "scenario": "Estás creando una herramienta de edición de vídeo con IA y quieres que su interfaz se vea tan moderna y profesional como Runway o Linear.",
+     "usage": "Copia el DESIGN.md de esa marca en la raíz de tu proyecto. Cuando le pidas al agente \"crea el nuevo componente de línea de tiempo siguiendo DESIGN.md\", saldrá con las sombras, bordes y tonos de modo oscuro de ese lenguaje de diseño."
+    },
+    "fr": {
+     "what": "Recueil de fichiers DESIGN.md prêts à l'emploi, lisibles par les agents IA, qui décrivent le langage visuel de sites connus",
+     "when": "Quand tu veux qu'un agent de code crée une interface cohérente, proche de l'apparence d'un site connu",
+     "contents": [
+      {
+       "purpose": "Pour chaque site, un DESIGN.md et des pages d'aperçu clair et sombre (preview.html, preview-dark.html)",
+       "example": "Voir les couleurs et l'échelle typographique d'un site dans preview.html"
+      },
+      {
+       "purpose": "Explique ce qu'est un DESIGN.md : un document texte brut décrivant un système de design, que les agents lisent",
+       "example": "Comprendre la différence entre AGENTS.md et DESIGN.md"
+      },
+      {
+       "purpose": "Liste de sites classés par groupes : plateformes d'IA, outils pour développeurs, fintech, e-commerce",
+       "example": "Trouver le fichier de design de Claude ou d'un autre produit d'IA"
+      },
+      {
+       "purpose": "Les 9 sections de chaque fichier : palette de couleurs, règles typographiques, composants, espacement, ombres, à faire et à éviter, mise en page adaptative, prompts prêts pour l'agent",
+       "example": "Écrire ton propre DESIGN.md avec les mêmes titres"
+      },
+      {
+       "purpose": "L'utilisation tient en deux étapes : copie le fichier à la racine du projet, puis dis à l'agent de s'en servir",
+       "example": "Dire à l'agent « fais cette page comme dans le DESIGN.md »"
+      },
+      {
+       "purpose": "La marche à suivre pour demander un DESIGN.md d'un site absent de la liste",
+       "example": "Demander le fichier de design d'un site que tu aimes"
+      }
+     ],
+     "scenario": "Tu développes un outil de montage vidéo avec IA et tu veux que son interface ait l'allure moderne et professionnelle de Runway ou de Linear.",
+     "usage": "Place le DESIGN.md de la marque voulue à la racine de ton projet. Quand tu demandes à l'agent « crée le nouveau composant de timeline selon DESIGN.md », il reprend les ombres, bordures et tons du mode sombre de ce langage de design."
+    },
+    "ar": {
+     "what": "مجموعة ملفات DESIGN.md جاهزة تصف لغة التصميم في مواقع معروفة ويمكن لوكلاء الذكاء الاصطناعي قراءتها",
+     "when": "عندما تريد أن يبني وكيل البرمجة واجهة متسقة تشبه مظهر موقع معروف",
+     "contents": [
+      {
+       "purpose": "DESIGN.md لكل موقع مع صفحتي معاينة فاتحة وداكنة (preview.html وpreview-dark.html)",
+       "example": "الاطلاع على ألوان موقع وسلّم خطوطه في preview.html"
+      },
+      {
+       "purpose": "يشرح ما هو DESIGN.md: وثيقة نصية بسيطة لنظام التصميم يقرؤها الوكلاء",
+       "example": "معرفة الفرق بين AGENTS.md وDESIGN.md"
+      },
+      {
+       "purpose": "قائمة مواقع مقسمة إلى مجموعات مثل منصات الذكاء الاصطناعي وأدوات المطورين والتقنية المالية والتجارة الإلكترونية",
+       "example": "العثور على ملف التصميم الخاص بـ Claude أو بمنتج ذكاء اصطناعي آخر"
+      },
+      {
+       "purpose": "الأقسام التسعة في كل ملف: لوحة الألوان وقواعد الخطوط والمكونات والمسافات والظلال وقائمة المسموح والممنوع والتصميم المتجاوب وأوامر جاهزة للوكيل",
+       "example": "كتابة ملف DESIGN.md خاص بك بالعناوين نفسها"
+      },
+      {
+       "purpose": "الاستخدام على خطوتين: انسخ الملف إلى جذر المشروع ثم اطلب من الوكيل استخدامه",
+       "example": "أن تقول للوكيل: «اجعل هذه الصفحة مثل DESIGN.md»"
+      },
+      {
+       "purpose": "طريقة طلب DESIGN.md لموقع غير موجود في القائمة",
+       "example": "طلب ملف تصميم لموقع يعجبك"
+      }
+     ],
+     "scenario": "تطوّر أداة لتحرير الفيديو بالذكاء الاصطناعي وتريد أن تبدو واجهتها عصرية ومحترفة مثل Runway أو Linear.",
+     "usage": "ضع ملف DESIGN.md الخاص بالعلامة المطلوبة في الجذر من مشروعك. وعندما تطلب من الوكيل \"ابنِ مكوّن الخط الزمني الجديد وفق DESIGN.md\" يظهر المكوّن بظلال وحدود وألوان الوضع الداكن الخاصة بتلك اللغة التصميمية."
     }
    }
   },
@@ -25668,6 +25916,2081 @@
        "example": "قراءة كيف تنظّم الـ skills في مستودع كبير"
       }
      ]
+    }
+   }
+  },
+  {
+   "repo": "a2ui-project/a2ui",
+   "owner": "a2ui-project",
+   "name": "a2ui",
+   "url": "https://github.com/a2ui-project/a2ui",
+   "stars": 19135,
+   "gain": null,
+   "language": "TypeScript",
+   "topics": [
+    "a2a",
+    "a2ui",
+    "agent",
+    "angular",
+    "flutter",
+    "generative-ui",
+    "jetpack-compose",
+    "lit",
+    "llm",
+    "mcp",
+    "react",
+    "swiftui"
+   ],
+   "pushed_at": "2026-12-01T02:54:04Z",
+   "category": "apps",
+   "parts": [
+    "README › When to use A2UI",
+    "README › Architecture",
+    "README › Getting started",
+    "typescript",
+    "python",
+    "dart / swift / kotlin",
+    "specification",
+    "skills/a2ui",
+    "samples"
+   ],
+   "i18n": {
+    "tr": {
+     "what": "Yapay zekâ ajanlarının arayüzü kod yerine veri olarak akıttığı ve uygulamanın bunu kendi bileşenleriyle çizdiği açık kaynak çatı",
+     "when": "Ajanının web ya da mobil uygulamada metin yerine form, kart gibi gerçek bileşenler göstermesini istediğinde",
+     "contents": [
+      {
+       "purpose": "Hangi durumlarda uygun olduğunu anlatır: uzaktaki ajan, birden çok platform, güvenlik sınırı",
+       "example": "Ödeme bilgisi görmemesi gereken bir ajana yalnızca izinli bileşenleri kullandırmak"
+      },
+      {
+       "purpose": "Üç katman: modelin arayüzü tarif etmesi, SDK'nın doğrulayıp iletmesi, istemcinin yerel bileşenlerle çizmesi",
+       "example": "Arayüz verisinin ajandan ekrana nasıl geldiğini anlamak"
+      },
+      {
+       "purpose": "Hızlı başlangıç uygulaması, kurulumsuz görsel düzenleyici A2UI Composer ve hazır akış senaryoları",
+       "example": "Composer'da bir kart tasarlayıp JSON'unu ajan istemine yapıştırmak"
+      },
+      {
+       "purpose": "Ortak çekirdek ile React, Angular ve Lit için çiziciler ve TypeScript ajan SDK'sı",
+       "example": "React uygulamasına @a2ui/react eklemek"
+      },
+      {
+       "purpose": "Python çekirdek paketi (a2ui-core) ve ajan SDK'sı (a2ui-agent-sdk)",
+       "example": "Python ajanının çıktısını A2UI mesajlarına çevirmek"
+      },
+      {
+       "purpose": "Flutter, SwiftUI ve Jetpack Compose gibi mobil platformlar için kod",
+       "example": "Aynı ajan arayüzünü Flutter uygulamasında göstermek"
+      },
+      {
+       "purpose": "Ajan ile çizici arasındaki protokolün şartnamesi",
+       "example": "Kendi çizicini yazarken mesaj biçimine bakmak"
+      },
+      {
+       "purpose": "Kodlama ajanlarının A2UI ile çalışmasına yardım eden skill",
+       "example": "Ajana A2UI ile bir arayüz kurdurmak"
+      },
+      {
+       "purpose": "Örnek uygulamalar",
+       "example": "Hazır bir örnekten kendi projeni başlatmak"
+      }
+     ],
+     "scenario": "Hem iOS (SwiftUI), hem Android hem de web (React) uygulaması olan bir bankanın yapay zekâ asistanını geliştiriyorsun.",
+     "usage": "Ajan kredi taksit planını göstermek istediğinde platforma özel HTML/CSS üretmez; standart bir arayüz verisi (JSON) akıtır. Web uygulaması bunu React tablosu, iOS uygulaması yerel bir SwiftUI bileşeni olarak çizer."
+    },
+    "en": {
+     "what": "An open-source framework where AI agents stream the interface as data instead of code, and the app draws it with its own components",
+     "when": "You want your agent to show real components like forms and cards, not just text, in a web or mobile app",
+     "contents": [
+      {
+       "purpose": "Explains when it fits: a remote agent, multiple platforms, a security boundary",
+       "example": "Let an agent that must not see payment details use only allowed components"
+      },
+      {
+       "purpose": "Three layers: the model describes the interface, the SDK validates and relays it, the client draws it with native components",
+       "example": "Understand how interface data gets from the agent to the screen"
+      },
+      {
+       "purpose": "A quickstart app, A2UI Composer (a visual editor that needs no setup) and ready-made flow scenarios",
+       "example": "Design a card in Composer and paste its JSON into an agent prompt"
+      },
+      {
+       "purpose": "A shared core, renderers for React, Angular and Lit, and a TypeScript agent SDK",
+       "example": "Add @a2ui/react to a React app"
+      },
+      {
+       "purpose": "A Python core package (a2ui-core) and an agent SDK (a2ui-agent-sdk)",
+       "example": "Turn a Python agent's output into A2UI messages"
+      },
+      {
+       "purpose": "Code for mobile platforms such as Flutter, SwiftUI and Jetpack Compose",
+       "example": "Show the same agent interface in a Flutter app"
+      },
+      {
+       "purpose": "The specification of the protocol between agent and renderer",
+       "example": "Check the message format while writing your own renderer"
+      },
+      {
+       "purpose": "A skill that helps coding agents work with A2UI",
+       "example": "Have an agent build an interface with A2UI"
+      },
+      {
+       "purpose": "Sample applications",
+       "example": "Start your own project from a ready example"
+      }
+     ],
+     "scenario": "You are building the AI assistant for a bank that has an iOS (SwiftUI) app, an Android app and a web (React) app.",
+     "usage": "When the agent wants to show a loan installment plan, it doesn't produce platform-specific HTML/CSS; it streams standard interface data (JSON). The web app draws it as a React table, the iOS app as a native SwiftUI component."
+    },
+    "de": {
+     "what": "Open-Source-Framework, in dem KI-Agenten die Oberfläche als Daten statt als Code streamen und die App sie mit eigenen Komponenten zeichnet",
+     "when": "Wenn dein Agent in einer Web- oder Mobil-App statt Text echte Komponenten wie Formulare und Karten anzeigen soll",
+     "contents": [
+      {
+       "purpose": "Erklärt, wann das Framework passt: entfernter Agent, mehrere Plattformen, Sicherheitsgrenze",
+       "example": "Einen Agenten, der keine Zahlungsdaten sehen darf, nur erlaubte Komponenten verwenden lassen"
+      },
+      {
+       "purpose": "Drei Schichten: Das Modell beschreibt die Oberfläche, das SDK prüft und leitet weiter, der Client zeichnet mit nativen Komponenten",
+       "example": "Verstehen, wie die Oberflächendaten vom Agenten auf den Bildschirm kommen"
+      },
+      {
+       "purpose": "Schnellstart-App, der visuelle Editor A2UI Composer ohne Installation und fertige Streaming-Szenarien",
+       "example": "Im Composer eine Karte gestalten und ihr JSON in den Agenten-Prompt einfügen"
+      },
+      {
+       "purpose": "Gemeinsamer Kern, Renderer für React, Angular und Lit sowie ein TypeScript-Agent-SDK",
+       "example": "@a2ui/react in eine React-App einbinden"
+      },
+      {
+       "purpose": "Python-Kernpaket (a2ui-core) und Agent-SDK (a2ui-agent-sdk)",
+       "example": "Die Ausgabe eines Python-Agenten in A2UI-Nachrichten umwandeln"
+      },
+      {
+       "purpose": "Code für mobile Plattformen wie Flutter, SwiftUI und Jetpack Compose",
+       "example": "Dieselbe Agenten-Oberfläche in einer Flutter-App anzeigen"
+      },
+      {
+       "purpose": "Spezifikation des Protokolls zwischen Agent und Renderer",
+       "example": "Beim Schreiben eines eigenen Renderers das Nachrichtenformat nachschlagen"
+      },
+      {
+       "purpose": "Skill, der Coding-Agenten bei der Arbeit mit A2UI hilft",
+       "example": "Den Agenten eine Oberfläche mit A2UI bauen lassen"
+      },
+      {
+       "purpose": "Beispiel-Apps",
+       "example": "Ein eigenes Projekt aus einem fertigen Beispiel starten"
+      }
+     ],
+     "scenario": "Du entwickelst den KI-Assistenten einer Bank, die eine iOS-App (SwiftUI), eine Android-App und eine Web-App (React) hat.",
+     "usage": "Will der Agent einen Kreditratenplan zeigen, erzeugt er kein plattformspezifisches HTML/CSS, sondern streamt standardisierte Oberflächendaten (JSON). Die Web-App zeichnet daraus eine React-Tabelle, die iOS-App eine native SwiftUI-Komponente."
+    },
+    "es": {
+     "what": "Marco de código abierto en el que los agentes de IA envían la interfaz como datos en lugar de código y la aplicación la dibuja con sus propios componentes",
+     "when": "Cuando quieres que tu agente muestre en una aplicación web o móvil componentes reales, como formularios y tarjetas, en vez de texto",
+     "contents": [
+      {
+       "purpose": "Explica cuándo conviene: agente remoto, varias plataformas, límite de seguridad",
+       "example": "Hacer que un agente que no debe ver datos de pago use solo los componentes permitidos"
+      },
+      {
+       "purpose": "Tres capas: el modelo describe la interfaz, el SDK la valida y la reenvía, el cliente la dibuja con componentes nativos",
+       "example": "Entender cómo llegan los datos de la interfaz del agente a la pantalla"
+      },
+      {
+       "purpose": "Aplicación de inicio rápido, el editor visual A2UI Composer que no necesita instalación y escenarios de flujo listos",
+       "example": "Diseñar una tarjeta en Composer y pegar su JSON en el prompt del agente"
+      },
+      {
+       "purpose": "Núcleo común, renderizadores para React, Angular y Lit, y un SDK de agente en TypeScript",
+       "example": "Añadir @a2ui/react a una aplicación React"
+      },
+      {
+       "purpose": "Paquete central de Python (a2ui-core) y SDK de agente (a2ui-agent-sdk)",
+       "example": "Convertir la salida de un agente en Python en mensajes A2UI"
+      },
+      {
+       "purpose": "Código para plataformas móviles como Flutter, SwiftUI y Jetpack Compose",
+       "example": "Mostrar la misma interfaz del agente en una aplicación Flutter"
+      },
+      {
+       "purpose": "Especificación del protocolo entre el agente y el renderizador",
+       "example": "Consultar el formato de los mensajes al escribir tu propio renderizador"
+      },
+      {
+       "purpose": "Skill que ayuda a los agentes de programación a trabajar con A2UI",
+       "example": "Pedirle al agente que cree una interfaz con A2UI"
+      },
+      {
+       "purpose": "Aplicaciones de ejemplo",
+       "example": "Empezar tu propio proyecto a partir de un ejemplo listo"
+      }
+     ],
+     "scenario": "Estás creando el asistente de IA de un banco que tiene app de iOS (SwiftUI), app de Android y app web (React).",
+     "usage": "Cuando el agente quiere mostrar un plan de cuotas de un préstamo, no genera HTML/CSS específico de cada plataforma: envía datos de interfaz estándar (JSON). La app web los dibuja como una tabla de React y la app de iOS como un componente nativo de SwiftUI."
+    },
+    "fr": {
+     "what": "Cadre open source où les agents IA envoient l'interface sous forme de données plutôt que de code, et où l'application l'affiche avec ses propres composants",
+     "when": "Quand tu veux que ton agent affiche de vrais composants, comme des formulaires ou des cartes, plutôt que du texte dans une application web ou mobile",
+     "contents": [
+      {
+       "purpose": "Explique dans quels cas il convient : agent distant, plusieurs plateformes, frontière de sécurité",
+       "example": "Faire utiliser uniquement les composants autorisés à un agent qui ne doit pas voir les informations de paiement"
+      },
+      {
+       "purpose": "Trois couches : le modèle décrit l'interface, le SDK la valide et la transmet, le client l'affiche avec ses composants natifs",
+       "example": "Comprendre comment les données d'interface vont de l'agent à l'écran"
+      },
+      {
+       "purpose": "Application de démarrage rapide, éditeur visuel sans installation A2UI Composer et scénarios de flux prêts à l'emploi",
+       "example": "Concevoir une carte dans Composer et coller son JSON dans le prompt de l'agent"
+      },
+      {
+       "purpose": "Cœur commun, moteurs de rendu pour React, Angular et Lit, et SDK d'agent TypeScript",
+       "example": "Ajouter @a2ui/react à une application React"
+      },
+      {
+       "purpose": "Paquet cœur Python (a2ui-core) et SDK d'agent (a2ui-agent-sdk)",
+       "example": "Convertir la sortie d'un agent Python en messages A2UI"
+      },
+      {
+       "purpose": "Code pour les plateformes mobiles comme Flutter, SwiftUI et Jetpack Compose",
+       "example": "Afficher la même interface d'agent dans une application Flutter"
+      },
+      {
+       "purpose": "Spécification du protocole entre l'agent et le moteur de rendu",
+       "example": "Consulter le format des messages en écrivant ton propre moteur de rendu"
+      },
+      {
+       "purpose": "Skill qui aide les agents de code à travailler avec A2UI",
+       "example": "Faire construire une interface avec A2UI par l'agent"
+      },
+      {
+       "purpose": "Applications d'exemple",
+       "example": "Démarrer ton projet à partir d'un exemple tout prêt"
+      }
+     ],
+     "scenario": "Tu développes l'assistant IA d'une banque qui a une appli iOS (SwiftUI), une appli Android et une appli web (React).",
+     "usage": "Quand l'agent veut afficher un échéancier de prêt, il ne produit pas de HTML/CSS propre à chaque plateforme : il diffuse des données d'interface standard (JSON). L'appli web les dessine en tableau React, l'appli iOS en composant SwiftUI natif."
+    },
+    "ar": {
+     "what": "إطار مفتوح المصدر يبث فيه وكلاء الذكاء الاصطناعي الواجهة كبيانات بدل الشيفرة، ويرسمها التطبيق بمكوناته الخاصة",
+     "when": "عندما تريد أن يعرض وكيلك في تطبيق ويب أو جوال مكونات حقيقية مثل النماذج والبطاقات بدل النص",
+     "contents": [
+      {
+       "purpose": "يشرح الحالات المناسبة: وكيل بعيد وعدة منصات وحد أمني",
+       "example": "جعل وكيل لا يجوز أن يرى بيانات الدفع يستخدم المكونات المسموح بها فقط"
+      },
+      {
+       "purpose": "ثلاث طبقات: يصف النموذج الواجهة، وتتحقق SDK منها وتمررها، ويرسمها العميل بمكوناته الأصلية",
+       "example": "فهم كيف تصل بيانات الواجهة من الوكيل إلى الشاشة"
+      },
+      {
+       "purpose": "تطبيق للبدء السريع ومحرر مرئي بلا تثبيت اسمه A2UI Composer وسيناريوهات تدفق جاهزة",
+       "example": "تصميم بطاقة في Composer ولصق JSON الخاص بها في أمر الوكيل"
+      },
+      {
+       "purpose": "نواة مشتركة مع راسمات لـ React وAngular وLit وSDK للوكيل بلغة TypeScript",
+       "example": "إضافة @a2ui/react إلى تطبيق React"
+      },
+      {
+       "purpose": "حزمة النواة بلغة Python (a2ui-core) وSDK الوكيل (a2ui-agent-sdk)",
+       "example": "تحويل مخرجات وكيل Python إلى رسائل A2UI"
+      },
+      {
+       "purpose": "شيفرة لمنصات الجوال مثل Flutter وSwiftUI وJetpack Compose",
+       "example": "عرض واجهة الوكيل نفسها في تطبيق Flutter"
+      },
+      {
+       "purpose": "مواصفات البروتوكول بين الوكيل والراسم",
+       "example": "الرجوع إلى صيغة الرسائل عند كتابة راسم خاص بك"
+      },
+      {
+       "purpose": "مهارة تساعد وكلاء البرمجة على العمل مع A2UI",
+       "example": "جعل الوكيل يبني واجهة بـ A2UI"
+      },
+      {
+       "purpose": "تطبيقات أمثلة",
+       "example": "بدء مشروعك من مثال جاهز"
+      }
+     ],
+     "scenario": "تطوّر مساعد الذكاء الاصطناعي لبنك لديه تطبيق iOS (SwiftUI) وتطبيق Android وتطبيق ويب (React).",
+     "usage": "عندما يريد الوكيل عرض خطة أقساط قرض لا ينتج HTML/CSS خاصًا بكل منصة، بل يبثّ بيانات واجهة قياسية (JSON). يرسمها تطبيق الويب كجدول React، ويرسمها تطبيق iOS كمكوّن SwiftUI أصلي."
+    }
+   }
+  },
+  {
+   "repo": "thesysdev/openui",
+   "owner": "thesysdev",
+   "name": "openui",
+   "url": "https://github.com/thesysdev/openui",
+   "stars": 15681,
+   "gain": null,
+   "language": "TypeScript",
+   "topics": [
+    "ag-ui",
+    "agent",
+    "agents",
+    "ai",
+    "generative-ui",
+    "javascript",
+    "langchain",
+    "llm",
+    "mastra",
+    "react"
+   ],
+   "pushed_at": "2026-12-01T11:08:07Z",
+   "category": "apps",
+   "parts": [
+    "README › Quick Start",
+    "README › How it works",
+    "packages",
+    "README › Why OpenUI Lang",
+    "benchmarks",
+    "examples / templates",
+    "README › Agent Skill"
+   ],
+   "i18n": {
+    "tr": {
+     "what": "Yapay zekânın az token'la arayüz tarif ettiği OpenUI Lang dili ve bunu akarken ekrana çizen üretken arayüz çatısı",
+     "when": "Modelin cevabını düz metin yerine grafik, form ve tablolarla canlı göstermek istediğinde",
+     "contents": [
+      {
+       "purpose": "Akış, hazır arayüz ve OpenUI Lang desteğiyle çalışan bir sohbet uygulaması iskeleti kurar",
+       "example": "npx @openuidev/cli@latest create --name genui-chat-app"
+      },
+      {
+       "purpose": "Bileşen kütüphanesinden sistem istemi üretilir, model OpenUI Lang yazar, çizici bunu parça parça gösterir",
+       "example": "Modelin yalnızca senin izin verdiğin bileşenleri kullanması"
+      },
+      {
+       "purpose": "Çekirdek ayrıştırıcı ile React, Vue, Svelte, Angular, LangChain ve e-posta paketleri",
+       "example": "Vue uygulamasında @openuidev/vue-lang kullanmak"
+      },
+      {
+       "purpose": "Bu dilin neden JSON yerine seçildiğini anlatır; JSON'dan %67'ye kadar daha az token kullanır",
+       "example": "Uzun arayüz çıktılarında maliyeti düşürmek"
+      },
+      {
+       "purpose": "Token verimliliği ölçümleri",
+       "example": "OpenUI Lang ile JSON'un token sayısını karşılaştırmak"
+      },
+      {
+       "purpose": "Hazır örnek uygulamalar ve başlangıç şablonları",
+       "example": "Bir örnekten kendi sohbet uygulamanı başlatmak"
+      },
+      {
+       "purpose": "Claude Code, Codex, Cursor gibi araçların OpenUI uygulaması kurmasına yardım eden skill",
+       "example": "npx skills add thesysdev/skills --skill openui"
+      }
+     ],
+     "scenario": "LangChain ile veri analizi yapan bir bot yazdın ve kullanıcı \"Son çeyrek satışlarını göster\" dedi.",
+     "usage": "OpenUI, modelin döndürdüğü ham satış verisini sohbet akışının içinde etkileşimli bir çubuk grafik gibi hazır bir bileşene çevirir. Grafik, form ve tablo gibi bileşen kütüphaneleri de hazır gelir."
+    },
+    "en": {
+     "what": "OpenUI Lang, a language in which AI describes interfaces with few tokens, and a generative UI framework that draws it on screen as it streams",
+     "when": "You want to show a model's answer live with charts, forms and tables instead of plain text",
+     "contents": [
+      {
+       "purpose": "Sets up a chat app skeleton with streaming, ready-made UI and OpenUI Lang support",
+       "example": "npx @openuidev/cli@latest create --name genui-chat-app"
+      },
+      {
+       "purpose": "A system prompt is generated from a component library, the model writes OpenUI Lang, and the renderer shows it piece by piece",
+       "example": "Make the model use only the components you allow"
+      },
+      {
+       "purpose": "A core parser plus packages for React, Vue, Svelte, Angular, LangChain and email",
+       "example": "Use @openuidev/vue-lang in a Vue app"
+      },
+      {
+       "purpose": "Explains why this language was chosen over JSON; it uses up to 67% fewer tokens than JSON",
+       "example": "Lower costs on long interface outputs"
+      },
+      {
+       "purpose": "Token efficiency measurements",
+       "example": "Compare the token count of OpenUI Lang and JSON"
+      },
+      {
+       "purpose": "Ready-made sample apps and starter templates",
+       "example": "Start your own chat app from an example"
+      },
+      {
+       "purpose": "A skill that helps tools like Claude Code, Codex and Cursor set up an OpenUI app",
+       "example": "npx skills add thesysdev/skills --skill openui"
+      }
+     ],
+     "scenario": "You wrote a data-analysis bot with LangChain and the user says \"show me last quarter's sales\".",
+     "usage": "OpenUI turns the raw sales data the model returns into a ready-made component such as an interactive bar chart inside the chat stream. Component libraries for charts, forms and tables come built in."
+    },
+    "de": {
+     "what": "Die Sprache OpenUI Lang, mit der KI Oberflächen token-sparend beschreibt, und ein Framework, das sie beim Streamen auf den Bildschirm zeichnet",
+     "when": "Wenn du die Antwort eines Modells statt als einfachen Text live mit Diagrammen, Formularen und Tabellen zeigen willst",
+     "contents": [
+      {
+       "purpose": "Erzeugt ein Gerüst für eine Chat-App mit Streaming, fertigen Oberflächen und OpenUI-Lang-Unterstützung",
+       "example": "npx @openuidev/cli@latest create --name genui-chat-app"
+      },
+      {
+       "purpose": "Aus der Komponentenbibliothek entsteht ein System-Prompt, das Modell schreibt OpenUI Lang, der Renderer zeigt es Stück für Stück",
+       "example": "Das Modell nur Komponenten verwenden lassen, die du erlaubst"
+      },
+      {
+       "purpose": "Kern-Parser sowie Pakete für React, Vue, Svelte, Angular, LangChain und E-Mail",
+       "example": "@openuidev/vue-lang in einer Vue-App verwenden"
+      },
+      {
+       "purpose": "Erklärt, warum diese Sprache statt JSON gewählt wurde; sie braucht bis zu 67 % weniger Tokens als JSON",
+       "example": "Bei langen Oberflächenausgaben die Kosten senken"
+      },
+      {
+       "purpose": "Messungen zur Token-Effizienz",
+       "example": "Die Token-Zahl von OpenUI Lang und JSON vergleichen"
+      },
+      {
+       "purpose": "Fertige Beispiel-Apps und Startvorlagen",
+       "example": "Mit einem Beispiel deine eigene Chat-App starten"
+      },
+      {
+       "purpose": "Skill, der Tools wie Claude Code, Codex und Cursor beim Aufbau einer OpenUI-App hilft",
+       "example": "npx skills add thesysdev/skills --skill openui"
+      }
+     ],
+     "scenario": "Du hast mit LangChain einen Datenanalyse-Bot geschrieben, und jemand sagt: \"Zeig mir die Verkäufe des letzten Quartals.\"",
+     "usage": "OpenUI macht aus den rohen Verkaufsdaten, die das Modell liefert, eine fertige Komponente wie ein interaktives Balkendiagramm direkt im Chatverlauf. Komponentenbibliotheken für Diagramme, Formulare und Tabellen sind eingebaut."
+    },
+    "es": {
+     "what": "Lenguaje OpenUI Lang con el que la IA describe interfaces con pocos tokens, y marco de interfaces generativas que lo dibuja en pantalla mientras llega",
+     "when": "Cuando quieres mostrar la respuesta del modelo en vivo con gráficos, formularios y tablas en lugar de texto plano",
+     "contents": [
+      {
+       "purpose": "Crea el esqueleto de una aplicación de chat con streaming, interfaces listas y soporte de OpenUI Lang",
+       "example": "npx @openuidev/cli@latest create --name genui-chat-app"
+      },
+      {
+       "purpose": "Se genera un prompt de sistema a partir de la biblioteca de componentes, el modelo escribe OpenUI Lang y el renderizador lo muestra poco a poco",
+       "example": "Que el modelo use solo los componentes que tú permites"
+      },
+      {
+       "purpose": "Analizador central y paquetes para React, Vue, Svelte, Angular, LangChain y correo electrónico",
+       "example": "Usar @openuidev/vue-lang en una aplicación Vue"
+      },
+      {
+       "purpose": "Explica por qué se eligió este lenguaje en lugar de JSON; usa hasta un 67 % menos de tokens que JSON",
+       "example": "Reducir el coste en salidas de interfaz largas"
+      },
+      {
+       "purpose": "Mediciones de eficiencia de tokens",
+       "example": "Comparar el número de tokens de OpenUI Lang y de JSON"
+      },
+      {
+       "purpose": "Aplicaciones de ejemplo y plantillas de inicio listas",
+       "example": "Empezar tu propia aplicación de chat a partir de un ejemplo"
+      },
+      {
+       "purpose": "Skill que ayuda a herramientas como Claude Code, Codex y Cursor a montar una aplicación OpenUI",
+       "example": "npx skills add thesysdev/skills --skill openui"
+      }
+     ],
+     "scenario": "Has creado con LangChain un bot de análisis de datos y el usuario dice \"muéstrame las ventas del último trimestre\".",
+     "usage": "OpenUI convierte los datos de ventas en bruto que devuelve el modelo en un componente listo, como un gráfico de barras interactivo, dentro del flujo del chat. Las bibliotecas de componentes para gráficos, formularios y tablas vienen incluidas."
+    },
+    "fr": {
+     "what": "Langage OpenUI Lang, avec lequel l'IA décrit une interface en peu de tokens, et cadre d'interface générative qui l'affiche au fil du flux",
+     "when": "Quand tu veux montrer la réponse du modèle avec des graphiques, des formulaires et des tableaux en direct plutôt qu'en texte simple",
+     "contents": [
+      {
+       "purpose": "Crée le squelette d'une application de chat avec flux, interface prête à l'emploi et prise en charge d'OpenUI Lang",
+       "example": "npx @openuidev/cli@latest create --name genui-chat-app"
+      },
+      {
+       "purpose": "Un prompt système est généré à partir de la bibliothèque de composants, le modèle écrit de l'OpenUI Lang et le moteur de rendu l'affiche morceau par morceau",
+       "example": "Faire en sorte que le modèle utilise uniquement les composants que tu autorises"
+      },
+      {
+       "purpose": "Analyseur cœur, avec des paquets pour React, Vue, Svelte, Angular, LangChain et l'e-mail",
+       "example": "Utiliser @openuidev/vue-lang dans une application Vue"
+      },
+      {
+       "purpose": "Explique pourquoi ce langage a été choisi plutôt que JSON ; il utilise jusqu'à 67 % de tokens en moins que JSON",
+       "example": "Réduire le coût des longues sorties d'interface"
+      },
+      {
+       "purpose": "Mesures d'efficacité en tokens",
+       "example": "Comparer le nombre de tokens d'OpenUI Lang et de JSON"
+      },
+      {
+       "purpose": "Applications d'exemple et modèles de démarrage prêts à l'emploi",
+       "example": "Démarrer ta propre application de chat à partir d'un exemple"
+      },
+      {
+       "purpose": "Skill qui aide des outils comme Claude Code, Codex ou Cursor à mettre en place une application OpenUI",
+       "example": "npx skills add thesysdev/skills --skill openui"
+      }
+     ],
+     "scenario": "Tu as écrit avec LangChain un bot d'analyse de données et l'utilisateur dit : « montre-moi les ventes du dernier trimestre ».",
+     "usage": "OpenUI transforme les données de ventes brutes renvoyées par le modèle en composant prêt à l'emploi, comme un graphique en barres interactif, directement dans le fil du chat. Les bibliothèques de composants (graphiques, formulaires, tableaux) sont fournies."
+    },
+    "ar": {
+     "what": "لغة OpenUI Lang التي يصف بها الذكاء الاصطناعي الواجهة بعدد قليل من الرموز، وإطار لواجهات توليدية يرسمها أثناء البث",
+     "when": "عندما تريد عرض إجابة النموذج حيّة برسوم ونماذج وجداول بدل النص العادي",
+     "contents": [
+      {
+       "purpose": "ينشئ هيكل تطبيق دردشة يعمل بالبث والواجهات الجاهزة ودعم OpenUI Lang",
+       "example": "npx @openuidev/cli@latest create --name genui-chat-app"
+      },
+      {
+       "purpose": "يُولَّد أمر النظام من مكتبة المكونات، ويكتب النموذج OpenUI Lang، ويعرضه الراسم قطعة قطعة",
+       "example": "جعل النموذج يستخدم المكونات التي تسمح بها أنت فقط"
+      },
+      {
+       "purpose": "محلل أساسي مع حزم لـ React وVue وSvelte وAngular وLangChain والبريد الإلكتروني",
+       "example": "استخدام @openuidev/vue-lang في تطبيق Vue"
+      },
+      {
+       "purpose": "يشرح لماذا اختيرت هذه اللغة بدل JSON؛ تستهلك رموزًا أقل بنسبة تصل إلى 67% مقارنة بـ JSON",
+       "example": "خفض التكلفة في مخرجات الواجهات الطويلة"
+      },
+      {
+       "purpose": "قياسات كفاءة الرموز",
+       "example": "مقارنة عدد رموز OpenUI Lang مع JSON"
+      },
+      {
+       "purpose": "تطبيقات أمثلة وقوالب بداية جاهزة",
+       "example": "بدء تطبيق الدردشة الخاص بك من مثال"
+      },
+      {
+       "purpose": "مهارة تساعد أدوات مثل Claude Code وCodex وCursor على بناء تطبيق OpenUI",
+       "example": "npx skills add thesysdev/skills --skill openui"
+      }
+     ],
+     "scenario": "كتبت بوتًا لتحليل البيانات باستخدام LangChain وقال المستخدم: \"اعرض لي مبيعات الربع الأخير\".",
+     "usage": "يحوّل OpenUI بيانات المبيعات الخام التي يعيدها النموذج إلى مكوّن جاهز مثل مخطط أعمدة تفاعلي داخل مسار الدردشة. وتأتي مكتبات مكوّنات للمخططات والنماذج والجداول جاهزة."
+    }
+   }
+  },
+  {
+   "repo": "assistant-ui/assistant-ui",
+   "owner": "assistant-ui",
+   "name": "assistant-ui",
+   "url": "https://github.com/assistant-ui/assistant-ui",
+   "stars": 13498,
+   "gain": null,
+   "language": "TypeScript",
+   "topics": [
+    "ai-chatbot",
+    "base-ui",
+    "chatbot",
+    "conversational-ai",
+    "copilot",
+    "radix-ui",
+    "react-chatbot",
+    "shadcn",
+    "ui-components",
+    "vercel-ai-sdk"
+   ],
+   "pushed_at": "2026-12-01T10:16:25Z",
+   "category": "apps",
+   "parts": [
+    "README › Installation",
+    "README › Usage",
+    "README › What you get",
+    "README › Backends",
+    "README › Customization",
+    "packages",
+    "examples"
+   ],
+   "i18n": {
+    "tr": {
+     "what": "React uygulamalarına ChatGPT benzeri yapay zekâ sohbet arayüzü eklemek için TypeScript kütüphanesi",
+     "when": "Kendi React ya da Next.js uygulamana akışlı yanıtları ve araç çağrılarını gösteren bir sohbet ekranı eklemek istediğinde",
+     "contents": [
+      {
+       "purpose": "Komut satırı aracıyla yeni proje kurma ya da mevcut projeye ekleme",
+       "example": "npx assistant-ui@latest init"
+      },
+      {
+       "purpose": "Bir çalışma zamanı sağlayıcı ve Thread bileşeniyle birkaç satırda sohbet ekranı",
+       "example": "Next.js sayfasına hazır sohbet penceresi koymak"
+      },
+      {
+       "purpose": "Akış, otomatik kaydırma, ekler, markdown, kod renklendirme, sesle yazma ve araç çağrılarını bileşen olarak gösterme",
+       "example": "Ajanın araç çağrısı için kullanıcıdan onay kartı istemek"
+      },
+      {
+       "purpose": "Vercel AI SDK, LangGraph, AG-UI, A2A, Google ADK gibi arka uçlar için hazır paketler",
+       "example": "LangGraph ajanını @assistant-ui/react-langgraph ile bağlamak"
+      },
+      {
+       "purpose": "Tek parça bileşen yerine Thread, Message, Composer gibi parçaları birleştirip kendi stilini verme",
+       "example": "Mesaj balonlarını kendi tasarımına göre değiştirmek"
+      },
+      {
+       "purpose": "Kütüphanenin npm paketleri",
+       "example": "@assistant-ui/react paketini kurmak"
+      },
+      {
+       "purpose": "Örnek projeler",
+       "example": "Hazır bir örneği indirip kendi sohbetine uyarlamak"
+      }
+     ],
+     "scenario": "Kendi React uygulamana ChatGPT benzeri bir sohbet penceresi eklemek istiyorsun ama kelime kelime akan yanıt, kod bloğu renklendirme ve kopyalama düğmeleriyle uğraşmak istemiyorsun.",
+     "usage": "Kütüphaneyi kurup hazır `<Thread />` bileşenini sayfana eklersin; otomatik kaydırma, sesli dikte, dosya ekleme gibi sohbet ayrıntıları hazır gelir."
+    },
+    "en": {
+     "what": "A TypeScript library for adding a ChatGPT-style AI chat interface to React apps",
+     "when": "You want to add a chat screen that shows streamed replies and tool calls to your own React or Next.js app",
+     "contents": [
+      {
+       "purpose": "Create a new project or add to an existing one with the command-line tool",
+       "example": "npx assistant-ui@latest init"
+      },
+      {
+       "purpose": "A chat screen in a few lines with a runtime provider and the Thread component",
+       "example": "Put a ready-made chat window on a Next.js page"
+      },
+      {
+       "purpose": "Streaming, auto-scroll, attachments, markdown, code highlighting, voice input and tool calls shown as components",
+       "example": "Ask the user to approve an agent's tool call with a confirmation card"
+      },
+      {
+       "purpose": "Ready-made packages for backends such as Vercel AI SDK, LangGraph, AG-UI, A2A and Google ADK",
+       "example": "Connect a LangGraph agent with @assistant-ui/react-langgraph"
+      },
+      {
+       "purpose": "Instead of one finished component, combine parts like Thread, Message and Composer and style them yourself",
+       "example": "Change the message bubbles to match your own design"
+      },
+      {
+       "purpose": "The library's npm packages",
+       "example": "Install the @assistant-ui/react package"
+      },
+      {
+       "purpose": "Example projects",
+       "example": "Download a ready example and adapt it to your own chat"
+      }
+     ],
+     "scenario": "You want a ChatGPT-style chat window in your own React app, without wrestling with word-by-word streaming, code highlighting and copy buttons.",
+     "usage": "Install the library and add the ready-made `<Thread />` component to your page; chat details such as auto-scroll, voice dictation and file attachments come ready to use."
+    },
+    "de": {
+     "what": "TypeScript-Bibliothek, die React-Apps eine KI-Chat-Oberfläche im ChatGPT-Stil hinzufügt",
+     "when": "Wenn du in deine React- oder Next.js-App einen Chatbildschirm einbauen willst, der gestreamte Antworten und Tool-Aufrufe anzeigt",
+     "contents": [
+      {
+       "purpose": "Neues Projekt aufsetzen oder zu einem bestehenden Projekt hinzufügen, per Kommandozeilen-Tool",
+       "example": "npx assistant-ui@latest init"
+      },
+      {
+       "purpose": "Mit einem Runtime-Provider und der Thread-Komponente in wenigen Zeilen ein Chatfenster",
+       "example": "Ein fertiges Chatfenster in eine Next.js-Seite einsetzen"
+      },
+      {
+       "purpose": "Streaming, automatisches Scrollen, Anhänge, Markdown, Code-Hervorhebung, Spracheingabe und Tool-Aufrufe als Komponenten",
+       "example": "Für den Tool-Aufruf eines Agenten eine Bestätigungskarte vom Nutzer anfordern"
+      },
+      {
+       "purpose": "Fertige Pakete für Backends wie Vercel AI SDK, LangGraph, AG-UI, A2A und Google ADK",
+       "example": "Einen LangGraph-Agenten mit @assistant-ui/react-langgraph verbinden"
+      },
+      {
+       "purpose": "Statt einer Komplett-Komponente Teile wie Thread, Message und Composer kombinieren und selbst gestalten",
+       "example": "Die Nachrichtenblasen nach dem eigenen Design anpassen"
+      },
+      {
+       "purpose": "Die npm-Pakete der Bibliothek",
+       "example": "Das Paket @assistant-ui/react installieren"
+      },
+      {
+       "purpose": "Beispielprojekte",
+       "example": "Ein fertiges Beispiel herunterladen und für deinen eigenen Chat anpassen"
+      }
+     ],
+     "scenario": "Du willst in deiner eigenen React-App ein Chatfenster wie bei ChatGPT, ohne dich mit Wort-für-Wort-Streaming, Code-Hervorhebung und Kopier-Buttons herumzuschlagen.",
+     "usage": "Du installierst die Bibliothek und fügst die fertige Komponente `<Thread />` in deine Seite ein; Chat-Details wie automatisches Scrollen, Sprachdiktat und Dateianhänge sind gleich dabei."
+    },
+    "es": {
+     "what": "Biblioteca de TypeScript para añadir a aplicaciones React una interfaz de chat con IA similar a ChatGPT",
+     "when": "Cuando quieres añadir a tu aplicación React o Next.js una pantalla de chat que muestre respuestas en streaming y llamadas a herramientas",
+     "contents": [
+      {
+       "purpose": "Crear un proyecto nuevo o añadir la biblioteca a uno existente con la herramienta de línea de comandos",
+       "example": "npx assistant-ui@latest init"
+      },
+      {
+       "purpose": "Una pantalla de chat en pocas líneas con un proveedor de runtime y el componente Thread",
+       "example": "Poner una ventana de chat lista en una página de Next.js"
+      },
+      {
+       "purpose": "Streaming, desplazamiento automático, adjuntos, markdown, resaltado de código, dictado por voz y llamadas a herramientas mostradas como componentes",
+       "example": "Pedir al usuario una tarjeta de confirmación para una llamada a herramienta del agente"
+      },
+      {
+       "purpose": "Paquetes listos para backends como Vercel AI SDK, LangGraph, AG-UI, A2A y Google ADK",
+       "example": "Conectar un agente de LangGraph con @assistant-ui/react-langgraph"
+      },
+      {
+       "purpose": "En lugar de un componente monolítico, combinas piezas como Thread, Message y Composer y les das tu propio estilo",
+       "example": "Cambiar las burbujas de mensaje según tu diseño"
+      },
+      {
+       "purpose": "Los paquetes npm de la biblioteca",
+       "example": "Instalar el paquete @assistant-ui/react"
+      },
+      {
+       "purpose": "Proyectos de ejemplo",
+       "example": "Descargar un ejemplo listo y adaptarlo a tu chat"
+      }
+     ],
+     "scenario": "Quieres una ventana de chat al estilo ChatGPT en tu propia app de React, sin pelearte con el streaming palabra a palabra, el resaltado de código y los botones de copiar.",
+     "usage": "Instalas la biblioteca y añades a tu página el componente listo `<Thread />`; los detalles del chat, como el desplazamiento automático, el dictado por voz y los archivos adjuntos, ya vienen resueltos."
+    },
+    "fr": {
+     "what": "Bibliothèque TypeScript pour ajouter à une application React une interface de chat IA semblable à ChatGPT",
+     "when": "Quand tu veux ajouter à ton application React ou Next.js un écran de chat qui affiche les réponses en flux et les appels d'outils",
+     "contents": [
+      {
+       "purpose": "Création d'un nouveau projet ou ajout à un projet existant avec l'outil en ligne de commande",
+       "example": "npx assistant-ui@latest init"
+      },
+      {
+       "purpose": "Un écran de chat en quelques lignes, avec un fournisseur d'exécution et le composant Thread",
+       "example": "Mettre une fenêtre de chat toute prête dans une page Next.js"
+      },
+      {
+       "purpose": "Flux, défilement automatique, pièces jointes, markdown, coloration du code, dictée vocale et affichage des appels d'outils sous forme de composants",
+       "example": "Demander à l'utilisateur de valider par une carte l'appel d'outil d'un agent"
+      },
+      {
+       "purpose": "Paquets prêts à l'emploi pour des back-ends comme Vercel AI SDK, LangGraph, AG-UI, A2A ou Google ADK",
+       "example": "Connecter un agent LangGraph avec @assistant-ui/react-langgraph"
+      },
+      {
+       "purpose": "Au lieu d'un composant monobloc, tu assembles des éléments comme Thread, Message et Composer et tu leur donnes ton propre style",
+       "example": "Changer les bulles de message selon ton propre design"
+      },
+      {
+       "purpose": "Paquets npm de la bibliothèque",
+       "example": "Installer le paquet @assistant-ui/react"
+      },
+      {
+       "purpose": "Projets d'exemple",
+       "example": "Télécharger un exemple tout prêt et l'adapter à ton chat"
+      }
+     ],
+     "scenario": "Tu veux une fenêtre de chat façon ChatGPT dans ta propre appli React, sans te battre avec l'affichage mot à mot, la coloration du code et les boutons de copie.",
+     "usage": "Tu installes la bibliothèque et ajoutes le composant prêt à l'emploi `<Thread />` à ta page ; les détails du chat (défilement automatique, dictée vocale, pièces jointes) sont déjà gérés."
+    },
+    "ar": {
+     "what": "مكتبة TypeScript لإضافة واجهة دردشة ذكاء اصطناعي شبيهة بـ ChatGPT إلى تطبيقات React",
+     "when": "عندما تريد إضافة شاشة دردشة إلى تطبيق React أو Next.js تعرض الردود المتدفقة واستدعاءات الأدوات",
+     "contents": [
+      {
+       "purpose": "إنشاء مشروع جديد أو الإضافة إلى مشروع قائم بأداة سطر الأوامر",
+       "example": "npx assistant-ui@latest init"
+      },
+      {
+       "purpose": "شاشة دردشة في بضعة أسطر بمزوّد وقت التشغيل ومكوّن Thread",
+       "example": "وضع نافذة دردشة جاهزة في صفحة Next.js"
+      },
+      {
+       "purpose": "البث والتمرير التلقائي والمرفقات وmarkdown وتلوين الشيفرة والكتابة بالصوت وعرض استدعاءات الأدوات كمكونات",
+       "example": "طلب بطاقة موافقة من المستخدم قبل أن ينفذ الوكيل استدعاء أداة"
+      },
+      {
+       "purpose": "حزم جاهزة لخلفيات مثل Vercel AI SDK وLangGraph وAG-UI وA2A وGoogle ADK",
+       "example": "ربط وكيل LangGraph عبر @assistant-ui/react-langgraph"
+      },
+      {
+       "purpose": "بدل مكوّن واحد جاهز، تركّب أجزاء مثل Thread وMessage وComposer وتمنحها نمطك الخاص",
+       "example": "تغيير فقاعات الرسائل لتناسب تصميمك"
+      },
+      {
+       "purpose": "حزم npm الخاصة بالمكتبة",
+       "example": "تثبيت حزمة @assistant-ui/react"
+      },
+      {
+       "purpose": "مشاريع أمثلة",
+       "example": "تنزيل مثال جاهز وتكييفه مع دردشتك"
+      }
+     ],
+     "scenario": "تريد نافذة دردشة بأسلوب ChatGPT في تطبيق React الخاص بك دون الانشغال ببثّ الرد كلمة كلمة وتلوين الشيفرة وأزرار النسخ.",
+     "usage": "ثبّت المكتبة وأضف المكوّن الجاهز `<Thread />` إلى صفحتك؛ وتأتي تفاصيل الدردشة مثل التمرير التلقائي والإملاء الصوتي وإرفاق الملفات جاهزة."
+    }
+   }
+  },
+  {
+   "repo": "huggingface/chat-ui",
+   "owner": "huggingface",
+   "name": "chat-ui",
+   "url": "https://github.com/huggingface/chat-ui",
+   "stars": 11070,
+   "gain": null,
+   "language": "TypeScript",
+   "topics": [
+    "chatgpt",
+    "hacktoberfest",
+    "huggingface",
+    "llm",
+    "svelte",
+    "svelte-kit",
+    "sveltekit",
+    "tailwindcss",
+    "typescript"
+   ],
+   "pushed_at": "2026-11-30T21:20:35Z",
+   "category": "apps",
+   "parts": [
+    "README › Quickstart",
+    "README › Database Options",
+    "README › Optional Docker Image",
+    "README › Theming",
+    "README › LLM Router (Optional)",
+    "README › MCP Tools (Optional)",
+    "README › ML Intern",
+    "src"
+   ],
+   "i18n": {
+    "tr": {
+     "what": "HuggingChat'i çalıştıran, OpenAI uyumlu her modelle konuşabilen açık kaynak SvelteKit sohbet uygulaması",
+     "when": "Ollama, llama.cpp ya da OpenRouter gibi bir model kaynağına kendi sunucunda ChatGPT benzeri bir arayüz kurmak istediğinde",
+     "contents": [
+      {
+       "purpose": "OPENAI_BASE_URL ve anahtarı .env.local'a yazıp geliştirme sunucusunu başlatma",
+       "example": "npm run dev -- --open"
+      },
+      {
+       "purpose": "Sohbet geçmişi ve ayarlar MongoDB'de tutulur; ayar yoksa gömülü veritabanı kullanılır",
+       "example": "MongoDB Atlas bağlantısını tanımlamak"
+      },
+      {
+       "purpose": "MongoDB'yi içinde barındıran tek Docker imajı",
+       "example": "chat-ui-db imajını tek docker run komutuyla çalıştırmak"
+      },
+      {
+       "purpose": "Uygulama adı, logo ve açıklamayı ortam değişkenleriyle değiştirme",
+       "example": "PUBLIC_APP_NAME ile kendi adını vermek"
+      },
+      {
+       "purpose": "\"Omni\" seçeneği her mesajı görsel, araç ya da varsayılan modele yönlendirir",
+       "example": "Resim yüklenince görüntü anlayan modele geçmek"
+      },
+      {
+       "purpose": "MCP sunucularındaki araçları çağırıp sonucu modele verir",
+       "example": "Sohbete web arama aracı bağlamak"
+      },
+      {
+       "purpose": "Hugging Face Hub'da makale tekrarlama, ince ayar ve demo yayımlama gibi işleri planlayıp çalıştıran deneysel mod",
+       "example": "Bir modeli kendi veri setinle ince ayarlatmak"
+      },
+      {
+       "purpose": "Uygulamanın kaynak kodu",
+       "example": "Arayüzde bir bileşeni değiştirmek"
+      }
+     ],
+     "scenario": "Şirket içi gizli belgelerle çalışacak, kendi sunucunda çalışan özel bir kurumsal ChatGPT kurmak istiyorsun.",
+     "usage": "Depoyu kendi sunucuna kurarsın (isteğe bağlı Docker imajı var). OpenAI uyumlu bir model servisine, örneğin kendi çalıştırdığın bir llama.cpp sunucusuna ya da Ollama'ya bağlanırsan sohbetler ve kullanıcılar kendi MongoDB'nde kalır; arayüzü sıfırdan yazmazsın."
+    },
+    "en": {
+     "what": "An open-source SvelteKit chat app that powers HuggingChat and can talk to any OpenAI-compatible model",
+     "when": "You want to set up a ChatGPT-style interface on your own server for a model source like Ollama, llama.cpp or OpenRouter",
+     "contents": [
+      {
+       "purpose": "Put OPENAI_BASE_URL and the key in .env.local and start the development server",
+       "example": "npm run dev -- --open"
+      },
+      {
+       "purpose": "Chat history and settings are stored in MongoDB; an embedded database is used if none is configured",
+       "example": "Set up a MongoDB Atlas connection"
+      },
+      {
+       "purpose": "A single Docker image that includes MongoDB",
+       "example": "Run the chat-ui-db image with one docker run command"
+      },
+      {
+       "purpose": "Change the app name, logo and description with environment variables",
+       "example": "Give it your own name with PUBLIC_APP_NAME"
+      },
+      {
+       "purpose": "The \"Omni\" option routes each message to an image, tool or default model",
+       "example": "Switch to an image-capable model when a picture is uploaded"
+      },
+      {
+       "purpose": "Calls tools on MCP servers and gives the result to the model",
+       "example": "Connect a web search tool to the chat"
+      },
+      {
+       "purpose": "An experimental mode that plans and runs jobs on the Hugging Face Hub, such as reproducing papers, fine-tuning and publishing demos",
+       "example": "Fine-tune a model on your own dataset"
+      },
+      {
+       "purpose": "The app's source code",
+       "example": "Change a component in the interface"
+      }
+     ],
+     "scenario": "You want a private, company-internal ChatGPT that runs on your own server and works with confidential documents.",
+     "usage": "Install the repo on your own server (there is an optional Docker image). Point it at an OpenAI-compatible model service, such as a llama.cpp server or Ollama you run yourself, and chats and users stay in your own MongoDB; you don't write the interface from scratch."
+    },
+    "de": {
+     "what": "Open-Source-Chat-App auf SvelteKit-Basis, die HuggingChat antreibt und mit jedem OpenAI-kompatiblen Modell chatten kann",
+     "when": "Wenn du auf deinem eigenen Server eine ChatGPT-ähnliche Oberfläche für eine Modellquelle wie Ollama, llama.cpp oder OpenRouter einrichten willst",
+     "contents": [
+      {
+       "purpose": "OPENAI_BASE_URL und Schlüssel in .env.local eintragen und den Entwicklungsserver starten",
+       "example": "npm run dev -- --open"
+      },
+      {
+       "purpose": "Chatverlauf und Einstellungen liegen in MongoDB; ohne Konfiguration wird eine eingebettete Datenbank verwendet",
+       "example": "Die MongoDB-Atlas-Verbindung einrichten"
+      },
+      {
+       "purpose": "Einzelnes Docker-Image, das MongoDB gleich mitbringt",
+       "example": "Das Image chat-ui-db mit einem einzigen docker-run-Befehl starten"
+      },
+      {
+       "purpose": "App-Name, Logo und Beschreibung über Umgebungsvariablen ändern",
+       "example": "Mit PUBLIC_APP_NAME einen eigenen Namen vergeben"
+      },
+      {
+       "purpose": "Die Option \"Omni\" leitet jede Nachricht an ein Bild-, Tool- oder Standardmodell weiter",
+       "example": "Beim Hochladen eines Bildes zu einem Modell mit Bildverständnis wechseln"
+      },
+      {
+       "purpose": "Ruft Tools von MCP-Servern auf und gibt das Ergebnis an das Modell",
+       "example": "Ein Websuche-Tool an den Chat anbinden"
+      },
+      {
+       "purpose": "Experimenteller Modus, der im Hugging Face Hub Aufgaben wie das Nachbauen von Papers, Fine-Tuning und das Veröffentlichen von Demos plant und ausführt",
+       "example": "Ein Modell mit deinem eigenen Datensatz feinabstimmen lassen"
+      },
+      {
+       "purpose": "Quellcode der Anwendung",
+       "example": "Eine Komponente in der Oberfläche ändern"
+      }
+     ],
+     "scenario": "Du möchtest ein privates, firmeninternes ChatGPT auf deinem eigenen Server aufbauen, das mit vertraulichen Dokumenten arbeitet.",
+     "usage": "Du installierst das Repo auf deinem eigenen Server (es gibt ein optionales Docker-Image). Verbindest du es mit einem OpenAI-kompatiblen Modelldienst, etwa einem selbst betriebenen llama.cpp-Server oder Ollama, bleiben Chats und Nutzer in deiner eigenen MongoDB; die Oberfläche musst du nicht selbst schreiben."
+    },
+    "es": {
+     "what": "Aplicación de chat de código abierto en SvelteKit que impulsa HuggingChat y puede hablar con cualquier modelo compatible con OpenAI",
+     "when": "Cuando quieres montar en tu propio servidor una interfaz tipo ChatGPT para una fuente de modelos como Ollama, llama.cpp u OpenRouter",
+     "contents": [
+      {
+       "purpose": "Escribir OPENAI_BASE_URL y la clave en .env.local e iniciar el servidor de desarrollo",
+       "example": "npm run dev -- --open"
+      },
+      {
+       "purpose": "El historial del chat y los ajustes se guardan en MongoDB; si no lo configuras, se usa una base de datos integrada",
+       "example": "Definir la conexión a MongoDB Atlas"
+      },
+      {
+       "purpose": "Una única imagen de Docker que incluye MongoDB",
+       "example": "Ejecutar la imagen chat-ui-db con un solo comando docker run"
+      },
+      {
+       "purpose": "Cambiar el nombre de la aplicación, el logo y la descripción con variables de entorno",
+       "example": "Poner tu propio nombre con PUBLIC_APP_NAME"
+      },
+      {
+       "purpose": "La opción \"Omni\" dirige cada mensaje al modelo de imágenes, de herramientas o al predeterminado",
+       "example": "Cambiar al modelo que entiende imágenes cuando se sube una foto"
+      },
+      {
+       "purpose": "Llama a las herramientas de los servidores MCP y entrega el resultado al modelo",
+       "example": "Conectar al chat una herramienta de búsqueda web"
+      },
+      {
+       "purpose": "Modo experimental que planifica y ejecuta tareas en Hugging Face Hub, como replicar artículos, ajustar modelos y publicar demos",
+       "example": "Ajustar un modelo con tu propio conjunto de datos"
+      },
+      {
+       "purpose": "Código fuente de la aplicación",
+       "example": "Cambiar un componente de la interfaz"
+      }
+     ],
+     "scenario": "Quieres montar en tu propio servidor un ChatGPT corporativo privado que trabaje con documentos internos confidenciales.",
+     "usage": "Instalas el repositorio en tu propio servidor (hay una imagen de Docker opcional). Si lo conectas a un servicio de modelos compatible con OpenAI, como un servidor llama.cpp u Ollama que ejecutes tú, los chats y los usuarios quedan en tu propia MongoDB; no tienes que escribir la interfaz desde cero."
+    },
+    "fr": {
+     "what": "Application de chat SvelteKit open source, qui fait tourner HuggingChat et peut dialoguer avec n'importe quel modèle compatible OpenAI",
+     "when": "Quand tu veux installer sur ton propre serveur une interface de type ChatGPT pour une source de modèles comme Ollama, llama.cpp ou OpenRouter",
+     "contents": [
+      {
+       "purpose": "Écrire OPENAI_BASE_URL et la clé dans .env.local, puis lancer le serveur de développement",
+       "example": "npm run dev -- --open"
+      },
+      {
+       "purpose": "L'historique des chats et les réglages sont stockés dans MongoDB ; sans configuration, une base embarquée est utilisée",
+       "example": "Définir la connexion à MongoDB Atlas"
+      },
+      {
+       "purpose": "Image Docker unique qui embarque MongoDB",
+       "example": "Lancer l'image chat-ui-db avec une seule commande docker run"
+      },
+      {
+       "purpose": "Changer le nom de l'application, le logo et la description avec des variables d'environnement",
+       "example": "Donner ton propre nom avec PUBLIC_APP_NAME"
+      },
+      {
+       "purpose": "L'option « Omni » oriente chaque message vers le modèle d'image, d'outils ou par défaut",
+       "example": "Passer au modèle qui comprend les images quand une image est envoyée"
+      },
+      {
+       "purpose": "Appelle les outils des serveurs MCP et transmet le résultat au modèle",
+       "example": "Brancher un outil de recherche web au chat"
+      },
+      {
+       "purpose": "Mode expérimental qui planifie et exécute sur le Hugging Face Hub des tâches comme reproduire un article, faire un fine-tuning ou publier une démo",
+       "example": "Faire affiner un modèle avec ton propre jeu de données"
+      },
+      {
+       "purpose": "Code source de l'application",
+       "example": "Modifier un composant de l'interface"
+      }
+     ],
+     "scenario": "Tu veux monter sur ton propre serveur un ChatGPT d'entreprise privé qui travaille avec des documents internes confidentiels.",
+     "usage": "Tu installes le dépôt sur ton propre serveur (une image Docker optionnelle existe). Branché sur un service de modèles compatible OpenAI, comme un serveur llama.cpp ou Ollama que tu fais tourner toi-même, les conversations et les utilisateurs restent dans ta propre MongoDB ; tu n'écris pas l'interface de zéro."
+    },
+    "ar": {
+     "what": "تطبيق دردشة مفتوح المصدر بـ SvelteKit يشغّل HuggingChat ويتحدث مع أي نموذج متوافق مع OpenAI",
+     "when": "عندما تريد إعداد واجهة شبيهة بـ ChatGPT على خادمك لمصدر نماذج مثل Ollama أو llama.cpp أو OpenRouter",
+     "contents": [
+      {
+       "purpose": "كتابة OPENAI_BASE_URL والمفتاح في .env.local ثم تشغيل خادم التطوير",
+       "example": "npm run dev -- --open"
+      },
+      {
+       "purpose": "يُحفظ سجل الدردشة والإعدادات في MongoDB، وتُستخدم قاعدة بيانات مدمجة إن لم تُضبط",
+       "example": "تعريف اتصال MongoDB Atlas"
+      },
+      {
+       "purpose": "صورة Docker واحدة تتضمن MongoDB بداخلها",
+       "example": "تشغيل صورة chat-ui-db بأمر docker run واحد"
+      },
+      {
+       "purpose": "تغيير اسم التطبيق والشعار والوصف عبر متغيرات البيئة",
+       "example": "إعطاء التطبيق اسمك عبر PUBLIC_APP_NAME"
+      },
+      {
+       "purpose": "خيار «Omni» يوجّه كل رسالة إلى نموذج الصور أو الأدوات أو النموذج الافتراضي",
+       "example": "التحويل إلى نموذج يفهم الصور عند رفع صورة"
+      },
+      {
+       "purpose": "يستدعي الأدوات الموجودة في خوادم MCP ويعطي النتيجة للنموذج",
+       "example": "ربط أداة بحث على الويب بالدردشة"
+      },
+      {
+       "purpose": "وضع تجريبي يخطط ويشغّل مهامًا على Hugging Face Hub مثل إعادة إنتاج الأبحاث والضبط الدقيق ونشر العروض التوضيحية",
+       "example": "ضبط نموذج على بياناتك الخاصة ضبطًا دقيقًا"
+      },
+      {
+       "purpose": "الشيفرة المصدرية للتطبيق",
+       "example": "تعديل مكوّن في الواجهة"
+      }
+     ],
+     "scenario": "تريد إنشاء نسخة خاصة من ChatGPT داخل شركتك تعمل على خادمك وتتعامل مع مستندات داخلية سرية.",
+     "usage": "ثبّت المستودع على خادمك (تتوفر صورة Docker اختيارية). وعند ربطه بخدمة نماذج متوافقة مع OpenAI، مثل خادم llama.cpp أو Ollama تشغّله بنفسك، تبقى المحادثات والمستخدمون في MongoDB الخاصة بك ولا تكتب الواجهة من الصفر."
+    }
+   }
+  },
+  {
+   "repo": "CopilotKit/OpenIntelligentUI",
+   "owner": "CopilotKit",
+   "name": "OpenIntelligentUI",
+   "url": "https://github.com/CopilotKit/OpenIntelligentUI",
+   "stars": 4332,
+   "gain": null,
+   "language": "TypeScript",
+   "topics": [
+    "agent-native",
+    "agentic-ai",
+    "agentic-visualization",
+    "agents",
+    "ai-agents",
+    "ai-copilot",
+    "ai-visualization",
+    "assistant-chat-bots",
+    "copilot",
+    "generative-ui",
+    "javascript",
+    "llm",
+    "open-source",
+    "typescript",
+    "visualization"
+   ],
+   "pushed_at": "2026-11-23T17:12:11Z",
+   "category": "apps",
+   "parts": [
+    "README › Overview",
+    "README › Demo scenes",
+    "README › Get started",
+    "README › Use your own API keys",
+    "apps",
+    "README › How it works",
+    "README › Standalone MCP"
+   ],
+   "i18n": {
+    "tr": {
+     "what": "Soruları metin yerine tablo, grafik, harita ve çalışan küçük araçlarla yanıtlayan açık kaynak sohbet arayüzü",
+     "when": "Kullanıcının sorularına etkileşimli cevaplar veren bir sohbet uygulamasını kendi işine uyarlamak istediğinde",
+     "contents": [
+      {
+       "purpose": "Ajan her istek için düz metin, hazır bileşen ya da özel etkileşimli arayüz arasında seçim yapar",
+       "example": "İki seçeneği yan yana karşılaştıran bir tablo istemek"
+      },
+      {
+       "purpose": "3D açıklama, karşılaştırmayı grafiğe çevirme, anlık araç yapma ve haritada gezi örnekleri",
+       "example": "Hesap bölüşme için kaydırıcılı bir hesap makinesi oluşturmak"
+      },
+      {
+       "purpose": "Node.js, pnpm, Python ve uv ile kurulum; make setup ve make dev komutları",
+       "example": "make dev ile uygulamayı localhost:3000'de açmak"
+      },
+      {
+       "purpose": "Sohbet başlığından OpenAI ve Jev anahtarlarını girme; anahtarlar yalnızca tarayıcı belleğinde tutulur",
+       "example": "Kendi OpenAI anahtarınla demoyu denemek"
+      },
+      {
+       "purpose": "Next.js ve CopilotKit ön yüzü, Python ajanı ve isteğe bağlı MCP sunucusu",
+       "example": "apps/agent içindeki ajanın istemini değiştirmek"
+      },
+      {
+       "purpose": "Ajan akışı CopilotKit ile uygulamaya gelir; özel arayüzler yalıtılmış bir iframe içinde çalışır",
+       "example": "Üretilen HTML aracının ana sayfayı bozmadan çalışması"
+      },
+      {
+       "purpose": "Skill kaynakları, istem şablonları ve HTML belge birleştiren tek başına MCP sunucusu",
+       "example": "Aynı yetenekleri başka bir MCP istemcisinde kullanmak"
+      }
+     ],
+     "scenario": "Bir seyahat planlama asistanı geliştirdin ve kullanıcı \"İstanbul'dan Roma'ya en ucuz uçuşları karşılaştır\" diye sordu.",
+     "usage": "Asistan kullanıcıya uzun bir metin okutmak yerine sohbetin içinde etkileşimli bir karşılaştırma tablosu ve rota haritası gösterebilir; ajan her istekte düz metin, hazır bileşen ya da özel bir arayüzden hangisinin işe yarayacağına kendisi karar verir."
+    },
+    "en": {
+     "what": "An open-source chat interface that answers questions with tables, charts, maps and small working tools instead of plain text",
+     "when": "You want to adapt a chat app that gives interactive answers to your users' questions for your own use",
+     "contents": [
+      {
+       "purpose": "For each request, the agent chooses between plain text, a ready-made component or a custom interactive interface",
+       "example": "Ask for a table that compares two options side by side"
+      },
+      {
+       "purpose": "Examples include a 3D explanation, turning a comparison into a chart, building a tool on the fly and a trip on a map",
+       "example": "Create a calculator with sliders for splitting a bill"
+      },
+      {
+       "purpose": "Setup with Node.js, pnpm, Python and uv; the make setup and make dev commands",
+       "example": "Open the app at localhost:3000 with make dev"
+      },
+      {
+       "purpose": "Enter OpenAI and Jev keys from the chat header; keys are kept only in browser memory",
+       "example": "Try the demo with your own OpenAI key"
+      },
+      {
+       "purpose": "A Next.js and CopilotKit front end, a Python agent and an optional MCP server",
+       "example": "Change the agent's prompt in apps/agent"
+      },
+      {
+       "purpose": "The agent stream reaches the app through CopilotKit; custom interfaces run in an isolated iframe",
+       "example": "The generated HTML tool runs without breaking the main page"
+      },
+      {
+       "purpose": "A standalone MCP server that combines skill sources, prompt templates and HTML documents",
+       "example": "Use the same capabilities in another MCP client"
+      }
+     ],
+     "scenario": "You built a travel-planning assistant and a user asks it to \"compare the cheapest flights from Istanbul to Rome\".",
+     "usage": "Instead of making the user read a long paragraph, the assistant can show an interactive comparison table and a route map inside the chat; the agent decides for each request whether plain text, a ready component or a custom interface helps most."
+    },
+    "de": {
+     "what": "Open-Source-Chat-Oberfläche, die Fragen statt mit Text mit Tabellen, Diagrammen, Karten und kleinen lauffähigen Tools beantwortet",
+     "when": "Wenn du eine Chat-App, die auf Fragen interaktive Antworten gibt, für deine eigene Arbeit anpassen willst",
+     "contents": [
+      {
+       "purpose": "Der Agent wählt bei jeder Anfrage zwischen einfachem Text, einer fertigen Komponente oder einer eigenen interaktiven Oberfläche",
+       "example": "Eine Tabelle anfordern, die zwei Optionen nebeneinander vergleicht"
+      },
+      {
+       "purpose": "Beispiele wie 3D-Erklärung, Vergleich als Diagramm, Tool-on-the-fly und Reise auf der Karte",
+       "example": "Einen Rechner mit Schieberegler zum Aufteilen einer Rechnung erstellen"
+      },
+      {
+       "purpose": "Installation mit Node.js, pnpm, Python und uv; Befehle make setup und make dev",
+       "example": "Mit make dev die App auf localhost:3000 öffnen"
+      },
+      {
+       "purpose": "OpenAI- und Jev-Schlüssel über den Chat-Header eingeben; die Schlüssel bleiben nur im Speicher des Browsers",
+       "example": "Die Demo mit deinem eigenen OpenAI-Schlüssel ausprobieren"
+      },
+      {
+       "purpose": "Next.js- und CopilotKit-Frontend, Python-Agent und optionaler MCP-Server",
+       "example": "Den Prompt des Agenten in apps/agent ändern"
+      },
+      {
+       "purpose": "Der Agent-Stream kommt per CopilotKit in die App; eigene Oberflächen laufen isoliert in einem iframe",
+       "example": "Das erzeugte HTML-Tool läuft, ohne die Hauptseite zu stören"
+      },
+      {
+       "purpose": "Eigenständiger MCP-Server, der Skill-Quellen, Prompt-Vorlagen und HTML-Dokumente zusammenführt",
+       "example": "Dieselben Fähigkeiten in einem anderen MCP-Client nutzen"
+      }
+     ],
+     "scenario": "Du hast einen Reiseplanungs-Assistenten gebaut, und jemand fragt: \"Vergleiche die günstigsten Flüge von Istanbul nach Rom.\"",
+     "usage": "Statt einen langen Textabsatz auszugeben, kann der Assistent im Chat eine interaktive Vergleichstabelle und eine Routenkarte zeigen; der Agent entscheidet bei jeder Anfrage selbst, ob Text, eine fertige Komponente oder eine eigene Oberfläche am meisten hilft."
+    },
+    "es": {
+     "what": "Interfaz de chat de código abierto que responde con tablas, gráficos, mapas y pequeñas herramientas funcionales en lugar de texto",
+     "when": "Cuando quieres adaptar a tu proyecto una aplicación de chat que da respuestas interactivas a las preguntas de los usuarios",
+     "contents": [
+      {
+       "purpose": "Para cada petición, el agente elige entre texto plano, un componente listo o una interfaz interactiva a medida",
+       "example": "Pedir una tabla que compare dos opciones lado a lado"
+      },
+      {
+       "purpose": "Ejemplos de explicación en 3D, conversión de una comparación en gráfico, creación de herramientas al momento y un recorrido por el mapa",
+       "example": "Crear una calculadora con deslizadores para dividir una cuenta"
+      },
+      {
+       "purpose": "Instalación con Node.js, pnpm, Python y uv; comandos make setup y make dev",
+       "example": "Abrir la aplicación en localhost:3000 con make dev"
+      },
+      {
+       "purpose": "Introducir las claves de OpenAI y Jev desde la cabecera del chat; las claves se guardan solo en la memoria del navegador",
+       "example": "Probar la demo con tu propia clave de OpenAI"
+      },
+      {
+       "purpose": "Frontend con Next.js y CopilotKit, agente en Python y servidor MCP opcional",
+       "example": "Cambiar el prompt del agente en apps/agent"
+      },
+      {
+       "purpose": "El flujo del agente llega a la aplicación con CopilotKit; las interfaces a medida se ejecutan en un iframe aislado",
+       "example": "Que la herramienta HTML generada funcione sin romper la página principal"
+      },
+      {
+       "purpose": "Servidor MCP independiente que reúne fuentes de skills, plantillas de prompt y documentos HTML",
+       "example": "Usar las mismas capacidades en otro cliente MCP"
+      }
+     ],
+     "scenario": "Has creado un asistente de planificación de viajes y un usuario le pide \"compara los vuelos más baratos de Estambul a Roma\".",
+     "usage": "En lugar de obligar al usuario a leer un párrafo largo, el asistente puede mostrar dentro del chat una tabla comparativa interactiva y un mapa de la ruta; el agente decide en cada petición si ayuda más texto, un componente listo o una interfaz a medida."
+    },
+    "fr": {
+     "what": "Interface de chat open source qui répond aux questions avec des tableaux, des graphiques, des cartes et de petits outils fonctionnels plutôt que du texte",
+     "when": "Quand tu veux adapter à ton projet une application de chat qui donne des réponses interactives aux questions des utilisateurs",
+     "contents": [
+      {
+       "purpose": "Pour chaque demande, l'agent choisit entre du texte simple, un composant prêt à l'emploi ou une interface interactive sur mesure",
+       "example": "Demander un tableau qui compare deux options côte à côte"
+      },
+      {
+       "purpose": "Exemples : explication en 3D, transformation d'une comparaison en graphique, création d'outil à la volée et visite sur une carte",
+       "example": "Créer une calculatrice avec curseurs pour partager une addition"
+      },
+      {
+       "purpose": "Installation avec Node.js, pnpm, Python et uv ; commandes make setup et make dev",
+       "example": "Ouvrir l'application sur localhost:3000 avec make dev"
+      },
+      {
+       "purpose": "Saisie des clés OpenAI et Jev depuis l'en-tête du chat ; les clés restent uniquement dans la mémoire du navigateur",
+       "example": "Essayer la démo avec ta propre clé OpenAI"
+      },
+      {
+       "purpose": "Front-end Next.js et CopilotKit, agent Python et serveur MCP facultatif",
+       "example": "Modifier le prompt de l'agent dans apps/agent"
+      },
+      {
+       "purpose": "Le flux de l'agent arrive dans l'application via CopilotKit ; les interfaces personnalisées s'exécutent dans un iframe isolé",
+       "example": "Faire fonctionner un outil HTML généré sans abîmer la page principale"
+      },
+      {
+       "purpose": "Serveur MCP autonome qui réunit des sources de skills, des modèles de prompts et des documents HTML",
+       "example": "Utiliser les mêmes capacités dans un autre client MCP"
+      }
+     ],
+     "scenario": "Tu as créé un assistant de planification de voyage et un utilisateur demande : « compare les vols les moins chers d'Istanbul à Rome ».",
+     "usage": "Au lieu d'imposer un long paragraphe, l'assistant peut afficher dans le chat un tableau comparatif interactif et une carte de l'itinéraire ; l'agent décide à chaque demande si du texte, un composant prêt à l'emploi ou une interface sur mesure sera le plus utile."
+    },
+    "ar": {
+     "what": "واجهة دردشة مفتوحة المصدر تجيب عن الأسئلة بجداول ورسوم بيانية وخرائط وأدوات صغيرة تعمل بدل النص",
+     "when": "عندما تريد تكييف تطبيق دردشة يقدم إجابات تفاعلية لأسئلة المستخدمين مع احتياجاتك",
+     "contents": [
+      {
+       "purpose": "يختار الوكيل لكل طلب بين نص عادي ومكونات جاهزة وواجهة تفاعلية مخصصة",
+       "example": "طلب جدول يقارن بين خيارين جنبًا إلى جنب"
+      },
+      {
+       "purpose": "أمثلة على شرح ثلاثي الأبعاد وتحويل مقارنة إلى رسم بياني وبناء أداة فورية وجولة على الخريطة",
+       "example": "إنشاء آلة حاسبة بمنزلق لتقسيم الحساب"
+      },
+      {
+       "purpose": "التثبيت بـ Node.js وpnpm وPython وuv مع الأمرين make setup وmake dev",
+       "example": "فتح التطبيق على localhost:3000 بالأمر make dev"
+      },
+      {
+       "purpose": "إدخال مفاتيح OpenAI وJev من رأس الدردشة؛ تُحفظ المفاتيح في ذاكرة المتصفح فقط",
+       "example": "تجربة العرض التوضيحي بمفتاح OpenAI الخاص بك"
+      },
+      {
+       "purpose": "واجهة أمامية بـ Next.js وCopilotKit ووكيل بلغة Python وخادم MCP اختياري",
+       "example": "تعديل أمر الوكيل داخل apps/agent"
+      },
+      {
+       "purpose": "يصل مسار الوكيل إلى التطبيق عبر CopilotKit، وتعمل الواجهات المخصصة داخل iframe معزول",
+       "example": "تشغيل أداة HTML المولّدة دون إفساد الصفحة الرئيسية"
+      },
+      {
+       "purpose": "خادم MCP مستقل يجمع مصادر المهارات وقوالب الأوامر ومستندات HTML",
+       "example": "استخدام القدرات نفسها في عميل MCP آخر"
+      }
+     ],
+     "scenario": "بنيت مساعدًا لتخطيط الرحلات وسأله مستخدم: \"قارن أرخص الرحلات من إسطنبول إلى روما\".",
+     "usage": "بدلًا من إجبار المستخدم على قراءة فقرة طويلة، يستطيع المساعد أن يعرض داخل الدردشة جدول مقارنة تفاعليًا وخريطة للمسار؛ ويقرر الوكيل في كل طلب هل الأنسب نص عادي أم مكوّن جاهز أم واجهة مخصصة."
+    }
+   }
+  },
+  {
+   "repo": "dembrandt/dembrandt",
+   "owner": "dembrandt",
+   "name": "dembrandt",
+   "url": "https://github.com/dembrandt/dembrandt",
+   "stars": 4112,
+   "gain": null,
+   "language": "TypeScript",
+   "topics": [
+    "brand-audits",
+    "claude-code",
+    "cli",
+    "css",
+    "design-engineering",
+    "design-md",
+    "design-ops",
+    "design-system",
+    "design-systems",
+    "design-to-code",
+    "design-tokens",
+    "developer-experience",
+    "dtcg",
+    "mcp",
+    "nodejs",
+    "open-source",
+    "playwright",
+    "reverse-engineering",
+    "tailwind-css",
+    "token-drift"
+   ],
+   "pushed_at": "2026-11-28T22:04:49Z",
+   "category": "apps",
+   "parts": [
+    "README › Install",
+    "README › What you get",
+    "README › Flags",
+    "README › Catch design drift in CI",
+    "README › AI Agent Integration (MCP)",
+    "README › Dembrandt App (Beta)",
+    "docs"
+   ],
+   "i18n": {
+    "tr": {
+     "what": "Bir web sitesinin logo, renk, yazı tipi, boşluk ve kenarlık gibi tasarım değerlerini tek komutla çıkaran araç",
+     "when": "Bir sitenin tasarım sistemini incelemek ya da kendi sitende tasarımın habersizce değişip değişmediğini yakalamak istediğinde",
+     "contents": [
+      {
+       "purpose": "npm ile kurulum ve ilk çalıştırma; Node.js 20+ ister",
+       "example": "npx dembrandt dembrandt.com"
+      },
+      {
+       "purpose": "Renkler, yazı tipleri, boşluk, kenarlık, gölge, hareket, bileşenler ve kırılma noktaları",
+       "example": "Bir sitenin kullandığı yazı tiplerini ve boyutlarını görmek"
+      },
+      {
+       "purpose": "Sonucu W3C tasarım token'ı, Tailwind, shadcn/ui teması, DESIGN.md, HTML rapor ya da PDF olarak dışa aktarma",
+       "example": "dembrandt site.com --tailwind ile Tailwind teması almak"
+      },
+      {
+       "purpose": "GitHub Actions'ta önizleme sürümünü kayıtlı bir temel sürümle karşılaştırıp değişen token'larda işi durdurur",
+       "example": "Yeni dağıtımda düğme renginin değiştiğini PR'da görmek"
+      },
+      {
+       "purpose": "Claude Code, Cursor gibi MCP destekli araçlardan doğrudan çağrılabilen sunucu",
+       "example": "Ajana \"şu sitenin renk paletini çıkar\" demek"
+      },
+      {
+       "purpose": "Çıkarımları saklayıp anlık görüntüleri karşılaştıran ve farkları görsel gösteren web uygulaması",
+       "example": "İki farklı tarihteki renk değerlerini yan yana görmek"
+      },
+      {
+       "purpose": "Bayrakların ayrıntılı başvurusu, CI kurulumu ve hazır tarifler",
+       "example": "docs/usage.md'de bir bayrağın ne yaptığına bakmak"
+      }
+     ],
+     "scenario": "Beğendiğin bir sitenin renk kodlarını, yazı boyutlarını ve boşluk oranlarını tek tek incelemek istemiyorsun.",
+     "usage": "Terminalde `npx dembrandt https://ornek-site.com` komutunu çalıştırırsın; araç sitenin tasarım token'larını (renk, yazı, boşluk, kenarlık…) çıkarır. Çıktıyı yapay zekâya verip \"Sitemi bu ölçülere göre yeniden stillendir\" dersin."
+    },
+    "en": {
+     "what": "A tool that extracts a website's design values, such as logo, colors, fonts, spacing and borders, with a single command",
+     "when": "You want to study a site's design system, or catch unnoticed design changes on your own site",
+     "contents": [
+      {
+       "purpose": "Install with npm and run it for the first time; needs Node.js 20+",
+       "example": "npx dembrandt dembrandt.com"
+      },
+      {
+       "purpose": "Colors, fonts, spacing, borders, shadows, motion, components and breakpoints",
+       "example": "See which fonts and sizes a site uses"
+      },
+      {
+       "purpose": "Export the result as W3C design tokens, Tailwind, a shadcn/ui theme, DESIGN.md, an HTML report or a PDF",
+       "example": "Get a Tailwind theme with dembrandt site.com --tailwind"
+      },
+      {
+       "purpose": "In GitHub Actions, compares a preview build with a saved baseline and fails the job when tokens change",
+       "example": "Spot in a PR that the button color changed in a new deployment"
+      },
+      {
+       "purpose": "A server that MCP-capable tools like Claude Code and Cursor can call directly",
+       "example": "Tell the agent \"extract the color palette of this site\""
+      },
+      {
+       "purpose": "A web app that stores extractions, compares snapshots and shows the differences visually",
+       "example": "See color values from two different dates side by side"
+      },
+      {
+       "purpose": "Detailed flag reference, CI setup and ready-made recipes",
+       "example": "Look up what a flag does in docs/usage.md"
+      }
+     ],
+     "scenario": "You like a website and don't want to dig out its color codes, font sizes and spacing values one by one.",
+     "usage": "Run `npx dembrandt https://example-site.com` in a terminal and the tool extracts the site's design tokens (colors, type, spacing, borders...). Hand the output to an AI and say \"restyle my site to these values\"."
+    },
+    "de": {
+     "what": "Tool, das Designwerte einer Website wie Logo, Farben, Schriften, Abstände und Rahmen mit einem einzigen Befehl ausliest",
+     "when": "Wenn du das Designsystem einer Website untersuchen oder bei deiner eigenen Seite bemerken willst, ob sich das Design unbemerkt geändert hat",
+     "contents": [
+      {
+       "purpose": "Installation über npm und erster Start; erfordert Node.js 20+",
+       "example": "npx dembrandt dembrandt.com"
+      },
+      {
+       "purpose": "Farben, Schriften, Abstände, Rahmen, Schatten, Bewegung, Komponenten und Breakpoints",
+       "example": "Sehen, welche Schriften und Größen eine Website verwendet"
+      },
+      {
+       "purpose": "Das Ergebnis als W3C-Design-Token, Tailwind, shadcn/ui-Theme, DESIGN.md, HTML-Bericht oder PDF exportieren",
+       "example": "Mit dembrandt site.com --tailwind ein Tailwind-Theme erzeugen"
+      },
+      {
+       "purpose": "Vergleicht in GitHub Actions die Vorschauversion mit einer gespeicherten Basisversion und bricht den Job ab, wenn sich Tokens ändern",
+       "example": "Im PR sehen, dass sich die Button-Farbe beim neuen Deployment geändert hat"
+      },
+      {
+       "purpose": "Server, den MCP-fähige Tools wie Claude Code und Cursor direkt aufrufen können",
+       "example": "Dem Agenten sagen: \"Lies die Farbpalette dieser Website aus\""
+      },
+      {
+       "purpose": "Web-App, die Auslesungen speichert, Snapshots vergleicht und Unterschiede visuell zeigt",
+       "example": "Farbwerte von zwei verschiedenen Zeitpunkten nebeneinander ansehen"
+      },
+      {
+       "purpose": "Ausführliche Referenz der Flags, CI-Einrichtung und fertige Rezepte",
+       "example": "In docs/usage.md nachschlagen, was ein Flag macht"
+      }
+     ],
+     "scenario": "Dir gefällt eine Website, und du willst ihre Farbcodes, Schriftgrößen und Abstände nicht einzeln heraussuchen.",
+     "usage": "Führe im Terminal `npx dembrandt https://beispiel-seite.com` aus; das Tool liest die Design-Tokens der Seite aus (Farben, Schrift, Abstände, Rahmen …). Gib die Ausgabe an eine KI: \"Gestalte meine Seite nach diesen Werten neu.\""
+    },
+    "es": {
+     "what": "Herramienta que extrae con un solo comando los valores de diseño de un sitio web, como logo, colores, tipografías, espaciado y bordes",
+     "when": "Cuando quieres estudiar el sistema de diseño de un sitio, o detectar si el diseño de tu propio sitio cambió sin que lo notaras",
+     "contents": [
+      {
+       "purpose": "Instalación con npm y primera ejecución; requiere Node.js 20 o superior",
+       "example": "npx dembrandt dembrandt.com"
+      },
+      {
+       "purpose": "Colores, tipografías, espaciado, bordes, sombras, movimiento, componentes y puntos de quiebre",
+       "example": "Ver las tipografías y los tamaños que usa un sitio"
+      },
+      {
+       "purpose": "Exportar el resultado como tokens de diseño W3C, Tailwind, tema de shadcn/ui, DESIGN.md, informe HTML o PDF",
+       "example": "Obtener un tema de Tailwind con dembrandt site.com --tailwind"
+      },
+      {
+       "purpose": "En GitHub Actions compara la versión de vista previa con una base guardada y detiene el trabajo si cambian los tokens",
+       "example": "Ver en el PR que el color del botón cambió en un nuevo despliegue"
+      },
+      {
+       "purpose": "Servidor que se puede llamar directamente desde herramientas con soporte MCP, como Claude Code y Cursor",
+       "example": "Decirle al agente \"saca la paleta de colores de este sitio\""
+      },
+      {
+       "purpose": "Aplicación web que guarda las extracciones, compara instantáneas y muestra las diferencias de forma visual",
+       "example": "Ver lado a lado los valores de color de dos fechas distintas"
+      },
+      {
+       "purpose": "Referencia detallada de las opciones, configuración de CI y recetas listas",
+       "example": "Consultar en docs/usage.md qué hace una opción"
+      }
+     ],
+     "scenario": "Te gusta un sitio web y no quieres revisar uno por uno sus códigos de color, tamaños de letra y espaciados.",
+     "usage": "Ejecuta `npx dembrandt https://sitio-ejemplo.com` en la terminal y la herramienta extrae los tokens de diseño del sitio (colores, tipografía, espaciado, bordes…). Pásale el resultado a una IA y dile \"da nuevo estilo a mi sitio con estos valores\"."
+    },
+    "fr": {
+     "what": "Outil qui extrait en une seule commande les valeurs de design d'un site web : logo, couleurs, polices, espacements et bordures",
+     "when": "Quand tu veux étudier le système de design d'un site, ou repérer si le design de ton propre site a changé sans que tu le saches",
+     "contents": [
+      {
+       "purpose": "Installation via npm et premier lancement ; nécessite Node.js 20+",
+       "example": "npx dembrandt dembrandt.com"
+      },
+      {
+       "purpose": "Couleurs, polices, espacements, bordures, ombres, animations, composants et points de rupture",
+       "example": "Voir les polices et les tailles utilisées par un site"
+      },
+      {
+       "purpose": "Export du résultat en tokens de design W3C, Tailwind, thème shadcn/ui, DESIGN.md, rapport HTML ou PDF",
+       "example": "Obtenir un thème Tailwind avec dembrandt site.com --tailwind"
+      },
+      {
+       "purpose": "Dans GitHub Actions, compare la version de prévisualisation à une version de référence enregistrée et bloque le job si des tokens ont changé",
+       "example": "Voir dans la PR que la couleur d'un bouton a changé après un nouveau déploiement"
+      },
+      {
+       "purpose": "Serveur appelable directement depuis les outils compatibles MCP comme Claude Code ou Cursor",
+       "example": "Dire à l'agent « extrais la palette de couleurs de ce site »"
+      },
+      {
+       "purpose": "Application web qui conserve les extractions, compare les instantanés et montre les différences visuellement",
+       "example": "Voir côte à côte les valeurs de couleur à deux dates différentes"
+      },
+      {
+       "purpose": "Référence détaillée des options, configuration de la CI et recettes toutes prêtes",
+       "example": "Consulter dans docs/usage.md ce que fait une option"
+      }
+     ],
+     "scenario": "Un site te plaît et tu ne veux pas relever un par un ses codes couleur, ses tailles de police et ses espacements.",
+     "usage": "Lance `npx dembrandt https://site-exemple.com` dans un terminal : l'outil extrait les design tokens du site (couleurs, typographie, espacements, bordures…). Donne le résultat à une IA : « restyle mon site avec ces valeurs »."
+    },
+    "ar": {
+     "what": "أداة تستخرج قيم التصميم من أي موقع، مثل الشعار والألوان والخطوط والمسافات والحدود، بأمر واحد",
+     "when": "عندما تريد دراسة نظام التصميم لموقع ما، أو اكتشاف تغيّر تصميم موقعك دون علمك",
+     "contents": [
+      {
+       "purpose": "التثبيت عبر npm وأول تشغيل؛ تتطلب Node.js 20 أو أحدث",
+       "example": "npx dembrandt dembrandt.com"
+      },
+      {
+       "purpose": "الألوان والخطوط والمسافات والحدود والظلال والحركة والمكونات ونقاط الانكسار",
+       "example": "معرفة الخطوط وأحجامها المستخدمة في موقع ما"
+      },
+      {
+       "purpose": "تصدير النتيجة بصيغة رموز تصميم W3C أو Tailwind أو سمة shadcn/ui أو DESIGN.md أو تقرير HTML أو PDF",
+       "example": "الحصول على سمة Tailwind عبر dembrandt site.com --tailwind"
+      },
+      {
+       "purpose": "في GitHub Actions يقارن إصدار المعاينة بإصدار أساسي محفوظ ويوقف المهمة عند تغيّر الرموز",
+       "example": "رؤية تغيّر لون الزر في طلب الدمج بعد نشر جديد"
+      },
+      {
+       "purpose": "خادم يمكن استدعاؤه مباشرة من أدوات تدعم MCP مثل Claude Code وCursor",
+       "example": "أن تطلب من الوكيل: «استخرج لوحة ألوان هذا الموقع»"
+      },
+      {
+       "purpose": "تطبيق ويب يحفظ النتائج ويقارن اللقطات ويعرض الفروق بصريًا",
+       "example": "عرض قيم الألوان في تاريخين مختلفين جنبًا إلى جنب"
+      },
+      {
+       "purpose": "مرجع مفصل للخيارات وإعداد CI ووصفات جاهزة",
+       "example": "معرفة وظيفة خيار ما في docs/usage.md"
+      }
+     ],
+     "scenario": "أعجبك موقع ما ولا تريد فحص أكواد ألوانه وأحجام خطوطه ومسافاته واحدًا واحدًا.",
+     "usage": "شغّل `npx dembrandt https://example-site.com` في الطرفية فتستخرج الأداة رموز التصميم للموقع (الألوان والخطوط والمسافات والحدود…). ثم أعطِ الناتج لذكاء اصطناعي وقل \"أعد تنسيق موقعي وفق هذه القيم\"."
+    }
+   }
+  },
+  {
+   "repo": "bergside/typeui",
+   "owner": "bergside",
+   "name": "typeui",
+   "url": "https://github.com/bergside/typeui",
+   "stars": 2290,
+   "gain": null,
+   "language": "TypeScript",
+   "topics": [
+    "agent-skills",
+    "ai",
+    "ai-tools",
+    "claude-design",
+    "cli",
+    "codex",
+    "design",
+    "design-md",
+    "design-system",
+    "design-tools",
+    "gemini",
+    "gemini-cli-extension",
+    "google-stitch",
+    "skills",
+    "terminal",
+    "ui"
+   ],
+   "pushed_at": "2026-10-22T22:20:37Z",
+   "category": "skills",
+   "parts": [
+    "README › Getting started",
+    "README › Design skills",
+    "skills/fundamentals",
+    "prompts",
+    "plugins",
+    "README › CLI commands"
+   ],
+   "i18n": {
+    "tr": {
+     "what": "Yapay zekâ kodlama araçlarına tasarım skill'leri, arayüz istemleri ve MCP sunucusuyla daha iyi arayüz ürettiren kaynaklar",
+     "when": "Claude, Codex ya da Cursor gibi bir araçla web sitesi yaparken arayüzün sıradan görünmesini istemediğinde",
+     "contents": [
+      {
+       "purpose": "Codex, Claude, Cursor, VS Code, Windsurf gibi araçları TypeUI MCP sunucusuna bağlama rehberleri",
+       "example": "Claude'a TypeUI MCP'yi ekleyip sade dille arayüz istemek"
+      },
+      {
+       "purpose": "Bento, Brutalism, Glassmorphism, Editorial gibi tarzlarda DESIGN.md ve SKILL.md biçiminde tasarım skill'leri",
+       "example": "Bir panoya Dashboard tarzını uygulatmak"
+      },
+      {
+       "purpose": "Görsel hiyerarşi, etkileşim kuralları, yazı tipi temelleri ve WCAG erişilebilirlik ilkelerini anlatan genel skill",
+       "example": "Belirli bir tasarım tarzı yokken doğru buton boyutuna karar vermek"
+      },
+      {
+       "purpose": "Arayüz tasarımı için hazır istem metinleri",
+       "example": "Ajana bir giriş sayfası tasarlatırken hazır bir istemle başlamak"
+      },
+      {
+       "purpose": "Grok, Hermes ve OpenClaw gibi ajanlar için hazır TypeUI eklentileri",
+       "example": "Hermes Agent'a TypeUI eklentisini kurmak"
+      },
+      {
+       "purpose": "Komut satırı araçları: generate, update, randomize, list, pull",
+       "example": "Projendeki tasarım skill'lerini komutla listelemek"
+      }
+     ],
+     "scenario": "Cursor ya da Claude Desktop üzerinden sıfırdan bir e-ticaret yönetim paneli geliştiriyorsun ve tüm sayfaların birbiriyle tutarlı görünmesini istiyorsun.",
+     "usage": "MCP sunucusunu bağlayıp \"Mavi tonlarında kurumsal bir tasarım sistemi oluştur ve ürün listeleme sayfasını buna göre kur\" dersin. Butonlardan tablolara kadar tüm öğeler tek bir merkezi sistem kuralına bağlı kalır."
+    },
+    "en": {
+     "what": "Resources that help AI coding tools produce better interfaces, with design skills, UI prompts and an MCP server",
+     "when": "You are building a website with a tool like Claude, Codex or Cursor and don't want the interface to look generic",
+     "contents": [
+      {
+       "purpose": "Guides for connecting tools like Codex, Claude, Cursor, VS Code and Windsurf to the TypeUI MCP server",
+       "example": "Add the TypeUI MCP to Claude and ask for an interface in plain language"
+      },
+      {
+       "purpose": "Design skills in DESIGN.md and SKILL.md format for styles like Bento, Brutalism, Glassmorphism and Editorial",
+       "example": "Apply the Dashboard style to a dashboard"
+      },
+      {
+       "purpose": "A general skill covering visual hierarchy, interaction rules, typography basics and WCAG accessibility principles",
+       "example": "Decide on the right button size when you have no specific style"
+      },
+      {
+       "purpose": "Ready-made prompt texts for interface design",
+       "example": "Start from a ready prompt when asking an agent to design a login page"
+      },
+      {
+       "purpose": "Ready-made TypeUI plugins for agents such as Grok, Hermes and OpenClaw",
+       "example": "Install the TypeUI plugin on Hermes Agent"
+      },
+      {
+       "purpose": "Command-line tools: generate, update, randomize, list, pull",
+       "example": "List the design skills in your project with a command"
+      }
+     ],
+     "scenario": "You are building an e-commerce admin panel from scratch in Cursor or Claude Desktop and want every page to look consistent.",
+     "usage": "Connect the MCP server and say \"create a corporate design system in blue tones and build the product listing page with it\". Everything from buttons to tables follows one central set of rules."
+    },
+    "de": {
+     "what": "Ressourcen, mit denen KI-Coding-Tools dank Design-Skills, UI-Prompts und MCP-Server bessere Oberflächen erzeugen",
+     "when": "Wenn du mit Claude, Codex oder Cursor eine Website baust und die Oberfläche nicht langweilig aussehen soll",
+     "contents": [
+      {
+       "purpose": "Anleitungen, wie du Tools wie Codex, Claude, Cursor, VS Code und Windsurf mit dem TypeUI-MCP-Server verbindest",
+       "example": "TypeUI-MCP zu Claude hinzufügen und eine Oberfläche in einfachen Worten anfordern"
+      },
+      {
+       "purpose": "Design-Skills als DESIGN.md und SKILL.md in Stilen wie Bento, Brutalism, Glassmorphism und Editorial",
+       "example": "Den Dashboard-Stil auf ein Dashboard anwenden lassen"
+      },
+      {
+       "purpose": "Allgemeiner Skill zu visueller Hierarchie, Interaktionsregeln, Schriftgrundlagen und WCAG-Barrierefreiheit",
+       "example": "Die passende Button-Größe wählen, wenn kein bestimmter Designstil vorgegeben ist"
+      },
+      {
+       "purpose": "Fertige Prompt-Texte für das Oberflächendesign",
+       "example": "Mit einem fertigen Prompt starten, wenn der Agent eine Login-Seite gestalten soll"
+      },
+      {
+       "purpose": "Fertige TypeUI-Erweiterungen für Agenten wie Grok, Hermes und OpenClaw",
+       "example": "Die TypeUI-Erweiterung für Hermes Agent installieren"
+      },
+      {
+       "purpose": "Kommandozeilen-Tools: generate, update, randomize, list, pull",
+       "example": "Die Design-Skills deines Projekts per Befehl auflisten"
+      }
+     ],
+     "scenario": "Du baust in Cursor oder Claude Desktop ein E-Commerce-Verwaltungspanel von Grund auf und möchtest, dass alle Seiten einheitlich aussehen.",
+     "usage": "Du verbindest den MCP-Server und sagst: \"Erstelle ein Corporate-Designsystem in Blautönen und baue die Produktlistenseite damit.\" Von Buttons bis Tabellen folgt alles einem zentralen Regelwerk."
+    },
+    "es": {
+     "what": "Recursos con skills de diseño, prompts de interfaz y un servidor MCP para que las herramientas de programación con IA generen mejores interfaces",
+     "when": "Cuando creas un sitio web con una herramienta como Claude, Codex o Cursor y no quieres que la interfaz se vea del montón",
+     "contents": [
+      {
+       "purpose": "Guías para conectar herramientas como Codex, Claude, Cursor, VS Code y Windsurf al servidor MCP de TypeUI",
+       "example": "Añadir TypeUI MCP a Claude y pedir una interfaz con lenguaje sencillo"
+      },
+      {
+       "purpose": "Skills de diseño en formato DESIGN.md y SKILL.md con estilos como Bento, Brutalism, Glassmorphism y Editorial",
+       "example": "Aplicar el estilo Dashboard a un panel"
+      },
+      {
+       "purpose": "Skill general sobre jerarquía visual, reglas de interacción, fundamentos tipográficos y principios de accesibilidad WCAG",
+       "example": "Decidir el tamaño correcto de un botón cuando no hay un estilo de diseño concreto"
+      },
+      {
+       "purpose": "Textos de prompt listos para diseñar interfaces",
+       "example": "Empezar con un prompt listo al pedirle al agente una página de inicio de sesión"
+      },
+      {
+       "purpose": "Complementos de TypeUI listos para agentes como Grok, Hermes y OpenClaw",
+       "example": "Instalar el complemento de TypeUI en Hermes Agent"
+      },
+      {
+       "purpose": "Herramientas de línea de comandos: generate, update, randomize, list, pull",
+       "example": "Listar con un comando las skills de diseño de tu proyecto"
+      }
+     ],
+     "scenario": "Estás creando desde cero un panel de administración de e-commerce en Cursor o Claude Desktop y quieres que todas las páginas se vean coherentes.",
+     "usage": "Conectas el servidor MCP y dices \"crea un sistema de diseño corporativo en tonos azules y monta con él la página de listado de productos\". Desde los botones hasta las tablas, todo sigue un único conjunto central de reglas."
+    },
+    "fr": {
+     "what": "Ressources qui aident les outils de code IA à produire de meilleures interfaces, avec des skills de design, des prompts d'interface et un serveur MCP",
+     "when": "Quand tu crées un site avec un outil comme Claude, Codex ou Cursor et que tu ne veux pas d'une interface banale",
+     "contents": [
+      {
+       "purpose": "Guides pour connecter des outils comme Codex, Claude, Cursor, VS Code ou Windsurf au serveur MCP de TypeUI",
+       "example": "Ajouter le MCP TypeUI à Claude et demander une interface en langage simple"
+      },
+      {
+       "purpose": "Skills de design aux formats DESIGN.md et SKILL.md, dans des styles comme Bento, Brutalism, Glassmorphism ou Editorial",
+       "example": "Appliquer le style Dashboard à un tableau de bord"
+      },
+      {
+       "purpose": "Skill général sur la hiérarchie visuelle, les règles d'interaction, les bases typographiques et les principes d'accessibilité WCAG",
+       "example": "Choisir la bonne taille de bouton quand aucun style précis n'est imposé"
+      },
+      {
+       "purpose": "Textes de prompts prêts à l'emploi pour concevoir des interfaces",
+       "example": "Partir d'un prompt tout prêt pour faire concevoir une page de connexion à l'agent"
+      },
+      {
+       "purpose": "Extensions TypeUI toutes prêtes pour des agents comme Grok, Hermes et OpenClaw",
+       "example": "Installer l'extension TypeUI dans Hermes Agent"
+      },
+      {
+       "purpose": "Outils en ligne de commande : generate, update, randomize, list, pull",
+       "example": "Lister en une commande les skills de design de ton projet"
+      }
+     ],
+     "scenario": "Tu construis de zéro un tableau de bord e-commerce dans Cursor ou Claude Desktop et tu veux que toutes les pages restent cohérentes.",
+     "usage": "Tu connectes le serveur MCP et demandes « crée un design system d'entreprise dans les tons bleus et construis la page de liste de produits avec ». Des boutons aux tableaux, tout suit un seul jeu de règles central."
+    },
+    "ar": {
+     "what": "موارد تجعل أدوات البرمجة بالذكاء الاصطناعي تنتج واجهات أفضل عبر مهارات تصميم وأوامر واجهات وخادم MCP",
+     "when": "عندما تبني موقعًا بأداة مثل Claude أو Codex أو Cursor ولا تريد أن تبدو الواجهة عادية",
+     "contents": [
+      {
+       "purpose": "أدلة ربط أدوات مثل Codex وClaude وCursor وVS Code وWindsurf بخادم TypeUI MCP",
+       "example": "إضافة TypeUI MCP إلى Claude وطلب واجهة بلغة بسيطة"
+      },
+      {
+       "purpose": "مهارات تصميم بصيغة DESIGN.md وSKILL.md لأنماط مثل Bento وBrutalism وGlassmorphism وEditorial",
+       "example": "تطبيق نمط Dashboard على لوحة معلومات"
+      },
+      {
+       "purpose": "مهارة عامة تشرح التسلسل البصري وقواعد التفاعل وأساسيات الخطوط ومبادئ إمكانية الوصول WCAG",
+       "example": "تحديد الحجم المناسب للزر عندما لا يوجد نمط تصميم محدد"
+      },
+      {
+       "purpose": "نصوص أوامر جاهزة لتصميم الواجهات",
+       "example": "البدء بأمر جاهز عند تكليف الوكيل بتصميم صفحة تسجيل دخول"
+      },
+      {
+       "purpose": "إضافات TypeUI جاهزة لوكلاء مثل Grok وHermes وOpenClaw",
+       "example": "تثبيت إضافة TypeUI في Hermes Agent"
+      },
+      {
+       "purpose": "أدوات سطر الأوامر: generate وupdate وrandomize وlist وpull",
+       "example": "عرض مهارات التصميم في مشروعك بأمر واحد"
+      }
+     ],
+     "scenario": "تبني لوحة إدارة لمتجر إلكتروني من الصفر في Cursor أو Claude Desktop وتريد أن تبدو كل الصفحات متناسقة.",
+     "usage": "تربط خادم MCP ثم تقول \"أنشئ نظام تصميم مؤسسيًا بدرجات الأزرق وابنِ صفحة قائمة المنتجات وفقه\". وتلتزم كل العناصر، من الأزرار إلى الجداول، بمجموعة قواعد مركزية واحدة."
+    }
+   }
+  },
+  {
+   "repo": "preetsuthar17/hextaui",
+   "owner": "preetsuthar17",
+   "name": "hextaui",
+   "url": "https://github.com/preetsuthar17/hextaui",
+   "stars": 172,
+   "gain": null,
+   "language": "TypeScript",
+   "topics": [
+    "ai-ui",
+    "base-ui",
+    "component-library",
+    "components",
+    "nextjs",
+    "react",
+    "react-components",
+    "registry",
+    "shadcn",
+    "shadcn-ui",
+    "tailwindcss",
+    "typescript",
+    "ui-components"
+   ],
+   "pushed_at": "2026-11-26T05:03:23Z",
+   "category": "apps",
+   "parts": [
+    "README › Adding components",
+    "README › Using components",
+    "components / hooks",
+    "README › Using HextaUI with AI agents",
+    "skills/hextaui",
+    "README › Markdown for AI agents",
+    "README › Research"
+   ],
+   "i18n": {
+    "tr": {
+     "what": "shadcn/ui üzerine kurulu, yükleme, hata ve boş durumları düşünülmüş hazır React bileşenleri ve yapay zekâ blokları",
+     "when": "React uygulamana erişilebilir diyalog, tablo, bildirim gibi bileşenleri hızlıca eklemek ya da ajanına bunları kullandırmak istediğinde",
+     "contents": [
+      {
+       "purpose": "Bileşenleri shadcn komutuyla projeye ekleme",
+       "example": "npx shadcn@latest add button"
+      },
+      {
+       "purpose": "Eklenen bileşeni projede içe aktarıp kullanma",
+       "example": "Button bileşenini bir forma koymak"
+      },
+      {
+       "purpose": "Hazır arayüz bileşenleri ve React kancaları",
+       "example": "Bir veri tablosunu hazır bileşenle kurmak"
+      },
+      {
+       "purpose": "Claude Code eklentisi, skill ve barındırılan MCP sunucusu ile ajanlara bileşenleri kullandırma",
+       "example": "npx skills add preetsuthar17/hextaui"
+      },
+      {
+       "purpose": "Ajanların HextaUI bileşenleriyle React arayüzü kurmasını sağlayan skill",
+       "example": "Ajana bir ayar sayfasını HextaUI ile yaptırmak"
+      },
+      {
+       "purpose": "Sitenin her sayfasının ajanlar için Markdown sürümü ve llms.txt dosyaları",
+       "example": "Bir bileşenin belgesini /docs/button.md olarak okumak"
+      },
+      {
+       "purpose": "shadcn/ui bileşen boyutları ve bileşen kullanımı üzerine istatistikler",
+       "example": "Hangi bileşenin daha sık kullanıldığına bakmak"
+      }
+     ],
+     "scenario": "Projende `shadcn/ui` kullanıyorsun ve yapay zekânın düşünürken göstereceği animasyonlara, kaynak kartlarına ya da hata ekranlarına ihtiyacın var.",
+     "usage": "HextaUI koleksiyonundan ilgili bloğu `npx shadcn@latest add` ile projene eklersin. shadcn/ui tabanlı olduğu için tasarım sistemine uyar; yükleme, hata ve boş durumları da hazır gelir. Claude Code eklentisi ve MCP sunucusu da var."
+    },
+    "en": {
+     "what": "Ready-made React components and AI blocks built on shadcn/ui, with loading, error and empty states already handled",
+     "when": "You want to quickly add accessible components like dialogs, tables and notifications to your React app, or have your agent use them",
+     "contents": [
+      {
+       "purpose": "Add components to your project with the shadcn command",
+       "example": "npx shadcn@latest add button"
+      },
+      {
+       "purpose": "Import an added component in your project and use it",
+       "example": "Put the Button component in a form"
+      },
+      {
+       "purpose": "Ready-made UI components and React hooks",
+       "example": "Build a data table with a ready component"
+      },
+      {
+       "purpose": "A Claude Code plugin, a skill and a hosted MCP server let agents use the components",
+       "example": "npx skills add preetsuthar17/hextaui"
+      },
+      {
+       "purpose": "A skill that lets agents build React interfaces with HextaUI components",
+       "example": "Have an agent build a settings page with HextaUI"
+      },
+      {
+       "purpose": "A Markdown version of every page on the site for agents, plus llms.txt files",
+       "example": "Read a component's docs as /docs/button.md"
+      },
+      {
+       "purpose": "Statistics on shadcn/ui component sizes and component usage",
+       "example": "See which component is used most often"
+      }
+     ],
+     "scenario": "Your project uses `shadcn/ui` and you need things like a \"thinking\" animation, source cards or error screens for an AI feature.",
+     "usage": "Add the block you need from the HextaUI collection with `npx shadcn@latest add`. It is built on shadcn/ui so it fits your design system, and loading, error and empty states are already handled. A Claude Code plugin and an MCP server are available too."
+    },
+    "de": {
+     "what": "Fertige React-Komponenten und KI-Blöcke auf Basis von shadcn/ui, bei denen Lade-, Fehler- und Leerzustände durchdacht sind",
+     "when": "Wenn du in deine React-App schnell barrierefreie Komponenten wie Dialoge, Tabellen und Benachrichtigungen einbauen oder dein Agent sie verwenden soll",
+     "contents": [
+      {
+       "purpose": "Komponenten per shadcn-Befehl zum Projekt hinzufügen",
+       "example": "npx shadcn@latest add button"
+      },
+      {
+       "purpose": "Die hinzugefügte Komponente im Projekt importieren und verwenden",
+       "example": "Die Button-Komponente in ein Formular einsetzen"
+      },
+      {
+       "purpose": "Fertige UI-Komponenten und React-Hooks",
+       "example": "Eine Datentabelle mit einer fertigen Komponente aufbauen"
+      },
+      {
+       "purpose": "Claude-Code-Plugin, Skill und gehosteter MCP-Server, mit denen Agenten die Komponenten nutzen",
+       "example": "npx skills add preetsuthar17/hextaui"
+      },
+      {
+       "purpose": "Skill, mit dem Agenten eine React-Oberfläche aus HextaUI-Komponenten bauen",
+       "example": "Den Agenten eine Einstellungsseite mit HextaUI erstellen lassen"
+      },
+      {
+       "purpose": "Markdown-Version jeder Seite der Website für Agenten sowie llms.txt-Dateien",
+       "example": "Die Doku einer Komponente als /docs/button.md lesen"
+      },
+      {
+       "purpose": "Statistiken zu den Größen der shadcn/ui-Komponenten und zur Komponentennutzung",
+       "example": "Nachsehen, welche Komponente häufiger verwendet wird"
+      }
+     ],
+     "scenario": "Dein Projekt nutzt `shadcn/ui`, und du brauchst für ein KI-Feature etwa eine \"Denkt nach\"-Animation, Quellenkarten oder Fehlerbildschirme.",
+     "usage": "Du fügst den passenden Block aus der HextaUI-Sammlung mit `npx shadcn@latest add` in dein Projekt ein. Da er auf shadcn/ui basiert, passt er zu deinem Designsystem; Lade-, Fehler- und Leerzustände sind schon abgedeckt. Es gibt auch ein Claude-Code-Plugin und einen MCP-Server."
+    },
+    "es": {
+     "what": "Componentes de React y bloques de IA listos, basados en shadcn/ui, que contemplan los estados de carga, error y vacío",
+     "when": "Cuando quieres añadir rápido a tu aplicación React componentes accesibles como diálogos, tablas y notificaciones, o hacer que tu agente los use",
+     "contents": [
+      {
+       "purpose": "Añadir los componentes al proyecto con el comando de shadcn",
+       "example": "npx shadcn@latest add button"
+      },
+      {
+       "purpose": "Importar y usar en el proyecto el componente añadido",
+       "example": "Poner el componente Button en un formulario"
+      },
+      {
+       "purpose": "Componentes de interfaz listos y hooks de React",
+       "example": "Montar una tabla de datos con un componente listo"
+      },
+      {
+       "purpose": "Complemento de Claude Code, skill y servidor MCP alojado para que los agentes usen los componentes",
+       "example": "npx skills add preetsuthar17/hextaui"
+      },
+      {
+       "purpose": "Skill que permite a los agentes construir interfaces React con los componentes de HextaUI",
+       "example": "Pedirle al agente que haga una página de ajustes con HextaUI"
+      },
+      {
+       "purpose": "Versión en Markdown de cada página del sitio para agentes y archivos llms.txt",
+       "example": "Leer la documentación de un componente como /docs/button.md"
+      },
+      {
+       "purpose": "Estadísticas sobre los tamaños de los componentes de shadcn/ui y su uso",
+       "example": "Ver qué componente se usa con más frecuencia"
+      }
+     ],
+     "scenario": "Tu proyecto usa `shadcn/ui` y necesitas, para una función de IA, cosas como una animación de \"pensando\", tarjetas de fuentes o pantallas de error.",
+     "usage": "Añades a tu proyecto el bloque que necesites de la colección HextaUI con `npx shadcn@latest add`. Como se basa en shadcn/ui, encaja con tu sistema de diseño, y los estados de carga, error y vacío ya están resueltos. También hay un plugin para Claude Code y un servidor MCP."
+    },
+    "fr": {
+     "what": "Composants React prêts à l'emploi et blocs d'IA, bâtis sur shadcn/ui, qui gèrent les états de chargement, d'erreur et de vide",
+     "when": "Quand tu veux ajouter vite à ton application React des composants accessibles comme des dialogues, des tableaux ou des notifications, ou les faire utiliser par ton agent",
+     "contents": [
+      {
+       "purpose": "Ajout des composants au projet avec la commande shadcn",
+       "example": "npx shadcn@latest add button"
+      },
+      {
+       "purpose": "Importer et utiliser dans le projet le composant ajouté",
+       "example": "Mettre le composant Button dans un formulaire"
+      },
+      {
+       "purpose": "Composants d'interface prêts à l'emploi et hooks React",
+       "example": "Construire un tableau de données avec un composant tout prêt"
+      },
+      {
+       "purpose": "Extension Claude Code, skill et serveur MCP hébergé pour faire utiliser les composants par les agents",
+       "example": "npx skills add preetsuthar17/hextaui"
+      },
+      {
+       "purpose": "Skill qui permet aux agents de construire une interface React avec les composants HextaUI",
+       "example": "Faire créer une page de réglages à l'agent avec HextaUI"
+      },
+      {
+       "purpose": "Version Markdown de chaque page du site pour les agents, et fichiers llms.txt",
+       "example": "Lire la documentation d'un composant sous la forme /docs/button.md"
+      },
+      {
+       "purpose": "Statistiques sur les tailles des composants shadcn/ui et sur leur usage",
+       "example": "Voir quel composant est le plus utilisé"
+      }
+     ],
+     "scenario": "Ton projet utilise `shadcn/ui` et tu as besoin, pour une fonction d'IA, d'une animation « réflexion en cours », de cartes de sources ou d'écrans d'erreur.",
+     "usage": "Tu ajoutes à ton projet le bloc voulu de la collection HextaUI avec `npx shadcn@latest add`. Basé sur shadcn/ui, il s'accorde à ton design system, et les états de chargement, d'erreur et de vide sont déjà gérés. Un plugin Claude Code et un serveur MCP existent aussi."
+    },
+    "ar": {
+     "what": "مكونات React جاهزة وكتل ذكاء اصطناعي مبنية على shadcn/ui ومصممة لحالات التحميل والخطأ والفراغ",
+     "when": "عندما تريد إضافة مكونات سهلة الوصول مثل الحوارات والجداول والإشعارات إلى تطبيق React بسرعة، أو جعل وكيلك يستخدمها",
+     "contents": [
+      {
+       "purpose": "إضافة المكونات إلى المشروع بأمر shadcn",
+       "example": "npx shadcn@latest add button"
+      },
+      {
+       "purpose": "استيراد المكوّن المضاف واستخدامه في المشروع",
+       "example": "وضع مكوّن Button في نموذج"
+      },
+      {
+       "purpose": "مكونات واجهة جاهزة وخطافات React",
+       "example": "بناء جدول بيانات بمكوّن جاهز"
+      },
+      {
+       "purpose": "إضافة لـ Claude Code ومهارة وخادم MCP مستضاف لجعل الوكلاء يستخدمون المكونات",
+       "example": "npx skills add preetsuthar17/hextaui"
+      },
+      {
+       "purpose": "مهارة تتيح للوكلاء بناء واجهة React بمكونات HextaUI",
+       "example": "جعل الوكيل يبني صفحة إعدادات بـ HextaUI"
+      },
+      {
+       "purpose": "نسخة Markdown لكل صفحة في الموقع وملفات llms.txt للوكلاء",
+       "example": "قراءة توثيق مكوّن على شكل /docs/button.md"
+      },
+      {
+       "purpose": "إحصاءات عن أحجام مكونات shadcn/ui واستخدام المكونات",
+       "example": "معرفة المكوّن الأكثر استخدامًا"
+      }
+     ],
+     "scenario": "يستخدم مشروعك `shadcn/ui` وتحتاج لميزة ذكاء اصطناعي إلى أشياء مثل حركة \"جارٍ التفكير\" وبطاقات المصادر وشاشات الخطأ.",
+     "usage": "أضف الكتلة المطلوبة من مجموعة HextaUI إلى مشروعك بالأمر `npx shadcn@latest add`. وبما أنها مبنية على shadcn/ui فهي تنسجم مع نظام تصميمك، وحالات التحميل والخطأ والفراغ مُعالَجة مسبقًا. تتوفر أيضًا إضافة لـ Claude Code وخادم MCP."
     }
    }
   }

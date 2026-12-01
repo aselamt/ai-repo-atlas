@@ -1,0 +1,206 @@
+{
+  "repo": "VoltAgent/awesome-design-md",
+  "category": "learning",
+  "parts": [
+    "design-md",
+    "README › What is DESIGN.md?",
+    "README › Collection",
+    "README › What's Inside Each DESIGN.md",
+    "README › How to Use",
+    "README › Request a DESIGN.md"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Tanınmış sitelerin tasarım dilini anlatan, yapay zekâ ajanlarının okuyabileceği hazır DESIGN.md dosyaları derlemesi",
+      "when": "Kodlama ajanına bilinen bir sitenin görünümüne benzeyen tutarlı bir arayüz yaptırmak istediğinde",
+      "contents": [
+        {
+          "purpose": "Her site için DESIGN.md ile açık ve koyu renkli önizleme sayfaları (preview.html, preview-dark.html)",
+          "example": "Bir sitenin renk ve yazı ölçeğini preview.html'de görmek"
+        },
+        {
+          "purpose": "DESIGN.md'nin ne olduğunu anlatır: ajanların okuduğu düz metin bir tasarım sistemi belgesi",
+          "example": "AGENTS.md ile DESIGN.md arasındaki farkı öğrenmek"
+        },
+        {
+          "purpose": "Yapay zekâ platformları, geliştirici araçları, fintek, e-ticaret gibi gruplara ayrılmış site listesi",
+          "example": "Claude ya da başka bir yapay zekâ ürününün tasarım dosyasını bulmak"
+        },
+        {
+          "purpose": "Her dosyadaki 9 bölüm: renk paleti, yazı kuralları, bileşenler, boşluk, gölge, yapılır/yapılmaz listesi, duyarlı düzen, ajan için hazır istemler",
+          "example": "Kendi DESIGN.md dosyanı aynı başlıklarla yazmak"
+        },
+        {
+          "purpose": "Kullanım iki adımdır: dosyayı proje köküne kopyala, ajana onu kullanmasını söyle",
+          "example": "Ajana \"bu sayfayı DESIGN.md'deki gibi yap\" demek"
+        },
+        {
+          "purpose": "Listede olmayan bir site için DESIGN.md isteme yolu",
+          "example": "Beğendiğin bir sitenin tasarım dosyasını talep etmek"
+        }
+      ],
+      "scenario": "Geliştirdiğin yapay zekâ video düzenleme aracının arayüzünün Runway ya da Linear gibi modern ve profesyonel görünmesini istiyorsun.",
+      "usage": "İlgili markanın DESIGN.md dosyasını projenin kök klasörüne koyarsın. Ajana \"Yeni zaman çizelgesi bileşenini DESIGN.md kurallarına göre kodla\" dediğinde bileşen o tasarım dilindeki gölge, kenarlık ve koyu mod tonlarıyla çıkar."
+    },
+    "en": {
+      "what": "A collection of ready-made DESIGN.md files, readable by AI agents, that describe the design language of well-known websites",
+      "when": "You want a coding agent to build a consistent interface that looks like a site you already know",
+      "contents": [
+        {
+          "purpose": "DESIGN.md for each site, plus light and dark preview pages (preview.html, preview-dark.html)",
+          "example": "See a site's colors and type scale in preview.html"
+        },
+        {
+          "purpose": "Explains what DESIGN.md is: a plain-text design system document that agents read",
+          "example": "Learn how AGENTS.md differs from DESIGN.md"
+        },
+        {
+          "purpose": "A list of sites grouped into AI platforms, developer tools, fintech, e-commerce and more",
+          "example": "Find the design file for Claude or another AI product"
+        },
+        {
+          "purpose": "The 9 sections in every file: color palette, typography rules, components, spacing, shadows, do's and don'ts, responsive layout, ready-made prompts for agents",
+          "example": "Write your own DESIGN.md with the same headings"
+        },
+        {
+          "purpose": "Usage takes two steps: copy the file to your project root, then tell the agent to use it",
+          "example": "Tell the agent \"make this page look like the one in DESIGN.md\""
+        },
+        {
+          "purpose": "How to request a DESIGN.md for a site that is not on the list",
+          "example": "Request the design file of a site you like"
+        }
+      ],
+      "scenario": "You are building an AI video-editing tool and want its interface to look as modern and professional as Runway or Linear.",
+      "usage": "Drop that brand's DESIGN.md into your project root. Ask the agent to \"build the new timeline component following DESIGN.md\" and it comes out with that design language's shadows, borders and dark-mode tones."
+    },
+    "de": {
+      "what": "Sammlung fertiger DESIGN.md-Dateien, die den Designstil bekannter Websites beschreiben und die KI-Agenten lesen können",
+      "when": "Wenn du einen Coding-Agenten eine Oberfläche bauen lassen willst, die so aussieht wie eine bekannte Website",
+      "contents": [
+        {
+          "purpose": "Pro Website eine DESIGN.md plus Vorschauseiten in hell und dunkel (preview.html, preview-dark.html)",
+          "example": "Farben und Schriftgrößen einer Website in preview.html ansehen"
+        },
+        {
+          "purpose": "Erklärt, was eine DESIGN.md ist: ein einfaches Textdokument zum Designsystem, das Agenten lesen",
+          "example": "Den Unterschied zwischen AGENTS.md und DESIGN.md verstehen"
+        },
+        {
+          "purpose": "Website-Liste, gegliedert in Gruppen wie KI-Plattformen, Entwickler-Tools, Fintech und E-Commerce",
+          "example": "Die Design-Datei von Claude oder einem anderen KI-Produkt finden"
+        },
+        {
+          "purpose": "Die 9 Abschnitte jeder Datei: Farbpalette, Schriftregeln, Komponenten, Abstände, Schatten, Do's und Don'ts, responsives Layout, fertige Prompts für Agenten",
+          "example": "Eine eigene DESIGN.md mit denselben Überschriften schreiben"
+        },
+        {
+          "purpose": "Die Nutzung hat zwei Schritte: Datei ins Projektverzeichnis kopieren und den Agenten anweisen, sie zu verwenden",
+          "example": "Dem Agenten sagen: \"Gestalte diese Seite wie in der DESIGN.md\""
+        },
+        {
+          "purpose": "So bittest du um eine DESIGN.md für eine Website, die noch nicht in der Liste steht",
+          "example": "Die Design-Datei einer Website anfordern, die dir gefällt"
+        }
+      ],
+      "scenario": "Du entwickelst ein KI-Videoschnittwerkzeug und möchtest, dass die Oberfläche so modern und professionell aussieht wie Runway oder Linear.",
+      "usage": "Lege die DESIGN.md der gewünschten Marke in das Hauptverzeichnis deines Projekts. Bittest du den Agenten, \"die neue Timeline-Komponente nach der DESIGN.md zu bauen\", übernimmt sie Schatten, Rahmen und Dark-Mode-Farben dieser Designsprache."
+    },
+    "es": {
+      "what": "Colección de archivos DESIGN.md listos, legibles por agentes de IA, que describen el lenguaje de diseño de sitios conocidos",
+      "when": "Cuando quieres que un agente de programación cree una interfaz coherente con el aspecto de un sitio conocido",
+      "contents": [
+        {
+          "purpose": "DESIGN.md de cada sitio, con páginas de vista previa en claro y oscuro (preview.html, preview-dark.html)",
+          "example": "Ver los colores y la escala tipográfica de un sitio en preview.html"
+        },
+        {
+          "purpose": "Explica qué es DESIGN.md: un documento de sistema de diseño en texto plano que leen los agentes",
+          "example": "Entender la diferencia entre AGENTS.md y DESIGN.md"
+        },
+        {
+          "purpose": "Lista de sitios agrupados en plataformas de IA, herramientas para desarrolladores, fintech, comercio electrónico y más",
+          "example": "Encontrar el archivo de diseño de Claude o de otro producto de IA"
+        },
+        {
+          "purpose": "Las 9 secciones de cada archivo: paleta de colores, reglas tipográficas, componentes, espaciado, sombras, qué hacer y qué no, diseño adaptable, prompts listos para el agente",
+          "example": "Escribir tu propio DESIGN.md con los mismos apartados"
+        },
+        {
+          "purpose": "El uso son dos pasos: copiar el archivo en la raíz del proyecto y pedirle al agente que lo use",
+          "example": "Decirle al agente \"haz esta página como en el DESIGN.md\""
+        },
+        {
+          "purpose": "Cómo pedir un DESIGN.md de un sitio que no está en la lista",
+          "example": "Solicitar el archivo de diseño de un sitio que te gusta"
+        }
+      ],
+      "scenario": "Estás creando una herramienta de edición de vídeo con IA y quieres que su interfaz se vea tan moderna y profesional como Runway o Linear.",
+      "usage": "Copia el DESIGN.md de esa marca en la raíz de tu proyecto. Cuando le pidas al agente \"crea el nuevo componente de línea de tiempo siguiendo DESIGN.md\", saldrá con las sombras, bordes y tonos de modo oscuro de ese lenguaje de diseño."
+    },
+    "fr": {
+      "what": "Recueil de fichiers DESIGN.md prêts à l'emploi, lisibles par les agents IA, qui décrivent le langage visuel de sites connus",
+      "when": "Quand tu veux qu'un agent de code crée une interface cohérente, proche de l'apparence d'un site connu",
+      "contents": [
+        {
+          "purpose": "Pour chaque site, un DESIGN.md et des pages d'aperçu clair et sombre (preview.html, preview-dark.html)",
+          "example": "Voir les couleurs et l'échelle typographique d'un site dans preview.html"
+        },
+        {
+          "purpose": "Explique ce qu'est un DESIGN.md : un document texte brut décrivant un système de design, que les agents lisent",
+          "example": "Comprendre la différence entre AGENTS.md et DESIGN.md"
+        },
+        {
+          "purpose": "Liste de sites classés par groupes : plateformes d'IA, outils pour développeurs, fintech, e-commerce",
+          "example": "Trouver le fichier de design de Claude ou d'un autre produit d'IA"
+        },
+        {
+          "purpose": "Les 9 sections de chaque fichier : palette de couleurs, règles typographiques, composants, espacement, ombres, à faire et à éviter, mise en page adaptative, prompts prêts pour l'agent",
+          "example": "Écrire ton propre DESIGN.md avec les mêmes titres"
+        },
+        {
+          "purpose": "L'utilisation tient en deux étapes : copie le fichier à la racine du projet, puis dis à l'agent de s'en servir",
+          "example": "Dire à l'agent « fais cette page comme dans le DESIGN.md »"
+        },
+        {
+          "purpose": "La marche à suivre pour demander un DESIGN.md d'un site absent de la liste",
+          "example": "Demander le fichier de design d'un site que tu aimes"
+        }
+      ],
+      "scenario": "Tu développes un outil de montage vidéo avec IA et tu veux que son interface ait l'allure moderne et professionnelle de Runway ou de Linear.",
+      "usage": "Place le DESIGN.md de la marque voulue à la racine de ton projet. Quand tu demandes à l'agent « crée le nouveau composant de timeline selon DESIGN.md », il reprend les ombres, bordures et tons du mode sombre de ce langage de design."
+    },
+    "ar": {
+      "what": "مجموعة ملفات DESIGN.md جاهزة تصف لغة التصميم في مواقع معروفة ويمكن لوكلاء الذكاء الاصطناعي قراءتها",
+      "when": "عندما تريد أن يبني وكيل البرمجة واجهة متسقة تشبه مظهر موقع معروف",
+      "contents": [
+        {
+          "purpose": "DESIGN.md لكل موقع مع صفحتي معاينة فاتحة وداكنة (preview.html وpreview-dark.html)",
+          "example": "الاطلاع على ألوان موقع وسلّم خطوطه في preview.html"
+        },
+        {
+          "purpose": "يشرح ما هو DESIGN.md: وثيقة نصية بسيطة لنظام التصميم يقرؤها الوكلاء",
+          "example": "معرفة الفرق بين AGENTS.md وDESIGN.md"
+        },
+        {
+          "purpose": "قائمة مواقع مقسمة إلى مجموعات مثل منصات الذكاء الاصطناعي وأدوات المطورين والتقنية المالية والتجارة الإلكترونية",
+          "example": "العثور على ملف التصميم الخاص بـ Claude أو بمنتج ذكاء اصطناعي آخر"
+        },
+        {
+          "purpose": "الأقسام التسعة في كل ملف: لوحة الألوان وقواعد الخطوط والمكونات والمسافات والظلال وقائمة المسموح والممنوع والتصميم المتجاوب وأوامر جاهزة للوكيل",
+          "example": "كتابة ملف DESIGN.md خاص بك بالعناوين نفسها"
+        },
+        {
+          "purpose": "الاستخدام على خطوتين: انسخ الملف إلى جذر المشروع ثم اطلب من الوكيل استخدامه",
+          "example": "أن تقول للوكيل: «اجعل هذه الصفحة مثل DESIGN.md»"
+        },
+        {
+          "purpose": "طريقة طلب DESIGN.md لموقع غير موجود في القائمة",
+          "example": "طلب ملف تصميم لموقع يعجبك"
+        }
+      ],
+      "scenario": "تطوّر أداة لتحرير الفيديو بالذكاء الاصطناعي وتريد أن تبدو واجهتها عصرية ومحترفة مثل Runway أو Linear.",
+      "usage": "ضع ملف DESIGN.md الخاص بالعلامة المطلوبة في الجذر من مشروعك. وعندما تطلب من الوكيل \"ابنِ مكوّن الخط الزمني الجديد وفق DESIGN.md\" يظهر المكوّن بظلال وحدود وألوان الوضع الداكن الخاصة بتلك اللغة التصميمية."
+    }
+  }
+}

@@ -39,10 +39,11 @@ def main():
             if len(block.get("contents", [])) != len(doc.get("parts", [])):
                 problems.append("{}: satır sayısı parts ile uyuşmuyor".format(part.relative_to(ROOT)))
                 continue
-            doc.setdefault("i18n", {})[lang] = {
+            slot = doc.setdefault("i18n", {}).setdefault(lang, {})
+            slot.update({
                 "what": block["what"], "when": block["when"],
                 "contents": [{"purpose": r["purpose"], "example": r["example"]} for r in block["contents"]],
-            }
+            })
             doc["i18n"] = {l: doc["i18n"][l] for l in LANGS if l in doc["i18n"]}
             target.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
             part.unlink()

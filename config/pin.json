@@ -1,0 +1,14 @@
+{
+  "_note": "Yıldız sırasına bakılmaksızın listede her zaman bulunacak, elle seçilmiş depolar (ilk 100'e ek olarak). Biçim: \"sahip/depo\".",
+  "repos": [
+    "VoltAgent/awesome-design-md",
+    "bergside/typeui",
+    "dembrandt/dembrandt",
+    "CopilotKit/OpenIntelligentUI",
+    "a2ui-project/a2ui",
+    "thesysdev/openui",
+    "assistant-ui/assistant-ui",
+    "huggingface/chat-ui",
+    "preetsuthar17/hextaui"
+  ]
+}

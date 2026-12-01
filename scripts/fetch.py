@@ -8,6 +8,10 @@ Yerel `gh` oturumunu kullanır. Çıktılar:
   data/report.json, data/report.md  fark raporu
 
 Kullanım: python3 scripts/fetch.py [--limit 100]
+          python3 scripts/fetch.py --pinned-only   (yalnızca config/pin.json'daki yeni depoları ekler;
+                                                    diğer depolara ve yıldız geçmişine dokunmaz)
+
+config/pin.json'daki depolar yıldız sırasına bakılmaksızın, ilk --limit depoya ek olarak listede kalır.
 """
 import argparse
 import base64
@@ -215,10 +219,61 @@ def collect_repo(meta):
     return raw
 
 
+def fetch_pinned(pins, skip):
+    """pin.json'daki depoları (skip içinde olmayanları) GitHub'dan çeker."""
+    metas = []
+    for full in pins:
+        if full.lower() in skip:
+            continue
+        item = gh_api("repos/{}".format(full), allow_fail=True)
+        if not item:
+            print("  UYARI: pin deposu bulunamadı: {}".format(full))
+            continue
+        m = pick(item)
+        if m["archived"] or m["fork"]:
+            print("  UYARI: {} arşivlenmiş ya da fork, yine de ekleniyor".format(full))
+        print("  pin: {} ({} yıldız)".format(m["full_name"], m["stars"]))
+        metas.append(m)
+    return metas
+
+
+def pinned_only():
+    """Mevcut listeye yalnızca yeni pin depolarını ekler."""
+    prev = load_json(STATE_FILE, None)
+    if not prev:
+        print("Önce tam bir `python3 scripts/fetch.py` çalıştır.")
+        return 1
+    pins = load_json(CONFIG / "pin.json", {}).get("repos", [])
+    metas = fetch_pinned(pins, {f.lower() for f in prev["list"]})
+    raws = [collect_repo(m) for m in metas]
+    for r in raws:
+        write_json(RAW / "{}.json".format(slug(r["full_name"])), r)
+        prev["repos"][r["full_name"]] = {"hash_readme": r["hash_readme"], "hash_tree": r["hash_tree"]}
+        prev["list"].append(r["full_name"])
+    stars = {f: load_json(RAW / "{}.json".format(slug(f)), {}).get("stars", 0) for f in prev["list"]}
+    prev["list"].sort(key=lambda f: -stars[f])
+    write_json(STATE_FILE, prev)
+    hist_file = HISTORY / "{}.json".format(prev["date"])
+    hist = load_json(hist_file, {})
+    for r in raws:
+        hist[r["full_name"]] = r["stars"]
+    write_json(hist_file, hist)
+    added = [r["full_name"] for r in raws]
+    write_json(ROOT / "data" / "report.json", {"date": prev["date"], "first_run": False, "added": added, "removed": [], "changed": []})
+    lines = ["# Fark raporu — {} (yalnızca pin)".format(prev["date"]), "", "## Yeni giren ({})".format(len(added))]
+    lines += ["- {}".format(a) for a in added] or ["- yok"]
+    (ROOT / "data" / "report.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    print("\n".join(lines))
+    return 0
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--limit", type=int, default=100)
+    ap.add_argument("--pinned-only", action="store_true")
     args = ap.parse_args()
+    if args.pinned_only:
+        return pinned_only()
 
     today = dt.date.today()
     cutoff = (today - dt.timedelta(days=STALE_DAYS)).isoformat()
@@ -243,6 +298,8 @@ def main():
         return (m["pushed_at"] or "")[:10] >= cutoff
 
     chosen = sorted((m for m in cands.values() if keep(m)), key=lambda m: -m["stars"])[: args.limit]
+    pins = load_json(CONFIG / "pin.json", {}).get("repos", [])
+    chosen += fetch_pinned(pins, {m["full_name"].lower() for m in chosen})
     print("{} aday, {} seçildi. Depo ayrıntıları çekiliyor…".format(len(cands), len(chosen)))
 
     with ThreadPoolExecutor(max_workers=6) as ex:

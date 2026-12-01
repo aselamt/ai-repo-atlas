@@ -1,0 +1,206 @@
+{
+  "repo": "bergside/typeui",
+  "category": "skills",
+  "parts": [
+    "README › Getting started",
+    "README › Design skills",
+    "skills/fundamentals",
+    "prompts",
+    "plugins",
+    "README › CLI commands"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Yapay zekâ kodlama araçlarına tasarım skill'leri, arayüz istemleri ve MCP sunucusuyla daha iyi arayüz ürettiren kaynaklar",
+      "when": "Claude, Codex ya da Cursor gibi bir araçla web sitesi yaparken arayüzün sıradan görünmesini istemediğinde",
+      "contents": [
+        {
+          "purpose": "Codex, Claude, Cursor, VS Code, Windsurf gibi araçları TypeUI MCP sunucusuna bağlama rehberleri",
+          "example": "Claude'a TypeUI MCP'yi ekleyip sade dille arayüz istemek"
+        },
+        {
+          "purpose": "Bento, Brutalism, Glassmorphism, Editorial gibi tarzlarda DESIGN.md ve SKILL.md biçiminde tasarım skill'leri",
+          "example": "Bir panoya Dashboard tarzını uygulatmak"
+        },
+        {
+          "purpose": "Görsel hiyerarşi, etkileşim kuralları, yazı tipi temelleri ve WCAG erişilebilirlik ilkelerini anlatan genel skill",
+          "example": "Belirli bir tasarım tarzı yokken doğru buton boyutuna karar vermek"
+        },
+        {
+          "purpose": "Arayüz tasarımı için hazır istem metinleri",
+          "example": "Ajana bir giriş sayfası tasarlatırken hazır bir istemle başlamak"
+        },
+        {
+          "purpose": "Grok, Hermes ve OpenClaw gibi ajanlar için hazır TypeUI eklentileri",
+          "example": "Hermes Agent'a TypeUI eklentisini kurmak"
+        },
+        {
+          "purpose": "Komut satırı araçları: generate, update, randomize, list, pull",
+          "example": "Projendeki tasarım skill'lerini komutla listelemek"
+        }
+      ],
+      "scenario": "Cursor ya da Claude Desktop üzerinden sıfırdan bir e-ticaret yönetim paneli geliştiriyorsun ve tüm sayfaların birbiriyle tutarlı görünmesini istiyorsun.",
+      "usage": "MCP sunucusunu bağlayıp \"Mavi tonlarında kurumsal bir tasarım sistemi oluştur ve ürün listeleme sayfasını buna göre kur\" dersin. Butonlardan tablolara kadar tüm öğeler tek bir merkezi sistem kuralına bağlı kalır."
+    },
+    "en": {
+      "what": "Resources that help AI coding tools produce better interfaces, with design skills, UI prompts and an MCP server",
+      "when": "You are building a website with a tool like Claude, Codex or Cursor and don't want the interface to look generic",
+      "contents": [
+        {
+          "purpose": "Guides for connecting tools like Codex, Claude, Cursor, VS Code and Windsurf to the TypeUI MCP server",
+          "example": "Add the TypeUI MCP to Claude and ask for an interface in plain language"
+        },
+        {
+          "purpose": "Design skills in DESIGN.md and SKILL.md format for styles like Bento, Brutalism, Glassmorphism and Editorial",
+          "example": "Apply the Dashboard style to a dashboard"
+        },
+        {
+          "purpose": "A general skill covering visual hierarchy, interaction rules, typography basics and WCAG accessibility principles",
+          "example": "Decide on the right button size when you have no specific style"
+        },
+        {
+          "purpose": "Ready-made prompt texts for interface design",
+          "example": "Start from a ready prompt when asking an agent to design a login page"
+        },
+        {
+          "purpose": "Ready-made TypeUI plugins for agents such as Grok, Hermes and OpenClaw",
+          "example": "Install the TypeUI plugin on Hermes Agent"
+        },
+        {
+          "purpose": "Command-line tools: generate, update, randomize, list, pull",
+          "example": "List the design skills in your project with a command"
+        }
+      ],
+      "scenario": "You are building an e-commerce admin panel from scratch in Cursor or Claude Desktop and want every page to look consistent.",
+      "usage": "Connect the MCP server and say \"create a corporate design system in blue tones and build the product listing page with it\". Everything from buttons to tables follows one central set of rules."
+    },
+    "de": {
+      "what": "Ressourcen, mit denen KI-Coding-Tools dank Design-Skills, UI-Prompts und MCP-Server bessere Oberflächen erzeugen",
+      "when": "Wenn du mit Claude, Codex oder Cursor eine Website baust und die Oberfläche nicht langweilig aussehen soll",
+      "contents": [
+        {
+          "purpose": "Anleitungen, wie du Tools wie Codex, Claude, Cursor, VS Code und Windsurf mit dem TypeUI-MCP-Server verbindest",
+          "example": "TypeUI-MCP zu Claude hinzufügen und eine Oberfläche in einfachen Worten anfordern"
+        },
+        {
+          "purpose": "Design-Skills als DESIGN.md und SKILL.md in Stilen wie Bento, Brutalism, Glassmorphism und Editorial",
+          "example": "Den Dashboard-Stil auf ein Dashboard anwenden lassen"
+        },
+        {
+          "purpose": "Allgemeiner Skill zu visueller Hierarchie, Interaktionsregeln, Schriftgrundlagen und WCAG-Barrierefreiheit",
+          "example": "Die passende Button-Größe wählen, wenn kein bestimmter Designstil vorgegeben ist"
+        },
+        {
+          "purpose": "Fertige Prompt-Texte für das Oberflächendesign",
+          "example": "Mit einem fertigen Prompt starten, wenn der Agent eine Login-Seite gestalten soll"
+        },
+        {
+          "purpose": "Fertige TypeUI-Erweiterungen für Agenten wie Grok, Hermes und OpenClaw",
+          "example": "Die TypeUI-Erweiterung für Hermes Agent installieren"
+        },
+        {
+          "purpose": "Kommandozeilen-Tools: generate, update, randomize, list, pull",
+          "example": "Die Design-Skills deines Projekts per Befehl auflisten"
+        }
+      ],
+      "scenario": "Du baust in Cursor oder Claude Desktop ein E-Commerce-Verwaltungspanel von Grund auf und möchtest, dass alle Seiten einheitlich aussehen.",
+      "usage": "Du verbindest den MCP-Server und sagst: \"Erstelle ein Corporate-Designsystem in Blautönen und baue die Produktlistenseite damit.\" Von Buttons bis Tabellen folgt alles einem zentralen Regelwerk."
+    },
+    "es": {
+      "what": "Recursos con skills de diseño, prompts de interfaz y un servidor MCP para que las herramientas de programación con IA generen mejores interfaces",
+      "when": "Cuando creas un sitio web con una herramienta como Claude, Codex o Cursor y no quieres que la interfaz se vea del montón",
+      "contents": [
+        {
+          "purpose": "Guías para conectar herramientas como Codex, Claude, Cursor, VS Code y Windsurf al servidor MCP de TypeUI",
+          "example": "Añadir TypeUI MCP a Claude y pedir una interfaz con lenguaje sencillo"
+        },
+        {
+          "purpose": "Skills de diseño en formato DESIGN.md y SKILL.md con estilos como Bento, Brutalism, Glassmorphism y Editorial",
+          "example": "Aplicar el estilo Dashboard a un panel"
+        },
+        {
+          "purpose": "Skill general sobre jerarquía visual, reglas de interacción, fundamentos tipográficos y principios de accesibilidad WCAG",
+          "example": "Decidir el tamaño correcto de un botón cuando no hay un estilo de diseño concreto"
+        },
+        {
+          "purpose": "Textos de prompt listos para diseñar interfaces",
+          "example": "Empezar con un prompt listo al pedirle al agente una página de inicio de sesión"
+        },
+        {
+          "purpose": "Complementos de TypeUI listos para agentes como Grok, Hermes y OpenClaw",
+          "example": "Instalar el complemento de TypeUI en Hermes Agent"
+        },
+        {
+          "purpose": "Herramientas de línea de comandos: generate, update, randomize, list, pull",
+          "example": "Listar con un comando las skills de diseño de tu proyecto"
+        }
+      ],
+      "scenario": "Estás creando desde cero un panel de administración de e-commerce en Cursor o Claude Desktop y quieres que todas las páginas se vean coherentes.",
+      "usage": "Conectas el servidor MCP y dices \"crea un sistema de diseño corporativo en tonos azules y monta con él la página de listado de productos\". Desde los botones hasta las tablas, todo sigue un único conjunto central de reglas."
+    },
+    "fr": {
+      "what": "Ressources qui aident les outils de code IA à produire de meilleures interfaces, avec des skills de design, des prompts d'interface et un serveur MCP",
+      "when": "Quand tu crées un site avec un outil comme Claude, Codex ou Cursor et que tu ne veux pas d'une interface banale",
+      "contents": [
+        {
+          "purpose": "Guides pour connecter des outils comme Codex, Claude, Cursor, VS Code ou Windsurf au serveur MCP de TypeUI",
+          "example": "Ajouter le MCP TypeUI à Claude et demander une interface en langage simple"
+        },
+        {
+          "purpose": "Skills de design aux formats DESIGN.md et SKILL.md, dans des styles comme Bento, Brutalism, Glassmorphism ou Editorial",
+          "example": "Appliquer le style Dashboard à un tableau de bord"
+        },
+        {
+          "purpose": "Skill général sur la hiérarchie visuelle, les règles d'interaction, les bases typographiques et les principes d'accessibilité WCAG",
+          "example": "Choisir la bonne taille de bouton quand aucun style précis n'est imposé"
+        },
+        {
+          "purpose": "Textes de prompts prêts à l'emploi pour concevoir des interfaces",
+          "example": "Partir d'un prompt tout prêt pour faire concevoir une page de connexion à l'agent"
+        },
+        {
+          "purpose": "Extensions TypeUI toutes prêtes pour des agents comme Grok, Hermes et OpenClaw",
+          "example": "Installer l'extension TypeUI dans Hermes Agent"
+        },
+        {
+          "purpose": "Outils en ligne de commande : generate, update, randomize, list, pull",
+          "example": "Lister en une commande les skills de design de ton projet"
+        }
+      ],
+      "scenario": "Tu construis de zéro un tableau de bord e-commerce dans Cursor ou Claude Desktop et tu veux que toutes les pages restent cohérentes.",
+      "usage": "Tu connectes le serveur MCP et demandes « crée un design system d'entreprise dans les tons bleus et construis la page de liste de produits avec ». Des boutons aux tableaux, tout suit un seul jeu de règles central."
+    },
+    "ar": {
+      "what": "موارد تجعل أدوات البرمجة بالذكاء الاصطناعي تنتج واجهات أفضل عبر مهارات تصميم وأوامر واجهات وخادم MCP",
+      "when": "عندما تبني موقعًا بأداة مثل Claude أو Codex أو Cursor ولا تريد أن تبدو الواجهة عادية",
+      "contents": [
+        {
+          "purpose": "أدلة ربط أدوات مثل Codex وClaude وCursor وVS Code وWindsurf بخادم TypeUI MCP",
+          "example": "إضافة TypeUI MCP إلى Claude وطلب واجهة بلغة بسيطة"
+        },
+        {
+          "purpose": "مهارات تصميم بصيغة DESIGN.md وSKILL.md لأنماط مثل Bento وBrutalism وGlassmorphism وEditorial",
+          "example": "تطبيق نمط Dashboard على لوحة معلومات"
+        },
+        {
+          "purpose": "مهارة عامة تشرح التسلسل البصري وقواعد التفاعل وأساسيات الخطوط ومبادئ إمكانية الوصول WCAG",
+          "example": "تحديد الحجم المناسب للزر عندما لا يوجد نمط تصميم محدد"
+        },
+        {
+          "purpose": "نصوص أوامر جاهزة لتصميم الواجهات",
+          "example": "البدء بأمر جاهز عند تكليف الوكيل بتصميم صفحة تسجيل دخول"
+        },
+        {
+          "purpose": "إضافات TypeUI جاهزة لوكلاء مثل Grok وHermes وOpenClaw",
+          "example": "تثبيت إضافة TypeUI في Hermes Agent"
+        },
+        {
+          "purpose": "أدوات سطر الأوامر: generate وupdate وrandomize وlist وpull",
+          "example": "عرض مهارات التصميم في مشروعك بأمر واحد"
+        }
+      ],
+      "scenario": "تبني لوحة إدارة لمتجر إلكتروني من الصفر في Cursor أو Claude Desktop وتريد أن تبدو كل الصفحات متناسقة.",
+      "usage": "تربط خادم MCP ثم تقول \"أنشئ نظام تصميم مؤسسيًا بدرجات الأزرق وابنِ صفحة قائمة المنتجات وفقه\". وتلتزم كل العناصر، من الأزرار إلى الجداول، بمجموعة قواعد مركزية واحدة."
+    }
+  }
+}

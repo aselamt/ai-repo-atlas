@@ -1,0 +1,256 @@
+{
+  "repo": "huggingface/chat-ui",
+  "category": "apps",
+  "parts": [
+    "README › Quickstart",
+    "README › Database Options",
+    "README › Optional Docker Image",
+    "README › Theming",
+    "README › LLM Router (Optional)",
+    "README › MCP Tools (Optional)",
+    "README › ML Intern",
+    "src"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "HuggingChat'i çalıştıran, OpenAI uyumlu her modelle konuşabilen açık kaynak SvelteKit sohbet uygulaması",
+      "when": "Ollama, llama.cpp ya da OpenRouter gibi bir model kaynağına kendi sunucunda ChatGPT benzeri bir arayüz kurmak istediğinde",
+      "contents": [
+        {
+          "purpose": "OPENAI_BASE_URL ve anahtarı .env.local'a yazıp geliştirme sunucusunu başlatma",
+          "example": "npm run dev -- --open"
+        },
+        {
+          "purpose": "Sohbet geçmişi ve ayarlar MongoDB'de tutulur; ayar yoksa gömülü veritabanı kullanılır",
+          "example": "MongoDB Atlas bağlantısını tanımlamak"
+        },
+        {
+          "purpose": "MongoDB'yi içinde barındıran tek Docker imajı",
+          "example": "chat-ui-db imajını tek docker run komutuyla çalıştırmak"
+        },
+        {
+          "purpose": "Uygulama adı, logo ve açıklamayı ortam değişkenleriyle değiştirme",
+          "example": "PUBLIC_APP_NAME ile kendi adını vermek"
+        },
+        {
+          "purpose": "\"Omni\" seçeneği her mesajı görsel, araç ya da varsayılan modele yönlendirir",
+          "example": "Resim yüklenince görüntü anlayan modele geçmek"
+        },
+        {
+          "purpose": "MCP sunucularındaki araçları çağırıp sonucu modele verir",
+          "example": "Sohbete web arama aracı bağlamak"
+        },
+        {
+          "purpose": "Hugging Face Hub'da makale tekrarlama, ince ayar ve demo yayımlama gibi işleri planlayıp çalıştıran deneysel mod",
+          "example": "Bir modeli kendi veri setinle ince ayarlatmak"
+        },
+        {
+          "purpose": "Uygulamanın kaynak kodu",
+          "example": "Arayüzde bir bileşeni değiştirmek"
+        }
+      ],
+      "scenario": "Şirket içi gizli belgelerle çalışacak, kendi sunucunda çalışan özel bir kurumsal ChatGPT kurmak istiyorsun.",
+      "usage": "Depoyu kendi sunucuna kurarsın (isteğe bağlı Docker imajı var). OpenAI uyumlu bir model servisine, örneğin kendi çalıştırdığın bir llama.cpp sunucusuna ya da Ollama'ya bağlanırsan sohbetler ve kullanıcılar kendi MongoDB'nde kalır; arayüzü sıfırdan yazmazsın."
+    },
+    "en": {
+      "what": "An open-source SvelteKit chat app that powers HuggingChat and can talk to any OpenAI-compatible model",
+      "when": "You want to set up a ChatGPT-style interface on your own server for a model source like Ollama, llama.cpp or OpenRouter",
+      "contents": [
+        {
+          "purpose": "Put OPENAI_BASE_URL and the key in .env.local and start the development server",
+          "example": "npm run dev -- --open"
+        },
+        {
+          "purpose": "Chat history and settings are stored in MongoDB; an embedded database is used if none is configured",
+          "example": "Set up a MongoDB Atlas connection"
+        },
+        {
+          "purpose": "A single Docker image that includes MongoDB",
+          "example": "Run the chat-ui-db image with one docker run command"
+        },
+        {
+          "purpose": "Change the app name, logo and description with environment variables",
+          "example": "Give it your own name with PUBLIC_APP_NAME"
+        },
+        {
+          "purpose": "The \"Omni\" option routes each message to an image, tool or default model",
+          "example": "Switch to an image-capable model when a picture is uploaded"
+        },
+        {
+          "purpose": "Calls tools on MCP servers and gives the result to the model",
+          "example": "Connect a web search tool to the chat"
+        },
+        {
+          "purpose": "An experimental mode that plans and runs jobs on the Hugging Face Hub, such as reproducing papers, fine-tuning and publishing demos",
+          "example": "Fine-tune a model on your own dataset"
+        },
+        {
+          "purpose": "The app's source code",
+          "example": "Change a component in the interface"
+        }
+      ],
+      "scenario": "You want a private, company-internal ChatGPT that runs on your own server and works with confidential documents.",
+      "usage": "Install the repo on your own server (there is an optional Docker image). Point it at an OpenAI-compatible model service, such as a llama.cpp server or Ollama you run yourself, and chats and users stay in your own MongoDB; you don't write the interface from scratch."
+    },
+    "de": {
+      "what": "Open-Source-Chat-App auf SvelteKit-Basis, die HuggingChat antreibt und mit jedem OpenAI-kompatiblen Modell chatten kann",
+      "when": "Wenn du auf deinem eigenen Server eine ChatGPT-ähnliche Oberfläche für eine Modellquelle wie Ollama, llama.cpp oder OpenRouter einrichten willst",
+      "contents": [
+        {
+          "purpose": "OPENAI_BASE_URL und Schlüssel in .env.local eintragen und den Entwicklungsserver starten",
+          "example": "npm run dev -- --open"
+        },
+        {
+          "purpose": "Chatverlauf und Einstellungen liegen in MongoDB; ohne Konfiguration wird eine eingebettete Datenbank verwendet",
+          "example": "Die MongoDB-Atlas-Verbindung einrichten"
+        },
+        {
+          "purpose": "Einzelnes Docker-Image, das MongoDB gleich mitbringt",
+          "example": "Das Image chat-ui-db mit einem einzigen docker-run-Befehl starten"
+        },
+        {
+          "purpose": "App-Name, Logo und Beschreibung über Umgebungsvariablen ändern",
+          "example": "Mit PUBLIC_APP_NAME einen eigenen Namen vergeben"
+        },
+        {
+          "purpose": "Die Option \"Omni\" leitet jede Nachricht an ein Bild-, Tool- oder Standardmodell weiter",
+          "example": "Beim Hochladen eines Bildes zu einem Modell mit Bildverständnis wechseln"
+        },
+        {
+          "purpose": "Ruft Tools von MCP-Servern auf und gibt das Ergebnis an das Modell",
+          "example": "Ein Websuche-Tool an den Chat anbinden"
+        },
+        {
+          "purpose": "Experimenteller Modus, der im Hugging Face Hub Aufgaben wie das Nachbauen von Papers, Fine-Tuning und das Veröffentlichen von Demos plant und ausführt",
+          "example": "Ein Modell mit deinem eigenen Datensatz feinabstimmen lassen"
+        },
+        {
+          "purpose": "Quellcode der Anwendung",
+          "example": "Eine Komponente in der Oberfläche ändern"
+        }
+      ],
+      "scenario": "Du möchtest ein privates, firmeninternes ChatGPT auf deinem eigenen Server aufbauen, das mit vertraulichen Dokumenten arbeitet.",
+      "usage": "Du installierst das Repo auf deinem eigenen Server (es gibt ein optionales Docker-Image). Verbindest du es mit einem OpenAI-kompatiblen Modelldienst, etwa einem selbst betriebenen llama.cpp-Server oder Ollama, bleiben Chats und Nutzer in deiner eigenen MongoDB; die Oberfläche musst du nicht selbst schreiben."
+    },
+    "es": {
+      "what": "Aplicación de chat de código abierto en SvelteKit que impulsa HuggingChat y puede hablar con cualquier modelo compatible con OpenAI",
+      "when": "Cuando quieres montar en tu propio servidor una interfaz tipo ChatGPT para una fuente de modelos como Ollama, llama.cpp u OpenRouter",
+      "contents": [
+        {
+          "purpose": "Escribir OPENAI_BASE_URL y la clave en .env.local e iniciar el servidor de desarrollo",
+          "example": "npm run dev -- --open"
+        },
+        {
+          "purpose": "El historial del chat y los ajustes se guardan en MongoDB; si no lo configuras, se usa una base de datos integrada",
+          "example": "Definir la conexión a MongoDB Atlas"
+        },
+        {
+          "purpose": "Una única imagen de Docker que incluye MongoDB",
+          "example": "Ejecutar la imagen chat-ui-db con un solo comando docker run"
+        },
+        {
+          "purpose": "Cambiar el nombre de la aplicación, el logo y la descripción con variables de entorno",
+          "example": "Poner tu propio nombre con PUBLIC_APP_NAME"
+        },
+        {
+          "purpose": "La opción \"Omni\" dirige cada mensaje al modelo de imágenes, de herramientas o al predeterminado",
+          "example": "Cambiar al modelo que entiende imágenes cuando se sube una foto"
+        },
+        {
+          "purpose": "Llama a las herramientas de los servidores MCP y entrega el resultado al modelo",
+          "example": "Conectar al chat una herramienta de búsqueda web"
+        },
+        {
+          "purpose": "Modo experimental que planifica y ejecuta tareas en Hugging Face Hub, como replicar artículos, ajustar modelos y publicar demos",
+          "example": "Ajustar un modelo con tu propio conjunto de datos"
+        },
+        {
+          "purpose": "Código fuente de la aplicación",
+          "example": "Cambiar un componente de la interfaz"
+        }
+      ],
+      "scenario": "Quieres montar en tu propio servidor un ChatGPT corporativo privado que trabaje con documentos internos confidenciales.",
+      "usage": "Instalas el repositorio en tu propio servidor (hay una imagen de Docker opcional). Si lo conectas a un servicio de modelos compatible con OpenAI, como un servidor llama.cpp u Ollama que ejecutes tú, los chats y los usuarios quedan en tu propia MongoDB; no tienes que escribir la interfaz desde cero."
+    },
+    "fr": {
+      "what": "Application de chat SvelteKit open source, qui fait tourner HuggingChat et peut dialoguer avec n'importe quel modèle compatible OpenAI",
+      "when": "Quand tu veux installer sur ton propre serveur une interface de type ChatGPT pour une source de modèles comme Ollama, llama.cpp ou OpenRouter",
+      "contents": [
+        {
+          "purpose": "Écrire OPENAI_BASE_URL et la clé dans .env.local, puis lancer le serveur de développement",
+          "example": "npm run dev -- --open"
+        },
+        {
+          "purpose": "L'historique des chats et les réglages sont stockés dans MongoDB ; sans configuration, une base embarquée est utilisée",
+          "example": "Définir la connexion à MongoDB Atlas"
+        },
+        {
+          "purpose": "Image Docker unique qui embarque MongoDB",
+          "example": "Lancer l'image chat-ui-db avec une seule commande docker run"
+        },
+        {
+          "purpose": "Changer le nom de l'application, le logo et la description avec des variables d'environnement",
+          "example": "Donner ton propre nom avec PUBLIC_APP_NAME"
+        },
+        {
+          "purpose": "L'option « Omni » oriente chaque message vers le modèle d'image, d'outils ou par défaut",
+          "example": "Passer au modèle qui comprend les images quand une image est envoyée"
+        },
+        {
+          "purpose": "Appelle les outils des serveurs MCP et transmet le résultat au modèle",
+          "example": "Brancher un outil de recherche web au chat"
+        },
+        {
+          "purpose": "Mode expérimental qui planifie et exécute sur le Hugging Face Hub des tâches comme reproduire un article, faire un fine-tuning ou publier une démo",
+          "example": "Faire affiner un modèle avec ton propre jeu de données"
+        },
+        {
+          "purpose": "Code source de l'application",
+          "example": "Modifier un composant de l'interface"
+        }
+      ],
+      "scenario": "Tu veux monter sur ton propre serveur un ChatGPT d'entreprise privé qui travaille avec des documents internes confidentiels.",
+      "usage": "Tu installes le dépôt sur ton propre serveur (une image Docker optionnelle existe). Branché sur un service de modèles compatible OpenAI, comme un serveur llama.cpp ou Ollama que tu fais tourner toi-même, les conversations et les utilisateurs restent dans ta propre MongoDB ; tu n'écris pas l'interface de zéro."
+    },
+    "ar": {
+      "what": "تطبيق دردشة مفتوح المصدر بـ SvelteKit يشغّل HuggingChat ويتحدث مع أي نموذج متوافق مع OpenAI",
+      "when": "عندما تريد إعداد واجهة شبيهة بـ ChatGPT على خادمك لمصدر نماذج مثل Ollama أو llama.cpp أو OpenRouter",
+      "contents": [
+        {
+          "purpose": "كتابة OPENAI_BASE_URL والمفتاح في .env.local ثم تشغيل خادم التطوير",
+          "example": "npm run dev -- --open"
+        },
+        {
+          "purpose": "يُحفظ سجل الدردشة والإعدادات في MongoDB، وتُستخدم قاعدة بيانات مدمجة إن لم تُضبط",
+          "example": "تعريف اتصال MongoDB Atlas"
+        },
+        {
+          "purpose": "صورة Docker واحدة تتضمن MongoDB بداخلها",
+          "example": "تشغيل صورة chat-ui-db بأمر docker run واحد"
+        },
+        {
+          "purpose": "تغيير اسم التطبيق والشعار والوصف عبر متغيرات البيئة",
+          "example": "إعطاء التطبيق اسمك عبر PUBLIC_APP_NAME"
+        },
+        {
+          "purpose": "خيار «Omni» يوجّه كل رسالة إلى نموذج الصور أو الأدوات أو النموذج الافتراضي",
+          "example": "التحويل إلى نموذج يفهم الصور عند رفع صورة"
+        },
+        {
+          "purpose": "يستدعي الأدوات الموجودة في خوادم MCP ويعطي النتيجة للنموذج",
+          "example": "ربط أداة بحث على الويب بالدردشة"
+        },
+        {
+          "purpose": "وضع تجريبي يخطط ويشغّل مهامًا على Hugging Face Hub مثل إعادة إنتاج الأبحاث والضبط الدقيق ونشر العروض التوضيحية",
+          "example": "ضبط نموذج على بياناتك الخاصة ضبطًا دقيقًا"
+        },
+        {
+          "purpose": "الشيفرة المصدرية للتطبيق",
+          "example": "تعديل مكوّن في الواجهة"
+        }
+      ],
+      "scenario": "تريد إنشاء نسخة خاصة من ChatGPT داخل شركتك تعمل على خادمك وتتعامل مع مستندات داخلية سرية.",
+      "usage": "ثبّت المستودع على خادمك (تتوفر صورة Docker اختيارية). وعند ربطه بخدمة نماذج متوافقة مع OpenAI، مثل خادم llama.cpp أو Ollama تشغّله بنفسك، تبقى المحادثات والمستخدمون في MongoDB الخاصة بك ولا تكتب الواجهة من الصفر."
+    }
+  }
+}

@@ -1,0 +1,281 @@
+{
+  "repo": "a2ui-project/a2ui",
+  "category": "apps",
+  "parts": [
+    "README › When to use A2UI",
+    "README › Architecture",
+    "README › Getting started",
+    "typescript",
+    "python",
+    "dart / swift / kotlin",
+    "specification",
+    "skills/a2ui",
+    "samples"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Yapay zekâ ajanlarının arayüzü kod yerine veri olarak akıttığı ve uygulamanın bunu kendi bileşenleriyle çizdiği açık kaynak çatı",
+      "when": "Ajanının web ya da mobil uygulamada metin yerine form, kart gibi gerçek bileşenler göstermesini istediğinde",
+      "contents": [
+        {
+          "purpose": "Hangi durumlarda uygun olduğunu anlatır: uzaktaki ajan, birden çok platform, güvenlik sınırı",
+          "example": "Ödeme bilgisi görmemesi gereken bir ajana yalnızca izinli bileşenleri kullandırmak"
+        },
+        {
+          "purpose": "Üç katman: modelin arayüzü tarif etmesi, SDK'nın doğrulayıp iletmesi, istemcinin yerel bileşenlerle çizmesi",
+          "example": "Arayüz verisinin ajandan ekrana nasıl geldiğini anlamak"
+        },
+        {
+          "purpose": "Hızlı başlangıç uygulaması, kurulumsuz görsel düzenleyici A2UI Composer ve hazır akış senaryoları",
+          "example": "Composer'da bir kart tasarlayıp JSON'unu ajan istemine yapıştırmak"
+        },
+        {
+          "purpose": "Ortak çekirdek ile React, Angular ve Lit için çiziciler ve TypeScript ajan SDK'sı",
+          "example": "React uygulamasına @a2ui/react eklemek"
+        },
+        {
+          "purpose": "Python çekirdek paketi (a2ui-core) ve ajan SDK'sı (a2ui-agent-sdk)",
+          "example": "Python ajanının çıktısını A2UI mesajlarına çevirmek"
+        },
+        {
+          "purpose": "Flutter, SwiftUI ve Jetpack Compose gibi mobil platformlar için kod",
+          "example": "Aynı ajan arayüzünü Flutter uygulamasında göstermek"
+        },
+        {
+          "purpose": "Ajan ile çizici arasındaki protokolün şartnamesi",
+          "example": "Kendi çizicini yazarken mesaj biçimine bakmak"
+        },
+        {
+          "purpose": "Kodlama ajanlarının A2UI ile çalışmasına yardım eden skill",
+          "example": "Ajana A2UI ile bir arayüz kurdurmak"
+        },
+        {
+          "purpose": "Örnek uygulamalar",
+          "example": "Hazır bir örnekten kendi projeni başlatmak"
+        }
+      ],
+      "scenario": "Hem iOS (SwiftUI), hem Android hem de web (React) uygulaması olan bir bankanın yapay zekâ asistanını geliştiriyorsun.",
+      "usage": "Ajan kredi taksit planını göstermek istediğinde platforma özel HTML/CSS üretmez; standart bir arayüz verisi (JSON) akıtır. Web uygulaması bunu React tablosu, iOS uygulaması yerel bir SwiftUI bileşeni olarak çizer."
+    },
+    "en": {
+      "what": "An open-source framework where AI agents stream the interface as data instead of code, and the app draws it with its own components",
+      "when": "You want your agent to show real components like forms and cards, not just text, in a web or mobile app",
+      "contents": [
+        {
+          "purpose": "Explains when it fits: a remote agent, multiple platforms, a security boundary",
+          "example": "Let an agent that must not see payment details use only allowed components"
+        },
+        {
+          "purpose": "Three layers: the model describes the interface, the SDK validates and relays it, the client draws it with native components",
+          "example": "Understand how interface data gets from the agent to the screen"
+        },
+        {
+          "purpose": "A quickstart app, A2UI Composer (a visual editor that needs no setup) and ready-made flow scenarios",
+          "example": "Design a card in Composer and paste its JSON into an agent prompt"
+        },
+        {
+          "purpose": "A shared core, renderers for React, Angular and Lit, and a TypeScript agent SDK",
+          "example": "Add @a2ui/react to a React app"
+        },
+        {
+          "purpose": "A Python core package (a2ui-core) and an agent SDK (a2ui-agent-sdk)",
+          "example": "Turn a Python agent's output into A2UI messages"
+        },
+        {
+          "purpose": "Code for mobile platforms such as Flutter, SwiftUI and Jetpack Compose",
+          "example": "Show the same agent interface in a Flutter app"
+        },
+        {
+          "purpose": "The specification of the protocol between agent and renderer",
+          "example": "Check the message format while writing your own renderer"
+        },
+        {
+          "purpose": "A skill that helps coding agents work with A2UI",
+          "example": "Have an agent build an interface with A2UI"
+        },
+        {
+          "purpose": "Sample applications",
+          "example": "Start your own project from a ready example"
+        }
+      ],
+      "scenario": "You are building the AI assistant for a bank that has an iOS (SwiftUI) app, an Android app and a web (React) app.",
+      "usage": "When the agent wants to show a loan installment plan, it doesn't produce platform-specific HTML/CSS; it streams standard interface data (JSON). The web app draws it as a React table, the iOS app as a native SwiftUI component."
+    },
+    "de": {
+      "what": "Open-Source-Framework, in dem KI-Agenten die Oberfläche als Daten statt als Code streamen und die App sie mit eigenen Komponenten zeichnet",
+      "when": "Wenn dein Agent in einer Web- oder Mobil-App statt Text echte Komponenten wie Formulare und Karten anzeigen soll",
+      "contents": [
+        {
+          "purpose": "Erklärt, wann das Framework passt: entfernter Agent, mehrere Plattformen, Sicherheitsgrenze",
+          "example": "Einen Agenten, der keine Zahlungsdaten sehen darf, nur erlaubte Komponenten verwenden lassen"
+        },
+        {
+          "purpose": "Drei Schichten: Das Modell beschreibt die Oberfläche, das SDK prüft und leitet weiter, der Client zeichnet mit nativen Komponenten",
+          "example": "Verstehen, wie die Oberflächendaten vom Agenten auf den Bildschirm kommen"
+        },
+        {
+          "purpose": "Schnellstart-App, der visuelle Editor A2UI Composer ohne Installation und fertige Streaming-Szenarien",
+          "example": "Im Composer eine Karte gestalten und ihr JSON in den Agenten-Prompt einfügen"
+        },
+        {
+          "purpose": "Gemeinsamer Kern, Renderer für React, Angular und Lit sowie ein TypeScript-Agent-SDK",
+          "example": "@a2ui/react in eine React-App einbinden"
+        },
+        {
+          "purpose": "Python-Kernpaket (a2ui-core) und Agent-SDK (a2ui-agent-sdk)",
+          "example": "Die Ausgabe eines Python-Agenten in A2UI-Nachrichten umwandeln"
+        },
+        {
+          "purpose": "Code für mobile Plattformen wie Flutter, SwiftUI und Jetpack Compose",
+          "example": "Dieselbe Agenten-Oberfläche in einer Flutter-App anzeigen"
+        },
+        {
+          "purpose": "Spezifikation des Protokolls zwischen Agent und Renderer",
+          "example": "Beim Schreiben eines eigenen Renderers das Nachrichtenformat nachschlagen"
+        },
+        {
+          "purpose": "Skill, der Coding-Agenten bei der Arbeit mit A2UI hilft",
+          "example": "Den Agenten eine Oberfläche mit A2UI bauen lassen"
+        },
+        {
+          "purpose": "Beispiel-Apps",
+          "example": "Ein eigenes Projekt aus einem fertigen Beispiel starten"
+        }
+      ],
+      "scenario": "Du entwickelst den KI-Assistenten einer Bank, die eine iOS-App (SwiftUI), eine Android-App und eine Web-App (React) hat.",
+      "usage": "Will der Agent einen Kreditratenplan zeigen, erzeugt er kein plattformspezifisches HTML/CSS, sondern streamt standardisierte Oberflächendaten (JSON). Die Web-App zeichnet daraus eine React-Tabelle, die iOS-App eine native SwiftUI-Komponente."
+    },
+    "es": {
+      "what": "Marco de código abierto en el que los agentes de IA envían la interfaz como datos en lugar de código y la aplicación la dibuja con sus propios componentes",
+      "when": "Cuando quieres que tu agente muestre en una aplicación web o móvil componentes reales, como formularios y tarjetas, en vez de texto",
+      "contents": [
+        {
+          "purpose": "Explica cuándo conviene: agente remoto, varias plataformas, límite de seguridad",
+          "example": "Hacer que un agente que no debe ver datos de pago use solo los componentes permitidos"
+        },
+        {
+          "purpose": "Tres capas: el modelo describe la interfaz, el SDK la valida y la reenvía, el cliente la dibuja con componentes nativos",
+          "example": "Entender cómo llegan los datos de la interfaz del agente a la pantalla"
+        },
+        {
+          "purpose": "Aplicación de inicio rápido, el editor visual A2UI Composer que no necesita instalación y escenarios de flujo listos",
+          "example": "Diseñar una tarjeta en Composer y pegar su JSON en el prompt del agente"
+        },
+        {
+          "purpose": "Núcleo común, renderizadores para React, Angular y Lit, y un SDK de agente en TypeScript",
+          "example": "Añadir @a2ui/react a una aplicación React"
+        },
+        {
+          "purpose": "Paquete central de Python (a2ui-core) y SDK de agente (a2ui-agent-sdk)",
+          "example": "Convertir la salida de un agente en Python en mensajes A2UI"
+        },
+        {
+          "purpose": "Código para plataformas móviles como Flutter, SwiftUI y Jetpack Compose",
+          "example": "Mostrar la misma interfaz del agente en una aplicación Flutter"
+        },
+        {
+          "purpose": "Especificación del protocolo entre el agente y el renderizador",
+          "example": "Consultar el formato de los mensajes al escribir tu propio renderizador"
+        },
+        {
+          "purpose": "Skill que ayuda a los agentes de programación a trabajar con A2UI",
+          "example": "Pedirle al agente que cree una interfaz con A2UI"
+        },
+        {
+          "purpose": "Aplicaciones de ejemplo",
+          "example": "Empezar tu propio proyecto a partir de un ejemplo listo"
+        }
+      ],
+      "scenario": "Estás creando el asistente de IA de un banco que tiene app de iOS (SwiftUI), app de Android y app web (React).",
+      "usage": "Cuando el agente quiere mostrar un plan de cuotas de un préstamo, no genera HTML/CSS específico de cada plataforma: envía datos de interfaz estándar (JSON). La app web los dibuja como una tabla de React y la app de iOS como un componente nativo de SwiftUI."
+    },
+    "fr": {
+      "what": "Cadre open source où les agents IA envoient l'interface sous forme de données plutôt que de code, et où l'application l'affiche avec ses propres composants",
+      "when": "Quand tu veux que ton agent affiche de vrais composants, comme des formulaires ou des cartes, plutôt que du texte dans une application web ou mobile",
+      "contents": [
+        {
+          "purpose": "Explique dans quels cas il convient : agent distant, plusieurs plateformes, frontière de sécurité",
+          "example": "Faire utiliser uniquement les composants autorisés à un agent qui ne doit pas voir les informations de paiement"
+        },
+        {
+          "purpose": "Trois couches : le modèle décrit l'interface, le SDK la valide et la transmet, le client l'affiche avec ses composants natifs",
+          "example": "Comprendre comment les données d'interface vont de l'agent à l'écran"
+        },
+        {
+          "purpose": "Application de démarrage rapide, éditeur visuel sans installation A2UI Composer et scénarios de flux prêts à l'emploi",
+          "example": "Concevoir une carte dans Composer et coller son JSON dans le prompt de l'agent"
+        },
+        {
+          "purpose": "Cœur commun, moteurs de rendu pour React, Angular et Lit, et SDK d'agent TypeScript",
+          "example": "Ajouter @a2ui/react à une application React"
+        },
+        {
+          "purpose": "Paquet cœur Python (a2ui-core) et SDK d'agent (a2ui-agent-sdk)",
+          "example": "Convertir la sortie d'un agent Python en messages A2UI"
+        },
+        {
+          "purpose": "Code pour les plateformes mobiles comme Flutter, SwiftUI et Jetpack Compose",
+          "example": "Afficher la même interface d'agent dans une application Flutter"
+        },
+        {
+          "purpose": "Spécification du protocole entre l'agent et le moteur de rendu",
+          "example": "Consulter le format des messages en écrivant ton propre moteur de rendu"
+        },
+        {
+          "purpose": "Skill qui aide les agents de code à travailler avec A2UI",
+          "example": "Faire construire une interface avec A2UI par l'agent"
+        },
+        {
+          "purpose": "Applications d'exemple",
+          "example": "Démarrer ton projet à partir d'un exemple tout prêt"
+        }
+      ],
+      "scenario": "Tu développes l'assistant IA d'une banque qui a une appli iOS (SwiftUI), une appli Android et une appli web (React).",
+      "usage": "Quand l'agent veut afficher un échéancier de prêt, il ne produit pas de HTML/CSS propre à chaque plateforme : il diffuse des données d'interface standard (JSON). L'appli web les dessine en tableau React, l'appli iOS en composant SwiftUI natif."
+    },
+    "ar": {
+      "what": "إطار مفتوح المصدر يبث فيه وكلاء الذكاء الاصطناعي الواجهة كبيانات بدل الشيفرة، ويرسمها التطبيق بمكوناته الخاصة",
+      "when": "عندما تريد أن يعرض وكيلك في تطبيق ويب أو جوال مكونات حقيقية مثل النماذج والبطاقات بدل النص",
+      "contents": [
+        {
+          "purpose": "يشرح الحالات المناسبة: وكيل بعيد وعدة منصات وحد أمني",
+          "example": "جعل وكيل لا يجوز أن يرى بيانات الدفع يستخدم المكونات المسموح بها فقط"
+        },
+        {
+          "purpose": "ثلاث طبقات: يصف النموذج الواجهة، وتتحقق SDK منها وتمررها، ويرسمها العميل بمكوناته الأصلية",
+          "example": "فهم كيف تصل بيانات الواجهة من الوكيل إلى الشاشة"
+        },
+        {
+          "purpose": "تطبيق للبدء السريع ومحرر مرئي بلا تثبيت اسمه A2UI Composer وسيناريوهات تدفق جاهزة",
+          "example": "تصميم بطاقة في Composer ولصق JSON الخاص بها في أمر الوكيل"
+        },
+        {
+          "purpose": "نواة مشتركة مع راسمات لـ React وAngular وLit وSDK للوكيل بلغة TypeScript",
+          "example": "إضافة @a2ui/react إلى تطبيق React"
+        },
+        {
+          "purpose": "حزمة النواة بلغة Python (a2ui-core) وSDK الوكيل (a2ui-agent-sdk)",
+          "example": "تحويل مخرجات وكيل Python إلى رسائل A2UI"
+        },
+        {
+          "purpose": "شيفرة لمنصات الجوال مثل Flutter وSwiftUI وJetpack Compose",
+          "example": "عرض واجهة الوكيل نفسها في تطبيق Flutter"
+        },
+        {
+          "purpose": "مواصفات البروتوكول بين الوكيل والراسم",
+          "example": "الرجوع إلى صيغة الرسائل عند كتابة راسم خاص بك"
+        },
+        {
+          "purpose": "مهارة تساعد وكلاء البرمجة على العمل مع A2UI",
+          "example": "جعل الوكيل يبني واجهة بـ A2UI"
+        },
+        {
+          "purpose": "تطبيقات أمثلة",
+          "example": "بدء مشروعك من مثال جاهز"
+        }
+      ],
+      "scenario": "تطوّر مساعد الذكاء الاصطناعي لبنك لديه تطبيق iOS (SwiftUI) وتطبيق Android وتطبيق ويب (React).",
+      "usage": "عندما يريد الوكيل عرض خطة أقساط قرض لا ينتج HTML/CSS خاصًا بكل منصة، بل يبثّ بيانات واجهة قياسية (JSON). يرسمها تطبيق الويب كجدول React، ويرسمها تطبيق iOS كمكوّن SwiftUI أصلي."
+    }
+  }
+}

@@ -22,6 +22,7 @@ Her depo için `data/content/<sahip>__<depo>.json` dosyası bu kılavuza göre y
 }
 ```
 
+- İsteğe bağlı `scenario` (hangi durumda gerekir) ve `usage` (nasıl kullanılır) alanları her dilde birlikte yazılır; doluysa detay penceresinde "Senaryo" ve "Nasıl kullanılır" olarak görünür. `usage` içinde `kod` için ters tırnak kullanılabilir.
 - `parts` dilden bağımsızdır, 3–9 satırdır. `contents` her dilde `parts` ile aynı sırada ve aynı sayıda satırdır.
 - `category` şu kimliklerden biridir (çevirileri `config/categories.json`'da):
   `agents` Ajanlar · `coding-agents` Kodlama ajanları · `skills` Skill ve eklentiler · `mcp` MCP ve araç bağlantıları · `models` Modeller ve çalıştırma · `apps` Uygulamalar ve arayüzler · `automation` Otomasyon ve iş akışı · `rag` RAG ve veri · `media` Görsel, ses ve video üretimi · `learning` Öğrenme kaynakları ve listeler

@@ -1,0 +1,231 @@
+{
+  "repo": "preetsuthar17/hextaui",
+  "category": "apps",
+  "parts": [
+    "README › Adding components",
+    "README › Using components",
+    "components / hooks",
+    "README › Using HextaUI with AI agents",
+    "skills/hextaui",
+    "README › Markdown for AI agents",
+    "README › Research"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "shadcn/ui üzerine kurulu, yükleme, hata ve boş durumları düşünülmüş hazır React bileşenleri ve yapay zekâ blokları",
+      "when": "React uygulamana erişilebilir diyalog, tablo, bildirim gibi bileşenleri hızlıca eklemek ya da ajanına bunları kullandırmak istediğinde",
+      "contents": [
+        {
+          "purpose": "Bileşenleri shadcn komutuyla projeye ekleme",
+          "example": "npx shadcn@latest add button"
+        },
+        {
+          "purpose": "Eklenen bileşeni projede içe aktarıp kullanma",
+          "example": "Button bileşenini bir forma koymak"
+        },
+        {
+          "purpose": "Hazır arayüz bileşenleri ve React kancaları",
+          "example": "Bir veri tablosunu hazır bileşenle kurmak"
+        },
+        {
+          "purpose": "Claude Code eklentisi, skill ve barındırılan MCP sunucusu ile ajanlara bileşenleri kullandırma",
+          "example": "npx skills add preetsuthar17/hextaui"
+        },
+        {
+          "purpose": "Ajanların HextaUI bileşenleriyle React arayüzü kurmasını sağlayan skill",
+          "example": "Ajana bir ayar sayfasını HextaUI ile yaptırmak"
+        },
+        {
+          "purpose": "Sitenin her sayfasının ajanlar için Markdown sürümü ve llms.txt dosyaları",
+          "example": "Bir bileşenin belgesini /docs/button.md olarak okumak"
+        },
+        {
+          "purpose": "shadcn/ui bileşen boyutları ve bileşen kullanımı üzerine istatistikler",
+          "example": "Hangi bileşenin daha sık kullanıldığına bakmak"
+        }
+      ],
+      "scenario": "Projende `shadcn/ui` kullanıyorsun ve yapay zekânın düşünürken göstereceği animasyonlara, kaynak kartlarına ya da hata ekranlarına ihtiyacın var.",
+      "usage": "HextaUI koleksiyonundan ilgili bloğu `npx shadcn@latest add` ile projene eklersin. shadcn/ui tabanlı olduğu için tasarım sistemine uyar; yükleme, hata ve boş durumları da hazır gelir. Claude Code eklentisi ve MCP sunucusu da var."
+    },
+    "en": {
+      "what": "Ready-made React components and AI blocks built on shadcn/ui, with loading, error and empty states already handled",
+      "when": "You want to quickly add accessible components like dialogs, tables and notifications to your React app, or have your agent use them",
+      "contents": [
+        {
+          "purpose": "Add components to your project with the shadcn command",
+          "example": "npx shadcn@latest add button"
+        },
+        {
+          "purpose": "Import an added component in your project and use it",
+          "example": "Put the Button component in a form"
+        },
+        {
+          "purpose": "Ready-made UI components and React hooks",
+          "example": "Build a data table with a ready component"
+        },
+        {
+          "purpose": "A Claude Code plugin, a skill and a hosted MCP server let agents use the components",
+          "example": "npx skills add preetsuthar17/hextaui"
+        },
+        {
+          "purpose": "A skill that lets agents build React interfaces with HextaUI components",
+          "example": "Have an agent build a settings page with HextaUI"
+        },
+        {
+          "purpose": "A Markdown version of every page on the site for agents, plus llms.txt files",
+          "example": "Read a component's docs as /docs/button.md"
+        },
+        {
+          "purpose": "Statistics on shadcn/ui component sizes and component usage",
+          "example": "See which component is used most often"
+        }
+      ],
+      "scenario": "Your project uses `shadcn/ui` and you need things like a \"thinking\" animation, source cards or error screens for an AI feature.",
+      "usage": "Add the block you need from the HextaUI collection with `npx shadcn@latest add`. It is built on shadcn/ui so it fits your design system, and loading, error and empty states are already handled. A Claude Code plugin and an MCP server are available too."
+    },
+    "de": {
+      "what": "Fertige React-Komponenten und KI-Blöcke auf Basis von shadcn/ui, bei denen Lade-, Fehler- und Leerzustände durchdacht sind",
+      "when": "Wenn du in deine React-App schnell barrierefreie Komponenten wie Dialoge, Tabellen und Benachrichtigungen einbauen oder dein Agent sie verwenden soll",
+      "contents": [
+        {
+          "purpose": "Komponenten per shadcn-Befehl zum Projekt hinzufügen",
+          "example": "npx shadcn@latest add button"
+        },
+        {
+          "purpose": "Die hinzugefügte Komponente im Projekt importieren und verwenden",
+          "example": "Die Button-Komponente in ein Formular einsetzen"
+        },
+        {
+          "purpose": "Fertige UI-Komponenten und React-Hooks",
+          "example": "Eine Datentabelle mit einer fertigen Komponente aufbauen"
+        },
+        {
+          "purpose": "Claude-Code-Plugin, Skill und gehosteter MCP-Server, mit denen Agenten die Komponenten nutzen",
+          "example": "npx skills add preetsuthar17/hextaui"
+        },
+        {
+          "purpose": "Skill, mit dem Agenten eine React-Oberfläche aus HextaUI-Komponenten bauen",
+          "example": "Den Agenten eine Einstellungsseite mit HextaUI erstellen lassen"
+        },
+        {
+          "purpose": "Markdown-Version jeder Seite der Website für Agenten sowie llms.txt-Dateien",
+          "example": "Die Doku einer Komponente als /docs/button.md lesen"
+        },
+        {
+          "purpose": "Statistiken zu den Größen der shadcn/ui-Komponenten und zur Komponentennutzung",
+          "example": "Nachsehen, welche Komponente häufiger verwendet wird"
+        }
+      ],
+      "scenario": "Dein Projekt nutzt `shadcn/ui`, und du brauchst für ein KI-Feature etwa eine \"Denkt nach\"-Animation, Quellenkarten oder Fehlerbildschirme.",
+      "usage": "Du fügst den passenden Block aus der HextaUI-Sammlung mit `npx shadcn@latest add` in dein Projekt ein. Da er auf shadcn/ui basiert, passt er zu deinem Designsystem; Lade-, Fehler- und Leerzustände sind schon abgedeckt. Es gibt auch ein Claude-Code-Plugin und einen MCP-Server."
+    },
+    "es": {
+      "what": "Componentes de React y bloques de IA listos, basados en shadcn/ui, que contemplan los estados de carga, error y vacío",
+      "when": "Cuando quieres añadir rápido a tu aplicación React componentes accesibles como diálogos, tablas y notificaciones, o hacer que tu agente los use",
+      "contents": [
+        {
+          "purpose": "Añadir los componentes al proyecto con el comando de shadcn",
+          "example": "npx shadcn@latest add button"
+        },
+        {
+          "purpose": "Importar y usar en el proyecto el componente añadido",
+          "example": "Poner el componente Button en un formulario"
+        },
+        {
+          "purpose": "Componentes de interfaz listos y hooks de React",
+          "example": "Montar una tabla de datos con un componente listo"
+        },
+        {
+          "purpose": "Complemento de Claude Code, skill y servidor MCP alojado para que los agentes usen los componentes",
+          "example": "npx skills add preetsuthar17/hextaui"
+        },
+        {
+          "purpose": "Skill que permite a los agentes construir interfaces React con los componentes de HextaUI",
+          "example": "Pedirle al agente que haga una página de ajustes con HextaUI"
+        },
+        {
+          "purpose": "Versión en Markdown de cada página del sitio para agentes y archivos llms.txt",
+          "example": "Leer la documentación de un componente como /docs/button.md"
+        },
+        {
+          "purpose": "Estadísticas sobre los tamaños de los componentes de shadcn/ui y su uso",
+          "example": "Ver qué componente se usa con más frecuencia"
+        }
+      ],
+      "scenario": "Tu proyecto usa `shadcn/ui` y necesitas, para una función de IA, cosas como una animación de \"pensando\", tarjetas de fuentes o pantallas de error.",
+      "usage": "Añades a tu proyecto el bloque que necesites de la colección HextaUI con `npx shadcn@latest add`. Como se basa en shadcn/ui, encaja con tu sistema de diseño, y los estados de carga, error y vacío ya están resueltos. También hay un plugin para Claude Code y un servidor MCP."
+    },
+    "fr": {
+      "what": "Composants React prêts à l'emploi et blocs d'IA, bâtis sur shadcn/ui, qui gèrent les états de chargement, d'erreur et de vide",
+      "when": "Quand tu veux ajouter vite à ton application React des composants accessibles comme des dialogues, des tableaux ou des notifications, ou les faire utiliser par ton agent",
+      "contents": [
+        {
+          "purpose": "Ajout des composants au projet avec la commande shadcn",
+          "example": "npx shadcn@latest add button"
+        },
+        {
+          "purpose": "Importer et utiliser dans le projet le composant ajouté",
+          "example": "Mettre le composant Button dans un formulaire"
+        },
+        {
+          "purpose": "Composants d'interface prêts à l'emploi et hooks React",
+          "example": "Construire un tableau de données avec un composant tout prêt"
+        },
+        {
+          "purpose": "Extension Claude Code, skill et serveur MCP hébergé pour faire utiliser les composants par les agents",
+          "example": "npx skills add preetsuthar17/hextaui"
+        },
+        {
+          "purpose": "Skill qui permet aux agents de construire une interface React avec les composants HextaUI",
+          "example": "Faire créer une page de réglages à l'agent avec HextaUI"
+        },
+        {
+          "purpose": "Version Markdown de chaque page du site pour les agents, et fichiers llms.txt",
+          "example": "Lire la documentation d'un composant sous la forme /docs/button.md"
+        },
+        {
+          "purpose": "Statistiques sur les tailles des composants shadcn/ui et sur leur usage",
+          "example": "Voir quel composant est le plus utilisé"
+        }
+      ],
+      "scenario": "Ton projet utilise `shadcn/ui` et tu as besoin, pour une fonction d'IA, d'une animation « réflexion en cours », de cartes de sources ou d'écrans d'erreur.",
+      "usage": "Tu ajoutes à ton projet le bloc voulu de la collection HextaUI avec `npx shadcn@latest add`. Basé sur shadcn/ui, il s'accorde à ton design system, et les états de chargement, d'erreur et de vide sont déjà gérés. Un plugin Claude Code et un serveur MCP existent aussi."
+    },
+    "ar": {
+      "what": "مكونات React جاهزة وكتل ذكاء اصطناعي مبنية على shadcn/ui ومصممة لحالات التحميل والخطأ والفراغ",
+      "when": "عندما تريد إضافة مكونات سهلة الوصول مثل الحوارات والجداول والإشعارات إلى تطبيق React بسرعة، أو جعل وكيلك يستخدمها",
+      "contents": [
+        {
+          "purpose": "إضافة المكونات إلى المشروع بأمر shadcn",
+          "example": "npx shadcn@latest add button"
+        },
+        {
+          "purpose": "استيراد المكوّن المضاف واستخدامه في المشروع",
+          "example": "وضع مكوّن Button في نموذج"
+        },
+        {
+          "purpose": "مكونات واجهة جاهزة وخطافات React",
+          "example": "بناء جدول بيانات بمكوّن جاهز"
+        },
+        {
+          "purpose": "إضافة لـ Claude Code ومهارة وخادم MCP مستضاف لجعل الوكلاء يستخدمون المكونات",
+          "example": "npx skills add preetsuthar17/hextaui"
+        },
+        {
+          "purpose": "مهارة تتيح للوكلاء بناء واجهة React بمكونات HextaUI",
+          "example": "جعل الوكيل يبني صفحة إعدادات بـ HextaUI"
+        },
+        {
+          "purpose": "نسخة Markdown لكل صفحة في الموقع وملفات llms.txt للوكلاء",
+          "example": "قراءة توثيق مكوّن على شكل /docs/button.md"
+        },
+        {
+          "purpose": "إحصاءات عن أحجام مكونات shadcn/ui واستخدام المكونات",
+          "example": "معرفة المكوّن الأكثر استخدامًا"
+        }
+      ],
+      "scenario": "يستخدم مشروعك `shadcn/ui` وتحتاج لميزة ذكاء اصطناعي إلى أشياء مثل حركة \"جارٍ التفكير\" وبطاقات المصادر وشاشات الخطأ.",
+      "usage": "أضف الكتلة المطلوبة من مجموعة HextaUI إلى مشروعك بالأمر `npx shadcn@latest add`. وبما أنها مبنية على shadcn/ui فهي تنسجم مع نظام تصميمك، وحالات التحميل والخطأ والفراغ مُعالَجة مسبقًا. تتوفر أيضًا إضافة لـ Claude Code وخادم MCP."
+    }
+  }
+}

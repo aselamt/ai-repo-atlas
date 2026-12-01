@@ -1,0 +1,215 @@
+{
+  "full_name": "a2ui-project/a2ui",
+  "owner": "a2ui-project",
+  "name": "a2ui",
+  "url": "https://github.com/a2ui-project/a2ui",
+  "description": "Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose.",
+  "stars": 19135,
+  "language": "TypeScript",
+  "topics": [
+    "a2a",
+    "a2ui",
+    "agent",
+    "angular",
+    "flutter",
+    "generative-ui",
+    "jetpack-compose",
+    "lit",
+    "llm",
+    "mcp",
+    "react",
+    "swiftui"
+  ],
+  "pushed_at": "2026-12-01T02:54:04Z",
+  "updated_at": "2026-12-01T11:30:43Z",
+  "default_branch": "main",
+  "homepage": "https://a2ui.org/",
+  "license": "Apache-2.0",
+  "fork": false,
+  "archived": false,
+  "top_level_dirs": [
+    ".agents",
+    ".gemini",
+    ".github",
+    ".vscode",
+    "blueprints",
+    "catalogs",
+    "conformance",
+    "dart",
+    "docs",
+    "e2e",
+    "eval",
+    "kotlin",
+    "python",
+    "samples",
+    "scripts",
+    "skills",
+    "specification",
+    "swift",
+    "tools",
+    "typescript"
+  ],
+  "top_level_files": [
+    ".editorconfig",
+    ".geminiignore",
+    ".gitignore",
+    ".prettierignore",
+    ".prettierrc",
+    ".syncpackrc",
+    ".yarnrc.yml",
+    "AGENTS.md",
+    "CONTRIBUTING.md",
+    "LICENSE",
+    "Package.swift",
+    "README.md",
+    "analysis_options.yaml",
+    "context7.json",
+    "eslint.preset.mjs",
+    "lychee.toml",
+    "package.json",
+    "pubspec.yaml",
+    "pyproject.toml",
+    "requirements-docs.txt",
+    "skills_lint.yaml",
+    "swift.code-workspace",
+    "uv.lock",
+    "yarn.lock"
+  ],
+  "readme_headings": [
+    "A2UI",
+    "Quick links",
+    "Introduction",
+    "When to use A2UI",
+    "A2UI core philosophy",
+    "Architecture",
+    "Getting started",
+    "Packages",
+    "Python",
+    "TypeScript",
+    "Dart and Flutter",
+    "Swift",
+    "Roadmap",
+    "Contribute"
+  ],
+  "readme": "# A2UI\n\n**Build delightful, fast, reliable agentic experiences**\n\nA2UI (Agent-to-User Interface) is an open-source generative UI framework,\ncomplete with a protocol optimized for streaming dynamic user interfaces at\nlow latency, native renderers for web and mobile frameworks, and agent SDKs\nin several popular languages. With A2UI, your agents can communicate with\nyour users using natively rendered widgets, in addition to text.\n\n<img src=\"docs/assets/a2ui_gallery_examples.png\" alt=\"Gallery of A2UI components\" height=\"400\">\n\n_Examples of UI compositions that A2UI can express._\n\n## Quick links\n\n- [Main website](https://a2ui.org).\n- Try it in your browser using [A2UI Composer](https://a2ui-project.github.io/composer/).\n- [Supported renderers](https://a2ui.org/concepts/sdks/#renderer-sdk).\n- [Supported agents](https://a2ui.org/concepts/sdks/#agent-sdk).\n- [Protocol specification](https://a2ui.org/specification/v1.0-a2ui/).\n- [Roadmap](https://a2ui.org/roadmap/).\n\n## Introduction\n\nLarge language models (LLMs) and decision models (e.g.\n[Jev](https://docs.typesafe.ai/)) excel at creating text and code and at making\nfast decisions on top of raw structured data (e.g. JSON). A2UI gives these\nmodels a specialized vocabulary for expressing user interfaces.\n\nA2UI expresses UI using _data_, not code. A schema for the data exchanged\nbetween the agent and the renderer enforces strict capability boundaries for\nthe agent, keeping agent-generated experiences safe and aligned with the\nbusiness requirements of your application. A _core library_, a _native\nframework adapter_, and a _catalog of components_ provide access to native\ncomponents and form the building blocks that the agent _composes_ into a final\nuser experience, making the result expressive and high-performance.\n\n## When to use A2UI\n\nUse A2UI when any of the following apply to your application:\n\n- Parts of your application are agent- and/or server-driven. By design, A2UI\n  supports remote rendering.\n- You want the UI to be composed dynamically, tailored to the user's immediate\n  need. Instead of making your users navigate through multiple screens to solve\n  their problems, have the agent build the right flow of UI that guides users\n  directly to solutions.\n- You need the highest performance and visual fidelity. A2UI renders UI using\n  the framework of your choice, typically one that the host app itself is\n  written in. WebViews or HTML are not required.\n- The same agent streams UI to multiple platforms or frameworks, such as\n  Flutter, React, SwiftUI, and Jetpack Compose. A2UI helps keep the user\n  experience compatible and consistent across all screens.\n- The agent is remote, third-party, or operates across a trust boundary. For\n  example, the agent must not be able to handle certain kinds of data (credit\n  card/account numbers, PII, financial data). A2UI helps enforce the trust\n  boundary and protect your app's critical functionality from hallucinations\n  using a strict schema, and by expressing UI using validated data rather than\n  executable code.\n\n## A2UI core philosophy\n\nWe develop A2UI under the guidance of the following core principles:\n\n- **Security first**: The app developer controls what the agent can and cannot\n  do in the app. A2UI provides a framework for specifying and enforcing the\n  necessary guardrails, such as expressing UI as data, validating inputs and\n  outputs against a schema, and disallowing arbitrary executable code. Every\n  capability granted to the agent is either a safe standard capability built\n  into the framework, or a capability explicitly granted by the app developer.\n- **Model-friendly and server-driven**: The A2UI protocol is designed to be\n  efficiently generated by language and decision models and transported over\n  the network, and to support progressive rendering (or \"streaming\") for a\n  responsive user experience. An agent can adapt the UI based on where the user\n  takes the conversation. A2UI supports swappable inference formats, so you can\n  tailor inference to specific models and use cases.\n- **Native rendering and portability**: A2UI renders UI using the framework\n  native to your app, with renderers for many major UI frameworks. No need to\n  change frameworks unless required for other reasons.\n\n## Architecture\n\nA2UI's architecture is made of multiple layers spanning the full stack that\nconnects the agent to the application:\n\n1. **Inference**: An agent (typically backed by a language or a decision model)\n   instructed by an A2UI skill (created using an A2UI Agent SDK) generates the\n   description of UI and data using an appropriate inference format (e.g. A2UI\n   Express, or a decision tree).\n2. **Transport**: An A2UI Agent SDK, embedded in a larger agent architecture,\n   parses and validates the model's output, expands macros, and converts the UI\n   to the wire-stable _A2UI Transport_ protocol messages, which are sent to the\n   renderer.\n3. **Rendering**: A renderer is made of an _A2UI Core_ library (e.g. the\n   `@a2ui/web_core` npm package, or `a2ui_core` Dart package), a UI framework\n   adapter (e.g. `@a2ui/react` React adapter, or `a2ui_flutter` Flutter\n   adapter), and a widget catalog. The core library parses the incoming\n   messages and creates a framework-agnostic in-memory representation of the UI\n   and data. The framework adapter maps the in-memory representation to concrete\n   framework-specific UI widgets. The widget catalog provides access to the\n   widgets the agent is allowed to compose.\n\n## Getting started\n\nPick the path that matches where you want to start:\n\n| Path                                                             | What you get                                                                                                        | Time   |\n| ---------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- | ------ |\n| 🍜 **[Quickstart](https://a2ui.org/quickstart/)**                | A full-stack A2UI app with a backend and frontend. Learn A2UI end-to-end and customize to your use case.            | ~5 min |\n| 🎨 **[A2UI Composer](https://a2ui-project.github.io/composer/)** | Generate A2UI JSON from a visual editor and paste it into any agent prompt, with no install required.               | ~1 min |\n| 🎬 **[A2UI Theater](https://a2ui-composer.ag-ui.com/theater)**   | Step through pre-built A2UI streaming scenarios across Lit, React, and Angular renderers, with no install required. | ~1 min |\n\n## Packages\n\nThese packages are developed in this repository. Packages marked \"Not published\nyet\" can be used from source.\n\n### Python\n\n| Package                              | Description                                                                                        | Version                                                                                               |\n| ------------------------------------ | -------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |\n| [a2ui-core](python/a2ui_core/)       | Protocol messages, data model, data binding, expression evaluation, and catalog validation.        | [![PyPI](https://img.shields.io/pypi/v/a2ui-core.svg)](https://pypi.org/project/a2ui-core/)           |\n| [a2ui-agent-sdk](python/a2ui_agent/) | Agent SDK: negotiates catalogs, generates prompts and skills, and compiles model output into A2UI. | [![PyPI](https://img.shields.io/pypi/v/a2ui-agent-sdk.svg)](https://pypi.org/project/a2ui-agent-sdk/) |\n| [a2ui-a2a](python/a2ui_a2a/)         | Connects the agent SDK to the [Agent-to-Agent (A2A) protocol](https://a2a-protocol.org).           | [![PyPI](https://img.shields.io/pypi/v/a2ui-a2a.svg)](https://pypi.org/project/a2ui-a2a/)             |\n| [a2ui-adk](python/a2ui_adk/)         | Connects the agent SDK to the [Agent Development Kit (ADK)](https://github.com/google/adk-python). | [![PyPI](https://img.shields.io/pypi/v/a2ui-adk.svg)](https://pypi.org/project/a2ui-adk/)             |\n\n### TypeScript\n\n| Package                                                   | Description                                                                                                | Version                                                                                                       |\n| --------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |\n| [@a2ui/web_core](typescript/core/web_core/)               | Protocol messages, state management, expressions, and basic catalog shared by renderers and `@a2ui/agent`. | [![npm](https://img.shields.io/npm/v/@a2ui/web_core.svg)](https://www.npmjs.com/package/@a2ui/web_core)       |\n| [@a2ui/lit](typescript/renderers/lit/)                    | Lit (web components) renderer.                                                                             | [![npm](https://img.shields.io/npm/v/@a2ui/lit.svg)](https://www.npmjs.com/package/@a2ui/lit)                 |\n| [@a2ui/angular](typescript/renderers/angular/)            | Angular renderer.                                                                                          | [![npm](https://img.shields.io/npm/v/@a2ui/angular.svg)](https://www.npmjs.com/package/@a2ui/angular)         |\n| [@a2ui/react](typescript/renderers/react/)                | React renderer.                                                                                            | [![npm](https://img.shields.io/npm/v/@a2ui/react.svg)](https://www.npmjs.com/package/@a2ui/react)             |\n| [@a2ui/markdown-it](typescript/renderers/markdown-it/)    | Markdown rendering with markdown-it and DOMPurify, shared by the web renderers.                            | [![npm](https://img.shields.io/npm/v/@a2ui/markdown-it.svg)](https://www.npmjs.com/package/@a2ui/markdown-it) |\n| [@a2ui/agent](typescript/agents/a2ui_agent/)              | Agent SDK: negotiates catalogs, generates prompts and skills, and compiles model output into A2UI.         | [![npm](https://img.shields.io/npm/v/@a2ui/agent.svg)](https://www.npmjs.com/package/@a2ui/agent)             |\n| [@a2ui/catalog-mcp](typescript/catalogs/mcp/)             | MCP catalog: calls MCP tools and renders A2UI messages returned in tool results and UI resources.          | [![npm](https://img.shields.io/npm/v/@a2ui/catalog-mcp.svg)](https://www.npmjs.com/package/@a2ui/catalog-mcp) |\n| [@a2ui/catalog-vegachart](typescript/catalogs/vegachart/) | VegaChart catalog: renders Vega and Vega-Lite chart specifications on A2UI surfaces.                       | Not published yet                                                                                             |\n\n### Dart and Flutter\n\n| Package                            | Description                                                                             | Version                                                                                        |\n| ---------------------------------- | --------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |\n| [a2ui_core](dart/a2ui_core/)       | Protocol messages, data model, data binding, and expressions for renderers and agents.  | [![pub](https://img.shields.io/pub/v/a2ui_core.svg)](https://pub.dev/packages/a2ui_core)       |\n| [a2ui_agent](dart/a2ui_agent/)     | Agent SDK: negotiates catalogs, generates prompts, and compiles model output into A2UI. | [![pub](https://img.shields.io/pub/v/a2ui_agent.svg)](https://pub.dev/packages/a2ui_agent)     |\n| [a2ui_flutter](dart/a2ui_flutter/) | Flutter renderer.                                                                       | [![pub](https://img.shields.io/pub/v/a2ui_flutter.svg)](https://pub.dev/packages/a2ui_flutter) |\n| [a2ui_cli](dart/a2ui_cli/)         | Developer tool that validates catalog schemas and generates typesafe component code.    | [GitHub Releases](https://github.com/a2ui-project/a2ui/releases)                               |\n\n### Swift\n\nThe Swift libraries are distributed via Swift Package Manager from\n[Package.swift](Package.swift) at the root of this repository.\n\n| Package                                            | Description                                                                          |\n| -------------------------------------------------- | ------------------------------------------------------------------------------------ |\n| [A2UISwiftCore, BasicCatalog](swift/core/)         | Message processor, data model, expression evaluation, and basic catalog definitions. |\n| [A2UISwiftUI, BasicCatalogSwiftUI](swift/swiftui/) | SwiftUI renderer and basic catalog views.                                            |\n\n## Roadmap\n\nThe [A2UI roadmap](https://a2ui.org/roadmap/) tracks the five-stage workflow for\nshipping and improving an agentic UI:\n\n| Stage                                                               | Available today                                                                                                                                                                                | On the roadmap                                                                                                                                               |\n| ------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |\n| [Build](https://a2ui.org/roadmap/#build-cross-platform-components)  | JSON Schema catalogs, Basic Catalog, official renderers, Universal Web Components, [`a2ui codegen` and `a2ui lint`](dart/a2ui_cli/), and Composer.                                             | Declarative design-system primitives, a cross-platform runtime templating engine, and a sandbox for shared component logic.                                  |\n| [Configure](https://a2ui.org/roadmap/#configure-your-agents)        | Skill generation (`SkillGenerator`) in Python, TypeScript and Dart, catalog negotiation, swappable inference formats (such as Express), live surface validation, and ADK and A2A integrations. | Official support for decision models (such as [Jev](https://docs.typesafe.ai/)), clearer skill-generator diagnostics, and more agent framework integrations. |\n| [Evaluate](https://a2ui.org/roadmap/#evaluate-gen-ui-quality)       | Inspect AI [`eval/`](eval/) suite (schema checks, assertions, and an LLM judge) plus inference format benchmarks.                                                                              | Guidance and tooling to evaluate your own agents and catalogs with deterministic rules, configurable LLM judges, and tool-usage judges.                      |\n| [Distribute](https://a2ui.org/roadmap/#distribute-across-platforms) | Web, desktop, and mobile renderers, [rendering A2UI inside MCP Apps](https://a2ui.org/guides/a2ui-in-mcp-apps/), and embedding MCP Apps via [`@a2ui/catalog-mcp`](typescript/catalogs/mcp/).   | Shared state between A2UI and the MCP host when A2UI runs inside an MCP App, plus guides for AI assistants and messaging apps.                               |\n| [Monitor](https://a2ui.org/roadmap/#monitor-and-evolve)             | Renderer-to-agent user action and function result messages.                                                                                                                                    | Logging guidance and feedback loops that turn usage signals into component updates.                                                                          |\n\nThe [A2UI CLI](dart/a2ui_cli/) covers the Build stage today. Support is planned\nfor every stage so you or a coding agent can run the workflow from a terminal.\nThe [A2UI coding-agent skill](skills/a2ui/SKILL.md) teaches coding agents to\nwork with A2UI. The protocol evolves alongside this tooling, with version status\nin [`specification/versions.json`](specification/versions.json) and feature\nproposals in [GitHub Discussions](https://github.com/a2ui-project/a2ui/discussions).\n\n## Contribute\n\nA2UI is an **Apache 2.0** licensed project. We believe the future of UI is agentic,\nand we want to work with you to help build it.\n\nSee [CONTRIBUTING.md](CONTRIBUTING.md) for details on how to get started.\n",
+  "skills": [
+    {
+      "path": ".agents/skills/a2ui-add-eval-datapoint/SKILL.md",
+      "name": "a2ui-add-eval-datapoint",
+      "description": "Step-by-step workflow for adding and verifying new evaluation data points in the A2UI evaluation suite, by importing a real trace or authoring a sample by hand."
+    },
+    {
+      "path": ".agents/skills/a2ui-audit/SKILL.md",
+      "name": "a2ui-audit",
+      "description": "Main coordination skill to run the blueprint compliance, documentation synchronization, and test quality audits, posting the combined results as a labeled GitHub issue."
+    },
+    {
+      "path": ".agents/skills/a2ui-doc-sync-check/SKILL.md",
+      "name": "a2ui-doc-sync-check",
+      "description": "Auditing codebase implementations for synchronization drift with the user documentation, readmes, and code comments."
+    },
+    {
+      "path": ".agents/skills/a2ui-generate-pydantic-models/SKILL.md",
+      "name": "a2ui-generate-pydantic-models",
+      "description": "Automated generator for strongly typed Pydantic v2 data models and basic catalogs across any A2UI protocol version (v0.8, v0.9, v0.9.1, v1.0, etc.)."
+    },
+    {
+      "path": ".agents/skills/a2ui-implement-new-sdks-for-client-language/SKILL.md",
+      "name": "a2ui-implement-new-sdks-for-client-language",
+      "description": "Step-by-step phased instructions for building new A2UI Core SDKs, Framework Adapters, and Inference SDKs from scratch in any client language."
+    },
+    {
+      "path": ".agents/skills/a2ui-migration/SKILL.md",
+      "name": "a2ui-migration",
+      "description": ">-"
+    },
+    {
+      "path": ".agents/skills/a2ui-release-python/SKILL.md",
+      "name": "a2ui-release-python",
+      "description": "Releases the Python SDKs (a2ui-core, a2ui-agent-sdk, a2ui-a2a, a2ui-adk) to PyPI by running preflight checks, dispatching the release workflow as a dry run, confirming with the maintainer, publishing, and following the changelog pull request through to merge. Use when asked to cut, publish, or release a Python SDK version."
+    },
+    {
+      "path": ".agents/skills/a2ui-remediate-problem/SKILL.md",
+      "name": "a2ui-remediate-problem",
+      "description": "Remediates a specific recommendation from an A2UI compliance report issue, or resolves any general GitHub issue, by inspecting context, implementing minimal targeted fixes, verifying tests, creating a branch, and opening a developer-signed Pull Request. Use when asked to fix or remediate an A2UI compliance audit finding, recommendation, or repository issue."
+    },
+    {
+      "path": ".agents/skills/a2ui-test-quality-check/SKILL.md",
+      "name": "a2ui-test-quality-check",
+      "description": "Auditing test suites for assertion utility, boundary cases coverage, and verification strength."
+    },
+    {
+      "path": ".agents/skills/a2ui-triage-bot/SKILL.md",
+      "name": "a2ui-triage-bot",
+      "description": ">-"
+    },
+    {
+      "path": ".agents/skills/coding-principles/SKILL.md",
+      "name": "coding-principles",
+      "description": ">-"
+    },
+    {
+      "path": ".agents/skills/inspect-ai/SKILL.md",
+      "name": "inspect-ai",
+      "description": "Useful when working with the Inspect AI evaluation framework (e.g., in the eval/ directory). Provides instructions on how to access Inspect AI documentation."
+    },
+    {
+      "path": ".agents/skills/natural-writing/SKILL.md",
+      "name": "natural-writing",
+      "description": "Contains well-defined rules for creating natural, accurate, and readable writing. Use this skill whenever authoring longer text, including reports, PR descriptions, READMEs, system designs, analysis documents, or general documentation."
+    },
+    {
+      "path": ".agents/skills/pr-hygiene/SKILL.md",
+      "name": "pr-hygiene",
+      "description": ">-"
+    },
+    {
+      "path": ".agents/skills/public-documentation/SKILL.md",
+      "name": "public-documentation",
+      "description": ">-"
+    },
+    {
+      "path": ".agents/skills/update-changelog/SKILL.md",
+      "name": "update-changelog",
+      "description": ">-"
+    },
+    {
+      "path": "blueprints/skills/a2ui-blueprint-compliance/SKILL.md",
+      "name": "a2ui-blueprint-compliance",
+      "description": "Verification of platform codebase blueprint compliance against the latest module blueprints."
+    },
+    {
+      "path": "blueprints/skills/a2ui-blueprint-maintenance/SKILL.md",
+      "name": "a2ui-blueprint-maintenance",
+      "description": "Manage the evolution, merging, archiving, and cleanup of specifications and blueprints across the workspace."
+    },
+    {
+      "path": "blueprints/skills/a2ui-blueprint-navigator/SKILL.md",
+      "name": "a2ui-blueprint-navigator",
+      "description": "Analytical navigation of A2UI Spec-Driven Development module and codebase blueprints."
+    },
+    {
+      "path": "blueprints/skills/a2ui-create-feature-blueprint/SKILL.md",
+      "name": "a2ui-create-feature-blueprint",
+      "description": "Provides instructions on how to create a new language-agnostic A2UI Feature Blueprint, ensuring consistency and ease of cross-language implementation."
+    },
+    {
+      "path": "blueprints/skills/a2ui-implement-feature-from-blueprint/SKILL.md",
+      "name": "a2ui-implement-feature-from-blueprint",
+      "description": "Provides instructions on implementing feature specs or module blueprint commit diffs in a specific codebase."
+    },
+    {
+      "path": "eval/iterative_format_optimizer/skills/inference-format-optimizer/SKILL.md",
+      "name": "inference-format-optimizer",
+      "description": ">-"
+    },
+    {
+      "path": "skills/a2ui/SKILL.md",
+      "name": "a2ui",
+      "description": ">-"
+    }
+  ],
+  "hash_readme": "9ceb9ea38b3c0055",
+  "hash_tree": "21eeee59fdba99bd",
+  "fetched_at": "2026-12-01T11:31:34Z"
+}

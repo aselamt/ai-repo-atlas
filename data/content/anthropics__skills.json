@@ -53,7 +53,9 @@
           "purpose": "Boş skill şablonu ve skill biçiminin şartnamesi",
           "example": "Sıfırdan doğru biçimde bir skill yazmak"
         }
-      ]
+      ],
+      "scenario": "Claude Code'a \"Bana bir SaaS açılış sayfası yap\" dediğinde çoğu zaman birbirine benzeyen, mor gradyanlı standart bir şablon çıkar.",
+      "usage": "`frontend-design` skill'ini etkinleştirirsen Claude kod yazmadan önce bir tasarım yönü seçer (ör. yüksek kontrastlı, Swiss ızgaralı, editorial tipografili bir B2B finans arayüzü) ve ona uygun, özgün bir arayüz kodlar."
     },
     "en": {
       "what": "Anthropic's official skills repo: ready-made skills for Word, PDF, Excel, slides, design, testing and writing skills",
@@ -95,7 +97,9 @@
           "purpose": "An empty skill template and the specification of the skill format",
           "example": "Writing a skill from scratch in the correct format"
         }
-      ]
+      ],
+      "scenario": "You ask Claude Code for \"a SaaS landing page\" and often get the same generic purple-gradient template.",
+      "usage": "Turn on the `frontend-design` skill and Claude picks a design direction before writing code (say, a high-contrast, Swiss-grid, editorial-typography B2B finance interface), then builds an original interface to match."
     },
     "de": {
       "what": "Offizielles Skill-Repository von Anthropic mit fertigen Skills für Word, PDF, Excel, Präsentationen, Design, Tests und das Schreiben von Skills",
@@ -137,7 +141,9 @@
           "purpose": "Leere Skill-Vorlage und Spezifikation des Skill-Formats",
           "example": "Einen Skill von Grund auf im richtigen Format schreiben"
         }
-      ]
+      ],
+      "scenario": "Du bittest Claude Code um \"eine SaaS-Landingpage\" und bekommst oft dieselbe austauschbare Vorlage mit lila Farbverlauf.",
+      "usage": "Aktivierst du den Skill `frontend-design`, wählt Claude vor dem Programmieren eine Designrichtung (z. B. eine kontrastreiche B2B-Finanzoberfläche mit Swiss-Raster und redaktioneller Typografie) und baut dazu eine eigenständige Oberfläche."
     },
     "es": {
       "what": "Repositorio oficial de skills de Anthropic: skills listos para Word, PDF, Excel, presentaciones, diseño, pruebas y para escribir skills",
@@ -179,7 +185,9 @@
           "purpose": "Plantilla de skill vacía y la especificación del formato de skills",
           "example": "Escribir un skill desde cero con el formato correcto"
         }
-      ]
+      ],
+      "scenario": "Le pides a Claude Code \"una landing page de SaaS\" y muchas veces sale la misma plantilla genérica con degradado morado.",
+      "usage": "Si activas el skill `frontend-design`, Claude elige una dirección de diseño antes de programar (por ejemplo, una interfaz B2B de finanzas con alto contraste, rejilla suiza y tipografía editorial) y crea una interfaz original acorde."
     },
     "fr": {
       "what": "Dépôt officiel de skills d'Anthropic : skills prêts à l'emploi pour Word, PDF, Excel, présentations, design, tests et rédaction de skills",
@@ -221,7 +229,9 @@
           "purpose": "Modèle de skill vide et spécification du format d'un skill",
           "example": "Écrire un skill dans le bon format depuis zéro"
         }
-      ]
+      ],
+      "scenario": "Tu demandes à Claude Code « une landing page SaaS » et tu obtiens souvent le même modèle générique à dégradé violet.",
+      "usage": "Si tu actives le skill `frontend-design`, Claude choisit une direction de design avant de coder (par exemple une interface B2B de finance très contrastée, en grille suisse et typographie éditoriale), puis réalise une interface originale en conséquence."
     },
     "ar": {
       "what": "مستودع skills الرسمي من Anthropic: skills جاهزة لـ Word وPDF وExcel والعروض والتصميم والاختبار وكتابة الـ skills",
@@ -263,7 +273,9 @@
           "purpose": "قالب skill فارغ ومواصفات صيغة الـ skill",
           "example": "كتابة skill من الصفر بالصيغة الصحيحة"
         }
-      ]
+      ],
+      "scenario": "تطلب من Claude Code \"صفحة هبوط لخدمة SaaS\" فتحصل غالبًا على القالب العام نفسه بتدرّج لوني بنفسجي.",
+      "usage": "عند تفعيل مهارة `frontend-design` يختار Claude اتجاهًا تصميميًا قبل كتابة الشيفرة (مثل واجهة مالية B2B عالية التباين بشبكة سويسرية وخطوط تحريرية) ثم يبني واجهة أصلية تناسبه."
     }
   }
 }

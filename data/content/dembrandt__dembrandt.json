@@ -1,0 +1,231 @@
+{
+  "repo": "dembrandt/dembrandt",
+  "category": "apps",
+  "parts": [
+    "README › Install",
+    "README › What you get",
+    "README › Flags",
+    "README › Catch design drift in CI",
+    "README › AI Agent Integration (MCP)",
+    "README › Dembrandt App (Beta)",
+    "docs"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Bir web sitesinin logo, renk, yazı tipi, boşluk ve kenarlık gibi tasarım değerlerini tek komutla çıkaran araç",
+      "when": "Bir sitenin tasarım sistemini incelemek ya da kendi sitende tasarımın habersizce değişip değişmediğini yakalamak istediğinde",
+      "contents": [
+        {
+          "purpose": "npm ile kurulum ve ilk çalıştırma; Node.js 20+ ister",
+          "example": "npx dembrandt dembrandt.com"
+        },
+        {
+          "purpose": "Renkler, yazı tipleri, boşluk, kenarlık, gölge, hareket, bileşenler ve kırılma noktaları",
+          "example": "Bir sitenin kullandığı yazı tiplerini ve boyutlarını görmek"
+        },
+        {
+          "purpose": "Sonucu W3C tasarım token'ı, Tailwind, shadcn/ui teması, DESIGN.md, HTML rapor ya da PDF olarak dışa aktarma",
+          "example": "dembrandt site.com --tailwind ile Tailwind teması almak"
+        },
+        {
+          "purpose": "GitHub Actions'ta önizleme sürümünü kayıtlı bir temel sürümle karşılaştırıp değişen token'larda işi durdurur",
+          "example": "Yeni dağıtımda düğme renginin değiştiğini PR'da görmek"
+        },
+        {
+          "purpose": "Claude Code, Cursor gibi MCP destekli araçlardan doğrudan çağrılabilen sunucu",
+          "example": "Ajana \"şu sitenin renk paletini çıkar\" demek"
+        },
+        {
+          "purpose": "Çıkarımları saklayıp anlık görüntüleri karşılaştıran ve farkları görsel gösteren web uygulaması",
+          "example": "İki farklı tarihteki renk değerlerini yan yana görmek"
+        },
+        {
+          "purpose": "Bayrakların ayrıntılı başvurusu, CI kurulumu ve hazır tarifler",
+          "example": "docs/usage.md'de bir bayrağın ne yaptığına bakmak"
+        }
+      ],
+      "scenario": "Beğendiğin bir sitenin renk kodlarını, yazı boyutlarını ve boşluk oranlarını tek tek incelemek istemiyorsun.",
+      "usage": "Terminalde `npx dembrandt https://ornek-site.com` komutunu çalıştırırsın; araç sitenin tasarım token'larını (renk, yazı, boşluk, kenarlık…) çıkarır. Çıktıyı yapay zekâya verip \"Sitemi bu ölçülere göre yeniden stillendir\" dersin."
+    },
+    "en": {
+      "what": "A tool that extracts a website's design values, such as logo, colors, fonts, spacing and borders, with a single command",
+      "when": "You want to study a site's design system, or catch unnoticed design changes on your own site",
+      "contents": [
+        {
+          "purpose": "Install with npm and run it for the first time; needs Node.js 20+",
+          "example": "npx dembrandt dembrandt.com"
+        },
+        {
+          "purpose": "Colors, fonts, spacing, borders, shadows, motion, components and breakpoints",
+          "example": "See which fonts and sizes a site uses"
+        },
+        {
+          "purpose": "Export the result as W3C design tokens, Tailwind, a shadcn/ui theme, DESIGN.md, an HTML report or a PDF",
+          "example": "Get a Tailwind theme with dembrandt site.com --tailwind"
+        },
+        {
+          "purpose": "In GitHub Actions, compares a preview build with a saved baseline and fails the job when tokens change",
+          "example": "Spot in a PR that the button color changed in a new deployment"
+        },
+        {
+          "purpose": "A server that MCP-capable tools like Claude Code and Cursor can call directly",
+          "example": "Tell the agent \"extract the color palette of this site\""
+        },
+        {
+          "purpose": "A web app that stores extractions, compares snapshots and shows the differences visually",
+          "example": "See color values from two different dates side by side"
+        },
+        {
+          "purpose": "Detailed flag reference, CI setup and ready-made recipes",
+          "example": "Look up what a flag does in docs/usage.md"
+        }
+      ],
+      "scenario": "You like a website and don't want to dig out its color codes, font sizes and spacing values one by one.",
+      "usage": "Run `npx dembrandt https://example-site.com` in a terminal and the tool extracts the site's design tokens (colors, type, spacing, borders...). Hand the output to an AI and say \"restyle my site to these values\"."
+    },
+    "de": {
+      "what": "Tool, das Designwerte einer Website wie Logo, Farben, Schriften, Abstände und Rahmen mit einem einzigen Befehl ausliest",
+      "when": "Wenn du das Designsystem einer Website untersuchen oder bei deiner eigenen Seite bemerken willst, ob sich das Design unbemerkt geändert hat",
+      "contents": [
+        {
+          "purpose": "Installation über npm und erster Start; erfordert Node.js 20+",
+          "example": "npx dembrandt dembrandt.com"
+        },
+        {
+          "purpose": "Farben, Schriften, Abstände, Rahmen, Schatten, Bewegung, Komponenten und Breakpoints",
+          "example": "Sehen, welche Schriften und Größen eine Website verwendet"
+        },
+        {
+          "purpose": "Das Ergebnis als W3C-Design-Token, Tailwind, shadcn/ui-Theme, DESIGN.md, HTML-Bericht oder PDF exportieren",
+          "example": "Mit dembrandt site.com --tailwind ein Tailwind-Theme erzeugen"
+        },
+        {
+          "purpose": "Vergleicht in GitHub Actions die Vorschauversion mit einer gespeicherten Basisversion und bricht den Job ab, wenn sich Tokens ändern",
+          "example": "Im PR sehen, dass sich die Button-Farbe beim neuen Deployment geändert hat"
+        },
+        {
+          "purpose": "Server, den MCP-fähige Tools wie Claude Code und Cursor direkt aufrufen können",
+          "example": "Dem Agenten sagen: \"Lies die Farbpalette dieser Website aus\""
+        },
+        {
+          "purpose": "Web-App, die Auslesungen speichert, Snapshots vergleicht und Unterschiede visuell zeigt",
+          "example": "Farbwerte von zwei verschiedenen Zeitpunkten nebeneinander ansehen"
+        },
+        {
+          "purpose": "Ausführliche Referenz der Flags, CI-Einrichtung und fertige Rezepte",
+          "example": "In docs/usage.md nachschlagen, was ein Flag macht"
+        }
+      ],
+      "scenario": "Dir gefällt eine Website, und du willst ihre Farbcodes, Schriftgrößen und Abstände nicht einzeln heraussuchen.",
+      "usage": "Führe im Terminal `npx dembrandt https://beispiel-seite.com` aus; das Tool liest die Design-Tokens der Seite aus (Farben, Schrift, Abstände, Rahmen …). Gib die Ausgabe an eine KI: \"Gestalte meine Seite nach diesen Werten neu.\""
+    },
+    "es": {
+      "what": "Herramienta que extrae con un solo comando los valores de diseño de un sitio web, como logo, colores, tipografías, espaciado y bordes",
+      "when": "Cuando quieres estudiar el sistema de diseño de un sitio, o detectar si el diseño de tu propio sitio cambió sin que lo notaras",
+      "contents": [
+        {
+          "purpose": "Instalación con npm y primera ejecución; requiere Node.js 20 o superior",
+          "example": "npx dembrandt dembrandt.com"
+        },
+        {
+          "purpose": "Colores, tipografías, espaciado, bordes, sombras, movimiento, componentes y puntos de quiebre",
+          "example": "Ver las tipografías y los tamaños que usa un sitio"
+        },
+        {
+          "purpose": "Exportar el resultado como tokens de diseño W3C, Tailwind, tema de shadcn/ui, DESIGN.md, informe HTML o PDF",
+          "example": "Obtener un tema de Tailwind con dembrandt site.com --tailwind"
+        },
+        {
+          "purpose": "En GitHub Actions compara la versión de vista previa con una base guardada y detiene el trabajo si cambian los tokens",
+          "example": "Ver en el PR que el color del botón cambió en un nuevo despliegue"
+        },
+        {
+          "purpose": "Servidor que se puede llamar directamente desde herramientas con soporte MCP, como Claude Code y Cursor",
+          "example": "Decirle al agente \"saca la paleta de colores de este sitio\""
+        },
+        {
+          "purpose": "Aplicación web que guarda las extracciones, compara instantáneas y muestra las diferencias de forma visual",
+          "example": "Ver lado a lado los valores de color de dos fechas distintas"
+        },
+        {
+          "purpose": "Referencia detallada de las opciones, configuración de CI y recetas listas",
+          "example": "Consultar en docs/usage.md qué hace una opción"
+        }
+      ],
+      "scenario": "Te gusta un sitio web y no quieres revisar uno por uno sus códigos de color, tamaños de letra y espaciados.",
+      "usage": "Ejecuta `npx dembrandt https://sitio-ejemplo.com` en la terminal y la herramienta extrae los tokens de diseño del sitio (colores, tipografía, espaciado, bordes…). Pásale el resultado a una IA y dile \"da nuevo estilo a mi sitio con estos valores\"."
+    },
+    "fr": {
+      "what": "Outil qui extrait en une seule commande les valeurs de design d'un site web : logo, couleurs, polices, espacements et bordures",
+      "when": "Quand tu veux étudier le système de design d'un site, ou repérer si le design de ton propre site a changé sans que tu le saches",
+      "contents": [
+        {
+          "purpose": "Installation via npm et premier lancement ; nécessite Node.js 20+",
+          "example": "npx dembrandt dembrandt.com"
+        },
+        {
+          "purpose": "Couleurs, polices, espacements, bordures, ombres, animations, composants et points de rupture",
+          "example": "Voir les polices et les tailles utilisées par un site"
+        },
+        {
+          "purpose": "Export du résultat en tokens de design W3C, Tailwind, thème shadcn/ui, DESIGN.md, rapport HTML ou PDF",
+          "example": "Obtenir un thème Tailwind avec dembrandt site.com --tailwind"
+        },
+        {
+          "purpose": "Dans GitHub Actions, compare la version de prévisualisation à une version de référence enregistrée et bloque le job si des tokens ont changé",
+          "example": "Voir dans la PR que la couleur d'un bouton a changé après un nouveau déploiement"
+        },
+        {
+          "purpose": "Serveur appelable directement depuis les outils compatibles MCP comme Claude Code ou Cursor",
+          "example": "Dire à l'agent « extrais la palette de couleurs de ce site »"
+        },
+        {
+          "purpose": "Application web qui conserve les extractions, compare les instantanés et montre les différences visuellement",
+          "example": "Voir côte à côte les valeurs de couleur à deux dates différentes"
+        },
+        {
+          "purpose": "Référence détaillée des options, configuration de la CI et recettes toutes prêtes",
+          "example": "Consulter dans docs/usage.md ce que fait une option"
+        }
+      ],
+      "scenario": "Un site te plaît et tu ne veux pas relever un par un ses codes couleur, ses tailles de police et ses espacements.",
+      "usage": "Lance `npx dembrandt https://site-exemple.com` dans un terminal : l'outil extrait les design tokens du site (couleurs, typographie, espacements, bordures…). Donne le résultat à une IA : « restyle mon site avec ces valeurs »."
+    },
+    "ar": {
+      "what": "أداة تستخرج قيم التصميم من أي موقع، مثل الشعار والألوان والخطوط والمسافات والحدود، بأمر واحد",
+      "when": "عندما تريد دراسة نظام التصميم لموقع ما، أو اكتشاف تغيّر تصميم موقعك دون علمك",
+      "contents": [
+        {
+          "purpose": "التثبيت عبر npm وأول تشغيل؛ تتطلب Node.js 20 أو أحدث",
+          "example": "npx dembrandt dembrandt.com"
+        },
+        {
+          "purpose": "الألوان والخطوط والمسافات والحدود والظلال والحركة والمكونات ونقاط الانكسار",
+          "example": "معرفة الخطوط وأحجامها المستخدمة في موقع ما"
+        },
+        {
+          "purpose": "تصدير النتيجة بصيغة رموز تصميم W3C أو Tailwind أو سمة shadcn/ui أو DESIGN.md أو تقرير HTML أو PDF",
+          "example": "الحصول على سمة Tailwind عبر dembrandt site.com --tailwind"
+        },
+        {
+          "purpose": "في GitHub Actions يقارن إصدار المعاينة بإصدار أساسي محفوظ ويوقف المهمة عند تغيّر الرموز",
+          "example": "رؤية تغيّر لون الزر في طلب الدمج بعد نشر جديد"
+        },
+        {
+          "purpose": "خادم يمكن استدعاؤه مباشرة من أدوات تدعم MCP مثل Claude Code وCursor",
+          "example": "أن تطلب من الوكيل: «استخرج لوحة ألوان هذا الموقع»"
+        },
+        {
+          "purpose": "تطبيق ويب يحفظ النتائج ويقارن اللقطات ويعرض الفروق بصريًا",
+          "example": "عرض قيم الألوان في تاريخين مختلفين جنبًا إلى جنب"
+        },
+        {
+          "purpose": "مرجع مفصل للخيارات وإعداد CI ووصفات جاهزة",
+          "example": "معرفة وظيفة خيار ما في docs/usage.md"
+        }
+      ],
+      "scenario": "أعجبك موقع ما ولا تريد فحص أكواد ألوانه وأحجام خطوطه ومسافاته واحدًا واحدًا.",
+      "usage": "شغّل `npx dembrandt https://example-site.com` في الطرفية فتستخرج الأداة رموز التصميم للموقع (الألوان والخطوط والمسافات والحدود…). ثم أعطِ الناتج لذكاء اصطناعي وقل \"أعد تنسيق موقعي وفق هذه القيم\"."
+    }
+  }
+}

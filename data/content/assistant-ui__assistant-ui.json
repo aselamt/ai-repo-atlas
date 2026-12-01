@@ -1,0 +1,231 @@
+{
+  "repo": "assistant-ui/assistant-ui",
+  "category": "apps",
+  "parts": [
+    "README › Installation",
+    "README › Usage",
+    "README › What you get",
+    "README › Backends",
+    "README › Customization",
+    "packages",
+    "examples"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "React uygulamalarına ChatGPT benzeri yapay zekâ sohbet arayüzü eklemek için TypeScript kütüphanesi",
+      "when": "Kendi React ya da Next.js uygulamana akışlı yanıtları ve araç çağrılarını gösteren bir sohbet ekranı eklemek istediğinde",
+      "contents": [
+        {
+          "purpose": "Komut satırı aracıyla yeni proje kurma ya da mevcut projeye ekleme",
+          "example": "npx assistant-ui@latest init"
+        },
+        {
+          "purpose": "Bir çalışma zamanı sağlayıcı ve Thread bileşeniyle birkaç satırda sohbet ekranı",
+          "example": "Next.js sayfasına hazır sohbet penceresi koymak"
+        },
+        {
+          "purpose": "Akış, otomatik kaydırma, ekler, markdown, kod renklendirme, sesle yazma ve araç çağrılarını bileşen olarak gösterme",
+          "example": "Ajanın araç çağrısı için kullanıcıdan onay kartı istemek"
+        },
+        {
+          "purpose": "Vercel AI SDK, LangGraph, AG-UI, A2A, Google ADK gibi arka uçlar için hazır paketler",
+          "example": "LangGraph ajanını @assistant-ui/react-langgraph ile bağlamak"
+        },
+        {
+          "purpose": "Tek parça bileşen yerine Thread, Message, Composer gibi parçaları birleştirip kendi stilini verme",
+          "example": "Mesaj balonlarını kendi tasarımına göre değiştirmek"
+        },
+        {
+          "purpose": "Kütüphanenin npm paketleri",
+          "example": "@assistant-ui/react paketini kurmak"
+        },
+        {
+          "purpose": "Örnek projeler",
+          "example": "Hazır bir örneği indirip kendi sohbetine uyarlamak"
+        }
+      ],
+      "scenario": "Kendi React uygulamana ChatGPT benzeri bir sohbet penceresi eklemek istiyorsun ama kelime kelime akan yanıt, kod bloğu renklendirme ve kopyalama düğmeleriyle uğraşmak istemiyorsun.",
+      "usage": "Kütüphaneyi kurup hazır `<Thread />` bileşenini sayfana eklersin; otomatik kaydırma, sesli dikte, dosya ekleme gibi sohbet ayrıntıları hazır gelir."
+    },
+    "en": {
+      "what": "A TypeScript library for adding a ChatGPT-style AI chat interface to React apps",
+      "when": "You want to add a chat screen that shows streamed replies and tool calls to your own React or Next.js app",
+      "contents": [
+        {
+          "purpose": "Create a new project or add to an existing one with the command-line tool",
+          "example": "npx assistant-ui@latest init"
+        },
+        {
+          "purpose": "A chat screen in a few lines with a runtime provider and the Thread component",
+          "example": "Put a ready-made chat window on a Next.js page"
+        },
+        {
+          "purpose": "Streaming, auto-scroll, attachments, markdown, code highlighting, voice input and tool calls shown as components",
+          "example": "Ask the user to approve an agent's tool call with a confirmation card"
+        },
+        {
+          "purpose": "Ready-made packages for backends such as Vercel AI SDK, LangGraph, AG-UI, A2A and Google ADK",
+          "example": "Connect a LangGraph agent with @assistant-ui/react-langgraph"
+        },
+        {
+          "purpose": "Instead of one finished component, combine parts like Thread, Message and Composer and style them yourself",
+          "example": "Change the message bubbles to match your own design"
+        },
+        {
+          "purpose": "The library's npm packages",
+          "example": "Install the @assistant-ui/react package"
+        },
+        {
+          "purpose": "Example projects",
+          "example": "Download a ready example and adapt it to your own chat"
+        }
+      ],
+      "scenario": "You want a ChatGPT-style chat window in your own React app, without wrestling with word-by-word streaming, code highlighting and copy buttons.",
+      "usage": "Install the library and add the ready-made `<Thread />` component to your page; chat details such as auto-scroll, voice dictation and file attachments come ready to use."
+    },
+    "de": {
+      "what": "TypeScript-Bibliothek, die React-Apps eine KI-Chat-Oberfläche im ChatGPT-Stil hinzufügt",
+      "when": "Wenn du in deine React- oder Next.js-App einen Chatbildschirm einbauen willst, der gestreamte Antworten und Tool-Aufrufe anzeigt",
+      "contents": [
+        {
+          "purpose": "Neues Projekt aufsetzen oder zu einem bestehenden Projekt hinzufügen, per Kommandozeilen-Tool",
+          "example": "npx assistant-ui@latest init"
+        },
+        {
+          "purpose": "Mit einem Runtime-Provider und der Thread-Komponente in wenigen Zeilen ein Chatfenster",
+          "example": "Ein fertiges Chatfenster in eine Next.js-Seite einsetzen"
+        },
+        {
+          "purpose": "Streaming, automatisches Scrollen, Anhänge, Markdown, Code-Hervorhebung, Spracheingabe und Tool-Aufrufe als Komponenten",
+          "example": "Für den Tool-Aufruf eines Agenten eine Bestätigungskarte vom Nutzer anfordern"
+        },
+        {
+          "purpose": "Fertige Pakete für Backends wie Vercel AI SDK, LangGraph, AG-UI, A2A und Google ADK",
+          "example": "Einen LangGraph-Agenten mit @assistant-ui/react-langgraph verbinden"
+        },
+        {
+          "purpose": "Statt einer Komplett-Komponente Teile wie Thread, Message und Composer kombinieren und selbst gestalten",
+          "example": "Die Nachrichtenblasen nach dem eigenen Design anpassen"
+        },
+        {
+          "purpose": "Die npm-Pakete der Bibliothek",
+          "example": "Das Paket @assistant-ui/react installieren"
+        },
+        {
+          "purpose": "Beispielprojekte",
+          "example": "Ein fertiges Beispiel herunterladen und für deinen eigenen Chat anpassen"
+        }
+      ],
+      "scenario": "Du willst in deiner eigenen React-App ein Chatfenster wie bei ChatGPT, ohne dich mit Wort-für-Wort-Streaming, Code-Hervorhebung und Kopier-Buttons herumzuschlagen.",
+      "usage": "Du installierst die Bibliothek und fügst die fertige Komponente `<Thread />` in deine Seite ein; Chat-Details wie automatisches Scrollen, Sprachdiktat und Dateianhänge sind gleich dabei."
+    },
+    "es": {
+      "what": "Biblioteca de TypeScript para añadir a aplicaciones React una interfaz de chat con IA similar a ChatGPT",
+      "when": "Cuando quieres añadir a tu aplicación React o Next.js una pantalla de chat que muestre respuestas en streaming y llamadas a herramientas",
+      "contents": [
+        {
+          "purpose": "Crear un proyecto nuevo o añadir la biblioteca a uno existente con la herramienta de línea de comandos",
+          "example": "npx assistant-ui@latest init"
+        },
+        {
+          "purpose": "Una pantalla de chat en pocas líneas con un proveedor de runtime y el componente Thread",
+          "example": "Poner una ventana de chat lista en una página de Next.js"
+        },
+        {
+          "purpose": "Streaming, desplazamiento automático, adjuntos, markdown, resaltado de código, dictado por voz y llamadas a herramientas mostradas como componentes",
+          "example": "Pedir al usuario una tarjeta de confirmación para una llamada a herramienta del agente"
+        },
+        {
+          "purpose": "Paquetes listos para backends como Vercel AI SDK, LangGraph, AG-UI, A2A y Google ADK",
+          "example": "Conectar un agente de LangGraph con @assistant-ui/react-langgraph"
+        },
+        {
+          "purpose": "En lugar de un componente monolítico, combinas piezas como Thread, Message y Composer y les das tu propio estilo",
+          "example": "Cambiar las burbujas de mensaje según tu diseño"
+        },
+        {
+          "purpose": "Los paquetes npm de la biblioteca",
+          "example": "Instalar el paquete @assistant-ui/react"
+        },
+        {
+          "purpose": "Proyectos de ejemplo",
+          "example": "Descargar un ejemplo listo y adaptarlo a tu chat"
+        }
+      ],
+      "scenario": "Quieres una ventana de chat al estilo ChatGPT en tu propia app de React, sin pelearte con el streaming palabra a palabra, el resaltado de código y los botones de copiar.",
+      "usage": "Instalas la biblioteca y añades a tu página el componente listo `<Thread />`; los detalles del chat, como el desplazamiento automático, el dictado por voz y los archivos adjuntos, ya vienen resueltos."
+    },
+    "fr": {
+      "what": "Bibliothèque TypeScript pour ajouter à une application React une interface de chat IA semblable à ChatGPT",
+      "when": "Quand tu veux ajouter à ton application React ou Next.js un écran de chat qui affiche les réponses en flux et les appels d'outils",
+      "contents": [
+        {
+          "purpose": "Création d'un nouveau projet ou ajout à un projet existant avec l'outil en ligne de commande",
+          "example": "npx assistant-ui@latest init"
+        },
+        {
+          "purpose": "Un écran de chat en quelques lignes, avec un fournisseur d'exécution et le composant Thread",
+          "example": "Mettre une fenêtre de chat toute prête dans une page Next.js"
+        },
+        {
+          "purpose": "Flux, défilement automatique, pièces jointes, markdown, coloration du code, dictée vocale et affichage des appels d'outils sous forme de composants",
+          "example": "Demander à l'utilisateur de valider par une carte l'appel d'outil d'un agent"
+        },
+        {
+          "purpose": "Paquets prêts à l'emploi pour des back-ends comme Vercel AI SDK, LangGraph, AG-UI, A2A ou Google ADK",
+          "example": "Connecter un agent LangGraph avec @assistant-ui/react-langgraph"
+        },
+        {
+          "purpose": "Au lieu d'un composant monobloc, tu assembles des éléments comme Thread, Message et Composer et tu leur donnes ton propre style",
+          "example": "Changer les bulles de message selon ton propre design"
+        },
+        {
+          "purpose": "Paquets npm de la bibliothèque",
+          "example": "Installer le paquet @assistant-ui/react"
+        },
+        {
+          "purpose": "Projets d'exemple",
+          "example": "Télécharger un exemple tout prêt et l'adapter à ton chat"
+        }
+      ],
+      "scenario": "Tu veux une fenêtre de chat façon ChatGPT dans ta propre appli React, sans te battre avec l'affichage mot à mot, la coloration du code et les boutons de copie.",
+      "usage": "Tu installes la bibliothèque et ajoutes le composant prêt à l'emploi `<Thread />` à ta page ; les détails du chat (défilement automatique, dictée vocale, pièces jointes) sont déjà gérés."
+    },
+    "ar": {
+      "what": "مكتبة TypeScript لإضافة واجهة دردشة ذكاء اصطناعي شبيهة بـ ChatGPT إلى تطبيقات React",
+      "when": "عندما تريد إضافة شاشة دردشة إلى تطبيق React أو Next.js تعرض الردود المتدفقة واستدعاءات الأدوات",
+      "contents": [
+        {
+          "purpose": "إنشاء مشروع جديد أو الإضافة إلى مشروع قائم بأداة سطر الأوامر",
+          "example": "npx assistant-ui@latest init"
+        },
+        {
+          "purpose": "شاشة دردشة في بضعة أسطر بمزوّد وقت التشغيل ومكوّن Thread",
+          "example": "وضع نافذة دردشة جاهزة في صفحة Next.js"
+        },
+        {
+          "purpose": "البث والتمرير التلقائي والمرفقات وmarkdown وتلوين الشيفرة والكتابة بالصوت وعرض استدعاءات الأدوات كمكونات",
+          "example": "طلب بطاقة موافقة من المستخدم قبل أن ينفذ الوكيل استدعاء أداة"
+        },
+        {
+          "purpose": "حزم جاهزة لخلفيات مثل Vercel AI SDK وLangGraph وAG-UI وA2A وGoogle ADK",
+          "example": "ربط وكيل LangGraph عبر @assistant-ui/react-langgraph"
+        },
+        {
+          "purpose": "بدل مكوّن واحد جاهز، تركّب أجزاء مثل Thread وMessage وComposer وتمنحها نمطك الخاص",
+          "example": "تغيير فقاعات الرسائل لتناسب تصميمك"
+        },
+        {
+          "purpose": "حزم npm الخاصة بالمكتبة",
+          "example": "تثبيت حزمة @assistant-ui/react"
+        },
+        {
+          "purpose": "مشاريع أمثلة",
+          "example": "تنزيل مثال جاهز وتكييفه مع دردشتك"
+        }
+      ],
+      "scenario": "تريد نافذة دردشة بأسلوب ChatGPT في تطبيق React الخاص بك دون الانشغال ببثّ الرد كلمة كلمة وتلوين الشيفرة وأزرار النسخ.",
+      "usage": "ثبّت المكتبة وأضف المكوّن الجاهز `<Thread />` إلى صفحتك؛ وتأتي تفاصيل الدردشة مثل التمرير التلقائي والإملاء الصوتي وإرفاق الملفات جاهزة."
+    }
+  }
+}

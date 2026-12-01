@@ -18,7 +18,7 @@
     .normalize("NFD").replace(/[̀-ͯ]/g, "");
 
   const index = repos.map((r) => fold([
-    r.repo, r.what, r.when, (r.topics || []).join(" "), r.language || "", T.cats[r.cat],
+    r.repo, r.what, r.when, r.scenario || "", r.usage || "", (r.topics || []).join(" "), r.language || "", T.cats[r.cat],
     r.rows.map((x) => x.join(" ")).join(" "),
   ].join(" ")));
 
@@ -90,6 +90,11 @@
     return n;
   };
 
+  // `kod` parçalarını <code> olarak gösterir (innerHTML kullanmadan).
+  function rich(node, text) {
+    node.replaceChildren(...text.split("`").map((part, k) => (k % 2 ? el("code", null, part) : document.createTextNode(part))));
+  }
+
   function openDetail(i, from) {
     const r = repos[i];
     opener = from;
@@ -98,6 +103,10 @@
     $("d-cat").textContent = T.cats[r.cat];
     $("d-what").textContent = r.what;
     $("d-when").textContent = r.when;
+    for (const key of ["scenario", "usage"]) {
+      rich($("d-" + key), r[key] || "");
+      $("d-" + key + "-sec").hidden = !r[key];
+    }
     const meta = $("d-meta");
     meta.replaceChildren();
     meta.append(el("span", "stars", `★ ${fmt(r.stars)} ${T.stars}`));

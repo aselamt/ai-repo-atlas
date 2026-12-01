@@ -43,7 +43,9 @@
           "purpose": "Stil galerisi ve örnek ekran görüntüleri",
           "example": "Skill'in ne tür sonuç verdiğini görmek"
         }
-      ]
+      ],
+      "scenario": "Yapay zekâya \"Bir çocuk gelişimi mobil uygulaması tasarla\" diyorsun ama renklerin çocuklara uygun, yazı tiplerinin okunaklı olmasını istiyorsun.",
+      "usage": "Bu skill projenin sektörünü analiz eder; kütüphanesindeki renk paletleri ve yazı tipi eşleşmeleri arasından yumuşak pastel tonları ve yuvarlak hatlı fontları seçerek yapay zekânın yanlış tasarım kararları vermesini önler."
     },
     "en": {
       "what": "A skill that lets coding agents design professional interfaces using a database of styles, color palettes, fonts and UX rules",
@@ -77,7 +79,9 @@
           "purpose": "A style gallery and sample screenshots",
           "example": "Seeing the kind of results the skill gives"
         }
-      ]
+      ],
+      "scenario": "You ask AI to \"design a child-development mobile app\" but want colors that suit children and fonts that are easy to read.",
+      "usage": "The skill analyzes your project's sector and picks soft pastel tones and rounded fonts from its library of color palettes and font pairings, so the AI avoids poor design choices."
     },
     "de": {
       "what": "Skill, mit dem Coding-Agenten dank einer Datenbank aus Stilen, Farbpaletten, Schriften und UX-Regeln professionelle Oberflächen entwerfen",
@@ -111,7 +115,9 @@
           "purpose": "Stilgalerie und Beispiel-Screenshots",
           "example": "Sehen, welche Art von Ergebnissen der Skill liefert"
         }
-      ]
+      ],
+      "scenario": "Du bittest die KI, \"eine Mobil-App zur Kindesentwicklung zu gestalten\", willst aber kindgerechte Farben und gut lesbare Schriften.",
+      "usage": "Der Skill analysiert die Branche deines Projekts und wählt aus seiner Bibliothek an Farbpaletten und Schriftkombinationen weiche Pastelltöne und runde Schriften aus, damit die KI keine schlechten Designentscheidungen trifft."
     },
     "es": {
       "what": "Skill que hace que los agentes de programación diseñen interfaces profesionales usando una base de datos de estilos, paletas de colores, tipografías y reglas de UX",
@@ -145,7 +151,9 @@
           "purpose": "Galería de estilos y capturas de pantalla de ejemplo",
           "example": "Ver qué tipo de resultado da el skill"
         }
-      ]
+      ],
+      "scenario": "Le pides a la IA \"diseña una app móvil de desarrollo infantil\", pero quieres colores adecuados para niños y tipografías legibles.",
+      "usage": "El skill analiza el sector de tu proyecto y elige, de su biblioteca de paletas de color y combinaciones de fuentes, tonos pastel suaves y fuentes redondeadas, para que la IA no tome malas decisiones de diseño."
     },
     "fr": {
       "what": "Skill qui permet aux agents de code de concevoir des interfaces professionnelles grâce à une base de styles, palettes, polices et règles d'UX",
@@ -179,7 +187,9 @@
           "purpose": "Galerie de styles et captures d'écran d'exemple",
           "example": "Voir le genre de résultats que donne le skill"
         }
-      ]
+      ],
+      "scenario": "Tu demandes à l'IA de « concevoir une appli mobile sur le développement de l'enfant », mais tu veux des couleurs adaptées aux enfants et des polices lisibles.",
+      "usage": "Le skill analyse le secteur de ton projet et choisit, dans sa bibliothèque de palettes et d'associations de polices, des tons pastel doux et des polices arrondies, pour éviter à l'IA de mauvaises décisions de design."
     },
     "ar": {
       "what": "skill يجعل وكلاء البرمجة يصمّمون واجهات احترافية بقاعدة بيانات للأنماط وألوان اللوحات والخطوط وقواعد تجربة المستخدم",
@@ -213,7 +223,9 @@
           "purpose": "معرض الأنماط ولقطات الشاشة النموذجية",
           "example": "رؤية نوع النتائج التي يعطيها الـ skill"
         }
-      ]
+      ],
+      "scenario": "تطلب من الذكاء الاصطناعي \"تصميم تطبيق جوال لنمو الأطفال\" وتريد ألوانًا مناسبة للأطفال وخطوطًا مقروءة.",
+      "usage": "تحلّل المهارة قطاع مشروعك وتختار من مكتبتها للوحات الألوان وأزواج الخطوط درجات باستيل ناعمة وخطوطًا مستديرة، فلا يتخذ الذكاء الاصطناعي قرارات تصميم خاطئة."
     }
   }
 }

@@ -1,0 +1,231 @@
+{
+  "repo": "thesysdev/openui",
+  "category": "apps",
+  "parts": [
+    "README › Quick Start",
+    "README › How it works",
+    "packages",
+    "README › Why OpenUI Lang",
+    "benchmarks",
+    "examples / templates",
+    "README › Agent Skill"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Yapay zekânın az token'la arayüz tarif ettiği OpenUI Lang dili ve bunu akarken ekrana çizen üretken arayüz çatısı",
+      "when": "Modelin cevabını düz metin yerine grafik, form ve tablolarla canlı göstermek istediğinde",
+      "contents": [
+        {
+          "purpose": "Akış, hazır arayüz ve OpenUI Lang desteğiyle çalışan bir sohbet uygulaması iskeleti kurar",
+          "example": "npx @openuidev/cli@latest create --name genui-chat-app"
+        },
+        {
+          "purpose": "Bileşen kütüphanesinden sistem istemi üretilir, model OpenUI Lang yazar, çizici bunu parça parça gösterir",
+          "example": "Modelin yalnızca senin izin verdiğin bileşenleri kullanması"
+        },
+        {
+          "purpose": "Çekirdek ayrıştırıcı ile React, Vue, Svelte, Angular, LangChain ve e-posta paketleri",
+          "example": "Vue uygulamasında @openuidev/vue-lang kullanmak"
+        },
+        {
+          "purpose": "Bu dilin neden JSON yerine seçildiğini anlatır; JSON'dan %67'ye kadar daha az token kullanır",
+          "example": "Uzun arayüz çıktılarında maliyeti düşürmek"
+        },
+        {
+          "purpose": "Token verimliliği ölçümleri",
+          "example": "OpenUI Lang ile JSON'un token sayısını karşılaştırmak"
+        },
+        {
+          "purpose": "Hazır örnek uygulamalar ve başlangıç şablonları",
+          "example": "Bir örnekten kendi sohbet uygulamanı başlatmak"
+        },
+        {
+          "purpose": "Claude Code, Codex, Cursor gibi araçların OpenUI uygulaması kurmasına yardım eden skill",
+          "example": "npx skills add thesysdev/skills --skill openui"
+        }
+      ],
+      "scenario": "LangChain ile veri analizi yapan bir bot yazdın ve kullanıcı \"Son çeyrek satışlarını göster\" dedi.",
+      "usage": "OpenUI, modelin döndürdüğü ham satış verisini sohbet akışının içinde etkileşimli bir çubuk grafik gibi hazır bir bileşene çevirir. Grafik, form ve tablo gibi bileşen kütüphaneleri de hazır gelir."
+    },
+    "en": {
+      "what": "OpenUI Lang, a language in which AI describes interfaces with few tokens, and a generative UI framework that draws it on screen as it streams",
+      "when": "You want to show a model's answer live with charts, forms and tables instead of plain text",
+      "contents": [
+        {
+          "purpose": "Sets up a chat app skeleton with streaming, ready-made UI and OpenUI Lang support",
+          "example": "npx @openuidev/cli@latest create --name genui-chat-app"
+        },
+        {
+          "purpose": "A system prompt is generated from a component library, the model writes OpenUI Lang, and the renderer shows it piece by piece",
+          "example": "Make the model use only the components you allow"
+        },
+        {
+          "purpose": "A core parser plus packages for React, Vue, Svelte, Angular, LangChain and email",
+          "example": "Use @openuidev/vue-lang in a Vue app"
+        },
+        {
+          "purpose": "Explains why this language was chosen over JSON; it uses up to 67% fewer tokens than JSON",
+          "example": "Lower costs on long interface outputs"
+        },
+        {
+          "purpose": "Token efficiency measurements",
+          "example": "Compare the token count of OpenUI Lang and JSON"
+        },
+        {
+          "purpose": "Ready-made sample apps and starter templates",
+          "example": "Start your own chat app from an example"
+        },
+        {
+          "purpose": "A skill that helps tools like Claude Code, Codex and Cursor set up an OpenUI app",
+          "example": "npx skills add thesysdev/skills --skill openui"
+        }
+      ],
+      "scenario": "You wrote a data-analysis bot with LangChain and the user says \"show me last quarter's sales\".",
+      "usage": "OpenUI turns the raw sales data the model returns into a ready-made component such as an interactive bar chart inside the chat stream. Component libraries for charts, forms and tables come built in."
+    },
+    "de": {
+      "what": "Die Sprache OpenUI Lang, mit der KI Oberflächen token-sparend beschreibt, und ein Framework, das sie beim Streamen auf den Bildschirm zeichnet",
+      "when": "Wenn du die Antwort eines Modells statt als einfachen Text live mit Diagrammen, Formularen und Tabellen zeigen willst",
+      "contents": [
+        {
+          "purpose": "Erzeugt ein Gerüst für eine Chat-App mit Streaming, fertigen Oberflächen und OpenUI-Lang-Unterstützung",
+          "example": "npx @openuidev/cli@latest create --name genui-chat-app"
+        },
+        {
+          "purpose": "Aus der Komponentenbibliothek entsteht ein System-Prompt, das Modell schreibt OpenUI Lang, der Renderer zeigt es Stück für Stück",
+          "example": "Das Modell nur Komponenten verwenden lassen, die du erlaubst"
+        },
+        {
+          "purpose": "Kern-Parser sowie Pakete für React, Vue, Svelte, Angular, LangChain und E-Mail",
+          "example": "@openuidev/vue-lang in einer Vue-App verwenden"
+        },
+        {
+          "purpose": "Erklärt, warum diese Sprache statt JSON gewählt wurde; sie braucht bis zu 67 % weniger Tokens als JSON",
+          "example": "Bei langen Oberflächenausgaben die Kosten senken"
+        },
+        {
+          "purpose": "Messungen zur Token-Effizienz",
+          "example": "Die Token-Zahl von OpenUI Lang und JSON vergleichen"
+        },
+        {
+          "purpose": "Fertige Beispiel-Apps und Startvorlagen",
+          "example": "Mit einem Beispiel deine eigene Chat-App starten"
+        },
+        {
+          "purpose": "Skill, der Tools wie Claude Code, Codex und Cursor beim Aufbau einer OpenUI-App hilft",
+          "example": "npx skills add thesysdev/skills --skill openui"
+        }
+      ],
+      "scenario": "Du hast mit LangChain einen Datenanalyse-Bot geschrieben, und jemand sagt: \"Zeig mir die Verkäufe des letzten Quartals.\"",
+      "usage": "OpenUI macht aus den rohen Verkaufsdaten, die das Modell liefert, eine fertige Komponente wie ein interaktives Balkendiagramm direkt im Chatverlauf. Komponentenbibliotheken für Diagramme, Formulare und Tabellen sind eingebaut."
+    },
+    "es": {
+      "what": "Lenguaje OpenUI Lang con el que la IA describe interfaces con pocos tokens, y marco de interfaces generativas que lo dibuja en pantalla mientras llega",
+      "when": "Cuando quieres mostrar la respuesta del modelo en vivo con gráficos, formularios y tablas en lugar de texto plano",
+      "contents": [
+        {
+          "purpose": "Crea el esqueleto de una aplicación de chat con streaming, interfaces listas y soporte de OpenUI Lang",
+          "example": "npx @openuidev/cli@latest create --name genui-chat-app"
+        },
+        {
+          "purpose": "Se genera un prompt de sistema a partir de la biblioteca de componentes, el modelo escribe OpenUI Lang y el renderizador lo muestra poco a poco",
+          "example": "Que el modelo use solo los componentes que tú permites"
+        },
+        {
+          "purpose": "Analizador central y paquetes para React, Vue, Svelte, Angular, LangChain y correo electrónico",
+          "example": "Usar @openuidev/vue-lang en una aplicación Vue"
+        },
+        {
+          "purpose": "Explica por qué se eligió este lenguaje en lugar de JSON; usa hasta un 67 % menos de tokens que JSON",
+          "example": "Reducir el coste en salidas de interfaz largas"
+        },
+        {
+          "purpose": "Mediciones de eficiencia de tokens",
+          "example": "Comparar el número de tokens de OpenUI Lang y de JSON"
+        },
+        {
+          "purpose": "Aplicaciones de ejemplo y plantillas de inicio listas",
+          "example": "Empezar tu propia aplicación de chat a partir de un ejemplo"
+        },
+        {
+          "purpose": "Skill que ayuda a herramientas como Claude Code, Codex y Cursor a montar una aplicación OpenUI",
+          "example": "npx skills add thesysdev/skills --skill openui"
+        }
+      ],
+      "scenario": "Has creado con LangChain un bot de análisis de datos y el usuario dice \"muéstrame las ventas del último trimestre\".",
+      "usage": "OpenUI convierte los datos de ventas en bruto que devuelve el modelo en un componente listo, como un gráfico de barras interactivo, dentro del flujo del chat. Las bibliotecas de componentes para gráficos, formularios y tablas vienen incluidas."
+    },
+    "fr": {
+      "what": "Langage OpenUI Lang, avec lequel l'IA décrit une interface en peu de tokens, et cadre d'interface générative qui l'affiche au fil du flux",
+      "when": "Quand tu veux montrer la réponse du modèle avec des graphiques, des formulaires et des tableaux en direct plutôt qu'en texte simple",
+      "contents": [
+        {
+          "purpose": "Crée le squelette d'une application de chat avec flux, interface prête à l'emploi et prise en charge d'OpenUI Lang",
+          "example": "npx @openuidev/cli@latest create --name genui-chat-app"
+        },
+        {
+          "purpose": "Un prompt système est généré à partir de la bibliothèque de composants, le modèle écrit de l'OpenUI Lang et le moteur de rendu l'affiche morceau par morceau",
+          "example": "Faire en sorte que le modèle utilise uniquement les composants que tu autorises"
+        },
+        {
+          "purpose": "Analyseur cœur, avec des paquets pour React, Vue, Svelte, Angular, LangChain et l'e-mail",
+          "example": "Utiliser @openuidev/vue-lang dans une application Vue"
+        },
+        {
+          "purpose": "Explique pourquoi ce langage a été choisi plutôt que JSON ; il utilise jusqu'à 67 % de tokens en moins que JSON",
+          "example": "Réduire le coût des longues sorties d'interface"
+        },
+        {
+          "purpose": "Mesures d'efficacité en tokens",
+          "example": "Comparer le nombre de tokens d'OpenUI Lang et de JSON"
+        },
+        {
+          "purpose": "Applications d'exemple et modèles de démarrage prêts à l'emploi",
+          "example": "Démarrer ta propre application de chat à partir d'un exemple"
+        },
+        {
+          "purpose": "Skill qui aide des outils comme Claude Code, Codex ou Cursor à mettre en place une application OpenUI",
+          "example": "npx skills add thesysdev/skills --skill openui"
+        }
+      ],
+      "scenario": "Tu as écrit avec LangChain un bot d'analyse de données et l'utilisateur dit : « montre-moi les ventes du dernier trimestre ».",
+      "usage": "OpenUI transforme les données de ventes brutes renvoyées par le modèle en composant prêt à l'emploi, comme un graphique en barres interactif, directement dans le fil du chat. Les bibliothèques de composants (graphiques, formulaires, tableaux) sont fournies."
+    },
+    "ar": {
+      "what": "لغة OpenUI Lang التي يصف بها الذكاء الاصطناعي الواجهة بعدد قليل من الرموز، وإطار لواجهات توليدية يرسمها أثناء البث",
+      "when": "عندما تريد عرض إجابة النموذج حيّة برسوم ونماذج وجداول بدل النص العادي",
+      "contents": [
+        {
+          "purpose": "ينشئ هيكل تطبيق دردشة يعمل بالبث والواجهات الجاهزة ودعم OpenUI Lang",
+          "example": "npx @openuidev/cli@latest create --name genui-chat-app"
+        },
+        {
+          "purpose": "يُولَّد أمر النظام من مكتبة المكونات، ويكتب النموذج OpenUI Lang، ويعرضه الراسم قطعة قطعة",
+          "example": "جعل النموذج يستخدم المكونات التي تسمح بها أنت فقط"
+        },
+        {
+          "purpose": "محلل أساسي مع حزم لـ React وVue وSvelte وAngular وLangChain والبريد الإلكتروني",
+          "example": "استخدام @openuidev/vue-lang في تطبيق Vue"
+        },
+        {
+          "purpose": "يشرح لماذا اختيرت هذه اللغة بدل JSON؛ تستهلك رموزًا أقل بنسبة تصل إلى 67% مقارنة بـ JSON",
+          "example": "خفض التكلفة في مخرجات الواجهات الطويلة"
+        },
+        {
+          "purpose": "قياسات كفاءة الرموز",
+          "example": "مقارنة عدد رموز OpenUI Lang مع JSON"
+        },
+        {
+          "purpose": "تطبيقات أمثلة وقوالب بداية جاهزة",
+          "example": "بدء تطبيق الدردشة الخاص بك من مثال"
+        },
+        {
+          "purpose": "مهارة تساعد أدوات مثل Claude Code وCodex وCursor على بناء تطبيق OpenUI",
+          "example": "npx skills add thesysdev/skills --skill openui"
+        }
+      ],
+      "scenario": "كتبت بوتًا لتحليل البيانات باستخدام LangChain وقال المستخدم: \"اعرض لي مبيعات الربع الأخير\".",
+      "usage": "يحوّل OpenUI بيانات المبيعات الخام التي يعيدها النموذج إلى مكوّن جاهز مثل مخطط أعمدة تفاعلي داخل مسار الدردشة. وتأتي مكتبات مكوّنات للمخططات والنماذج والجداول جاهزة."
+    }
+  }
+}

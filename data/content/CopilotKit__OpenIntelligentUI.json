@@ -1,0 +1,231 @@
+{
+  "repo": "CopilotKit/OpenIntelligentUI",
+  "category": "apps",
+  "parts": [
+    "README › Overview",
+    "README › Demo scenes",
+    "README › Get started",
+    "README › Use your own API keys",
+    "apps",
+    "README › How it works",
+    "README › Standalone MCP"
+  ],
+  "i18n": {
+    "tr": {
+      "what": "Soruları metin yerine tablo, grafik, harita ve çalışan küçük araçlarla yanıtlayan açık kaynak sohbet arayüzü",
+      "when": "Kullanıcının sorularına etkileşimli cevaplar veren bir sohbet uygulamasını kendi işine uyarlamak istediğinde",
+      "contents": [
+        {
+          "purpose": "Ajan her istek için düz metin, hazır bileşen ya da özel etkileşimli arayüz arasında seçim yapar",
+          "example": "İki seçeneği yan yana karşılaştıran bir tablo istemek"
+        },
+        {
+          "purpose": "3D açıklama, karşılaştırmayı grafiğe çevirme, anlık araç yapma ve haritada gezi örnekleri",
+          "example": "Hesap bölüşme için kaydırıcılı bir hesap makinesi oluşturmak"
+        },
+        {
+          "purpose": "Node.js, pnpm, Python ve uv ile kurulum; make setup ve make dev komutları",
+          "example": "make dev ile uygulamayı localhost:3000'de açmak"
+        },
+        {
+          "purpose": "Sohbet başlığından OpenAI ve Jev anahtarlarını girme; anahtarlar yalnızca tarayıcı belleğinde tutulur",
+          "example": "Kendi OpenAI anahtarınla demoyu denemek"
+        },
+        {
+          "purpose": "Next.js ve CopilotKit ön yüzü, Python ajanı ve isteğe bağlı MCP sunucusu",
+          "example": "apps/agent içindeki ajanın istemini değiştirmek"
+        },
+        {
+          "purpose": "Ajan akışı CopilotKit ile uygulamaya gelir; özel arayüzler yalıtılmış bir iframe içinde çalışır",
+          "example": "Üretilen HTML aracının ana sayfayı bozmadan çalışması"
+        },
+        {
+          "purpose": "Skill kaynakları, istem şablonları ve HTML belge birleştiren tek başına MCP sunucusu",
+          "example": "Aynı yetenekleri başka bir MCP istemcisinde kullanmak"
+        }
+      ],
+      "scenario": "Bir seyahat planlama asistanı geliştirdin ve kullanıcı \"İstanbul'dan Roma'ya en ucuz uçuşları karşılaştır\" diye sordu.",
+      "usage": "Asistan kullanıcıya uzun bir metin okutmak yerine sohbetin içinde etkileşimli bir karşılaştırma tablosu ve rota haritası gösterebilir; ajan her istekte düz metin, hazır bileşen ya da özel bir arayüzden hangisinin işe yarayacağına kendisi karar verir."
+    },
+    "en": {
+      "what": "An open-source chat interface that answers questions with tables, charts, maps and small working tools instead of plain text",
+      "when": "You want to adapt a chat app that gives interactive answers to your users' questions for your own use",
+      "contents": [
+        {
+          "purpose": "For each request, the agent chooses between plain text, a ready-made component or a custom interactive interface",
+          "example": "Ask for a table that compares two options side by side"
+        },
+        {
+          "purpose": "Examples include a 3D explanation, turning a comparison into a chart, building a tool on the fly and a trip on a map",
+          "example": "Create a calculator with sliders for splitting a bill"
+        },
+        {
+          "purpose": "Setup with Node.js, pnpm, Python and uv; the make setup and make dev commands",
+          "example": "Open the app at localhost:3000 with make dev"
+        },
+        {
+          "purpose": "Enter OpenAI and Jev keys from the chat header; keys are kept only in browser memory",
+          "example": "Try the demo with your own OpenAI key"
+        },
+        {
+          "purpose": "A Next.js and CopilotKit front end, a Python agent and an optional MCP server",
+          "example": "Change the agent's prompt in apps/agent"
+        },
+        {
+          "purpose": "The agent stream reaches the app through CopilotKit; custom interfaces run in an isolated iframe",
+          "example": "The generated HTML tool runs without breaking the main page"
+        },
+        {
+          "purpose": "A standalone MCP server that combines skill sources, prompt templates and HTML documents",
+          "example": "Use the same capabilities in another MCP client"
+        }
+      ],
+      "scenario": "You built a travel-planning assistant and a user asks it to \"compare the cheapest flights from Istanbul to Rome\".",
+      "usage": "Instead of making the user read a long paragraph, the assistant can show an interactive comparison table and a route map inside the chat; the agent decides for each request whether plain text, a ready component or a custom interface helps most."
+    },
+    "de": {
+      "what": "Open-Source-Chat-Oberfläche, die Fragen statt mit Text mit Tabellen, Diagrammen, Karten und kleinen lauffähigen Tools beantwortet",
+      "when": "Wenn du eine Chat-App, die auf Fragen interaktive Antworten gibt, für deine eigene Arbeit anpassen willst",
+      "contents": [
+        {
+          "purpose": "Der Agent wählt bei jeder Anfrage zwischen einfachem Text, einer fertigen Komponente oder einer eigenen interaktiven Oberfläche",
+          "example": "Eine Tabelle anfordern, die zwei Optionen nebeneinander vergleicht"
+        },
+        {
+          "purpose": "Beispiele wie 3D-Erklärung, Vergleich als Diagramm, Tool-on-the-fly und Reise auf der Karte",
+          "example": "Einen Rechner mit Schieberegler zum Aufteilen einer Rechnung erstellen"
+        },
+        {
+          "purpose": "Installation mit Node.js, pnpm, Python und uv; Befehle make setup und make dev",
+          "example": "Mit make dev die App auf localhost:3000 öffnen"
+        },
+        {
+          "purpose": "OpenAI- und Jev-Schlüssel über den Chat-Header eingeben; die Schlüssel bleiben nur im Speicher des Browsers",
+          "example": "Die Demo mit deinem eigenen OpenAI-Schlüssel ausprobieren"
+        },
+        {
+          "purpose": "Next.js- und CopilotKit-Frontend, Python-Agent und optionaler MCP-Server",
+          "example": "Den Prompt des Agenten in apps/agent ändern"
+        },
+        {
+          "purpose": "Der Agent-Stream kommt per CopilotKit in die App; eigene Oberflächen laufen isoliert in einem iframe",
+          "example": "Das erzeugte HTML-Tool läuft, ohne die Hauptseite zu stören"
+        },
+        {
+          "purpose": "Eigenständiger MCP-Server, der Skill-Quellen, Prompt-Vorlagen und HTML-Dokumente zusammenführt",
+          "example": "Dieselben Fähigkeiten in einem anderen MCP-Client nutzen"
+        }
+      ],
+      "scenario": "Du hast einen Reiseplanungs-Assistenten gebaut, und jemand fragt: \"Vergleiche die günstigsten Flüge von Istanbul nach Rom.\"",
+      "usage": "Statt einen langen Textabsatz auszugeben, kann der Assistent im Chat eine interaktive Vergleichstabelle und eine Routenkarte zeigen; der Agent entscheidet bei jeder Anfrage selbst, ob Text, eine fertige Komponente oder eine eigene Oberfläche am meisten hilft."
+    },
+    "es": {
+      "what": "Interfaz de chat de código abierto que responde con tablas, gráficos, mapas y pequeñas herramientas funcionales en lugar de texto",
+      "when": "Cuando quieres adaptar a tu proyecto una aplicación de chat que da respuestas interactivas a las preguntas de los usuarios",
+      "contents": [
+        {
+          "purpose": "Para cada petición, el agente elige entre texto plano, un componente listo o una interfaz interactiva a medida",
+          "example": "Pedir una tabla que compare dos opciones lado a lado"
+        },
+        {
+          "purpose": "Ejemplos de explicación en 3D, conversión de una comparación en gráfico, creación de herramientas al momento y un recorrido por el mapa",
+          "example": "Crear una calculadora con deslizadores para dividir una cuenta"
+        },
+        {
+          "purpose": "Instalación con Node.js, pnpm, Python y uv; comandos make setup y make dev",
+          "example": "Abrir la aplicación en localhost:3000 con make dev"
+        },
+        {
+          "purpose": "Introducir las claves de OpenAI y Jev desde la cabecera del chat; las claves se guardan solo en la memoria del navegador",
+          "example": "Probar la demo con tu propia clave de OpenAI"
+        },
+        {
+          "purpose": "Frontend con Next.js y CopilotKit, agente en Python y servidor MCP opcional",
+          "example": "Cambiar el prompt del agente en apps/agent"
+        },
+        {
+          "purpose": "El flujo del agente llega a la aplicación con CopilotKit; las interfaces a medida se ejecutan en un iframe aislado",
+          "example": "Que la herramienta HTML generada funcione sin romper la página principal"
+        },
+        {
+          "purpose": "Servidor MCP independiente que reúne fuentes de skills, plantillas de prompt y documentos HTML",
+          "example": "Usar las mismas capacidades en otro cliente MCP"
+        }
+      ],
+      "scenario": "Has creado un asistente de planificación de viajes y un usuario le pide \"compara los vuelos más baratos de Estambul a Roma\".",
+      "usage": "En lugar de obligar al usuario a leer un párrafo largo, el asistente puede mostrar dentro del chat una tabla comparativa interactiva y un mapa de la ruta; el agente decide en cada petición si ayuda más texto, un componente listo o una interfaz a medida."
+    },
+    "fr": {
+      "what": "Interface de chat open source qui répond aux questions avec des tableaux, des graphiques, des cartes et de petits outils fonctionnels plutôt que du texte",
+      "when": "Quand tu veux adapter à ton projet une application de chat qui donne des réponses interactives aux questions des utilisateurs",
+      "contents": [
+        {
+          "purpose": "Pour chaque demande, l'agent choisit entre du texte simple, un composant prêt à l'emploi ou une interface interactive sur mesure",
+          "example": "Demander un tableau qui compare deux options côte à côte"
+        },
+        {
+          "purpose": "Exemples : explication en 3D, transformation d'une comparaison en graphique, création d'outil à la volée et visite sur une carte",
+          "example": "Créer une calculatrice avec curseurs pour partager une addition"
+        },
+        {
+          "purpose": "Installation avec Node.js, pnpm, Python et uv ; commandes make setup et make dev",
+          "example": "Ouvrir l'application sur localhost:3000 avec make dev"
+        },
+        {
+          "purpose": "Saisie des clés OpenAI et Jev depuis l'en-tête du chat ; les clés restent uniquement dans la mémoire du navigateur",
+          "example": "Essayer la démo avec ta propre clé OpenAI"
+        },
+        {
+          "purpose": "Front-end Next.js et CopilotKit, agent Python et serveur MCP facultatif",
+          "example": "Modifier le prompt de l'agent dans apps/agent"
+        },
+        {
+          "purpose": "Le flux de l'agent arrive dans l'application via CopilotKit ; les interfaces personnalisées s'exécutent dans un iframe isolé",
+          "example": "Faire fonctionner un outil HTML généré sans abîmer la page principale"
+        },
+        {
+          "purpose": "Serveur MCP autonome qui réunit des sources de skills, des modèles de prompts et des documents HTML",
+          "example": "Utiliser les mêmes capacités dans un autre client MCP"
+        }
+      ],
+      "scenario": "Tu as créé un assistant de planification de voyage et un utilisateur demande : « compare les vols les moins chers d'Istanbul à Rome ».",
+      "usage": "Au lieu d'imposer un long paragraphe, l'assistant peut afficher dans le chat un tableau comparatif interactif et une carte de l'itinéraire ; l'agent décide à chaque demande si du texte, un composant prêt à l'emploi ou une interface sur mesure sera le plus utile."
+    },
+    "ar": {
+      "what": "واجهة دردشة مفتوحة المصدر تجيب عن الأسئلة بجداول ورسوم بيانية وخرائط وأدوات صغيرة تعمل بدل النص",
+      "when": "عندما تريد تكييف تطبيق دردشة يقدم إجابات تفاعلية لأسئلة المستخدمين مع احتياجاتك",
+      "contents": [
+        {
+          "purpose": "يختار الوكيل لكل طلب بين نص عادي ومكونات جاهزة وواجهة تفاعلية مخصصة",
+          "example": "طلب جدول يقارن بين خيارين جنبًا إلى جنب"
+        },
+        {
+          "purpose": "أمثلة على شرح ثلاثي الأبعاد وتحويل مقارنة إلى رسم بياني وبناء أداة فورية وجولة على الخريطة",
+          "example": "إنشاء آلة حاسبة بمنزلق لتقسيم الحساب"
+        },
+        {
+          "purpose": "التثبيت بـ Node.js وpnpm وPython وuv مع الأمرين make setup وmake dev",
+          "example": "فتح التطبيق على localhost:3000 بالأمر make dev"
+        },
+        {
+          "purpose": "إدخال مفاتيح OpenAI وJev من رأس الدردشة؛ تُحفظ المفاتيح في ذاكرة المتصفح فقط",
+          "example": "تجربة العرض التوضيحي بمفتاح OpenAI الخاص بك"
+        },
+        {
+          "purpose": "واجهة أمامية بـ Next.js وCopilotKit ووكيل بلغة Python وخادم MCP اختياري",
+          "example": "تعديل أمر الوكيل داخل apps/agent"
+        },
+        {
+          "purpose": "يصل مسار الوكيل إلى التطبيق عبر CopilotKit، وتعمل الواجهات المخصصة داخل iframe معزول",
+          "example": "تشغيل أداة HTML المولّدة دون إفساد الصفحة الرئيسية"
+        },
+        {
+          "purpose": "خادم MCP مستقل يجمع مصادر المهارات وقوالب الأوامر ومستندات HTML",
+          "example": "استخدام القدرات نفسها في عميل MCP آخر"
+        }
+      ],
+      "scenario": "بنيت مساعدًا لتخطيط الرحلات وسأله مستخدم: \"قارن أرخص الرحلات من إسطنبول إلى روما\".",
+      "usage": "بدلًا من إجبار المستخدم على قراءة فقرة طويلة، يستطيع المساعد أن يعرض داخل الدردشة جدول مقارنة تفاعليًا وخريطة للمسار؛ ويقرر الوكيل في كل طلب هل الأنسب نص عادي أم مكوّن جاهز أم واجهة مخصصة."
+    }
+  }
+}
