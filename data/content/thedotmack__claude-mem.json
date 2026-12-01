@@ -43,7 +43,9 @@
           "purpose": "Kurulum ve çalışma sırasında çıkan sorunların çözümleri.",
           "example": "Yeni oturumda eski bağlam görünmüyorsa bakılacak yer"
         }
-      ]
+      ],
+      "scenario": "Dün Claude Code ile bir hatayı saatlerce kovaladın ve çözdün; bugün yeni oturumu açtığında ajan hiçbir şey hatırlamıyor ve aynı yanlış yolları yeniden deniyor.",
+      "usage": "`npx claude-mem install` ile kurarsın ya da Claude Code içinde `/plugin marketplace add thedotmack/claude-mem` ve `/plugin install claude-mem` komutlarını kullanırsın; eklenti oturumlardan not çıkarır ve yeni oturumda ilgili bağlamı ajana kendisi verir."
     },
     "en": {
       "what": "It takes notes on what a coding agent does in sessions, summarizes them, and brings the needed context back in the next session",
@@ -77,7 +79,9 @@
           "purpose": "Fixes for problems that come up during install and use",
           "example": "Where to look if old context doesn't show up in a new session"
         }
-      ]
+      ],
+      "scenario": "Yesterday you chased a bug with Claude Code for hours and solved it; today when you open a new session the agent remembers nothing and tries the same wrong paths again.",
+      "usage": "You install it with `npx claude-mem install`, or inside Claude Code with the commands `/plugin marketplace add thedotmack/claude-mem` and `/plugin install claude-mem`. The plugin pulls notes out of your sessions and gives the agent the relevant context on its own in a new session."
     },
     "de": {
       "what": "Notiert und fasst zusammen, was der Coding-Agent in Sitzungen getan hat, und holt in der nächsten Sitzung den nötigen Kontext zurück",
@@ -111,7 +115,9 @@
           "purpose": "Lösungen für Probleme bei Installation und Betrieb.",
           "example": "Wo du nachsehen kannst, wenn in einer neuen Sitzung der alte Kontext nicht auftaucht"
         }
-      ]
+      ],
+      "scenario": "Gestern hast du stundenlang mit Claude Code einem Fehler nachgejagt und ihn gelöst. Heute, in einer neuen Sitzung, erinnert sich der Agent an nichts und probiert dieselben falschen Wege noch einmal aus.",
+      "usage": "Du installierst mit `npx claude-mem install` oder nutzt in Claude Code die Befehle `/plugin marketplace add thedotmack/claude-mem` und `/plugin install claude-mem`. Das Plugin zieht Notizen aus den Sitzungen und gibt dem Agenten in einer neuen Sitzung den passenden Kontext von selbst mit."
     },
     "es": {
       "what": "Anota y resume lo que hace el agente de programación en las sesiones y recupera el contexto necesario en la siguiente",
@@ -145,7 +151,9 @@
           "purpose": "Soluciones a los problemas que aparecen durante la instalación y el uso.",
           "example": "Dónde mirar si en una sesión nueva no aparece el contexto antiguo"
         }
-      ]
+      ],
+      "scenario": "Ayer pasaste horas persiguiendo un error con Claude Code y lo resolviste; hoy abres una sesión nueva y el agente no recuerda nada y vuelve a probar los mismos caminos equivocados.",
+      "usage": "Lo instalas con `npx claude-mem install` o, dentro de Claude Code, con los comandos `/plugin marketplace add thedotmack/claude-mem` y `/plugin install claude-mem`; el plugin extrae notas de las sesiones y en una sesión nueva le da al agente por sí mismo el contexto relevante."
     },
     "fr": {
       "what": "Outil qui note et résume ce que l'agent de code fait pendant les sessions, puis restitue le contexte utile à la session suivante",
@@ -179,7 +187,9 @@
           "purpose": "Solutions aux problèmes rencontrés à l'installation et à l'exécution.",
           "example": "Où regarder quand l'ancien contexte n'apparaît pas dans une nouvelle session"
         }
-      ]
+      ],
+      "scenario": "Hier, tu as poursuivi un bug pendant des heures avec Claude Code et tu l'as résolu ; aujourd'hui, à l'ouverture d'une nouvelle session, l'agent ne se souvient de rien et réessaie les mêmes mauvaises pistes.",
+      "usage": "Tu l'installes avec `npx claude-mem install`, ou avec les commandes `/plugin marketplace add thedotmack/claude-mem` et `/plugin install claude-mem` dans Claude Code ; le plugin extrait des notes des sessions et donne lui-même à l'agent le contexte pertinent dans la nouvelle session."
     },
     "ar": {
       "what": "أداة تدوّن ما يفعله وكيل البرمجة في الجلسات وتلخصه وتعيد السياق اللازم في الجلسة التالية",
@@ -213,7 +223,9 @@
           "purpose": "حلول المشكلات التي تظهر أثناء التثبيت والعمل",
           "example": "أين تنظر إن لم يظهر السياق القديم في جلسة جديدة"
         }
-      ]
+      ],
+      "scenario": "طاردتَ خطأً أمس ساعات بـ Claude Code وحللته، واليوم عندما تفتح جلسة جديدة لا يتذكر الوكيل شيئًا ويجرّب الطرق الخاطئة نفسها من جديد.",
+      "usage": "تثبّته بالأمر `npx claude-mem install` أو تستخدم داخل Claude Code الأمرين `/plugin marketplace add thedotmack/claude-mem` و`/plugin install claude-mem`؛ تستخلص الإضافة ملاحظات من الجلسات وتعطي الوكيل بنفسها السياق المناسب في الجلسة الجديدة."
     }
   }
 }

@@ -38,7 +38,9 @@
           "purpose": "Sistem istemlerinin sızmasına karşı yapay zekâ girişimlerine güvenlik uyarısı",
           "example": "Kendi ürününün istemlerini korumanın önemini anlamak"
         }
-      ]
+      ],
+      "scenario": "Kendi kodlama asistanını yazıyorsun ve modele verdiğin talimatlar çok dağınık; Cursor ya da Devin gibi araçların bu işi nasıl yazdığını görmek istiyorsun.",
+      "usage": "`Cursor Prompts` ya da `Devin AI` gibi klasörleri açıp sistem istemlerini ve araç tanımlarını okursun; birkaçını yan yana koyup kural yazma biçimlerini karşılaştırır, kendi istemine uygun parçaları uyarlarsın."
     },
     "en": {
       "what": "A collection of system prompts and tool definitions from AI tools like Cursor, Devin, Lovable and Claude Code",
@@ -68,7 +70,9 @@
           "purpose": "A security warning for AI startups about system prompts leaking",
           "example": "Understanding why it matters to protect your own product's prompts"
         }
-      ]
+      ],
+      "scenario": "You're writing your own coding assistant and the instructions you give the model are very scattered; you want to see how tools like Cursor or Devin write this part.",
+      "usage": "You open folders like `Cursor Prompts` or `Devin AI` and read the system prompts and tool definitions. You put a few side by side to compare how they write rules, and adapt the parts that suit your own prompt."
     },
     "de": {
       "what": "Sammlung von System-Prompts und Tool-Definitionen von KI-Werkzeugen wie Cursor, Devin, Lovable und Claude Code",
@@ -98,7 +102,9 @@
           "purpose": "Sicherheitshinweis an KI-Startups, wie sie ein Durchsickern ihrer System-Prompts verhindern",
           "example": "Verstehen, wie wichtig es ist, die Prompts deines eigenen Produkts zu schützen"
         }
-      ]
+      ],
+      "scenario": "Du schreibst deinen eigenen Coding-Assistenten, und die Anweisungen, die du dem Modell gibst, sind sehr unübersichtlich. Du willst sehen, wie Werkzeuge wie Cursor oder Devin das lösen.",
+      "usage": "Du öffnest Ordner wie `Cursor Prompts` oder `Devin AI` und liest die System-Prompts und Werkzeugdefinitionen. Du legst einige nebeneinander, vergleichst, wie die Regeln formuliert sind, und übernimmst die Teile, die zu deinem eigenen Prompt passen."
     },
     "es": {
       "what": "Recopilación de prompts de sistema y definiciones de herramientas de herramientas de IA como Cursor, Devin, Lovable o Claude Code",
@@ -128,7 +134,9 @@
           "purpose": "Aviso de seguridad para startups de IA sobre la filtración de prompts de sistema",
           "example": "Entender la importancia de proteger los prompts de tu propio producto"
         }
-      ]
+      ],
+      "scenario": "Estás escribiendo tu propio asistente de programación y las instrucciones que le das al modelo están muy desordenadas; quieres ver cómo escriben esto herramientas como Cursor o Devin.",
+      "usage": "Abres carpetas como `Cursor Prompts` o `Devin AI` y lees los prompts de sistema y las definiciones de herramientas; pones varios lado a lado para comparar cómo escriben las reglas y adaptas las partes que sirvan a tu propio prompt."
     },
     "fr": {
       "what": "Recueil de prompts système et de définitions d'outils d'outils d'IA comme Cursor, Devin, Lovable ou Claude Code",
@@ -158,7 +166,9 @@
           "purpose": "Avertissement de sécurité aux startups d'IA contre la fuite des prompts système",
           "example": "Comprendre l'importance de protéger les prompts de ton propre produit"
         }
-      ]
+      ],
+      "scenario": "Tu écris ton propre assistant de code et les instructions que tu donnes au modèle sont très désordonnées ; tu veux voir comment des outils comme Cursor ou Devin écrivent ça.",
+      "usage": "Tu ouvres des dossiers comme `Cursor Prompts` ou `Devin AI` et tu lis les prompts système et les définitions d'outils ; tu en mets plusieurs côte à côte pour comparer leur façon d'écrire les règles, et tu adaptes les parties qui conviennent à ton propre prompt."
     },
     "ar": {
       "what": "مجموعة موجّهات النظام وتعريفات الأدوات لأدوات ذكاء اصطناعي مثل Cursor وDevin وLovable وClaude Code",
@@ -188,7 +198,9 @@
           "purpose": "تحذير أمني لشركات الذكاء الاصطناعي الناشئة من تسرّب موجّهات النظام",
           "example": "إدراك أهمية حماية موجّهات منتجك"
         }
-      ]
+      ],
+      "scenario": "تكتب مساعد برمجة خاصًا بك، وتعليماتك التي تعطيها للنموذج مبعثرة جدًا؛ وتريد أن ترى كيف تكتب أدوات مثل Cursor أو Devin هذا الأمر.",
+      "usage": "تفتح مجلدات مثل `Cursor Prompts` أو `Devin AI` وتقرأ موجّهات النظام وتعريفات الأدوات؛ تضع عدة منها جنبًا إلى جنب لتقارن طرق كتابة القواعد، وتكيّف ما يناسب موجّهك."
     }
   }
 }

@@ -43,7 +43,9 @@
           "purpose": "Docker ile çalıştırma dosyaları",
           "example": "Ajanı bir sunucuda çalıştırmak"
         }
-      ]
+      ],
+      "scenario": "Her sabah üç farklı siteye girip aynı formu doldurmaktan ve fiyatları tek tek kopyalamaktan sıkıldın.",
+      "usage": "Python projene `uv add browser-use` ile ekler, `Agent(...)` içine görevi düz cümleyle yazıp çalıştırırsın; ajan tarayıcıyı açıp tıklar, yazar ve istediğin bilgiyi geri getirir."
     },
     "en": {
       "what": "An open-source Python library and command-line tool that lets AI agents use a web browser like a person",
@@ -77,7 +79,9 @@
           "purpose": "Files for running it with Docker",
           "example": "Running the agent on a server"
         }
-      ]
+      ],
+      "scenario": "You're tired of visiting three different sites every morning to fill in the same form and copy prices one by one.",
+      "usage": "Add it to your Python project with `uv add browser-use`, write the task in plain sentences inside `Agent(...)` and run it. The agent opens the browser, clicks, types and brings back the information you want."
     },
     "de": {
       "what": "Quelloffene Python-Bibliothek und Kommandozeilentool, mit denen KI-Agenten den Webbrowser wie ein Mensch bedienen",
@@ -111,7 +115,9 @@
           "purpose": "Dateien zum Ausführen mit Docker",
           "example": "Den Agenten auf einem Server betreiben"
         }
-      ]
+      ],
+      "scenario": "Du hast keine Lust mehr, jeden Morgen auf drei verschiedenen Seiten dasselbe Formular auszufüllen und Preise einzeln abzukopieren.",
+      "usage": "Du fügst es mit `uv add browser-use` zu deinem Python-Projekt hinzu, schreibst die Aufgabe in einfachen Sätzen in `Agent(...)` und führst es aus; der Agent öffnet den Browser, klickt, tippt und bringt dir die gewünschten Infos zurück."
     },
     "es": {
       "what": "Biblioteca de Python de código abierto y herramienta de línea de comandos que hace que los agentes de IA usen el navegador web como una persona",
@@ -145,7 +151,9 @@
           "purpose": "Archivos para ejecutar con Docker",
           "example": "Ejecutar el agente en un servidor"
         }
-      ]
+      ],
+      "scenario": "Estás harto de entrar cada mañana en tres sitios distintos para rellenar el mismo formulario y copiar los precios uno por uno.",
+      "usage": "Lo añades a tu proyecto de Python con `uv add browser-use`, escribes la tarea con una frase normal dentro de `Agent(...)` y lo ejecutas; el agente abre el navegador, hace clic, escribe y te devuelve la información que querías."
     },
     "fr": {
       "what": "Bibliothèque Python open source et outil en ligne de commande qui permettent aux agents IA d'utiliser un navigateur web comme un humain",
@@ -179,7 +187,9 @@
           "purpose": "Fichiers pour l'exécuter avec Docker",
           "example": "Faire tourner l'agent sur un serveur"
         }
-      ]
+      ],
+      "scenario": "Tu en as assez de te connecter chaque matin à trois sites différents pour remplir le même formulaire et recopier les prix un par un.",
+      "usage": "Tu l'ajoutes à ton projet Python avec `uv add browser-use`, tu écris la tâche en langage courant dans `Agent(...)` et tu l'exécutes ; l'agent ouvre le navigateur, clique, tape et te rapporte l'information voulue."
     },
     "ar": {
       "what": "مكتبة Python وأداة سطر أوامر مفتوحتا المصدر تجعلان وكلاء الذكاء الاصطناعي يستخدمون متصفح الويب كالبشر",
@@ -213,7 +223,9 @@
           "purpose": "ملفات التشغيل بـ Docker",
           "example": "تشغيل الوكيل على خادم"
         }
-      ]
+      ],
+      "scenario": "مللت من الدخول كل صباح إلى ثلاثة مواقع مختلفة لملء النموذج نفسه ونسخ الأسعار واحدًا واحدًا.",
+      "usage": "تضيفه إلى مشروع Python بـ `uv add browser-use` وتكتب المهمة بجملة عادية داخل `Agent(...)` وتشغّله؛ فيفتح الوكيل المتصفح وينقر ويكتب ويعيد لك المعلومة التي طلبتها."
     }
   }
 }

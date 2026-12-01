@@ -43,7 +43,9 @@
           "purpose": "Güvenlik ayarları ve açık bildirme politikası",
           "example": "Kendi sunucuna kurduğun n8n'i dışarıya açmadan önce kontrol etmek"
         }
-      ]
+      ],
+      "scenario": "Her gün gelen form başvurularını elle bir tabloya kopyalayıp ekibe ayrıca mesaj atıyorsun ve bu tekrar eden işten kurtulmak istiyorsun, ama bunun için baştan bir program yazmak istemiyorsun.",
+      "usage": "n8n'i Docker ile kendi bilgisayarında başlatıp `http://localhost:5678` adresinden editörü açarsın; e-posta ya da form tetikleyicisini Google Sheets ve Telegram düğümlerine bağlarsın, gerekirse araya bir yapay zekâ ya da kod adımı eklersin. Akış artık kendiliğinden çalışır."
     },
     "en": {
       "what": "An automation platform where you build workflows by connecting boxes, with AI steps, room for code and more than 400 integrations",
@@ -77,7 +79,9 @@
           "purpose": "Security settings and the vulnerability disclosure policy",
           "example": "Checking your self-hosted n8n before exposing it to the outside"
         }
-      ]
+      ],
+      "scenario": "Every day you copy incoming form submissions into a spreadsheet by hand and message the team separately, and you want to get rid of this repetitive work without writing a program from scratch.",
+      "usage": "You start n8n with Docker on your own computer and open the editor at `http://localhost:5678`. You connect an email or form trigger to the Google Sheets and Telegram nodes, and add an AI or code step in between if needed. The flow then runs on its own."
     },
     "de": {
       "what": "Automatisierungsplattform mit über 400 Anbindungen, in der du Workflows aus verbundenen Kästchen baust und KI-Schritte sowie Code hinzufügen kannst",
@@ -111,7 +115,9 @@
           "purpose": "Sicherheitseinstellungen und Richtlinie zum Melden von Sicherheitslücken",
           "example": "Eine selbst gehostete n8n-Instanz prüfen, bevor du sie nach außen öffnest"
         }
-      ]
+      ],
+      "scenario": "Du kopierst jeden Tag eingehende Formularanträge von Hand in eine Tabelle und schreibst dem Team zusätzlich eine Nachricht. Du willst diese Routinearbeit loswerden, aber dafür kein Programm von Grund auf schreiben.",
+      "usage": "Du startest n8n mit Docker auf deinem eigenen Rechner und öffnest den Editor unter `http://localhost:5678`. Du verbindest einen E-Mail- oder Formular-Trigger mit den Knoten für Google Sheets und Telegram und fügst bei Bedarf einen KI- oder Code-Schritt dazwischen ein. Der Ablauf läuft dann von selbst."
     },
     "es": {
       "what": "Plataforma de automatización con más de 400 conexiones, donde montas flujos de trabajo uniendo cajas y puedes añadir pasos de IA y código",
@@ -145,7 +151,9 @@
           "purpose": "Ajustes de seguridad y política de notificación de vulnerabilidades",
           "example": "Revisar tu n8n autoalojado antes de exponerlo a internet"
         }
-      ]
+      ],
+      "scenario": "Cada día copias a mano en una hoja de cálculo las solicitudes que llegan por formulario y además mandas un mensaje al equipo; quieres librarte de esta tarea repetitiva, pero sin escribir un programa desde cero.",
+      "usage": "Arrancas n8n con Docker en tu ordenador y abres el editor en `http://localhost:5678`; conectas un disparador de correo o de formulario con los nodos de Google Sheets y Telegram y, si hace falta, añades en medio un paso de inteligencia artificial o de código. A partir de ahí el flujo funciona solo."
     },
     "fr": {
       "what": "Plateforme d'automatisation avec plus de 400 intégrations, où l'on construit des workflows en reliant des blocs, avec des étapes d'IA et du code possible",
@@ -179,7 +187,9 @@
           "purpose": "Réglages de sécurité et politique de signalement des failles",
           "example": "Vérifier ton n8n auto-hébergé avant de l'exposer à l'extérieur"
         }
-      ]
+      ],
+      "scenario": "Chaque jour, tu recopies à la main dans un tableau les candidatures reçues par formulaire et tu envoies en plus un message à l'équipe ; tu veux te débarrasser de cette tâche répétitive, mais sans écrire un programme de zéro.",
+      "usage": "Tu lances n8n avec Docker sur ton ordinateur et tu ouvres l'éditeur sur `http://localhost:5678` ; tu relies un déclencheur d'e-mail ou de formulaire aux nœuds Google Sheets et Telegram, et si besoin tu ajoutes entre les deux une étape d'IA ou de code. Le flux tourne ensuite tout seul."
     },
     "ar": {
       "what": "منصة أتمتة تبني فيها سير العمل بوصل الصناديق، وتضيف خطوات ذكاء اصطناعي وشيفرة، مع أكثر من 400 تكامل",
@@ -213,7 +223,9 @@
           "purpose": "إعدادات الأمان وسياسة الإبلاغ عن الثغرات",
           "example": "الفحص قبل إتاحة n8n المثبّت على خادمك للإنترنت"
         }
-      ]
+      ],
+      "scenario": "تنسخ يوميًا طلبات النماذج الواردة يدويًا إلى جدول وترسل رسالة منفصلة إلى الفريق، وتريد التخلص من هذا العمل المتكرر، لكنك لا تريد كتابة برنامج من الصفر لذلك.",
+      "usage": "تشغّل n8n على حاسوبك عبر Docker وتفتح المحرر من العنوان `http://localhost:5678`؛ تربط مشغّل البريد الإلكتروني أو النموذج بعقدتي Google Sheets وTelegram، وتضيف بينهما خطوة ذكاء اصطناعي أو شيفرة عند الحاجة. بعدها يعمل التدفق من تلقاء نفسه."
     }
   }
 }

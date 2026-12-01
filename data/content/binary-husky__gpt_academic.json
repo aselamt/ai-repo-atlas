@@ -48,7 +48,9 @@
           "purpose": "Projenin arayüzünü GPT ile başka dillere çeviren deneysel betik",
           "example": "Arayüzü kendi dilinde kullanmak için çeviri üretmek"
         }
-      ]
+      ],
+      "scenario": "Hocan İngilizce bir makaleyi haftaya kadar okumanı istedi; PDF 30 sayfa ve her paragrafı tek tek çeviriye yapıştırmak istemiyorsun.",
+      "usage": "Ayar dosyasındaki `API_KEY` alanına anahtarını yazıp web arayüzünü açarsın, PDF'i yükleyip çeviri eklentisini çalıştırırsın; makalenin tam çevirisini ve özetini alırsın."
     },
     "en": {
       "what": "Web interface focused on reading, proofreading, translating and summarizing papers with models such as GPT, GLM and Qwen",
@@ -86,7 +88,9 @@
           "purpose": "An experimental script that translates the project's interface into other languages with GPT",
           "example": "Generate a translation so you can use the interface in your own language"
         }
-      ]
+      ],
+      "scenario": "Your professor asked you to read an English paper by next week. The PDF is 30 pages, and you don't want to paste every paragraph into a translator one by one.",
+      "usage": "Write your key in the `API_KEY` field of the config file and open the web interface. Upload the PDF and run the translation plugin to get a full translation of the paper and a summary."
     },
     "de": {
       "what": "Weboberfläche, die mit Modellen wie GPT, GLM und Qwen auf das Lesen, Korrigieren, Übersetzen und Zusammenfassen wissenschaftlicher Artikel ausgerichtet ist",
@@ -124,7 +128,9 @@
           "purpose": "Experimentelles Skript, das die Oberfläche des Projekts mit GPT in andere Sprachen übersetzt",
           "example": "Eine Übersetzung erzeugen, um die Oberfläche in der eigenen Sprache zu nutzen"
         }
-      ]
+      ],
+      "scenario": "Dein Dozent will, dass du bis nächste Woche einen englischen Artikel liest; das PDF hat 30 Seiten, und du willst nicht jeden Absatz einzeln in eine Übersetzung kopieren.",
+      "usage": "Du trägst in der Konfigurationsdatei im Feld `API_KEY` deinen Schlüssel ein, öffnest die Weboberfläche, lädst das PDF hoch und startest das Übersetzungs-Plugin; du bekommst die vollständige Übersetzung und eine Zusammenfassung des Artikels."
     },
     "es": {
       "what": "Interfaz web centrada en leer, corregir, traducir y resumir artículos con modelos como GPT, GLM y Qwen",
@@ -162,7 +168,9 @@
           "purpose": "Script experimental que traduce con GPT la interfaz del proyecto a otros idiomas",
           "example": "Generar una traducción para usar la interfaz en tu idioma"
         }
-      ]
+      ],
+      "scenario": "Tu profesor te pidió leer un artículo en inglés para la semana que viene; el PDF tiene 30 páginas y no quieres pegar cada párrafo uno por uno en un traductor.",
+      "usage": "Escribes tu clave en el campo `API_KEY` del archivo de configuración y abres la interfaz web; subes el PDF, ejecutas el plugin de traducción y obtienes la traducción completa del artículo y un resumen."
     },
     "fr": {
       "what": "Interface web centrée sur la lecture, la correction, la traduction et le résumé d'articles avec des modèles comme GPT, GLM, Qwen",
@@ -200,7 +208,9 @@
           "purpose": "Script expérimental qui traduit l'interface du projet dans d'autres langues avec GPT",
           "example": "Générer une traduction pour utiliser l'interface dans ta langue"
         }
-      ]
+      ],
+      "scenario": "Ton prof t'a demandé de lire un article en anglais d'ici la semaine prochaine ; le PDF fait 30 pages et tu ne veux pas coller chaque paragraphe un par un dans un traducteur.",
+      "usage": "Tu écris ta clé dans le champ `API_KEY` du fichier de configuration, tu ouvres l'interface web, tu charges le PDF et tu lances le plugin de traduction ; tu obtiens la traduction complète de l'article et un résumé."
     },
     "ar": {
       "what": "واجهة ويب تركّز على قراءة الأبحاث وتصحيحها وترجمتها وتلخيصها بنماذج مثل GPT وGLM وQwen",
@@ -238,7 +248,9 @@
           "purpose": "سكربت تجريبي يترجم واجهة المشروع إلى لغات أخرى بـ GPT",
           "example": "توليد ترجمة لاستخدام الواجهة بلغتك"
         }
-      ]
+      ],
+      "scenario": "طلب منك أستاذك قراءة مقالة بالإنجليزية بحلول الأسبوع القادم؛ وملف PDF من 30 صفحة، ولا تريد لصق كل فقرة على حدة في أداة الترجمة.",
+      "usage": "تكتب مفتاحك في الحقل `API_KEY` بملف الإعدادات وتفتح واجهة الويب، ثم ترفع ملف PDF وتشغّل إضافة الترجمة؛ فتحصل على ترجمة كاملة للمقالة وملخص لها."
     }
   }
 }

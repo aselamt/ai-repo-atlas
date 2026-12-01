@@ -48,7 +48,9 @@
           "purpose": "Kullanıcı rehberi ve adım adım ilk görev anlatımı",
           "example": "docs/USERGUIDE.md ile terminal arayüzünü (npx ruflo tui) öğrenirsin"
         }
-      ]
+      ],
+      "scenario": "Büyük bir yeniden düzenleme işini Claude Code'da tek ajanla yürütmek saatler sürüyor, her yeni oturumda da dünkü kararları baştan anlatıyorsun.",
+      "usage": "Projende `npx ruflo@latest init` çalıştırırsın ya da Claude Code içinde `/plugin marketplace add ruvnet/ruflo` ve `/plugin install ruflo-core@ruflo` ile eklentiyi kurarsın; ardından işi birden çok ajana (swarm) böldürür, kalıcı hafıza sayesinde oturumlar arasında bağlamı korursun."
     },
     "en": {
       "what": "Agent orchestration infrastructure that adds multi-agent teams (swarms), persistent memory and an MCP server to Claude Code and Codex",
@@ -86,7 +88,9 @@
           "purpose": "A user guide and a step-by-step walkthrough of your first task",
           "example": "You learn the terminal interface (npx ruflo tui) with docs/USERGUIDE.md"
         }
-      ]
+      ],
+      "scenario": "Running a big refactor with a single agent in Claude Code takes hours, and in every new session you have to explain yesterday's decisions all over again.",
+      "usage": "In your project you run `npx ruflo@latest init`, or inside Claude Code you install the plugin with `/plugin marketplace add ruvnet/ruflo` and `/plugin install ruflo-core@ruflo`. Then you have it split the work across multiple agents (a swarm), and persistent memory keeps the context across sessions."
     },
     "de": {
       "what": "Agenten-Management-Infrastruktur, die Claude Code und Codex um Multi-Agenten-Teams (Swarms), dauerhaftes Gedächtnis und einen MCP-Server erweitert",
@@ -124,7 +128,9 @@
           "purpose": "Benutzerhandbuch und Schritt-für-Schritt-Erklärung der ersten Aufgabe",
           "example": "Mit docs/USERGUIDE.md lernst du die Terminal-Oberfläche kennen (npx ruflo tui)"
         }
-      ]
+      ],
+      "scenario": "Eine große Umstrukturierung mit nur einem Agenten in Claude Code dauert Stunden, und in jeder neuen Sitzung musst du die Entscheidungen von gestern von vorn erklären.",
+      "usage": "In deinem Projekt führst du `npx ruflo@latest init` aus oder installierst in Claude Code das Plugin mit `/plugin marketplace add ruvnet/ruflo` und `/plugin install ruflo-core@ruflo`. Dann lässt du die Arbeit auf mehrere Agenten (Swarm) aufteilen und behältst dank des dauerhaften Gedächtnisses den Kontext über Sitzungen hinweg."
     },
     "es": {
       "what": "Infraestructura de gestión de agentes que añade a Claude Code y Codex equipos de varios agentes (swarm), memoria persistente y un servidor MCP",
@@ -162,7 +168,9 @@
           "purpose": "Guía de usuario y recorrido paso a paso de la primera tarea",
           "example": "Con docs/USERGUIDE.md aprendes la interfaz de terminal (npx ruflo tui)"
         }
-      ]
+      ],
+      "scenario": "Llevar una gran reestructuración con un solo agente en Claude Code tarda horas, y en cada sesión nueva tienes que volver a explicar las decisiones de ayer.",
+      "usage": "En tu proyecto ejecutas `npx ruflo@latest init`, o dentro de Claude Code instalas el plugin con `/plugin marketplace add ruvnet/ruflo` y `/plugin install ruflo-core@ruflo`; después haces que el trabajo se reparta entre varios agentes (swarm) y, gracias a la memoria persistente, mantienes el contexto entre sesiones."
     },
     "fr": {
       "what": "Infrastructure de gestion d'agents qui ajoute à Claude Code et Codex des équipes multi-agents (swarm), une mémoire persistante et un serveur MCP",
@@ -200,7 +208,9 @@
           "purpose": "Guide utilisateur et présentation pas à pas d'une première tâche",
           "example": "Avec docs/USERGUIDE.md, tu apprends l'interface du terminal (npx ruflo tui)"
         }
-      ]
+      ],
+      "scenario": "Mener un gros chantier de refonte avec un seul agent dans Claude Code prend des heures, et à chaque nouvelle session tu réexpliques les décisions de la veille.",
+      "usage": "Dans ton projet, tu lances `npx ruflo@latest init`, ou tu installes le plugin dans Claude Code avec `/plugin marketplace add ruvnet/ruflo` et `/plugin install ruflo-core@ruflo` ; ensuite tu fais répartir le travail entre plusieurs agents (swarm) et, grâce à la mémoire persistante, tu gardes le contexte d'une session à l'autre."
     },
     "ar": {
       "what": "بنية لإدارة الوكلاء تضيف إلى Claude Code وCodex فرقًا متعددة الوكلاء (swarm) وذاكرة دائمة وخادم MCP",
@@ -238,7 +248,9 @@
           "purpose": "دليل المستخدم وشرح أول مهمة خطوة بخطوة",
           "example": "من docs/USERGUIDE.md تتعلم واجهة الطرفية (npx ruflo tui)"
         }
-      ]
+      ],
+      "scenario": "تنفيذ إعادة هيكلة كبيرة بوكيل واحد في Claude Code يستغرق ساعات، وفي كل جلسة جديدة تعيد شرح قرارات الأمس من البداية.",
+      "usage": "تشغّل `npx ruflo@latest init` في مشروعك، أو تثبّت الإضافة داخل Claude Code بالأمرين `/plugin marketplace add ruvnet/ruflo` و`/plugin install ruflo-core@ruflo`؛ ثم تجعله يقسّم العمل على عدة وكلاء (swarm)، وتحافظ على السياق بين الجلسات بفضل الذاكرة الدائمة."
     }
   }
 }

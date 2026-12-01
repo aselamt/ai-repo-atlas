@@ -53,7 +53,9 @@
           "purpose": "Ana bölümler sıradan bir dizüstünde çalışır; GPU varsa otomatik kullanılır.",
           "example": "Kodları GPU'suz bir bilgisayarda denemek"
         }
-      ]
+      ],
+      "scenario": "ChatGPT'yi her gün kullanıyorsun ama bir metnin nasıl parçalara bölündüğünü ya da \"attention\" denen şeyin ne yaptığını hiç kendi gözünle görmedin.",
+      "usage": "`git clone --depth 1 https://github.com/rasbt/LLMs-from-scratch.git` ile depoyu indirip bölüm bölüm ilerlersin: `ch02/01_main-chapter-code/ch02.ipynb` ile metin verisinden başlar, sonraki bölümlerde dikkat mekanizmasını ve küçük bir GPT modelini kendi elinle yazarsın."
     },
     "en": {
       "what": "The official code for the book that walks you through building a small ChatGPT-like language model from scratch in PyTorch, step by step",
@@ -95,7 +97,9 @@
           "purpose": "The main chapters run on an ordinary laptop; a GPU is used automatically if there is one",
           "example": "Trying the code on a computer without a GPU"
         }
-      ]
+      ],
+      "scenario": "You use ChatGPT every day, but you've never seen with your own eyes how a text is split into pieces or what \"attention\" actually does.",
+      "usage": "You download the repo with `git clone --depth 1 https://github.com/rasbt/LLMs-from-scratch.git` and go chapter by chapter. You start with text data in `ch02/01_main-chapter-code/ch02.ipynb`, and in later chapters you write the attention mechanism and a small GPT model yourself."
     },
     "de": {
       "what": "Der offizielle Code zum Buch, in dem du ein kleines ChatGPT-ähnliches Sprachmodell mit PyTorch Schritt für Schritt von Grund auf schreibst",
@@ -137,7 +141,9 @@
           "purpose": "Die Hauptkapitel laufen auf einem normalen Laptop; eine GPU wird automatisch genutzt, falls vorhanden.",
           "example": "Den Code auf einem Rechner ohne GPU ausprobieren"
         }
-      ]
+      ],
+      "scenario": "Du nutzt ChatGPT jeden Tag, hast aber nie mit eigenen Augen gesehen, wie ein Text in Teile zerlegt wird oder was dieses „Attention“ eigentlich macht.",
+      "usage": "Du lädst das Repository mit `git clone --depth 1 https://github.com/rasbt/LLMs-from-scratch.git` herunter und gehst Kapitel für Kapitel vor: Mit `ch02/01_main-chapter-code/ch02.ipynb` beginnst du bei den Textdaten. In den späteren Kapiteln schreibst du den Attention-Mechanismus und ein kleines GPT-Modell selbst."
     },
     "es": {
       "what": "Código oficial del libro que enseña a escribir paso a paso, desde cero y con PyTorch, un pequeño modelo de lenguaje parecido a ChatGPT",
@@ -179,7 +185,9 @@
           "purpose": "Los capítulos principales funcionan en un portátil normal; si hay GPU, se usa automáticamente.",
           "example": "Probar el código en un ordenador sin GPU"
         }
-      ]
+      ],
+      "scenario": "Usas ChatGPT todos los días, pero nunca has visto con tus propios ojos cómo se divide un texto en partes ni qué hace eso que llaman \"attention\".",
+      "usage": "Descargas el repositorio con `git clone --depth 1 https://github.com/rasbt/LLMs-from-scratch.git` y avanzas capítulo a capítulo: con `ch02/01_main-chapter-code/ch02.ipynb` empiezas desde los datos de texto y, en los capítulos siguientes, escribes tú mismo el mecanismo de atención y un pequeño modelo GPT."
     },
     "fr": {
       "what": "Code officiel du livre qui fait écrire pas à pas, depuis zéro avec PyTorch, un petit modèle de langage de type ChatGPT",
@@ -221,7 +229,9 @@
           "purpose": "Les chapitres principaux tournent sur un portable ordinaire ; un GPU est utilisé automatiquement s'il y en a un.",
           "example": "Essayer le code sur un ordinateur sans GPU"
         }
-      ]
+      ],
+      "scenario": "Tu utilises ChatGPT tous les jours, mais tu n'as jamais vu de tes propres yeux comment un texte est découpé en morceaux ni ce que fait ce qu'on appelle « attention ».",
+      "usage": "Tu télécharges le dépôt avec `git clone --depth 1 https://github.com/rasbt/LLMs-from-scratch.git` et tu avances chapitre par chapitre : tu pars des données texte avec `ch02/01_main-chapter-code/ch02.ipynb`, puis, dans les chapitres suivants, tu écris toi-même le mécanisme d'attention et un petit modèle GPT."
     },
     "ar": {
       "what": "الشيفرات الرسمية لكتاب يبني خطوة بخطوة من الصفر نموذج لغة صغيرًا شبيهًا بـ ChatGPT بـ PyTorch",
@@ -263,7 +273,9 @@
           "purpose": "الفصول الرئيسية تعمل على حاسوب محمول عادي؛ وتُستخدم GPU تلقائيًا إن وُجدت",
           "example": "تجربة الشيفرات على حاسوب بلا GPU"
         }
-      ]
+      ],
+      "scenario": "تستخدم ChatGPT كل يوم، لكنك لم ترَ بعينك قط كيف يُقسَّم النص إلى أجزاء أو ماذا يفعل ما يسمى \"attention\".",
+      "usage": "تنزّل المستودع بالأمر `git clone --depth 1 https://github.com/rasbt/LLMs-from-scratch.git` وتتقدم فصلًا فصلًا: تبدأ من البيانات النصية بالملف `ch02/01_main-chapter-code/ch02.ipynb`، ثم تكتب بيدك في الفصول التالية آلية الانتباه ونموذج GPT صغيرًا."
     }
   }
 }

@@ -38,7 +38,9 @@
           "purpose": "Yeni bir eklenti projesi oluşturmak için şablon",
           "example": "Kendi veri kaynağın için eklenti iskeletini hazırlamak"
         }
-      ]
+      ],
+      "scenario": "Birkaç hissenin son yıllardaki fiyatlarını karşılaştırıp kendi grafiğini çizmek istiyorsun, ama her veri sitesinin ayrı bir hesabı, ayrı bir indirme biçimi var.",
+      "usage": "`pip install openbb` ile kurup Python'da `obb.equity.price.historical(\"AAPL\")` çağırırsın, sonucu `to_dataframe()` ile tabloya çevirip analiz edersin; aynı veriyi `openbb-api` ile yerel bir sunucu olarak da açıp başka araçlara verebilirsin."
     },
     "en": {
       "what": "Open data platform that gathers financial data from different sources into one Python library and exposes it to other tools through a REST API and MCP",
@@ -68,7 +70,9 @@
           "purpose": "A template for creating a new extension project",
           "example": "Prepare the extension skeleton for your own data source"
         }
-      ]
+      ],
+      "scenario": "You want to compare the price history of a few stocks over recent years and draw your own chart, but every data site has its own account and its own download format.",
+      "usage": "You install it with `pip install openbb` and call `obb.equity.price.historical(\"AAPL\")` in Python, then turn the result into a table with `to_dataframe()` and analyze it. You can also serve the same data as a local server with `openbb-api` and feed it to other tools."
     },
     "de": {
       "what": "Offene Datenplattform, die Finanzdaten aus verschiedenen Quellen in einer Python-Bibliothek bündelt und per REST-API und MCP für andere Tools bereitstellt",
@@ -98,7 +102,9 @@
           "purpose": "Vorlage, um ein neues Erweiterungsprojekt anzulegen",
           "example": "Das Grundgerüst einer Erweiterung für die eigene Datenquelle vorbereiten"
         }
-      ]
+      ],
+      "scenario": "Du willst die Kurse einiger Aktien aus den letzten Jahren vergleichen und ein eigenes Diagramm zeichnen. Jede Datenseite hat aber ein eigenes Konto und ein eigenes Download-Format.",
+      "usage": "Du installierst mit `pip install openbb` und rufst in Python `obb.equity.price.historical(\"AAPL\")` auf. Das Ergebnis wandelst du mit `to_dataframe()` in eine Tabelle um und analysierst es. Dieselben Daten kannst du mit `openbb-api` auch als lokalen Server bereitstellen und an andere Werkzeuge weitergeben."
     },
     "es": {
       "what": "Plataforma de datos abiertos que reúne datos financieros de distintas fuentes en una sola biblioteca de Python y los ofrece mediante REST API y MCP a otras herramientas",
@@ -128,7 +134,9 @@
           "purpose": "Plantilla para crear un proyecto de extensión nuevo",
           "example": "Preparar el esqueleto de una extensión para tu propia fuente de datos"
         }
-      ]
+      ],
+      "scenario": "Quieres comparar los precios de varias acciones de los últimos años y dibujar tu propio gráfico, pero cada sitio de datos tiene su propia cuenta y su propio formato de descarga.",
+      "usage": "Lo instalas con `pip install openbb`, llamas en Python a `obb.equity.price.historical(\"AAPL\")` y conviertes el resultado en una tabla con `to_dataframe()` para analizarlo; también puedes abrir los mismos datos como servidor local con `openbb-api` y dárselos a otras herramientas."
     },
     "fr": {
       "what": "Plateforme de données ouvertes qui réunit des données financières de sources variées dans une seule bibliothèque Python et les expose à d'autres outils via une API REST et MCP",
@@ -158,7 +166,9 @@
           "purpose": "Modèle pour créer un nouveau projet d'extension",
           "example": "Préparer le squelette d'une extension pour ta propre source de données"
         }
-      ]
+      ],
+      "scenario": "Tu veux comparer les prix de quelques actions sur les dernières années et tracer ton propre graphique, mais chaque site de données a son propre compte et son propre format de téléchargement.",
+      "usage": "Tu l'installes avec `pip install openbb` et tu appelles `obb.equity.price.historical(\"AAPL\")` en Python, puis tu convertis le résultat en tableau avec `to_dataframe()` pour l'analyser ; tu peux aussi exposer les mêmes données comme serveur local avec `openbb-api` pour les donner à d'autres outils."
     },
     "ar": {
       "what": "منصة بيانات مفتوحة تجمع البيانات المالية من مصادر مختلفة في مكتبة Python واحدة وتتيحها لأدوات أخرى عبر REST API وMCP",
@@ -188,7 +198,9 @@
           "purpose": "قالب لإنشاء مشروع إضافة جديد",
           "example": "تجهيز هيكل إضافة لمصدر بياناتك الخاص"
         }
-      ]
+      ],
+      "scenario": "تريد مقارنة أسعار عدة أسهم خلال السنوات الأخيرة ورسم مخططك الخاص، لكن لكل موقع بيانات حسابًا منفصلًا وصيغة تنزيل مختلفة.",
+      "usage": "تثبّته بالأمر `pip install openbb` وتستدعي في Python الدالة `obb.equity.price.historical(\"AAPL\")`، ثم تحوّل النتيجة إلى جدول بـ `to_dataframe()` وتحلّلها؛ ويمكنك أيضًا تشغيل البيانات نفسها كخادم محلي عبر `openbb-api` وتقديمها إلى أدوات أخرى."
     }
   }
 }

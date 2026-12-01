@@ -48,7 +48,9 @@
           "purpose": "Örnek diyagramlar.",
           "example": "Kendi diyagramın için bir örneği başlangıç almak"
         }
-      ]
+      ],
+      "scenario": "Ekibe katılan yeni geliştiriciye projenin hangi parçalarının birbiriyle nasıl konuştuğunu anlatman gerekiyor, ama elinde güncel bir şema yok.",
+      "usage": "Kurmadan denemek için `npx skills use tt-a1i/archify@archify --agent codex` çalıştırırsın, sonra ajana bu depoyu inceleyip archify ile üst düzey bir mimari diyagram çizmesini söylersin; sonuçta tarayıcıda gezilip paylaşılabilen bir HTML diyagram elde edersin."
     },
     "en": {
       "what": "Agent skill that turns an idea, plan or codebase into an interactive HTML diagram you can explore and share",
@@ -86,7 +88,9 @@
           "purpose": "Example diagrams.",
           "example": "Use an example as a starting point for your own diagram"
         }
-      ]
+      ],
+      "scenario": "You need to explain to a new developer joining the team how the parts of the project talk to each other, but you don't have an up-to-date diagram.",
+      "usage": "To try it without installing, you run `npx skills use tt-a1i/archify@archify --agent codex`, then tell the agent to examine this repo and draw a high-level architecture diagram with archify. You end up with an HTML diagram you can browse and share in the browser."
     },
     "de": {
       "what": "Agent-Skill, der eine Idee, einen Plan oder eine Codebasis in ein interaktives, durchklickbares und teilbares HTML-Diagramm verwandelt",
@@ -124,7 +128,9 @@
           "purpose": "Beispieldiagramme.",
           "example": "Ein Beispiel als Ausgangspunkt für dein eigenes Diagramm nehmen"
         }
-      ]
+      ],
+      "scenario": "Einem neuen Entwickler im Team sollst du erklären, wie die einzelnen Teile des Projekts miteinander reden. Ein aktuelles Schema hast du aber nicht.",
+      "usage": "Zum Ausprobieren ohne Installation führst du `npx skills use tt-a1i/archify@archify --agent codex` aus und sagst dem Agenten dann, er soll dieses Repository untersuchen und mit archify ein übergeordnetes Architekturdiagramm zeichnen. Als Ergebnis bekommst du ein HTML-Diagramm, das du im Browser durchsehen und teilen kannst."
     },
     "es": {
       "what": "Skill de agente que convierte una idea, un plan o un código base en un diagrama HTML interactivo que se puede recorrer y compartir",
@@ -162,7 +168,9 @@
           "purpose": "Diagramas de ejemplo.",
           "example": "Tomar un ejemplo como punto de partida para tu propio diagrama"
         }
-      ]
+      ],
+      "scenario": "Tienes que explicarle a un desarrollador nuevo del equipo cómo se comunican entre sí las partes del proyecto, pero no tienes un esquema actualizado.",
+      "usage": "Para probarlo sin instalar, ejecutas `npx skills use tt-a1i/archify@archify --agent codex` y luego le dices al agente que examine este repositorio y dibuje con archify un diagrama de arquitectura de alto nivel; el resultado es un diagrama HTML que se puede recorrer en el navegador y compartir."
     },
     "fr": {
       "what": "Skill d'agent qui transforme une idée, un plan ou une base de code en diagramme HTML interactif, navigable et partageable",
@@ -200,7 +208,9 @@
           "purpose": "Exemples de diagrammes.",
           "example": "Partir d'un exemple pour créer ton propre diagramme"
         }
-      ]
+      ],
+      "scenario": "Un nouveau développeur rejoint l'équipe et tu dois lui expliquer quelles parties du projet communiquent entre elles et comment, mais tu n'as pas de schéma à jour.",
+      "usage": "Pour essayer sans installer, tu lances `npx skills use tt-a1i/archify@archify --agent codex`, puis tu dis à l'agent d'examiner ce dépôt et de dessiner avec archify un diagramme d'architecture de haut niveau ; tu obtiens un diagramme HTML que tu peux parcourir dans le navigateur et partager."
     },
     "ar": {
       "what": "skill لوكيل الذكاء الاصطناعي يحوّل فكرة أو خطة أو قاعدة كود إلى مخطط HTML تفاعلي يمكن التنقل فيه ومشاركته",
@@ -238,7 +248,9 @@
           "purpose": "مخططات نموذجية.",
           "example": "اتخاذ مثال نقطة انطلاق لمخططك"
         }
-      ]
+      ],
+      "scenario": "عليك أن تشرح لمطوّر انضم حديثًا إلى الفريق كيف تتحدث أجزاء المشروع بعضها مع بعض، لكن ليس لديك مخطط حديث.",
+      "usage": "لتجربته دون تثبيت تشغّل `npx skills use tt-a1i/archify@archify --agent codex`، ثم تطلب من الوكيل فحص هذا المستودع ورسم مخطط معماري عالي المستوى بـ archify؛ فتحصل في النهاية على مخطط HTML يمكن التنقل فيه في المتصفح ومشاركته."
     }
   }
 }

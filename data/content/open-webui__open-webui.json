@@ -43,7 +43,9 @@
           "purpose": "Sorun giderme ve kurulum belgeleri",
           "example": "Docker içinden Ollama'ya bağlanamama sorununu çözmek"
         }
-      ]
+      ],
+      "scenario": "Bilgisayarında Ollama ile modeller çalıştırıyorsun ama terminalde sohbet etmek zahmetli; ailen ya da ekibin de bunları ChatGPT gibi tarayıcıdan kullanabilsin istiyorsun.",
+      "usage": "`pip install open-webui` ve ardından `open-webui serve` ile başlatıp `http://localhost:8080` adresini açarsın; Ollama'daki ya da OpenAI uyumlu modelleri tek sohbet ekranından seçer, PDF yükleyip ona soru sorarsın."
     },
     "en": {
       "what": "A ChatGPT-like interface that runs on your own server and lets you chat in the browser with Ollama or OpenAI-compatible models",
@@ -77,7 +79,9 @@
           "purpose": "Troubleshooting and setup docs",
           "example": "Solving the problem of not being able to reach Ollama from inside Docker"
         }
-      ]
+      ],
+      "scenario": "You run models with Ollama on your computer, but chatting in the terminal is a hassle, and you want your family or team to be able to use them from the browser like ChatGPT.",
+      "usage": "You start it with `pip install open-webui` and then `open-webui serve`, and open `http://localhost:8080`. You pick Ollama or OpenAI-compatible models from a single chat screen, and you can upload a PDF and ask it questions."
     },
     "de": {
       "what": "ChatGPT-ähnliche Oberfläche auf dem eigenen Server, mit der du im Browser mit Ollama- oder OpenAI-kompatiblen Modellen chattest",
@@ -111,7 +115,9 @@
           "purpose": "Dokumentation zu Fehlersuche und Installation",
           "example": "Das Problem lösen, dass aus Docker heraus keine Verbindung zu Ollama klappt"
         }
-      ]
+      ],
+      "scenario": "Du lässt auf deinem Rechner Modelle mit Ollama laufen, aber im Terminal zu chatten ist mühsam. Deine Familie oder dein Team soll sie ebenfalls wie ChatGPT im Browser nutzen können.",
+      "usage": "Du startest mit `pip install open-webui` und danach `open-webui serve` und öffnest `http://localhost:8080`. In einer einzigen Chat-Oberfläche wählst du Modelle aus Ollama oder OpenAI-kompatible Modelle aus und kannst ein PDF hochladen und Fragen dazu stellen."
     },
     "es": {
       "what": "Interfaz tipo ChatGPT que corre en tu propio servidor y te permite chatear desde el navegador con modelos de Ollama o compatibles con OpenAI",
@@ -145,7 +151,9 @@
           "purpose": "Documentación de solución de problemas e instalación",
           "example": "Resolver el problema de no poder conectar con Ollama desde dentro de Docker"
         }
-      ]
+      ],
+      "scenario": "Ejecutas modelos con Ollama en tu ordenador, pero chatear en la terminal es incómodo; quieres que tu familia o tu equipo también puedan usarlos desde el navegador, como ChatGPT.",
+      "usage": "Lo arrancas con `pip install open-webui` y luego `open-webui serve`, y abres `http://localhost:8080`; eliges los modelos de Ollama o compatibles con OpenAI desde una sola pantalla de chat, y puedes subir un PDF y hacerle preguntas."
     },
     "fr": {
       "what": "Interface de type ChatGPT, hébergée sur ton serveur, pour discuter dans le navigateur avec des modèles Ollama ou compatibles OpenAI",
@@ -179,7 +187,9 @@
           "purpose": "Documentation de dépannage et d'installation",
           "example": "Résoudre le problème de connexion à Ollama depuis Docker"
         }
-      ]
+      ],
+      "scenario": "Tu fais tourner des modèles avec Ollama sur ton ordinateur, mais discuter dans le terminal est pénible ; tu veux que ta famille ou ton équipe puisse les utiliser depuis le navigateur, comme ChatGPT.",
+      "usage": "Tu le démarres avec `pip install open-webui` puis `open-webui serve` et tu ouvres `http://localhost:8080` ; tu choisis les modèles d'Ollama ou compatibles OpenAI depuis un seul écran de chat, et tu peux charger un PDF pour lui poser des questions."
     },
     "ar": {
       "what": "واجهة شبيهة بـ ChatGPT تعمل على خادمك وتتيح لك المحادثة من المتصفح مع نماذج Ollama أو المتوافقة مع OpenAI",
@@ -213,7 +223,9 @@
           "purpose": "وثائق حل المشكلات والتثبيت",
           "example": "حل مشكلة تعذّر الاتصال بـ Ollama من داخل Docker"
         }
-      ]
+      ],
+      "scenario": "تشغّل نماذج على حاسوبك عبر Ollama، لكن الدردشة في الطرفية متعبة؛ وتريد أن يستخدمها أهلك أو فريقك من المتصفح كما يستخدمون ChatGPT.",
+      "usage": "تثبّته بالأمر `pip install open-webui` ثم تشغّله بالأمر `open-webui serve` وتفتح `http://localhost:8080`؛ تختار نماذج Ollama أو النماذج المتوافقة مع OpenAI من شاشة محادثة واحدة، وترفع ملف PDF وتسأله عنه."
     }
   }
 }

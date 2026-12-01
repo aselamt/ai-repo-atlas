@@ -3,7 +3,7 @@
 
 Denetlenenler:
   - listedeki her deponun içerik dosyası var mı, fazladan dosya var mı
-  - şema doğru mu, tüm dillerde tüm alanlar dolu mu (isteğe bağlı 'scenario'/'usage' alanları varsa dolu mu)
+  - şema doğru mu, tüm dillerde tüm alanlar (what, when, scenario, usage, contents) dolu mu
   - kategori sabit listede mi
   - içindekiler 3-9 satır mı
   - her parça adı deponun üst düzey klasör/dosya listesinde, SKILL.md yollarında
@@ -113,11 +113,8 @@ def main():
             if not isinstance(block, dict):
                 errors.append("{}: '{}' dili eksik".format(where, lang))
                 continue
-            for key in ("what", "when"):
+            for key in ("what", "when", "scenario", "usage"):
                 if not filled(block.get(key)):
-                    errors.append("{} [{}]: '{}' boş".format(where, lang, key))
-            for key in ("scenario", "usage"):
-                if key in block and not filled(block[key]):
                     errors.append("{} [{}]: '{}' boş".format(where, lang, key))
             rows = block.get("contents")
             if not isinstance(rows, list) or len(rows) != len(parts):

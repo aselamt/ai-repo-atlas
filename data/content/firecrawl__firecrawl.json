@@ -48,7 +48,9 @@
           "purpose": "Servisin kaynak kodu ve kendi sunucunda çalıştırma rehberi",
           "example": "Bulut hizmeti yerine Firecrawl'ı kendi sunucunda kurmak"
         }
-      ]
+      ],
+      "scenario": "Bir ürünün belge sitesini yapay zekâya okutmak istiyorsun ama sayfalar menü, reklam ve gereksiz HTML ile dolu.",
+      "usage": "Firecrawl'ın kazıma (scrape) özelliğine sayfa adresini verirsin, temiz Markdown ya da JSON olarak geri alırsın; sitenin tamamı gerekiyorsa crawl ile bütün sayfaları toplu indirirsin."
     },
     "en": {
       "what": "A data infrastructure that brings web search, page scraping and more than 550 data providers together in a single API for agents",
@@ -86,7 +88,9 @@
           "purpose": "The service's source code and a guide to running it on your own server",
           "example": "Setting up Firecrawl on your own server instead of using the cloud service"
         }
-      ]
+      ],
+      "scenario": "You want an AI to read a product's documentation site, but the pages are full of menus, ads and unneeded HTML.",
+      "usage": "Give Firecrawl's scrape feature the page address and get it back as clean Markdown or JSON. If you need the whole site, use crawl to download all the pages in bulk."
     },
     "de": {
       "what": "Dateninfrastruktur für Agenten, die Websuche, Seiten-Scraping und über 550 Datenanbieter in einer einzigen API bündelt",
@@ -124,7 +128,9 @@
           "purpose": "Quellcode des Dienstes und Anleitung zum Betrieb auf dem eigenen Server",
           "example": "Firecrawl statt des Cloud-Dienstes auf dem eigenen Server aufsetzen"
         }
-      ]
+      ],
+      "scenario": "Du willst die Doku-Seite eines Produkts von einer KI lesen lassen, aber die Seiten sind voller Menüs, Werbung und unnötigem HTML.",
+      "usage": "Du gibst der Scrape-Funktion (Auslesen) von Firecrawl die Adresse der Seite und bekommst sie als sauberes Markdown oder JSON zurück; brauchst du die ganze Website, lädst du mit Crawl alle Seiten auf einmal herunter."
     },
     "es": {
       "what": "Infraestructura de datos para agentes que reúne en una sola API la búsqueda web, la extracción de páginas y más de 550 proveedores de datos",
@@ -162,7 +168,9 @@
           "purpose": "Código fuente del servicio y guía para ejecutarlo en tu propio servidor",
           "example": "Montar Firecrawl en tu servidor en lugar de usar el servicio en la nube"
         }
-      ]
+      ],
+      "scenario": "Quieres que una IA lea el sitio de documentación de un producto, pero las páginas están llenas de menús, anuncios y HTML innecesario.",
+      "usage": "Le das a la función de scraping de Firecrawl la dirección de la página y la recibes de vuelta como Markdown limpio o JSON; si necesitas el sitio entero, con crawl descargas todas las páginas de golpe."
     },
     "fr": {
       "what": "Infrastructure de données qui réunit dans une seule API la recherche web, l'extraction de pages et plus de 550 fournisseurs de données, pour les agents",
@@ -200,7 +208,9 @@
           "purpose": "Code source du service et guide pour le faire tourner sur ton propre serveur",
           "example": "Installer Firecrawl sur ton serveur plutôt que d'utiliser le service cloud"
         }
-      ]
+      ],
+      "scenario": "Tu veux faire lire à l'IA le site de documentation d'un produit, mais les pages sont pleines de menus, de pubs et de HTML inutile.",
+      "usage": "Tu donnes l'adresse de la page à la fonction de scraping de Firecrawl et tu la récupères en Markdown ou en JSON propre ; si tu as besoin de tout le site, tu télécharges toutes les pages d'un coup avec crawl."
     },
     "ar": {
       "what": "بنية بيانات للوكلاء تجمع البحث في الويب وكشط الصفحات وأكثر من 550 مزوّد بيانات في API واحد",
@@ -238,7 +248,9 @@
           "purpose": "الشيفرة المصدرية للخدمة ودليل تشغيلها على خادمك",
           "example": "تثبيت Firecrawl على خادمك بدل الخدمة السحابية"
         }
-      ]
+      ],
+      "scenario": "تريد أن يقرأ الذكاء الاصطناعي موقع وثائق منتج، لكن الصفحات مليئة بالقوائم والإعلانات وشيفرة HTML غير اللازمة.",
+      "usage": "تعطي ميزة الكشط (scrape) في Firecrawl عنوان الصفحة فتستلمها بصيغة Markdown نظيفة أو JSON؛ وإن احتجت الموقع كله فبـ crawl تنزّل كل الصفحات دفعة واحدة."
     }
   }
 }

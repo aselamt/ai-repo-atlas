@@ -7,7 +7,7 @@ GitHub'da en çok yıldız alan 100 yapay zekâ deposunu 6 dilde (tr, en, de, es
 
 ## Yapı
 - `scripts/fetch.py`: `gh` ile veriyi çeker. Çıktıları `data/raw/`, `data/history/<tarih>.json` ve `data/report.md`.
-- `data/content/<sahip>__<depo>.json`: metinler (isteğe bağlı `scenario` ve `usage` alanları detay penceresinde "Senaryo" ve "Nasıl kullanılır" olarak görünür). Bunları Claude yazar, API kullanılmaz. Kurallar `docs/content-guide.md` içinde.
+- `data/content/<sahip>__<depo>.json`: metinler (`scenario` ve `usage` alanları detay penceresinde "Senaryo" ve "Nasıl kullanılır" olarak görünür; her depo için zorunlu). Bunları Claude yazar, API kullanılmaz. Kurallar `docs/content-guide.md` içinde.
 - `scripts/validate.py`: şemayı, dillerin doluluğunu ve parça adlarının depoda gerçekten geçip geçmediğini kontrol eder.
 - `scripts/build.py`: `index.html`, `<dil>/index.html`, `data/repos.json` ve `.nojekyll` dosyalarını üretir. Bunları elle düzenleme.
 - `assets/style.css` ve `assets/app.js`: elle yazılır. Derleme aracı, çerçeve ve CDN yok.

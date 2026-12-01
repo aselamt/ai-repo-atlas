@@ -48,7 +48,9 @@
           "purpose": "Claude Code'un LlamaFactory ile denetimli ince ayar (SFT) yapmasına yardım eden skill",
           "example": "Ajandan bir Qwen modeli için eğitim ayarını hazırlamasını istemek"
         }
-      ]
+      ],
+      "scenario": "Şirketinin destek yazışmalarıyla küçük bir açık modeli eğitmek istiyorsun ama eğitim döngüsü ve GPU ayarlarıyla uğraşacak bilgin yok.",
+      "usage": "Hazır LoRA ayar örneklerinden birini kopyalayıp yalnızca model ve veri adını değiştirir, eğitimi tek komutla başlatırsın; istersen LLaMA Board web arayüzünde her şeyi tıklayarak seçip eğitimi izlersin."
     },
     "en": {
       "what": "Tool for fine-tuning more than 100 language and vision-language models without writing code, from the command line or a web interface",
@@ -86,7 +88,9 @@
           "purpose": "A skill that helps Claude Code do supervised fine-tuning (SFT) with LlamaFactory",
           "example": "Ask the agent to prepare the training config for a Qwen model"
         }
-      ]
+      ],
+      "scenario": "You want to train a small open model on your company's support conversations, but you don't have the know-how to deal with training loops and GPU settings.",
+      "usage": "Copy one of the ready-made LoRA config examples, change only the model and dataset names, and start training with a single command. If you like, in the LLaMA Board web interface you pick everything by clicking and watch the training."
     },
     "de": {
       "what": "Werkzeug, mit dem man über 100 Sprach- und Vision-Sprach-Modelle per Kommandozeile oder Weboberfläche ohne Programmieren feinabstimmen kann",
@@ -124,7 +128,9 @@
           "purpose": "Skill, der Claude Code beim überwachten Fine-Tuning (SFT) mit LlamaFactory hilft",
           "example": "Den Agenten bitten, die Trainingskonfiguration für ein Qwen-Modell vorzubereiten"
         }
-      ]
+      ],
+      "scenario": "Du willst ein kleines offenes Modell mit den Support-Gesprächen deiner Firma trainieren, hast aber nicht das Wissen, dich mit Trainingsschleife und GPU-Einstellungen zu beschäftigen.",
+      "usage": "Du kopierst eines der fertigen LoRA-Konfigurationsbeispiele, änderst nur den Modell- und Datennamen und startest das Training mit einem einzigen Befehl; wenn du willst, wählst du in der Weboberfläche LLaMA Board alles per Klick aus und verfolgst das Training."
     },
     "es": {
       "what": "Herramienta para ajustar más de 100 modelos de lenguaje y de visión-lenguaje sin escribir código, con la línea de comandos o una interfaz web",
@@ -162,7 +168,9 @@
           "purpose": "Skill que ayuda a Claude Code a hacer ajuste fino supervisado (SFT) con LlamaFactory",
           "example": "Pedirle al agente que prepare la configuración de entrenamiento de un modelo Qwen"
         }
-      ]
+      ],
+      "scenario": "Quieres entrenar un modelo abierto pequeño con los mensajes de soporte de tu empresa, pero no sabes lo suficiente de bucles de entrenamiento ni de configuración de GPU.",
+      "usage": "Copias uno de los ejemplos de configuración LoRA ya preparados, cambias solo el nombre del modelo y de los datos y lanzas el entrenamiento con un solo comando; si prefieres, en la interfaz web LLaMA Board eliges todo con clics y sigues el entrenamiento."
     },
     "fr": {
       "what": "Outil pour faire le fine-tuning de plus de 100 modèles de langage et de vision-langage sans écrire de code, en ligne de commande ou avec une interface web",
@@ -200,7 +208,9 @@
           "purpose": "Skill qui aide Claude Code à faire du fine-tuning supervisé (SFT) avec LlamaFactory",
           "example": "Demander à l'agent de préparer la configuration d'entraînement pour un modèle Qwen"
         }
-      ]
+      ],
+      "scenario": "Tu veux entraîner un petit modèle ouvert avec les échanges du support de ton entreprise, mais tu n'as pas les connaissances pour te débrouiller avec la boucle d'entraînement et les réglages de GPU.",
+      "usage": "Tu copies l'un des exemples de configuration LoRA tout prêts, tu changes seulement le nom du modèle et des données, et tu lances l'entraînement en une seule commande ; si tu préfères, dans l'interface web LLaMA Board, tu choisis tout en cliquant et tu suis l'entraînement."
     },
     "ar": {
       "what": "أداة لضبط أكثر من 100 نموذج لغة ونموذج رؤية-لغة دون كتابة كود، عبر سطر الأوامر أو واجهة ويب",
@@ -238,7 +248,9 @@
           "purpose": "skill يساعد Claude Code على الضبط الدقيق الموجَّه (SFT) بـ LlamaFactory",
           "example": "أن تطلب من الوكيل تجهيز إعداد تدريب لنموذج Qwen"
         }
-      ]
+      ],
+      "scenario": "تريد تدريب نموذج مفتوح صغير على مراسلات الدعم في شركتك، لكنك لا تملك المعرفة بحلقة التدريب وإعدادات GPU.",
+      "usage": "تنسخ أحد أمثلة إعدادات LoRA الجاهزة وتغيّر اسم النموذج واسم البيانات فقط، وتبدأ التدريب بأمر واحد؛ وإن شئت تختار كل شيء بالنقر في واجهة الويب LLaMA Board وتتابع التدريب."
     }
   }
 }

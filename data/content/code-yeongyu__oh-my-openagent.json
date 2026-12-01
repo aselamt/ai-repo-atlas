@@ -48,7 +48,9 @@
           "purpose": "Belgeler",
           "example": "Kurulum ve komutların ayrıntılarına bakmak"
         }
-      ]
+      ],
+      "scenario": "Büyük bir yeniden düzenleme işinde bir modelin limiti doluyor, öbürüne geçince de konuşmayı baştan anlatmak zorunda kalıyorsun.",
+      "usage": "`npm i -g omo-ai` ile kurup proje klasöründe `omo` yazarsın; tek oturumda farklı sağlayıcıların modellerini kullanarak işi sonuna kadar yürütür. OpenCode'dan geliyorsan `omo setup` eski ayarlarını taşır."
     },
     "en": {
       "what": "OmO: a pi-based terminal agent that runs jobs like research, presentations and code with several models from a single `omo` command",
@@ -86,7 +88,9 @@
           "purpose": "Documentation",
           "example": "Look up the details of installation and commands"
         }
-      ]
+      ],
+      "scenario": "In a big refactoring job, one model hits its limit, and when you switch to another, you have to explain the whole conversation again.",
+      "usage": "Install it with `npm i -g omo-ai` and type `omo` in the project folder. It carries the job through to the end in a single session, using models from different providers. If you're coming from OpenCode, `omo setup` moves your old settings over."
     },
     "de": {
       "what": "OmO: Terminal-Agent auf Basis von pi, der mit dem einen Befehl `omo` Aufgaben wie Recherche, Präsentationen und Code mit mehreren Modellen erledigt",
@@ -124,7 +128,9 @@
           "purpose": "Dokumentation",
           "example": "Details zu Installation und Befehlen nachlesen"
         }
-      ]
+      ],
+      "scenario": "Bei einem großen Refactoring ist das Limit eines Modells erreicht, und wenn du zum nächsten wechselst, musst du das Gespräch von vorn erklären.",
+      "usage": "Du installierst mit `npm i -g omo-ai` und tippst im Projektordner `omo`; in einer einzigen Sitzung führt es die Arbeit mit Modellen verschiedener Anbieter bis zum Ende. Wenn du von OpenCode kommst, übernimmt `omo setup` deine alten Einstellungen."
     },
     "es": {
       "what": "OmO: agente de terminal basado en pi que, con un solo comando `omo`, lleva adelante tareas como investigación, presentaciones y código con varios modelos",
@@ -162,7 +168,9 @@
           "purpose": "Documentación",
           "example": "Consultar los detalles de la instalación y de los comandos"
         }
-      ]
+      ],
+      "scenario": "En una reestructuración grande se te llena el límite de un modelo y, al pasar a otro, tienes que volver a explicar la conversación desde el principio.",
+      "usage": "Lo instalas con `npm i -g omo-ai` y escribes `omo` en la carpeta del proyecto; en una sola sesión usa modelos de distintos proveedores y lleva el trabajo hasta el final. Si vienes de OpenCode, `omo setup` traslada tu configuración anterior."
     },
     "fr": {
       "what": "OmO : agent de terminal basé sur pi qui mène avec plusieurs modèles, depuis une seule commande `omo`, des tâches comme la recherche, les présentations et le code",
@@ -200,7 +208,9 @@
           "purpose": "Documentation",
           "example": "Consulter les détails de l'installation et des commandes"
         }
-      ]
+      ],
+      "scenario": "Pendant un gros refactoring, un modèle atteint sa limite, et en passant à un autre tu dois lui réexpliquer toute la conversation depuis le début.",
+      "usage": "Tu l'installes avec `npm i -g omo-ai` et tu tapes `omo` dans le dossier du projet ; dans une même session, il utilise les modèles de différents fournisseurs et mène le travail jusqu'au bout. Si tu viens d'OpenCode, `omo setup` reprend tes anciens réglages."
     },
     "ar": {
       "what": "OmO: وكيل طرفية مبني على pi، بأمر `omo` واحد ينفّذ أعمالًا مثل البحث والعروض والكود بعدة نماذج",
@@ -238,7 +248,9 @@
           "purpose": "الوثائق",
           "example": "مراجعة تفاصيل التثبيت والأوامر"
         }
-      ]
+      ],
+      "scenario": "في عملية إعادة هيكلة كبيرة ينفد حد أحد النماذج، وعند الانتقال إلى آخر تضطر إلى شرح المحادثة من جديد.",
+      "usage": "تثبّته بـ `npm i -g omo-ai` وتكتب `omo` في مجلد المشروع؛ فينجز العمل حتى النهاية في جلسة واحدة باستخدام نماذج من مزوّدين مختلفين. وإن كنت قادمًا من OpenCode فإن `omo setup` ينقل إعداداتك القديمة."
     }
   }
 }

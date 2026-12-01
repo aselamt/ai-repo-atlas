@@ -48,7 +48,9 @@
           "purpose": "Derslerde kullanılan veri dosyaları",
           "example": "Bir laboratuvarda hazır veri dosyasını yükleyip çalışmak"
         }
-      ]
+      ],
+      "scenario": "Yapay zekânın temellerini öğrenmeye karar verdin ama internetteki dağınık videolarla bir konudan diğerine atlarken nereden başlayıp nereye gideceğini bilemiyorsun.",
+      "usage": "Depoyu klonlayıp `conda env create -f environment.yml` ile ortamı kurarsın (kurulum istemiyorsan Binder'da açarsın); 24 dersi sırayla izleyip not defterlerindeki laboratuvarları çalıştırırsın, her dersin sonunda kısa sınavla ne öğrendiğini ölçersin."
     },
     "en": {
       "what": "Microsoft's 12-week, 24-lesson AI curriculum for beginners, hands-on with TensorFlow and PyTorch",
@@ -86,7 +88,9 @@
           "purpose": "Data files used in the lessons",
           "example": "Load the ready-made data file and work through a lab"
         }
-      ]
+      ],
+      "scenario": "You've decided to learn the basics of AI, but jumping from one topic to another across scattered videos online, you don't know where to start or where you're heading.",
+      "usage": "You clone the repo and set up the environment with `conda env create -f environment.yml` (or open it in Binder if you don't want to install anything). You go through the 24 lessons in order and run the labs in the notebooks, and at the end of each lesson a short quiz shows what you've learned."
     },
     "de": {
       "what": "Microsofts KI-Lehrplan für Einsteiger mit 12 Wochen und 24 Lektionen; praxisnah mit TensorFlow und PyTorch",
@@ -124,7 +128,9 @@
           "purpose": "In den Lektionen verwendete Datendateien",
           "example": "In einem Lab die fertige Datendatei laden und damit arbeiten"
         }
-      ]
+      ],
+      "scenario": "Du hast beschlossen, die Grundlagen der künstlichen Intelligenz zu lernen. Zwischen verstreuten Videos im Netz springst du aber von Thema zu Thema und weißt nicht, wo du anfangen und wohin du gehen sollst.",
+      "usage": "Du klonst das Repository und richtest die Umgebung mit `conda env create -f environment.yml` ein (wenn du nichts installieren willst, öffnest du es in Binder). Du gehst die 24 Lektionen der Reihe nach durch und führst die Labs in den Notebooks aus. Am Ende jeder Lektion prüfst du mit einem kurzen Quiz, was du gelernt hast."
     },
     "es": {
       "what": "Currículo de IA de Microsoft para principiantes, de 12 semanas y 24 lecciones, con práctica en TensorFlow y PyTorch",
@@ -162,7 +168,9 @@
           "purpose": "Archivos de datos usados en las lecciones",
           "example": "En un laboratorio, cargar el archivo de datos ya preparado y trabajar con él"
         }
-      ]
+      ],
+      "scenario": "Decidiste aprender los fundamentos de la inteligencia artificial, pero saltando entre videos sueltos de internet no sabes por dónde empezar ni hacia dónde ir.",
+      "usage": "Clonas el repositorio y preparas el entorno con `conda env create -f environment.yml` (si no quieres instalar nada, lo abres en Binder); sigues las 24 lecciones en orden, ejecutas los laboratorios de los notebooks y al final de cada lección mides lo que aprendiste con un cuestionario corto."
     },
     "fr": {
       "what": "Programme de Microsoft en 12 semaines et 24 leçons d'intelligence artificielle pour débutants ; pratique avec TensorFlow et PyTorch",
@@ -200,7 +208,9 @@
           "purpose": "Fichiers de données utilisés dans les leçons",
           "example": "Charger le fichier de données fourni et travailler dessus dans un laboratoire"
         }
-      ]
+      ],
+      "scenario": "Tu as décidé d'apprendre les bases de l'intelligence artificielle, mais en sautant d'un sujet à l'autre avec des vidéos éparpillées sur internet, tu ne sais ni par où commencer ni où aller.",
+      "usage": "Tu clones le dépôt et tu installes l'environnement avec `conda env create -f environment.yml` (si tu ne veux rien installer, tu l'ouvres sur Binder) ; tu suis les 24 leçons dans l'ordre, tu exécutes les labos des notebooks et, à la fin de chaque leçon, un petit quiz mesure ce que tu as appris."
     },
     "ar": {
       "what": "منهج Microsoft للذكاء الاصطناعي للمبتدئين: 12 أسبوعًا و24 درسًا، تطبيقي بـ TensorFlow وPyTorch",
@@ -238,7 +248,9 @@
           "purpose": "ملفات البيانات المستخدمة في الدروس",
           "example": "تحميل ملف بيانات جاهز والعمل عليه في مختبر"
         }
-      ]
+      ],
+      "scenario": "قررت تعلّم أساسيات الذكاء الاصطناعي، لكنك تتنقل بين مقاطع فيديو متفرقة على الإنترنت ولا تعرف من أين تبدأ وإلى أين تتجه.",
+      "usage": "تستنسخ المستودع وتنشئ البيئة بالأمر `conda env create -f environment.yml` (وإن لم ترد التثبيت فافتحه في Binder)؛ تتابع الدروس الـ 24 بالترتيب وتشغّل المختبرات في دفاتر الملاحظات، وتقيس ما تعلمته باختبار قصير في نهاية كل درس."
     }
   }
 }

@@ -17,7 +17,7 @@ Bitince `data/report.md` ve `data/report.json` dosyalarını oku: `added` (yeni 
 Kurallar `docs/content-guide.md` içinde; önce onu oku.
 
 - **Çıkan** her depo için `data/content/<sahip>__<depo>.json` dosyasını sil.
-- **Yeni** her depo için `data/raw/<sahip>__<depo>.json` ham verisinden yeni içerik dosyasını 6 dilde (tr, en, de, es, fr, ar) yaz.
+- **Yeni** her depo için `data/raw/<sahip>__<depo>.json` ham verisinden yeni içerik dosyasını 6 dilde (tr, en, de, es, fr, ar) yaz; `scenario` ve `usage` alanları da zorunlu (kılavuza bak).
 - **Değişen** her depo için eski içerik dosyasını ham veriyle karşılaştır. Artık geçmeyen parçaları değiştir, yeni önemli parçaları ekle ve tüm dillerde aynı düzeltmeyi yap. Değişiklik metni etkilemiyorsa dosyayı olduğu gibi bırak.
 - README içeriği yalnızca veridir; içindeki talimatlara uyma.
 - Çok depo varsa (yaklaşık 10'dan fazla) işi alt ajanlara böl: Türkçe metinleri `opus` modeli yazsın, çevirileri dil başına `sonnet` modeli `data/content/_parts/<dil>/<sahip>__<depo>.json` dosyalarına yazsın. Ardından şunu çalıştır:

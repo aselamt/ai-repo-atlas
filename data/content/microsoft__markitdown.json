@@ -48,7 +48,9 @@
           "purpose": "Güvenilmeyen dosya ve adreslerle çalışırken dikkat edilecekler",
           "example": "Dışarıdan yüklenen dosyaları dönüştüren bir servis kurmadan önce okumak"
         }
-      ]
+      ],
+      "scenario": "Claude'a 40 sayfalık bir PDF raporu ve bir Excel tablosu vermek istiyorsun ama kopyala-yapıştır yaptığında tablolar dağılıyor, başlıklar kayboluyor.",
+      "usage": "`pip install 'markitdown[pdf, docx]'` gibi yalnızca ihtiyacın olan türleri kurup `markitdown dosya.pdf -o dosya.md` çalıştırırsın; başlıkları ve tabloları korunmuş bir Markdown dosyası çıkar, bunu doğrudan modele verirsin."
     },
     "en": {
       "what": "A Python tool that converts files such as PDF, Word, Excel, PowerPoint, images, audio and HTML into Markdown for AI",
@@ -86,7 +88,9 @@
           "purpose": "Things to watch out for when working with untrusted files and addresses",
           "example": "Reading it before building a service that converts files uploaded from outside"
         }
-      ]
+      ],
+      "scenario": "You want to give Claude a 40-page PDF report and an Excel sheet, but when you copy and paste, the tables fall apart and the headings disappear.",
+      "usage": "You install only the file types you need, like `pip install 'markitdown[pdf, docx]'`, and run `markitdown dosya.pdf -o dosya.md`. You get a Markdown file with the headings and tables intact, and you hand it straight to the model."
     },
     "de": {
       "what": "Python-Tool, das Dateien wie PDF, Word, Excel, PowerPoint, Bilder, Audio und HTML für KI in Markdown umwandelt",
@@ -124,7 +128,9 @@
           "purpose": "Hinweise zum Umgang mit nicht vertrauenswürdigen Dateien und Adressen",
           "example": "Vorher lesen, bevor du einen Dienst aufsetzt, der hochgeladene Dateien von außen umwandelt"
         }
-      ]
+      ],
+      "scenario": "Du willst Claude einen 40-seitigen PDF-Bericht und eine Excel-Tabelle geben. Wenn du sie per Copy-and-paste einfügst, zerfallen aber die Tabellen und die Überschriften gehen verloren.",
+      "usage": "Du installierst nur die Typen, die du brauchst, etwa mit `pip install 'markitdown[pdf, docx]'`, und führst `markitdown dosya.pdf -o dosya.md` aus. Heraus kommt eine Markdown-Datei mit erhaltenen Überschriften und Tabellen, die du direkt dem Modell gibst."
     },
     "es": {
       "what": "Herramienta de Python que convierte a Markdown, para la IA, archivos como PDF, Word, Excel, PowerPoint, imágenes, audio y HTML",
@@ -162,7 +168,9 @@
           "purpose": "Precauciones al trabajar con archivos y direcciones en los que no confías",
           "example": "Leerlo antes de montar un servicio que convierta archivos subidos desde fuera"
         }
-      ]
+      ],
+      "scenario": "Quieres darle a Claude un informe en PDF de 40 páginas y una hoja de Excel, pero al copiar y pegar las tablas se desordenan y los títulos desaparecen.",
+      "usage": "Instalas solo los tipos que necesitas, por ejemplo `pip install 'markitdown[pdf, docx]'`, y ejecutas `markitdown dosya.pdf -o dosya.md`; obtienes un archivo Markdown con los títulos y las tablas conservados, que le das directamente al modelo."
     },
     "fr": {
       "what": "Outil Python qui convertit en Markdown, pour l'IA, des fichiers comme PDF, Word, Excel, PowerPoint, images, audio et HTML",
@@ -200,7 +208,9 @@
           "purpose": "Précautions à prendre avec des fichiers et des adresses non fiables",
           "example": "À lire avant de monter un service qui convertit des fichiers envoyés de l'extérieur"
         }
-      ]
+      ],
+      "scenario": "Tu veux donner à Claude un rapport PDF de 40 pages et un tableau Excel, mais quand tu fais un copier-coller, les tableaux se dispersent et les titres disparaissent.",
+      "usage": "Tu installes seulement les types dont tu as besoin, comme `pip install 'markitdown[pdf, docx]'`, puis tu lances `markitdown dosya.pdf -o dosya.md` ; tu obtiens un fichier Markdown qui garde les titres et les tableaux, que tu donnes directement au modèle."
     },
     "ar": {
       "what": "أداة Python تحوّل ملفات مثل PDF وWord وExcel وPowerPoint والصور والصوت وHTML إلى Markdown للذكاء الاصطناعي",
@@ -238,7 +248,9 @@
           "purpose": "ما يجب الانتباه إليه عند التعامل مع ملفات وعناوين غير موثوقة",
           "example": "قراءته قبل إنشاء خدمة تحوّل ملفات مرفوعة من الخارج"
         }
-      ]
+      ],
+      "scenario": "تريد أن تعطي Claude تقرير PDF من 40 صفحة وجدول Excel، لكن الجداول تتشوه والعناوين تضيع عندما تنسخ وتلصق.",
+      "usage": "تثبّت الأنواع التي تحتاجها فقط، مثل `pip install 'markitdown[pdf, docx]'`، ثم تشغّل `markitdown dosya.pdf -o dosya.md`؛ فتحصل على ملف Markdown تبقى فيه العناوين والجداول، وتعطيه للنموذج مباشرة."
     }
   }
 }

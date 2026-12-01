@@ -48,7 +48,9 @@
           "purpose": "Performans ölçüm testleri ve sonuçları",
           "example": "Ajanın hızını ve başarısını ölçmek"
         }
-      ]
+      ],
+      "scenario": "Bir ajanın neler yapabildiğini kendi bilgisayarında denemek istiyorsun ama karmaşık bir kurulumla uğraşmak istemiyorsun.",
+      "usage": "Önce depodaki güvenlik notunu okur, sonra `npx @deepseek-ai/dsh web` komutunu çalıştırırsın; ajan tarayıcıda `127.0.0.1:3080` adresinde açılır. Proje önizleme aşamasında, ciddi işte dikkatli kullan."
     },
     "en": {
       "what": "DeepSeek's open-source agent runtime; every feature is added as a plugin and you use it from the browser",
@@ -86,7 +88,9 @@
           "purpose": "Performance benchmark tests and their results",
           "example": "Measuring the agent's speed and success rate"
         }
-      ]
+      ],
+      "scenario": "You want to try what an agent can do on your own computer, but you don't want to deal with a complicated setup.",
+      "usage": "First read the security note in the repo, then run `npx @deepseek-ai/dsh web`. The agent opens in your browser at `127.0.0.1:3080`. The project is in preview, so be careful using it for serious work."
     },
     "de": {
       "what": "Quelloffene Agenten-Laufzeitumgebung von DeepSeek; jede Funktion kommt als Plugin hinzu und wird im Browser bedient",
@@ -124,7 +128,9 @@
           "purpose": "Leistungstests und ihre Ergebnisse",
           "example": "Tempo und Erfolgsquote des Agenten messen"
         }
-      ]
+      ],
+      "scenario": "Du willst auf deinem eigenen Rechner ausprobieren, was ein Agent alles kann, aber dich nicht mit einer komplizierten Installation herumschlagen.",
+      "usage": "Du liest zuerst den Sicherheitshinweis im Repo und führst dann den Befehl `npx @deepseek-ai/dsh web` aus; der Agent öffnet sich im Browser unter `127.0.0.1:3080`. Das Projekt ist in der Vorschauphase, sei bei ernsthaften Aufgaben also vorsichtig."
     },
     "es": {
       "what": "Entorno de trabajo de agentes de código abierto de DeepSeek; cada función se añade como extensión y se usa desde el navegador",
@@ -162,7 +168,9 @@
           "purpose": "Pruebas y resultados de medición de rendimiento",
           "example": "Medir la velocidad y el éxito del agente"
         }
-      ]
+      ],
+      "scenario": "Quieres probar en tu propio ordenador qué es capaz de hacer un agente, pero no quieres lidiar con una instalación complicada.",
+      "usage": "Primero lees la nota de seguridad del repositorio y después ejecutas el comando `npx @deepseek-ai/dsh web`; el agente se abre en el navegador en `127.0.0.1:3080`. El proyecto está en fase de vista previa, así que ten cuidado si lo usas para algo serio."
     },
     "fr": {
       "what": "Environnement d'agent open source de DeepSeek ; chaque fonctionnalité s'ajoute comme extension et on l'utilise depuis le navigateur",
@@ -200,7 +208,9 @@
           "purpose": "Tests de performance et leurs résultats",
           "example": "Mesurer la vitesse et la réussite de l'agent"
         }
-      ]
+      ],
+      "scenario": "Tu veux essayer sur ton propre ordinateur ce qu'un agent sait faire, mais sans te battre avec une installation compliquée.",
+      "usage": "Tu lis d'abord la note de sécurité du dépôt, puis tu lances la commande `npx @deepseek-ai/dsh web` ; l'agent s'ouvre dans le navigateur à l'adresse `127.0.0.1:3080`. Le projet est en préversion : sois prudent pour tout travail sérieux."
     },
     "ar": {
       "what": "بيئة تشغيل وكلاء مفتوحة المصدر من DeepSeek، تُضاف كل ميزة فيها كإضافة وتُستخدم من المتصفح",
@@ -238,7 +248,9 @@
           "purpose": "اختبارات قياس الأداء ونتائجها",
           "example": "قياس سرعة الوكيل ونجاحه"
         }
-      ]
+      ],
+      "scenario": "تريد تجربة ما يستطيع وكيل فعله على جهازك، لكنك لا تريد التعامل مع إعداد معقّد.",
+      "usage": "تقرأ أولًا ملاحظة الأمان في المستودع، ثم تشغّل الأمر `npx @deepseek-ai/dsh web`؛ فيُفتح الوكيل في المتصفح على العنوان `127.0.0.1:3080`. المشروع في مرحلة المعاينة، فاحذر عند استخدامه في عمل جاد."
     }
   }
 }

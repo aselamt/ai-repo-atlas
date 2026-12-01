@@ -38,7 +38,9 @@
           "purpose": "İngilizce README, kurulum ve sorun giderme belgeleri.",
           "example": "`docs/troubleshooting.md` dosyasından bir hatanın çözümüne bakmak"
         }
-      ]
+      ],
+      "scenario": "Ajandan bir ürün hakkındaki Reddit yorumlarını ve bir YouTube videosunun altyazısını özetlemesini istiyorsun, ama ajan bu sitelerin içeriğine ulaşamıyor.",
+      "usage": "Ajana deponun `install.md` bağlantısını verip kurdurursun (PyPI'daki aynı adlı paket bu proje değil); sonra ajan `agent-reach read <bağlantı>` ile bağlantıya uygun kanalı seçip içeriği okur, `agent-reach channels` ile neye erişebildiğini görürsün."
     },
     "en": {
       "what": "A command-line tool that gives an AI agent the ability to search and read sites like Twitter, Reddit, YouTube, GitHub, Bilibili and Xiaohongshu",
@@ -68,7 +70,9 @@
           "purpose": "The English README, install and troubleshooting docs",
           "example": "Looking up the fix for an error in `docs/troubleshooting.md`"
         }
-      ]
+      ],
+      "scenario": "You want your agent to summarize Reddit comments about a product and the subtitles of a YouTube video, but the agent can't reach the content of these sites.",
+      "usage": "Give the agent the repo's `install.md` link and have it set things up (the package of the same name on PyPI is not this project). Then the agent reads a link with `agent-reach read <link>`, picking the channel that fits it, and you can see what it can access with `agent-reach channels`."
     },
     "de": {
       "what": "Kommandozeilentool, das einem KI-Agenten die Fähigkeit gibt, Seiten wie Twitter, Reddit, YouTube, GitHub, Bilibili und Xiaohongshu zu durchsuchen und zu lesen",
@@ -98,7 +102,9 @@
           "purpose": "Englische README, Installations- und Fehlersuche-Dokumente.",
           "example": "In der Datei `docs/troubleshooting.md` die Lösung für einen Fehler nachsehen"
         }
-      ]
+      ],
+      "scenario": "Du willst, dass der Agent die Reddit-Kommentare zu einem Produkt und die Untertitel eines YouTube-Videos zusammenfasst, aber er kommt an die Inhalte dieser Seiten nicht heran.",
+      "usage": "Du gibst dem Agenten den Link zur `install.md` des Repos und lässt ihn installieren (das gleichnamige Paket auf PyPI ist nicht dieses Projekt); danach wählt der Agent mit `agent-reach read <Link>` den passenden Kanal für den Link und liest den Inhalt, und mit `agent-reach channels` siehst du, worauf er zugreifen kann."
     },
     "es": {
       "what": "Herramienta de línea de comandos que da al agente de IA la capacidad de buscar y leer sitios como Twitter, Reddit, YouTube, GitHub, Bilibili o Xiaohongshu",
@@ -128,7 +134,9 @@
           "purpose": "README en inglés, documentos de instalación y de solución de problemas.",
           "example": "Buscar la solución de un error en el archivo `docs/troubleshooting.md`"
         }
-      ]
+      ],
+      "scenario": "Quieres que el agente resuma los comentarios de Reddit sobre un producto y los subtítulos de un vídeo de YouTube, pero el agente no puede acceder al contenido de esos sitios.",
+      "usage": "Le das al agente el enlace al `install.md` del repositorio para que lo instale (el paquete del mismo nombre en PyPI no es este proyecto); después el agente elige con `agent-reach read <enlace>` el canal adecuado y lee el contenido, y con `agent-reach channels` ves a qué puede acceder."
     },
     "fr": {
       "what": "Outil en ligne de commande qui donne à un agent IA la capacité de chercher et de lire des sites comme Twitter, Reddit, YouTube, GitHub, Bilibili ou Xiaohongshu",
@@ -158,7 +166,9 @@
           "purpose": "README en anglais, documents d'installation et de dépannage.",
           "example": "Chercher la solution d'une erreur dans `docs/troubleshooting.md`"
         }
-      ]
+      ],
+      "scenario": "Tu demandes à ton agent de résumer les commentaires Reddit sur un produit et les sous-titres d'une vidéo YouTube, mais il n'arrive pas à accéder au contenu de ces sites.",
+      "usage": "Tu donnes à l'agent le lien vers le fichier `install.md` du dépôt pour qu'il l'installe (le paquet du même nom sur PyPI n'est pas ce projet) ; ensuite, avec `agent-reach read <lien>`, l'agent choisit le canal adapté au lien et lit le contenu, et `agent-reach channels` te montre à quoi il a accès."
     },
     "ar": {
       "what": "أداة سطر أوامر تمنح وكيل الذكاء الاصطناعي القدرة على البحث والقراءة في مواقع مثل Twitter وReddit وYouTube وGitHub وBilibili وXiaohongshu",
@@ -188,7 +198,9 @@
           "purpose": "README بالإنجليزية ووثائق التثبيت وحل المشكلات",
           "example": "مراجعة حل خطأ في docs/troubleshooting.md"
         }
-      ]
+      ],
+      "scenario": "تريد أن يلخّص لك الوكيل تعليقات Reddit عن منتج والترجمة النصية لفيديو على YouTube، لكن الوكيل لا يستطيع الوصول إلى محتوى هذين الموقعين.",
+      "usage": "تعطي الوكيل رابط `install.md` الخاص بالمستودع ليثبّته (الحزمة التي تحمل الاسم نفسه على PyPI ليست هذا المشروع)؛ ثم يختار الوكيل بـ `agent-reach read <link>` القناة المناسبة للرابط ويقرأ المحتوى، وترى بـ `agent-reach channels` ما يستطيع الوصول إليه."
     }
   }
 }

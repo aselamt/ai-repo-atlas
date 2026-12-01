@@ -15,14 +15,16 @@ Her depo için `data/content/<sahip>__<depo>.json` dosyası bu kılavuza göre y
       "when": "Ne zaman işine yarar (tek cümle, somut bir durum).",
       "contents": [
         {"purpose": "Bu parça ne işe yarar", "example": "Somut bir kullanım örneği"}
-      ]
+      ],
+      "scenario": "Okuyucunun yaşadığı somut durum.",
+      "usage": "Depoyu o durumda nasıl kullanırsın."
     },
     "en": {}, "de": {}, "es": {}, "fr": {}, "ar": {}
   }
 }
 ```
 
-- İsteğe bağlı `scenario` (hangi durumda gerekir) ve `usage` (nasıl kullanılır) alanları her dilde birlikte yazılır; doluysa detay penceresinde "Senaryo" ve "Nasıl kullanılır" olarak görünür. `usage` içinde `kod` için ters tırnak kullanılabilir.
+- `scenario` (okuyucunun yaşadığı somut durum, 1–2 cümle) ve `usage` (depoyu o durumda nasıl kullanırsın: README'de gerçekten geçen komut/bileşen/dosya, 1–2 cümle) her dilde zorunludur; detay penceresinde "Senaryo" ve "Nasıl kullanılır" olarak görünür. Komut, dosya ve kod adları ters tırnak içine alınır (`npx ...`); çeviride ters tırnak içi aynen kalır, yalnızca `<yer tutucu>` sözcükleri çevrilir.
 - `parts` dilden bağımsızdır, 3–9 satırdır. `contents` her dilde `parts` ile aynı sırada ve aynı sayıda satırdır.
 - `category` şu kimliklerden biridir (çevirileri `config/categories.json`'da):
   `agents` Ajanlar · `coding-agents` Kodlama ajanları · `skills` Skill ve eklentiler · `mcp` MCP ve araç bağlantıları · `models` Modeller ve çalıştırma · `apps` Uygulamalar ve arayüzler · `automation` Otomasyon ve iş akışı · `rag` RAG ve veri · `media` Görsel, ses ve video üretimi · `learning` Öğrenme kaynakları ve listeler

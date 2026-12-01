@@ -48,7 +48,9 @@
           "purpose": "Ayrıntılı kullanım belgelerinin kaynakları",
           "example": "Tüm ayar seçeneklerini docs.crawl4ai.com'da okursun"
         }
-      ]
+      ],
+      "scenario": "Bir ürün sitesindeki belgeleri kendi soru-cevap botuna yüklemek istiyorsun, ama sayfaların HTML'i menüler ve reklamlarla dolu.",
+      "usage": "`pip install -U crawl4ai` ile kurup `crwl https://docs.crawl4ai.com --deep-crawl bfs --max-pages 10` gibi bir komutla siteyi gezdirirsin; çıktı olarak botuna doğrudan verebileceğin temiz Markdown alırsın."
     },
     "en": {
       "what": "Open-source crawler library that turns web pages into clean Markdown and structured JSON that AI can read",
@@ -86,7 +88,9 @@
           "purpose": "Sources of the detailed usage documentation",
           "example": "You read all the settings options at docs.crawl4ai.com"
         }
-      ]
+      ],
+      "scenario": "You want to load the documentation of a product site into your own Q&A bot, but the pages' HTML is full of menus and ads.",
+      "usage": "You install it with `pip install -U crawl4ai` and crawl the site with a command like `crwl https://docs.crawl4ai.com --deep-crawl bfs --max-pages 10`. The output is clean Markdown you can feed straight to your bot."
     },
     "de": {
       "what": "Open-Source-Crawler-Bibliothek, die Webseiten in sauberes, für KI lesbares Markdown und strukturiertes JSON umwandelt",
@@ -124,7 +128,9 @@
           "purpose": "Quellen der ausführlichen Nutzungsdokumentation",
           "example": "Alle Konfigurationsoptionen liest du auf docs.crawl4ai.com"
         }
-      ]
+      ],
+      "scenario": "Du willst die Dokumentation einer Produktseite in deinen eigenen Frage-Antwort-Bot laden, aber das HTML der Seiten ist voller Menüs und Werbung.",
+      "usage": "Du installierst mit `pip install -U crawl4ai` und lässt die Seite mit einem Befehl wie `crwl https://docs.crawl4ai.com --deep-crawl bfs --max-pages 10` durchlaufen. Als Ausgabe bekommst du sauberes Markdown, das du direkt deinem Bot geben kannst."
     },
     "es": {
       "what": "Biblioteca de rastreo web de código abierto que convierte páginas web en Markdown limpio y JSON estructurado que la IA puede leer",
@@ -162,7 +168,9 @@
           "purpose": "Fuentes de la documentación de uso detallada",
           "example": "Lees todas las opciones de configuración en docs.crawl4ai.com"
         }
-      ]
+      ],
+      "scenario": "Quieres cargar en tu propio bot de preguntas y respuestas la documentación de un sitio de producto, pero el HTML de las páginas está lleno de menús y anuncios.",
+      "usage": "Lo instalas con `pip install -U crawl4ai` y recorres el sitio con un comando como `crwl https://docs.crawl4ai.com --deep-crawl bfs --max-pages 10`; como salida obtienes Markdown limpio que le puedes dar directamente a tu bot."
     },
     "fr": {
       "what": "Bibliothèque open source de crawling qui convertit les pages web en Markdown propre et en JSON structuré lisibles par l'IA",
@@ -200,7 +208,9 @@
           "purpose": "Sources de la documentation détaillée",
           "example": "Tu lis toutes les options de réglage sur docs.crawl4ai.com"
         }
-      ]
+      ],
+      "scenario": "Tu veux charger la documentation d'un site de produit dans ton propre bot de questions-réponses, mais le HTML des pages est plein de menus et de publicités.",
+      "usage": "Tu l'installes avec `pip install -U crawl4ai` et tu fais parcourir le site avec une commande comme `crwl https://docs.crawl4ai.com --deep-crawl bfs --max-pages 10` ; en sortie, tu obtiens du Markdown propre que tu peux donner directement à ton bot."
     },
     "ar": {
       "what": "مكتبة زحف مفتوحة المصدر تحوّل صفحات الويب إلى Markdown نظيف وJSON منظم يقرؤه الذكاء الاصطناعي",
@@ -238,7 +248,9 @@
           "purpose": "مصادر وثائق الاستخدام المفصلة",
           "example": "تقرأ كل خيارات الإعداد في docs.crawl4ai.com"
         }
-      ]
+      ],
+      "scenario": "تريد تحميل وثائق موقع منتج إلى روبوت الأسئلة والأجوبة الخاص بك، لكن HTML الصفحات مليء بالقوائم والإعلانات.",
+      "usage": "تثبّته بالأمر `pip install -U crawl4ai` وتجعله يتصفح الموقع بأمر مثل `crwl https://docs.crawl4ai.com --deep-crawl bfs --max-pages 10`؛ فتحصل على Markdown نظيف تعطيه لروبوتك مباشرة."
     }
   }
 }

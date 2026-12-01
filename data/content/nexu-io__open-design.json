@@ -38,7 +38,9 @@
           "purpose": "Ürün tanıtım videoları için hareket referansları ve uyarlama rehberleri; MP4 olarak dışa aktarılır.",
           "example": "Bir özellik demosu için hazır bir hareket örneğinden başlamak"
         }
-      ]
+      ],
+      "scenario": "Yatırımcı toplantısı için şirketinin renk ve yazı tiplerine uyan bir sunum hazırlaman gerekiyor, ama tasarım aracında sıfırdan slayt çizmekle uğraşmak istemiyorsun.",
+      "usage": "Open Design'ı masaüstü uygulaması olarak indirir ya da Claude Code gibi bir ajana kurarsın; kendi tasarım sistemini ekleyip `html-ppt-pitch-deck` şablonuyla bir özet verirsin, ajan markana uygun bir HTML sunum hazırlar ve bunu ekibinle paylaşıp geri bildirim alırsın."
     },
     "en": {
       "what": "An open-source workspace that runs locally, where teams and AI agents design prototypes, sites, slides, images and video",
@@ -68,7 +70,9 @@
           "purpose": "Motion references and adaptation guides for product promo videos; exported as MP4",
           "example": "Starting a feature demo from a ready-made motion example"
         }
-      ]
+      ],
+      "scenario": "You need to prepare a presentation for an investor meeting that matches your company's colors and fonts, but you don't want to deal with drawing slides from scratch in a design tool.",
+      "usage": "You download Open Design as a desktop app or install it in an agent like Claude Code. You add your own design system and give a brief with the `html-ppt-pitch-deck` template, the agent prepares an HTML presentation that fits your brand, and you share it with your team to get feedback."
     },
     "de": {
       "what": "Quelloffener, lokal laufender Arbeitsbereich, in dem du mit Team und KI-Agenten Prototypen, Websites, Präsentationen, Bilder und Videos gestaltest",
@@ -98,7 +102,9 @@
           "purpose": "Bewegungsreferenzen und Anpassungsleitfäden für Produktvideos; der Export erfolgt als MP4.",
           "example": "Für eine Funktionsdemo mit einem fertigen Bewegungsbeispiel beginnen"
         }
-      ]
+      ],
+      "scenario": "Du brauchst für ein Investorengespräch eine Präsentation in den Farben und Schriften deiner Firma. Du willst aber keine Folien von Grund auf in einem Designtool zeichnen.",
+      "usage": "Du lädst Open Design als Desktop-App herunter oder installierst es in einem Agenten wie Claude Code. Du fügst dein eigenes Designsystem hinzu und gibst mit der Vorlage `html-ppt-pitch-deck` eine kurze Beschreibung vor. Der Agent erstellt eine HTML-Präsentation im Stil deiner Marke, die du mit deinem Team teilen kannst, um Feedback zu bekommen."
     },
     "es": {
       "what": "Espacio de trabajo local de código abierto donde, con tu equipo y agentes de IA, diseñas prototipos, sitios, presentaciones, imágenes y vídeos",
@@ -128,7 +134,9 @@
           "purpose": "Referencias de movimiento y guías de adaptación para vídeos de presentación de producto; se exportan como MP4.",
           "example": "Partir de un ejemplo de movimiento ya hecho para la demo de una función"
         }
-      ]
+      ],
+      "scenario": "Tienes que preparar una presentación para una reunión con inversores que respete los colores y tipografías de tu empresa, pero no quieres dibujar diapositivas desde cero en una herramienta de diseño.",
+      "usage": "Descargas Open Design como aplicación de escritorio o lo instalas en un agente como Claude Code; añades tu propio sistema de diseño y le das un resumen con la plantilla `html-ppt-pitch-deck`, el agente prepara una presentación HTML acorde con tu marca y la compartes con tu equipo para recibir comentarios."
     },
     "fr": {
       "what": "Espace de travail open source, qui tourne en local, où l'on conçoit prototypes, sites, présentations, visuels et vidéos avec une équipe et des agents IA",
@@ -158,7 +166,9 @@
           "purpose": "Références de mouvement et guides d'adaptation pour des vidéos de présentation de produit ; export en MP4.",
           "example": "Partir d'un exemple de mouvement tout prêt pour la démo d'une fonctionnalité"
         }
-      ]
+      ],
+      "scenario": "Pour une réunion d'investisseurs, tu dois préparer une présentation aux couleurs et aux polices de ton entreprise, mais tu ne veux pas dessiner des diapositives de zéro dans un outil de design.",
+      "usage": "Tu télécharges Open Design comme application de bureau ou tu l'installes dans un agent comme Claude Code ; tu ajoutes ton propre système de design et tu donnes un brief avec le modèle `html-ppt-pitch-deck`, l'agent prépare une présentation HTML à l'image de ta marque, que tu partages avec ton équipe pour recueillir ses retours."
     },
     "ar": {
       "what": "مساحة عمل مفتوحة المصدر تعمل محليًا لتصميم النماذج الأولية والمواقع والعروض والصور والفيديو مع الفريق ووكلاء الذكاء الاصطناعي",
@@ -188,7 +198,9 @@
           "purpose": "مراجع حركة وأدلة تكييف لفيديوهات تقديم المنتجات؛ وتُصدَّر بصيغة MP4",
           "example": "البدء بمثال حركة جاهز لعرض ميزة"
         }
-      ]
+      ],
+      "scenario": "عليك إعداد عرض تقديمي لاجتماع المستثمرين يتوافق مع ألوان شركتك وخطوطها، لكنك لا تريد رسم الشرائح من الصفر في أداة تصميم.",
+      "usage": "تنزّل Open Design كتطبيق لسطح المكتب أو تثبّته على وكيل مثل Claude Code؛ تضيف نظام التصميم الخاص بك وتعطيه ملخصًا مع القالب `html-ppt-pitch-deck`، فيعدّ الوكيل عرضًا بصيغة HTML يناسب علامتك، وتشاركه مع فريقك لتتلقى ملاحظاتهم."
     }
   }
 }

@@ -48,7 +48,9 @@
           "purpose": "Projeyi geliştiren ajanlar için skill'ler: yeni model sağlayıcı ekleme, veritabanı geçişi, çeviri",
           "example": "add-model-provider skill'iyle uygulamaya yeni bir model sağlayıcısı ekletirsin"
         }
-      ]
+      ],
+      "scenario": "Ekibinin Discord kanalında kimsenin üstlenmediği istekler birikiyor; bunları takip edip işi yapan, sana yalnızca sonucu onaylatan bir yardımcı istiyorsun.",
+      "usage": "Bir klasörde LobeHub'ın kurulum betiğini çalıştırıp `docker compose up -d` ile kendi sunucunda açarsın, `http://localhost:3210` adresinden ajanları yapılandırırsın; lobehub.com'daki hazır ajan ve MCP sunucularını da çalışma alanına ekleyebilirsin."
     },
     "en": {
       "what": "Platform for AI agents that join the chat apps your team already uses, take on tasks on their own and learn over time",
@@ -86,7 +88,9 @@
           "purpose": "Skills for agents that develop the project: adding a new model provider, database migration, translation",
           "example": "With the add-model-provider skill you have the agent add a new model provider to the app"
         }
-      ]
+      ],
+      "scenario": "Requests that nobody takes on are piling up in your team's Discord channel, and you want a helper that tracks them, does the work and only asks you to approve the result.",
+      "usage": "In a folder you run LobeHub's setup script and start it on your own server with `docker compose up -d`, then configure agents at `http://localhost:3210`. You can also add the ready-made agents and MCP servers from lobehub.com to your workspace."
     },
     "de": {
       "what": "Plattform für KI-Agenten, die den Chat-Apps deines Teams beitreten, Aufgaben selbst übernehmen und mit der Zeit dazulernen",
@@ -124,7 +128,9 @@
           "purpose": "Skills für Agenten, die am Projekt mitentwickeln: neuen Modellanbieter hinzufügen, Datenbankmigration, Übersetzung",
           "example": "Mit dem Skill add-model-provider lässt du der App einen neuen Modellanbieter hinzufügen"
         }
-      ]
+      ],
+      "scenario": "Im Discord-Kanal deines Teams stauen sich Anfragen, um die sich niemand kümmert. Du willst einen Helfer, der sie verfolgt, die Arbeit erledigt und sich von dir nur das Ergebnis bestätigen lässt.",
+      "usage": "In einem Ordner führst du das Installationsskript von LobeHub aus und startest es mit `docker compose up -d` auf deinem eigenen Server. Unter `http://localhost:3210` konfigurierst du deine Agenten. Fertige Agenten und MCP-Server von lobehub.com kannst du ebenfalls in deinen Arbeitsbereich holen."
     },
     "es": {
       "what": "Plataforma de agentes de IA que se unen a las aplicaciones de chat de tu equipo, se encargan de las tareas y aprenden con el tiempo",
@@ -162,7 +168,9 @@
           "purpose": "Skills para los agentes que desarrollan el proyecto: añadir un proveedor de modelos, migración de base de datos, traducción",
           "example": "Con la skill add-model-provider haces que el agente añada un proveedor de modelos nuevo a la aplicación"
         }
-      ]
+      ],
+      "scenario": "En el canal de Discord de tu equipo se acumulan peticiones que nadie asume y quieres un ayudante que les dé seguimiento, haga el trabajo y solo te pida aprobar el resultado.",
+      "usage": "En una carpeta ejecutas el script de instalación de LobeHub y lo abres en tu propio servidor con `docker compose up -d`; configuras los agentes en `http://localhost:3210`. También puedes añadir a tu espacio de trabajo los agentes y servidores MCP ya hechos de lobehub.com."
     },
     "fr": {
       "what": "Plateforme d'agents IA qui rejoignent les applications de chat de ton équipe, prennent des tâches en charge et apprennent avec le temps",
@@ -200,7 +208,9 @@
           "purpose": "Skills pour les agents qui développent le projet : ajout d'un fournisseur de modèles, migration de base de données, traduction",
           "example": "Avec le skill add-model-provider, tu fais ajouter un nouveau fournisseur de modèles à l'application"
         }
-      ]
+      ],
+      "scenario": "Dans le canal Discord de ton équipe, des demandes que personne ne prend en charge s'accumulent ; tu veux un assistant qui les suive, fasse le travail et te demande seulement de valider le résultat.",
+      "usage": "Dans un dossier, tu lances le script d'installation de LobeHub, tu le démarres sur ton propre serveur avec `docker compose up -d` et tu configures les agents sur `http://localhost:3210` ; tu peux aussi ajouter à ton espace de travail les agents et serveurs MCP prêts à l'emploi de lobehub.com."
     },
     "ar": {
       "what": "منصة وكلاء ذكاء اصطناعي تنضم إلى تطبيقات الدردشة التي يستخدمها فريقك، وتتولى الأعمال بنفسها وتتعلم مع الوقت",
@@ -238,7 +248,9 @@
           "purpose": "skills للوكلاء الذين يطورون المشروع: إضافة مزوّد نموذج جديد، وترحيل قاعدة البيانات، والترجمة",
           "example": "بـ skill الـ add-model-provider تجعل الوكيل يضيف مزوّد نموذج جديدًا إلى التطبيق"
         }
-      ]
+      ],
+      "scenario": "تتراكم في قناة Discord الخاصة بفريقك طلبات لا يتولاها أحد، وتريد مساعدًا يتابعها وينجز العمل ويطلب منك الموافقة على النتيجة فقط.",
+      "usage": "تشغّل سكربت التثبيت الخاص بـ LobeHub في مجلد ما، وتفتحه على خادمك بالأمر `docker compose up -d`، ثم تضبط الوكلاء من العنوان `http://localhost:3210`؛ ويمكنك أيضًا إضافة الوكلاء الجاهزين وخوادم MCP من lobehub.com إلى مساحة عملك."
     }
   }
 }

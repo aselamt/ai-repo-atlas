@@ -48,7 +48,9 @@
           "purpose": "Terminal ve ajan içi komutlar",
           "example": "caveman stats ile token geçmişini görmek"
         }
-      ]
+      ],
+      "scenario": "Claude Code limitin ayın ortasında bitiyor; ajanın uzun açıklamaları ve okuduğu uzun komut çıktıları token'ını yiyip bitiriyor.",
+      "usage": "`npx @caveman-ai/cli@latest` ile bilgisayarındaki ajanları ayarlarsın; sohbette `/caveman` ile kısa cevap moduna geçer, `/caveman-compress CLAUDE.md` ile bellek dosyanı yedeğini alarak kısaltırsın. Kod blokları olduğu gibi kalır."
     },
     "en": {
       "what": "A skill and local proxy server that make coding agents give shorter answers and read less output, cutting token use",
@@ -86,7 +88,9 @@
           "purpose": "Terminal and in-agent commands",
           "example": "Seeing your token history with caveman stats"
         }
-      ]
+      ],
+      "scenario": "Your Claude Code limit runs out in the middle of the month, and the agent's long explanations and the long command outputs it reads eat up your tokens.",
+      "usage": "Set up the agents on your computer with `npx @caveman-ai/cli@latest`. In chat, switch to short-answer mode with `/caveman`, and shorten your memory file with `/caveman-compress CLAUDE.md`, which keeps a backup. Code blocks stay as they are."
     },
     "de": {
       "what": "Skill und lokaler Proxy-Server, die den Token-Verbrauch senken, indem Coding-Agenten kürzer antworten und weniger Ausgabe lesen",
@@ -124,7 +128,9 @@
           "purpose": "Befehle im Terminal und im Agenten",
           "example": "Mit caveman stats den Token-Verlauf ansehen"
         }
-      ]
+      ],
+      "scenario": "Dein Claude-Code-Limit ist mitten im Monat aufgebraucht; die langen Erklärungen des Agenten und die langen Befehlsausgaben, die er liest, fressen deine Tokens auf.",
+      "usage": "Mit `npx @caveman-ai/cli@latest` richtest du die Agenten auf deinem Rechner ein; im Chat wechselst du mit `/caveman` in den Kurzantwort-Modus und kürzt mit `/caveman-compress CLAUDE.md` deine Gedächtnisdatei, wobei ein Backup angelegt wird. Codeblöcke bleiben unverändert."
     },
     "es": {
       "what": "Skill y servidor proxy local que reducen el gasto de tokens haciendo que los agentes de programación respondan más corto y lean menos salida",
@@ -162,7 +168,9 @@
           "purpose": "Comandos en la terminal y dentro del agente",
           "example": "Ver el historial de tokens con caveman stats"
         }
-      ]
+      ],
+      "scenario": "El límite de Claude Code se te acaba a mitad de mes; las explicaciones largas del agente y las salidas de comandos extensas que lee se comen tus tokens.",
+      "usage": "Con `npx @caveman-ai/cli@latest` configuras los agentes de tu equipo; en el chat pasas al modo de respuestas cortas con `/caveman`, y con `/caveman-compress CLAUDE.md` acortas tu archivo de memoria guardando antes una copia de seguridad. Los bloques de código se quedan tal cual."
     },
     "fr": {
       "what": "Skill et serveur proxy local qui réduisent la consommation de tokens des agents de code en rendant leurs réponses plus courtes et en leur faisant lire moins de sortie",
@@ -200,7 +208,9 @@
           "purpose": "Commandes du terminal et de l'agent",
           "example": "Voir l'historique des tokens avec caveman stats"
         }
-      ]
+      ],
+      "scenario": "Ta limite Claude Code est épuisée en plein milieu du mois ; les longues explications de l'agent et les longues sorties de commandes qu'il lit engloutissent tes tokens.",
+      "usage": "Tu configures les agents de ton ordinateur avec `npx @caveman-ai/cli@latest` ; dans la discussion, `/caveman` passe en mode réponses courtes, et `/caveman-compress CLAUDE.md` raccourcit ton fichier de mémoire en en gardant une sauvegarde. Les blocs de code restent tels quels."
     },
     "ar": {
       "what": "skill وخادم وسيط محلي يجعلان وكلاء البرمجة يجيبون بإيجاز ويقرؤون مخرجات أقل فيقلّ استهلاك الرموز",
@@ -238,7 +248,9 @@
           "purpose": "أوامر الطرفية وأوامر داخل الوكيل",
           "example": "رؤية سجل الرموز بالأمر caveman stats"
         }
-      ]
+      ],
+      "scenario": "ينفد حد Claude Code لديك في منتصف الشهر؛ فالوكيل يلتهم رموزك (tokens) بشروحه الطويلة وبمخرجات الأوامر الطويلة التي يقرؤها.",
+      "usage": "تضبط الوكلاء على جهازك بـ `npx @caveman-ai/cli@latest`؛ وفي المحادثة تنتقل بـ `/caveman` إلى وضع الإجابات القصيرة، وتختصر ملف الذاكرة بـ `/caveman-compress CLAUDE.md` مع الاحتفاظ بنسخة احتياطية منه. تبقى كتل الشيفرة كما هي."
     }
   }
 }

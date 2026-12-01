@@ -48,7 +48,9 @@
           "purpose": "Windows, Mac ve Linux kurulumu, farklı ekran kartları için notlar",
           "example": "Apple Silicon Mac'e kurmak"
         }
-      ]
+      ],
+      "scenario": "Önce bir görsel üretip sonra onu büyütmek ve belli bir aşamada ayar değiştirmek istiyorsun, ama kullandığın hazır arayüz hangi adımın ne yaptığını gizliyor.",
+      "usage": "`pip install comfy-cli` ve `comfy install` ile kurup açtığın ekranda model yükleme, örnekleme ve kaydetme kutucuklarını kablolarla bağlarsın; akışı `Ctrl` + `S` ile JSON olarak saklayıp tek bir kutucuğu değiştirerek yeniden çalıştırırsın."
     },
     "en": {
       "what": "A modular interface and local engine that generates images, video, audio and 3D by connecting nodes (boxes) together",
@@ -86,7 +88,9 @@
           "purpose": "Install for Windows, Mac and Linux, with notes for different graphics cards",
           "example": "Installing it on an Apple Silicon Mac"
         }
-      ]
+      ],
+      "scenario": "You want to generate an image first, then upscale it and change a setting at one particular stage, but the ready-made interface you use hides what each step does.",
+      "usage": "Install it with `pip install comfy-cli` and `comfy install`. On the screen that opens, you connect the model loading, sampling and saving nodes with wires. Save the workflow as JSON with `Ctrl` + `S`, then change a single node and run it again."
     },
     "de": {
       "what": "Modulare Oberfläche und lokale Engine, die Bilder, Videos, Audio und 3D erzeugt, indem du Knoten (Kästchen) miteinander verbindest",
@@ -124,7 +128,9 @@
           "purpose": "Installation für Windows, Mac und Linux, Hinweise für verschiedene Grafikkarten",
           "example": "Auf einem Apple-Silicon-Mac installieren"
         }
-      ]
+      ],
+      "scenario": "Du willst erst ein Bild erzeugen, es dann hochskalieren und an einer bestimmten Stelle Einstellungen ändern, aber die fertige Oberfläche, die du bisher nutzt, verbirgt, was jeder Schritt tut.",
+      "usage": "Du installierst mit `pip install comfy-cli` und `comfy install`; in der geöffneten Oberfläche verbindest du die Knoten für Modell laden, Sampling und Speichern per Kabel. Den Ablauf sicherst du mit `Ctrl` + `S` als JSON und führst ihn erneut aus, nachdem du nur einen Knoten geändert hast."
     },
     "es": {
       "what": "Interfaz modular y motor local que genera imágenes, vídeo, audio y 3D conectando nodos (cajitas) entre sí",
@@ -162,7 +168,9 @@
           "purpose": "Instalación en Windows, Mac y Linux, con notas para distintas tarjetas gráficas",
           "example": "Instalarlo en un Mac con Apple Silicon"
         }
-      ]
+      ],
+      "scenario": "Quieres generar una imagen, luego ampliarla y cambiar un ajuste en un paso concreto, pero la interfaz lista para usar que tienes esconde qué hace cada paso.",
+      "usage": "Lo instalas con `pip install comfy-cli` y `comfy install`; en la pantalla que se abre conectas con cables los nodos de carga de modelo, muestreo y guardado. Guardas el flujo como JSON con `Ctrl` + `S` y lo vuelves a ejecutar cambiando un solo nodo."
     },
     "fr": {
       "what": "Interface modulaire et moteur local qui génère images, vidéo, audio et 3D en reliant des nœuds (des petits blocs)",
@@ -200,7 +208,9 @@
           "purpose": "Installation sur Windows, Mac et Linux, avec des notes pour différentes cartes graphiques",
           "example": "L'installer sur un Mac Apple Silicon"
         }
-      ]
+      ],
+      "scenario": "Tu veux d'abord générer une image, puis l'agrandir et changer un réglage à une étape précise, mais l'interface toute faite que tu utilises cache ce que fait chaque étape.",
+      "usage": "Tu l'installes avec `pip install comfy-cli` et `comfy install` ; dans l'écran qui s'ouvre, tu relies par des câbles les blocs de chargement du modèle, d'échantillonnage et d'enregistrement. Tu sauvegardes le flux en JSON avec `Ctrl` + `S`, puis tu le relances en ne changeant qu'un seul bloc."
     },
     "ar": {
       "what": "واجهة معيارية ومحرك محلي يولّدان الصور والفيديو والصوت والمجسمات بوصل العُقد (الصناديق) ببعضها",
@@ -238,7 +248,9 @@
           "purpose": "التثبيت على Windows وMac وLinux وملاحظات لبطاقات الرسوميات المختلفة",
           "example": "التثبيت على Mac بشريحة Apple Silicon"
         }
-      ]
+      ],
+      "scenario": "تريد أن تولّد صورة أولًا ثم تكبّرها وتغيّر إعدادًا عند مرحلة معيّنة، لكن الواجهة الجاهزة التي تستخدمها تخفي ما تفعله كل خطوة.",
+      "usage": "تثبّته بـ `pip install comfy-cli` و`comfy install`، وفي الشاشة التي تفتحها تصل عُقد تحميل النموذج والاستيفاء والحفظ بالأسلاك؛ ثم تحفظ المخطط بصيغة JSON بـ `Ctrl` + `S` وتعيد تشغيله بعد تغيير عقدة واحدة فقط."
     }
   }
 }

@@ -53,7 +53,9 @@
           "purpose": "Proje geliştiricilerinin kullandığı Claude skill'leri: PR inceleme, güvenlik, TDD",
           "example": "pr-review skill'iyle gelen bir PR'ı gözden geçirtirsin"
         }
-      ]
+      ],
+      "scenario": "Claude Code her test çalıştırdığında yüzlerce satırlık çıktıyı baştan sona okuyor, aylık token kotan da hızla eriyor.",
+      "usage": "`brew install rtk` ile kurup `rtk init -g` ile Claude Code'a bağlarsın; ajan artık komut çıktılarının kısaltılmış hâlini okur, ne kadar tasarruf ettiğini de `rtk gain` ile görürsün."
     },
     "en": {
       "what": "Single-file Rust tool that shortens the command output coding agents read, cutting token use sharply",
@@ -95,7 +97,9 @@
           "purpose": "Claude skills used by the project's developers: PR review, security, TDD",
           "example": "You have an incoming PR reviewed with the pr-review skill"
         }
-      ]
+      ],
+      "scenario": "Every time Claude Code runs tests it reads hundreds of lines of output from start to finish, and your monthly token quota melts away fast.",
+      "usage": "You install it with `brew install rtk` and connect it to Claude Code with `rtk init -g`. The agent now reads a shortened version of command output, and you see how much you've saved with `rtk gain`."
     },
     "de": {
       "what": "Einzelne Rust-Datei als Werkzeug, das Befehlsausgaben für Coding-Agenten kürzt und den Token-Verbrauch stark senkt",
@@ -137,7 +141,9 @@
           "purpose": "Claude-Skills der Projektentwickler: PR-Review, Sicherheit, TDD",
           "example": "Mit dem Skill pr-review lässt du einen eingehenden PR prüfen"
         }
-      ]
+      ],
+      "scenario": "Jedes Mal, wenn Claude Code Tests ausführt, liest es hunderte Zeilen Ausgabe von vorn bis hinten, und dein monatliches Token-Kontingent schmilzt schnell dahin.",
+      "usage": "Du installierst mit `brew install rtk` und verbindest es mit `rtk init -g` mit Claude Code. Der Agent liest dann eine gekürzte Fassung der Befehlsausgaben, und wie viel du damit sparst, siehst du mit `rtk gain`."
     },
     "es": {
       "what": "Herramienta de Rust en un solo archivo que acorta la salida de comandos que leen los agentes de programación y reduce mucho el gasto de tokens",
@@ -179,7 +185,9 @@
           "purpose": "Skills de Claude que usan quienes desarrollan el proyecto: revisión de PR, seguridad, TDD",
           "example": "Con la skill pr-review haces que revise un PR que ha llegado"
         }
-      ]
+      ],
+      "scenario": "Cada vez que Claude Code ejecuta pruebas, lee de principio a fin cientos de líneas de salida y tu cuota mensual de tokens se esfuma rápido.",
+      "usage": "Lo instalas con `brew install rtk` y lo conectas a Claude Code con `rtk init -g`; a partir de entonces el agente lee una versión resumida de la salida de los comandos y con `rtk gain` ves cuánto ahorraste."
     },
     "fr": {
       "what": "Outil Rust en un seul fichier qui raccourcit la sortie des commandes lue par les agents de code et réduit fortement la consommation de tokens",
@@ -221,7 +229,9 @@
           "purpose": "Skills Claude utilisés par les développeurs du projet : relecture de PR, sécurité, TDD",
           "example": "Avec le skill pr-review, tu fais relire une PR entrante"
         }
-      ]
+      ],
+      "scenario": "À chaque fois que Claude Code lance des tests, il lit de la première à la dernière ligne une sortie de plusieurs centaines de lignes, et ton quota mensuel de tokens fond vite.",
+      "usage": "Tu l'installes avec `brew install rtk` et tu le relies à Claude Code avec `rtk init -g` ; l'agent lit désormais une version raccourcie des sorties de commandes, et tu vois combien tu économises avec `rtk gain`."
     },
     "ar": {
       "what": "أداة Rust في ملف واحد تقصّر مخرجات الأوامر التي تقرؤها وكلاء البرمجة فتخفض استهلاك الرموز (tokens) بدرجة كبيرة",
@@ -263,7 +273,9 @@
           "purpose": "skills لـ Claude يستخدمها مطورو المشروع: مراجعة PR والأمان وTDD",
           "example": "تجعل skill الـ pr-review يراجع PR وصلك"
         }
-      ]
+      ],
+      "scenario": "في كل مرة يشغّل فيها Claude Code الاختبارات يقرأ مئات الأسطر من المخرجات من أولها إلى آخرها، وحصة الـ token الشهرية تتبخر بسرعة.",
+      "usage": "تثبّته بالأمر `brew install rtk` وتربطه بـ Claude Code بالأمر `rtk init -g`؛ فيقرأ الوكيل بعد ذلك نسخًا مختصرة من مخرجات الأوامر، وترى مقدار ما وفّرته بالأمر `rtk gain`."
     }
   }
 }

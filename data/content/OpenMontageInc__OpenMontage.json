@@ -53,7 +53,9 @@
           "purpose": "Desteklenen görsel, ses ve video sağlayıcıları",
           "example": "Hangi servisin anahtarını eklersen hangi aracın açılacağını buradan görürsün"
         }
-      ]
+      ],
+      "scenario": "Öğrencilerine bir konuyu anlatan bir dakikalık animasyonlu video lazım, ama kurgu programı kullanmayı bilmiyorsun ve seslendirme için para vermek istemiyorsun.",
+      "usage": "Depoyu indirip `make setup` çalıştırır, kodlama asistanına \"sinir ağlarının nasıl öğrendiğini anlatan 60 saniyelik animasyon yap\" gibi bir cümle yazarsın; ücretli anahtar olmadan Piper ile seslendirilmiş, Remotion ile birleştirilmiş bir video elde edersin."
     },
     "en": {
       "what": "Open-source system that turns an AI coding assistant into a video production studio that handles research, scripting, voiceover and editing",
@@ -95,7 +97,9 @@
           "purpose": "The supported image, audio and video providers",
           "example": "You see here which tool opens up when you add which service's key"
         }
-      ]
+      ],
+      "scenario": "You need a one-minute animated video explaining a topic to your students, but you don't know how to use editing software and don't want to pay for voiceover.",
+      "usage": "Download the repo and run `make setup`, then write a sentence like \"make a 60-second animation explaining how neural networks learn\" to your coding assistant. Without any paid keys, you get a video narrated with Piper and put together with Remotion."
     },
     "de": {
       "what": "Open-Source-System, das einen KI-Coding-Assistenten in ein Videostudio verwandelt, das recherchiert, Drehbuch schreibt, vertont und schneidet",
@@ -137,7 +141,9 @@
           "purpose": "Unterstützte Bild-, Audio- und Videoanbieter",
           "example": "Hier siehst du, welches Tool freigeschaltet wird, wenn du den Schlüssel eines Dienstes hinzufügst"
         }
-      ]
+      ],
+      "scenario": "Du brauchst für deine Schüler ein einminütiges animiertes Video, das ein Thema erklärt, kannst aber kein Schnittprogramm bedienen und willst für die Vertonung nichts bezahlen.",
+      "usage": "Du lädst das Repo herunter, führst `make setup` aus und schreibst deinem Coding-Assistenten einen Satz wie „Mach eine 60-Sekunden-Animation, die erklärt, wie neuronale Netze lernen“; ohne kostenpflichtigen Schlüssel bekommst du ein Video, das mit Piper vertont und mit Remotion zusammengesetzt wurde."
     },
     "es": {
       "what": "Sistema de código abierto que convierte a tu asistente de programación con IA en un estudio de vídeo que se encarga de la investigación, el guion, la locución y el montaje",
@@ -179,7 +185,9 @@
           "purpose": "Proveedores de imagen, audio y vídeo compatibles",
           "example": "Aquí ves qué herramienta se activa según la clave de servicio que añadas"
         }
-      ]
+      ],
+      "scenario": "Necesitas un vídeo animado de un minuto que explique un tema a tus alumnos, pero no sabes usar un programa de edición y no quieres pagar por la locución.",
+      "usage": "Descargas el repositorio, ejecutas `make setup` y le escribes a tu asistente de programación una frase como \"haz una animación de 60 segundos que explique cómo aprenden las redes neuronales\"; sin claves de pago obtienes un vídeo con voz de Piper y montado con Remotion."
     },
     "fr": {
       "what": "Système open source qui transforme ton assistant de code IA en studio de production vidéo : recherche, scénario, voix off et montage",
@@ -221,7 +229,9 @@
           "purpose": "Fournisseurs d'images, de sons et de vidéos pris en charge",
           "example": "Tu vois ici quel outil s'active selon la clé de service que tu ajoutes"
         }
-      ]
+      ],
+      "scenario": "Il te faut une vidéo animée d'une minute pour expliquer un sujet à tes élèves, mais tu ne sais pas utiliser un logiciel de montage et tu ne veux pas payer pour une voix off.",
+      "usage": "Tu télécharges le dépôt et tu lances `make setup`, puis tu écris à ton assistant de code une phrase comme « fais une animation de 60 secondes expliquant comment apprend un réseau de neurones » ; sans clé payante, tu obtiens une vidéo dont la voix est faite avec Piper et le montage avec Remotion."
     },
     "ar": {
       "what": "نظام مفتوح المصدر يحوّل مساعد البرمجة بالذكاء الاصطناعي إلى استوديو لإنتاج الفيديو يتولى البحث والسيناريو والتعليق الصوتي والمونتاج",
@@ -263,7 +273,9 @@
           "purpose": "مزوّدو الصور والصوت والفيديو المدعومون",
           "example": "ترى هنا أي أداة ستُفتح إذا أضفت مفتاح أي خدمة"
         }
-      ]
+      ],
+      "scenario": "تحتاج إلى فيديو متحرك مدته دقيقة يشرح موضوعًا لطلابك، لكنك لا تعرف استخدام برامج المونتاج ولا تريد دفع مقابل التعليق الصوتي.",
+      "usage": "تنزّل المستودع وتشغّل `make setup`، ثم تكتب لمساعد البرمجة جملة مثل \"اصنع رسمًا متحركًا مدته 60 ثانية يشرح كيف تتعلم الشبكات العصبية\"؛ فتحصل دون مفتاح مدفوع على فيديو معلّق صوتيًا بـ Piper ومجمّع بـ Remotion."
     }
   }
 }

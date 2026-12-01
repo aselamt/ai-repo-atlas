@@ -48,7 +48,9 @@
           "purpose": "PyTorch'a katkı veren yapay zekâ ajanları için skill'ler: PR inceleme, issue ayıklama, belge yazma gibi.",
           "example": "Ajana `pr-review` skill'iyle bir PR'ı inceletmek"
         }
-      ]
+      ],
+      "scenario": "Kendi fotoğraf veri setinle bir sınıflandırma modeli eğitmek istiyorsun ve hesapların ekran kartında (GPU) hızlı çalışmasını istiyorsun.",
+      "usage": "pytorch.org'da işletim sistemine göre verilen komutla (ör. `pip3 install torch`) kurar, `torch.nn` ile katmanları tanımlarsın; `torch.autograd` türevleri kendisi hesapladığı için eğitim döngüsünü birkaç satırda yazarsın. Hazır ortam istersen `docker run --gpus all --rm -ti --ipc=host pytorch/pytorch:latest` ile başlarsın."
     },
     "en": {
       "what": "A Python library for GPU-accelerated tensor computation and building neural networks",
@@ -86,7 +88,9 @@
           "purpose": "Skills for AI agents that contribute to PyTorch: PR review, issue triage, writing docs",
           "example": "Having an agent review a PR with the `pr-review` skill"
         }
-      ]
+      ],
+      "scenario": "You want to train a classification model on your own photo dataset, and you want the calculations to run fast on a graphics card (GPU).",
+      "usage": "You install it with the command pytorch.org gives for your operating system (e.g. `pip3 install torch`) and define layers with `torch.nn`. Since `torch.autograd` computes derivatives for you, you write the training loop in a few lines. If you want a ready-made environment, start with `docker run --gpus all --rm -ti --ipc=host pytorch/pytorch:latest`."
     },
     "de": {
       "what": "Python-Bibliothek für GPU-beschleunigte Tensorberechnung und den Aufbau neuronaler Netze",
@@ -124,7 +128,9 @@
           "purpose": "Skills für KI-Agenten, die zu PyTorch beitragen: PR-Review, Issue-Sichtung, Dokumentation schreiben und mehr.",
           "example": "Mit dem Skill `pr-review` einen PR vom Agenten prüfen lassen"
         }
-      ]
+      ],
+      "scenario": "Du willst mit deinem eigenen Fotodatensatz ein Klassifikationsmodell trainieren und die Berechnungen sollen schnell auf der Grafikkarte (GPU) laufen.",
+      "usage": "Du installierst mit dem Befehl, den pytorch.org für dein Betriebssystem anzeigt (z. B. `pip3 install torch`), und definierst die Schichten mit `torch.nn`. Da `torch.autograd` die Ableitungen selbst berechnet, schreibst du die Trainingsschleife in wenigen Zeilen. Eine fertige Umgebung startest du mit `docker run --gpus all --rm -ti --ipc=host pytorch/pytorch:latest`."
     },
     "es": {
       "what": "Biblioteca de Python para cálculo de tensores acelerado por GPU y para construir redes neuronales",
@@ -162,7 +168,9 @@
           "purpose": "Skills para los agentes de IA que contribuyen a PyTorch: revisión de PR, clasificación de issues, redacción de documentación y similares.",
           "example": "Hacer que el agente revise un PR con el skill `pr-review`"
         }
-      ]
+      ],
+      "scenario": "Quieres entrenar un modelo de clasificación con tu propio conjunto de fotos y que los cálculos corran rápido en la tarjeta gráfica (GPU).",
+      "usage": "En pytorch.org lo instalas con el comando que te dan según tu sistema operativo (p. ej. `pip3 install torch`) y defines las capas con `torch.nn`; como `torch.autograd` calcula las derivadas por sí solo, escribes el ciclo de entrenamiento en pocas líneas. Si prefieres un entorno ya preparado, empiezas con `docker run --gpus all --rm -ti --ipc=host pytorch/pytorch:latest`."
     },
     "fr": {
       "what": "Bibliothèque Python de calcul de tenseurs accéléré par GPU et de construction de réseaux de neurones",
@@ -200,7 +208,9 @@
           "purpose": "Skills pour les agents IA qui contribuent à PyTorch : revue de PR, tri des issues, rédaction de documentation.",
           "example": "Faire relire une PR par l'agent avec le skill `pr-review`"
         }
-      ]
+      ],
+      "scenario": "Tu veux entraîner un modèle de classification avec ton propre jeu de photos et tu veux que les calculs tournent vite sur la carte graphique (GPU).",
+      "usage": "Tu l'installes sur pytorch.org avec la commande donnée selon ton système (par ex. `pip3 install torch`) et tu définis les couches avec `torch.nn` ; comme `torch.autograd` calcule seul les dérivées, tu écris la boucle d'entraînement en quelques lignes. Si tu veux un environnement prêt, tu démarres avec `docker run --gpus all --rm -ti --ipc=host pytorch/pytorch:latest`."
     },
     "ar": {
       "what": "مكتبة Python للحسابات التنسورية المسرَّعة بـ GPU وبناء الشبكات العصبية",
@@ -238,7 +248,9 @@
           "purpose": "skills لوكلاء الذكاء الاصطناعي المساهمين في PyTorch: مراجعة PR وفرز issues وكتابة الوثائق",
           "example": "جعل الوكيل يراجع PR بـ skill ‏pr-review"
         }
-      ]
+      ],
+      "scenario": "تريد تدريب نموذج تصنيف على مجموعة صورك الخاصة، وتريد أن تعمل الحسابات بسرعة على بطاقة الرسوميات (GPU).",
+      "usage": "تثبّته من pytorch.org بالأمر المعطى بحسب نظام التشغيل (مثل `pip3 install torch`)، وتعرّف الطبقات بـ `torch.nn`؛ ولأن `torch.autograd` تحسب المشتقات بنفسها تكتب حلقة التدريب في أسطر قليلة. وإن أردت بيئة جاهزة فابدأ بالأمر `docker run --gpus all --rm -ti --ipc=host pytorch/pytorch:latest`."
     }
   }
 }

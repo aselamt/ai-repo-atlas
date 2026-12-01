@@ -43,7 +43,9 @@
           "purpose": "Son eklenen ve güncellenen istemlerin tarihli tablosu",
           "example": "Bu hafta hangi ürünün isteminin eklendiğine bakmak"
         }
-      ]
+      ],
+      "scenario": "Kendi sohbet botun için sistem istemi (modele baştan verilen gizli talimat) yazıyorsun ama büyük ürünlerin bunu nasıl kurduğunu hiç görmedin.",
+      "usage": "Depodaki Claude, ChatGPT ya da Gemini klasörünü açıp ilgili istemi okursun; örneğin iki Claude Code sürümünün istemini yan yana koyup neyin değiştiğini görürsün. Bunların sızıntı olduğunu, doğruluğunun garanti olmadığını unutma."
     },
     "en": {
       "what": "Archive that collects, version by version, the leaked system prompts of chatbots and coding agents such as ChatGPT, Claude, Gemini and Grok",
@@ -77,7 +79,9 @@
           "purpose": "A dated table of the most recently added and updated prompts",
           "example": "See which product's prompt was added this week"
         }
-      ]
+      ],
+      "scenario": "You're writing a system prompt (the hidden instruction given to the model up front) for your own chatbot, but you've never seen how big products build theirs.",
+      "usage": "Open the Claude, ChatGPT or Gemini folder in the repo and read the relevant prompt. For example, put the prompts of two Claude Code versions side by side to see what changed. Keep in mind that these are leaks and their accuracy isn't guaranteed."
     },
     "de": {
       "what": "Archiv, das die geleakten System-Prompts von Chatbots wie ChatGPT, Claude, Gemini und Grok sowie von Coding-Agenten Version für Version sammelt",
@@ -111,7 +115,9 @@
           "purpose": "Datierte Tabelle der zuletzt hinzugefügten und aktualisierten Prompts",
           "example": "Nachsehen, welches Produkt diese Woche neu aufgenommen wurde"
         }
-      ]
+      ],
+      "scenario": "Du schreibst für deinen eigenen Chatbot einen System-Prompt (die verdeckte Anweisung, die dem Modell von Anfang an mitgegeben wird), hast aber nie gesehen, wie große Produkte das aufbauen.",
+      "usage": "Du öffnest im Repo den Ordner für Claude, ChatGPT oder Gemini und liest den passenden Prompt; du kannst zum Beispiel die Prompts zweier Claude-Code-Versionen nebeneinanderlegen und sehen, was sich geändert hat. Denk daran, dass es sich um geleakte Texte handelt und ihre Richtigkeit nicht garantiert ist."
     },
     "es": {
       "what": "Archivo que reúne, versión por versión, los prompts de sistema filtrados de chatbots y agentes de programación como ChatGPT, Claude, Gemini y Grok",
@@ -145,7 +151,9 @@
           "purpose": "Tabla con fechas de los prompts añadidos y actualizados más recientemente",
           "example": "Ver el prompt de qué producto se añadió esta semana"
         }
-      ]
+      ],
+      "scenario": "Estás escribiendo un prompt de sistema (la instrucción oculta que se le da al modelo desde el principio) para tu propio chatbot, pero nunca has visto cómo lo montan los grandes productos.",
+      "usage": "Abres la carpeta de Claude, ChatGPT o Gemini del repositorio y lees el prompt correspondiente; por ejemplo, pones lado a lado los prompts de dos versiones de Claude Code para ver qué cambió. Recuerda que son filtraciones y que no se garantiza que sean exactas."
     },
     "fr": {
       "what": "Archive qui rassemble, version par version, les prompts système divulgués de chatbots comme ChatGPT, Claude, Gemini, Grok et d'agents de code",
@@ -179,7 +187,9 @@
           "purpose": "Tableau daté des prompts ajoutés et mis à jour récemment",
           "example": "Voir quel prompt de produit a été ajouté cette semaine"
         }
-      ]
+      ],
+      "scenario": "Tu rédiges un prompt système (la consigne cachée donnée au modèle dès le départ) pour ton propre chatbot, mais tu n'as jamais vu comment les grands produits construisent le leur.",
+      "usage": "Tu ouvres dans le dépôt le dossier Claude, ChatGPT ou Gemini et tu lis le prompt voulu ; par exemple, tu mets côte à côte les prompts de deux versions de Claude Code pour voir ce qui a changé. N'oublie pas qu'il s'agit de fuites et que leur exactitude n'est pas garantie."
     },
     "ar": {
       "what": "أرشيف يجمع نسخة بعد نسخة تعليمات النظام المسرّبة لروبوتات الدردشة ووكلاء البرمجة مثل ChatGPT وClaude وGemini وGrok",
@@ -213,7 +223,9 @@
           "purpose": "جدول مؤرَّخ بأحدث التعليمات المضافة والمحدَّثة",
           "example": "معرفة أي منتج أُضيفت تعليماته هذا الأسبوع"
         }
-      ]
+      ],
+      "scenario": "تكتب موجّه نظام (تعليمات سرية تُعطى للنموذج منذ البداية) لروبوت المحادثة الخاص بك، لكنك لم ترَ قط كيف تبنيه المنتجات الكبرى.",
+      "usage": "تفتح مجلد Claude أو ChatGPT أو Gemini في المستودع وتقرأ الموجّه المعني؛ ويمكنك مثلًا وضع موجّهَي إصدارين من Claude Code جنبًا إلى جنب لترى ما تغيّر. تذكّر أن هذه تسريبات وأن صحتها غير مضمونة."
     }
   }
 }

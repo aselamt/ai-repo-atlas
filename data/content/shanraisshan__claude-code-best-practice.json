@@ -48,7 +48,9 @@
           "purpose": "Konu raporları (ör. büyük mono-repolarda skill'ler, ajan belleği)",
           "example": "Büyük bir depoda skill'leri nasıl düzenleyeceğini okumak"
         }
-      ]
+      ],
+      "scenario": "Claude Code'da alt ajan, skill ve hook diye bir sürü özellik olduğunu duyuyorsun ama hangi dosyanın nereye konacağını bilmediğin için hep düz sohbetle çalışıyorsun.",
+      "usage": "README'deki tablodan bir özelliği seçip (ör. `.claude/agents/<name>.md` ile alt ajan) yanındaki iyi uygulama yazısını okursun; sonra `.claude/commands/weather-orchestrator.md` örneğini inceleyip komut, alt ajan ve skill'in birlikte nasıl çalıştığını kendi projene taşırsın."
     },
     "en": {
       "what": "Guide repo that explains Claude Code features such as sub-agents, commands, skills, hooks and MCP with example implementations and tips",
@@ -86,7 +88,9 @@
           "purpose": "Topic reports (for example skills in large monorepos, agent memory)",
           "example": "Read how to organize skills in a large repo"
         }
-      ]
+      ],
+      "scenario": "You've heard that Claude Code has lots of features like subagents, skills and hooks, but you don't know which file goes where, so you always work with plain chat.",
+      "usage": "You pick a feature from the table in the README (e.g. a subagent with `.claude/agents/<name>.md`) and read the best-practice write-up next to it. Then you study the `.claude/commands/weather-orchestrator.md` example and carry how commands, subagents and skills work together into your own project."
     },
     "de": {
       "what": "Repository mit Anleitungen, das Funktionen von Claude Code wie Sub-Agenten, Befehle, Skills, Hooks und MCP mit Beispielanwendungen und Tipps erklärt",
@@ -124,7 +128,9 @@
           "purpose": "Themenberichte (z. B. Skills in großen Monorepos, Agentengedächtnis)",
           "example": "Nachlesen, wie man Skills in einem großen Repository organisiert"
         }
-      ]
+      ],
+      "scenario": "Du hörst, dass es in Claude Code Subagenten, Skills und Hooks gibt. Da du nicht weißt, welche Datei wohin gehört, arbeitest du aber immer nur im einfachen Chat.",
+      "usage": "Du wählst aus der Tabelle in der README ein Feature aus (z. B. einen Subagenten mit `.claude/agents/<name>.md`) und liest den daneben stehenden Best-Practice-Text. Dann siehst du dir das Beispiel `.claude/commands/weather-orchestrator.md` an und übernimmst in dein Projekt, wie Befehl, Subagent und Skill zusammenarbeiten."
     },
     "es": {
       "what": "Repositorio de guías que explica con aplicaciones de ejemplo y consejos las funciones de Claude Code, como subagentes, comandos, skills, hooks y MCP",
@@ -162,7 +168,9 @@
           "purpose": "Informes por tema (por ejemplo, skills en monorepos grandes, memoria del agente)",
           "example": "Leer cómo organizar las skills en un repositorio grande"
         }
-      ]
+      ],
+      "scenario": "Oyes que Claude Code tiene un montón de funciones, como subagentes, skills y hooks, pero como no sabes qué archivo va dónde, siempre trabajas con un chat simple.",
+      "usage": "Eliges una función de la tabla del README (p. ej. un subagente con `.claude/agents/<name>.md`) y lees el texto de buenas prácticas que viene al lado; luego revisas el ejemplo `.claude/commands/weather-orchestrator.md` y llevas a tu proyecto cómo trabajan juntos el comando, el subagente y el skill."
     },
     "fr": {
       "what": "Dépôt de guides qui présente les fonctions de Claude Code (sous-agents, commandes, skills, hooks, MCP) avec des applications d'exemple et des astuces",
@@ -200,7 +208,9 @@
           "purpose": "Rapports par sujet (par ex. skills dans de grands mono-repos, mémoire des agents)",
           "example": "Lire comment organiser les skills dans un gros dépôt"
         }
-      ]
+      ],
+      "scenario": "Tu entends dire que Claude Code a plein de fonctionnalités comme les sous-agents, les skills et les hooks, mais comme tu ne sais pas quel fichier va où, tu travailles toujours en simple conversation.",
+      "usage": "Tu choisis une fonctionnalité dans le tableau du README (par ex. un sous-agent avec `.claude/agents/<name>.md`) et tu lis le texte de bonnes pratiques à côté ; puis tu étudies l'exemple `.claude/commands/weather-orchestrator.md` et tu reprends dans ton projet la façon dont commande, sous-agent et skill travaillent ensemble."
     },
     "ar": {
       "what": "مستودع أدلة يشرح مزايا Claude Code مثل الوكلاء الفرعيين والأوامر والـ skills والخطافات وMCP بتطبيقات نموذجية ونصائح",
@@ -238,7 +248,9 @@
           "purpose": "تقارير مواضيع (مثل الـ skills في المستودعات الأحادية الكبيرة وذاكرة الوكيل)",
           "example": "قراءة كيف تنظّم الـ skills في مستودع كبير"
         }
-      ]
+      ],
+      "scenario": "سمعت أن في Claude Code الكثير من الميزات مثل الوكلاء الفرعيين والمهارات والـ hooks، لكنك لا تعرف أين يوضع كل ملف، فتعمل دائمًا بمحادثة عادية.",
+      "usage": "تختار ميزة من الجدول في README (مثل وكيل فرعي بالملف `.claude/agents/<name>.md`) وتقرأ مقال الممارسة الجيدة بجانبها؛ ثم تدرس المثال `.claude/commands/weather-orchestrator.md` وتنقل إلى مشروعك طريقة عمل الأمر والوكيل الفرعي والمهارة معًا."
     }
   }
 }

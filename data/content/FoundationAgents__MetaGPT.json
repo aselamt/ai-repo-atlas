@@ -43,7 +43,9 @@
           "purpose": "Örnek ayar dosyaları",
           "example": "Ollama ya da Azure kullanmak için `api_type` değerini değiştirmek"
         }
-      ]
+      ],
+      "scenario": "Aklında küçük bir oyun fikri var ve bir ajan ekibinin bunu gereksinim belgesinden koda kadar nasıl adım adım çıkardığını kendi gözünle görmek istiyorsun.",
+      "usage": "`pip install --upgrade metagpt` ile kurup `metagpt --init-config` ile oluşan `~/.metagpt/config2.yaml` dosyasına model anahtarını yazarsın; ardından `metagpt \"Create a 2048 game\"` dediğinde `./workspace` altında belgeleri ve koduyla bir proje oluşur."
     },
     "en": {
       "what": "Multi-agent framework that produces a software project from a one-line request using AI agents split into roles such as product manager, architect and engineer",
@@ -77,7 +79,9 @@
           "purpose": "Example config files",
           "example": "Change the `api_type` value to use Ollama or Azure"
         }
-      ]
+      ],
+      "scenario": "You have a small game idea and want to see for yourself how a team of agents takes it step by step from a requirements document to code.",
+      "usage": "Install it with `pip install --upgrade metagpt` and write your model key into the `~/.metagpt/config2.yaml` file created by `metagpt --init-config`. Then when you run `metagpt \"Create a 2048 game\"`, a project with its documents and code is created under `./workspace`."
     },
     "de": {
       "what": "Multi-Agenten-Framework, das mit KI-Agenten in Rollen wie Produktmanager, Architekt und Ingenieur aus einer einzigen Zeile ein Softwareprojekt erzeugt",
@@ -111,7 +115,9 @@
           "purpose": "Beispiel-Konfigurationsdateien",
           "example": "Den Wert von `api_type` ändern, um Ollama oder Azure zu verwenden"
         }
-      ]
+      ],
+      "scenario": "Du hast eine kleine Spielidee und willst mit eigenen Augen sehen, wie ein Team aus Agenten sie Schritt für Schritt vom Anforderungsdokument bis zum Code umsetzt.",
+      "usage": "Du installierst mit `pip install --upgrade metagpt` und trägst in der mit `metagpt --init-config` erzeugten Datei `~/.metagpt/config2.yaml` deinen Modellschlüssel ein; wenn du dann `metagpt \"Create a 2048 game\"` ausführst, entsteht unter `./workspace` ein Projekt mit Dokumenten und Code."
     },
     "es": {
       "what": "Marco de varios agentes que genera un proyecto de software a partir de una petición de una sola línea, con agentes de IA repartidos en roles como gerente de producto, arquitecto e ingeniero",
@@ -145,7 +151,9 @@
           "purpose": "Archivos de configuración de ejemplo",
           "example": "Cambiar el valor de `api_type` para usar Ollama o Azure"
         }
-      ]
+      ],
+      "scenario": "Tienes en mente una idea de juego pequeña y quieres ver con tus propios ojos cómo un equipo de agentes la lleva paso a paso desde el documento de requisitos hasta el código.",
+      "usage": "Lo instalas con `pip install --upgrade metagpt` y escribes tu clave del modelo en el archivo `~/.metagpt/config2.yaml` que crea `metagpt --init-config`; después, al ejecutar `metagpt \"Create a 2048 game\"`, se genera en `./workspace` un proyecto con sus documentos y su código."
     },
     "fr": {
       "what": "Cadre multi-agents qui produit un projet logiciel à partir d'une demande d'une seule ligne, avec des agents IA répartis en rôles comme chef de produit, architecte, ingénieur",
@@ -179,7 +187,9 @@
           "purpose": "Exemples de fichiers de configuration",
           "example": "Changer la valeur de `api_type` pour utiliser Ollama ou Azure"
         }
-      ]
+      ],
+      "scenario": "Tu as une petite idée de jeu en tête et tu veux voir de tes propres yeux comment une équipe d'agents la développe pas à pas, du document d'exigences jusqu'au code.",
+      "usage": "Tu l'installes avec `pip install --upgrade metagpt`, puis tu écris ta clé de modèle dans le fichier `~/.metagpt/config2.yaml` créé par `metagpt --init-config` ; ensuite, quand tu lances `metagpt \"Create a 2048 game\"`, un projet avec ses documents et son code apparaît dans `./workspace`."
     },
     "ar": {
       "what": "إطار متعدد الوكلاء يبني مشروع برمجيات من طلب بسطر واحد بوكلاء ذكاء اصطناعي موزعين على أدوار مثل مدير المنتج والمعماري والمهندس",
@@ -213,7 +223,9 @@
           "purpose": "ملفات إعداد نموذجية",
           "example": "تغيير قيمة `api_type` لاستخدام Ollama أو Azure"
         }
-      ]
+      ],
+      "scenario": "لديك فكرة لعبة صغيرة، وتريد أن ترى بعينيك كيف يستخرج فريق من الوكلاء اللعبة خطوة بخطوة، من وثيقة المتطلبات حتى الشيفرة.",
+      "usage": "تثبّته بـ `pip install --upgrade metagpt` وتكتب مفتاح النموذج في الملف `~/.metagpt/config2.yaml` الذي ينشئه `metagpt --init-config`؛ ثم عندما تكتب `metagpt \"Create a 2048 game\"` يتكوّن تحت `./workspace` مشروع بوثائقه وشيفرته."
     }
   }
 }

@@ -48,7 +48,9 @@
           "purpose": "Docker kurulum dosyaları.",
           "example": "Agent Canvas'ı bir bulut sunucusunda konteynerle çalıştırmak"
         }
-      ]
+      ],
+      "scenario": "Depona her hafta onlarca issue geliyor; kodlama ajanlarının bunları sırayla ele almasını istiyorsun ama her birini ayrı terminalde başlatıp izlemek yorucu.",
+      "usage": "`npm install -g @openhands/agent-canvas` ile kurup `agent-canvas` çalıştırırsın; ajanları tek bir panelden yönetir, istersen her issue için ayrı bir Docker ortamı açarak dosyalarını yalıtırsın."
     },
     "en": {
       "what": "Control center (Agent Canvas) for managing coding agents such as OpenHands, Claude Code and Codex on your own machine or server",
@@ -86,7 +88,9 @@
           "purpose": "Docker setup files.",
           "example": "Run Agent Canvas in a container on a cloud server"
         }
-      ]
+      ],
+      "scenario": "Dozens of issues come into your repo every week. You want coding agents to work through them one by one, but starting and watching each in a separate terminal is tiring.",
+      "usage": "Install it with `npm install -g @openhands/agent-canvas` and run `agent-canvas`. You manage the agents from a single dashboard, and if you like, you can open a separate Docker environment for each issue to keep its files isolated."
     },
     "de": {
       "what": "Kontrollzentrum (Agent Canvas), mit dem du Coding-Agenten wie OpenHands, Claude Code und Codex auf deinem Rechner oder Server verwaltest",
@@ -124,7 +128,9 @@
           "purpose": "Docker-Installationsdateien.",
           "example": "Agent Canvas auf einem Cloud-Server im Container betreiben"
         }
-      ]
+      ],
+      "scenario": "In dein Repo kommen jede Woche Dutzende Issues; du möchtest, dass Coding-Agenten sie der Reihe nach abarbeiten, aber jeden einzeln in einem eigenen Terminal zu starten und zu beobachten ist mühsam.",
+      "usage": "Du installierst mit `npm install -g @openhands/agent-canvas` und führst `agent-canvas` aus; du steuerst die Agenten von einem einzigen Panel aus und kannst für jedes Issue eine eigene Docker-Umgebung öffnen, damit die Dateien getrennt bleiben."
     },
     "es": {
       "what": "Centro de control (Agent Canvas) que gestiona en tu equipo o servidor agentes de programación como OpenHands, Claude Code y Codex",
@@ -162,7 +168,9 @@
           "purpose": "Archivos de instalación de Docker.",
           "example": "Ejecutar Agent Canvas con un contenedor en un servidor en la nube"
         }
-      ]
+      ],
+      "scenario": "A tu repositorio le llegan decenas de issues cada semana; quieres que agentes de programación los atiendan uno tras otro, pero lanzar y vigilar cada uno en una terminal distinta es agotador.",
+      "usage": "Lo instalas con `npm install -g @openhands/agent-canvas` y ejecutas `agent-canvas`; gestionas los agentes desde un solo panel y, si quieres, abres un entorno Docker aparte para cada issue y así aíslas sus archivos."
     },
     "fr": {
       "what": "Centre de contrôle (Agent Canvas) qui gère des agents de code comme OpenHands, Claude Code ou Codex sur ta machine ou ton serveur",
@@ -200,7 +208,9 @@
           "purpose": "Fichiers d'installation Docker.",
           "example": "Exécuter Agent Canvas dans un conteneur sur un serveur cloud"
         }
-      ]
+      ],
+      "scenario": "Ton dépôt reçoit des dizaines d'issues chaque semaine ; tu veux que des agents de code les traitent l'une après l'autre, mais c'est pénible de lancer et de suivre chacun dans un terminal séparé.",
+      "usage": "Tu l'installes avec `npm install -g @openhands/agent-canvas` et tu lances `agent-canvas` ; tu gères les agents depuis un seul panneau et, si tu veux, tu ouvres un environnement Docker distinct pour chaque issue afin d'isoler ses fichiers."
     },
     "ar": {
       "what": "مركز تحكم (Agent Canvas) يدير وكلاء البرمجة مثل OpenHands وClaude Code وCodex على جهازك أو خادمك",
@@ -238,7 +248,9 @@
           "purpose": "ملفات تثبيت Docker.",
           "example": "تشغيل Agent Canvas في حاوية على خادم سحابي"
         }
-      ]
+      ],
+      "scenario": "يصل إلى مستودعك عشرات الـ issues كل أسبوع؛ وتريد أن تعالجها وكلاء البرمجة واحدًا تلو الآخر، لكن تشغيل كل واحد في طرفية منفصلة ومتابعته أمر مرهق.",
+      "usage": "تثبّته بـ `npm install -g @openhands/agent-canvas` وتشغّل `agent-canvas`؛ فتدير الوكلاء من لوحة واحدة، وإن شئت تفتح بيئة Docker منفصلة لكل issue لعزل ملفاتها."
     }
   }
 }

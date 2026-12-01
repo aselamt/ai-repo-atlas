@@ -48,7 +48,9 @@
           "purpose": "İstem kütüphanesini ajanlara MCP sunucusu olarak bağlama",
           "example": "Ajanın uygun istemi kendisinin bulması"
         }
-      ]
+      ],
+      "scenario": "ChatGPT'yi açtın ama ne yazacağını bilemiyorsun; ondan bir mülakatçı ya da Linux terminali gibi davranmasını istemek aklına bile gelmiyor.",
+      "usage": "Sitede ya da depodaki istem listesinde ihtiyacına uyan bir istemi bulur, kopyalayıp sohbete yapıştırırsın; daha iyisini kendin yazmak istersen ücretsiz istem yazma kitabını okursun."
     },
     "en": {
       "what": "A library and website of AI prompts shared by the community, formerly known as Awesome ChatGPT Prompts",
@@ -86,7 +88,9 @@
           "purpose": "Connecting the prompt library to agents as an MCP server",
           "example": "Letting the agent find a suitable prompt on its own"
         }
-      ]
+      ],
+      "scenario": "You opened ChatGPT but don't know what to write, and it doesn't even occur to you to ask it to act like an interviewer or a Linux terminal.",
+      "usage": "Find a prompt that fits your need on the site or in the repo's prompt list, copy it and paste it into the chat. If you want to write a better one yourself, read the free prompt-writing book."
     },
     "de": {
       "what": "Bibliothek und Website mit KI-Prompts aus der Community, früher unter dem Namen Awesome ChatGPT Prompts bekannt",
@@ -124,7 +128,9 @@
           "purpose": "Die Prompt-Bibliothek als MCP-Server an Agenten anbinden",
           "example": "Den Agenten den passenden Prompt selbst finden lassen"
         }
-      ]
+      ],
+      "scenario": "Du hast ChatGPT geöffnet, weißt aber nicht, was du schreiben sollst; auf die Idee, es zu bitten, sich wie ein Interviewer oder ein Linux-Terminal zu verhalten, kommst du gar nicht.",
+      "usage": "Auf der Website oder in der Prompt-Liste im Repo suchst du dir einen passenden Prompt, kopierst ihn und fügst ihn in den Chat ein; willst du selbst bessere schreiben, liest du das kostenlose Buch zum Prompt-Schreiben."
     },
     "es": {
       "what": "Biblioteca y sitio web de prompts de IA compartidos por la comunidad, antes llamado Awesome ChatGPT Prompts",
@@ -162,7 +168,9 @@
           "purpose": "Conectar la biblioteca de prompts a los agentes como servidor MCP",
           "example": "Que el agente encuentre por sí mismo el prompt adecuado"
         }
-      ]
+      ],
+      "scenario": "Abriste ChatGPT pero no sabes qué escribir; ni se te ocurre pedirle que se comporte como un entrevistador o como una terminal de Linux.",
+      "usage": "Buscas en el sitio o en la lista de prompts del repositorio uno que te sirva, lo copias y lo pegas en el chat; si quieres escribir uno mejor por tu cuenta, lees el libro gratuito sobre cómo escribir prompts."
     },
     "fr": {
       "what": "Bibliothèque et site de prompts d'IA partagés par la communauté, anciennement appelé Awesome ChatGPT Prompts",
@@ -200,7 +208,9 @@
           "purpose": "Connecter la bibliothèque de prompts aux agents comme serveur MCP",
           "example": "Laisser l'agent trouver lui-même le bon prompt"
         }
-      ]
+      ],
+      "scenario": "Tu as ouvert ChatGPT mais tu ne sais pas quoi écrire ; l'idée de lui demander de se comporter comme un recruteur ou un terminal Linux ne te vient même pas.",
+      "usage": "Tu trouves sur le site ou dans la liste de prompts du dépôt un prompt qui correspond à ton besoin, tu le copies et tu le colles dans la discussion ; si tu veux en écrire un meilleur toi-même, tu lis le livre gratuit sur l'écriture de prompts."
     },
     "ar": {
       "what": "مكتبة وموقع لموجّهات الذكاء الاصطناعي (prompts) يشاركها المجتمع، كان اسمه سابقًا Awesome ChatGPT Prompts",
@@ -238,7 +248,9 @@
           "purpose": "ربط مكتبة الموجّهات بالوكلاء كخادم MCP",
           "example": "أن يجد الوكيل الموجّه المناسب بنفسه"
         }
-      ]
+      ],
+      "scenario": "فتحت ChatGPT لكنك لا تعرف ماذا تكتب؛ ولا يخطر ببالك أصلًا أن تطلب منه التصرف كمحاوِر توظيف أو كطرفية Linux.",
+      "usage": "تجد في الموقع أو في قائمة الموجّهات بالمستودع موجّهًا يناسب حاجتك، فتنسخه وتلصقه في المحادثة؛ وإن أردت كتابة موجّه أفضل بنفسك فاقرأ كتاب كتابة الموجّهات المجاني."
     }
   }
 }

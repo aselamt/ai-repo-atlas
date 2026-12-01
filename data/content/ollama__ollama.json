@@ -53,7 +53,9 @@
           "purpose": "Ollama ile çalışan sohbet arayüzleri, editör eklentileri, RAG araçları ve botların uzun listesi",
           "example": "Ollama için hazır bir masaüstü sohbet uygulaması bulmak"
         }
-      ]
+      ],
+      "scenario": "Şirketin müşteri verilerini özetletmek istiyorsun ama bu verileri bir bulut servisine göndermen yasak; modelin tamamen kendi bilgisayarında çalışması gerekiyor.",
+      "usage": "Ollama'yı kurup `ollama run gemma4` yazarsın; model bir kere indirilir ve terminalde internete veri göndermeden sohbet edersin. Kendi programından da `localhost:11434/api/chat` adresine istek göndererek aynı modeli kullanabilirsin."
     },
     "en": {
       "what": "A tool that downloads and runs open models like Gemma, Qwen, DeepSeek and Kimi on your own computer with a single command",
@@ -95,7 +97,9 @@
           "purpose": "A long list of chat interfaces, editor plugins, RAG tools and bots that work with Ollama",
           "example": "Finding a ready-made desktop chat app for Ollama"
         }
-      ]
+      ],
+      "scenario": "You want to summarize your company's customer data, but you're not allowed to send this data to a cloud service; the model has to run entirely on your own computer.",
+      "usage": "You install Ollama and type `ollama run gemma4`. The model is downloaded once, and you chat in the terminal without sending any data to the internet. You can also use the same model from your own program by sending requests to `localhost:11434/api/chat`."
     },
     "de": {
       "what": "Tool, das offene Modelle wie Gemma, Qwen, DeepSeek oder Kimi mit einem Befehl auf dem eigenen Rechner herunterlädt und ausführt",
@@ -137,7 +141,9 @@
           "purpose": "Lange Liste von Chat-Oberflächen, Editor-Plugins, RAG-Tools und Bots, die mit Ollama funktionieren",
           "example": "Eine fertige Desktop-Chat-App für Ollama finden"
         }
-      ]
+      ],
+      "scenario": "Du willst Kundendaten deiner Firma zusammenfassen lassen, darfst sie aber nicht an einen Cloud-Dienst schicken. Das Modell muss komplett auf deinem eigenen Rechner laufen.",
+      "usage": "Du installierst Ollama und gibst `ollama run gemma4` ein. Das Modell wird einmal heruntergeladen, und du chattest im Terminal, ohne Daten ins Internet zu schicken. Aus deinem eigenen Programm kannst du dasselbe Modell nutzen, indem du Anfragen an `localhost:11434/api/chat` schickst."
     },
     "es": {
       "what": "Herramienta que descarga y ejecuta en tu ordenador, con un solo comando, modelos abiertos como Gemma, Qwen, DeepSeek o Kimi",
@@ -179,7 +185,9 @@
           "purpose": "Larga lista de interfaces de chat, extensiones de editor, herramientas de RAG y bots que funcionan con Ollama",
           "example": "Encontrar una aplicación de chat de escritorio ya hecha para Ollama"
         }
-      ]
+      ],
+      "scenario": "Quieres resumir datos de clientes de tu empresa, pero tienes prohibido enviarlos a un servicio en la nube; el modelo tiene que funcionar por completo en tu propio ordenador.",
+      "usage": "Instalas Ollama y escribes `ollama run gemma4`; el modelo se descarga una sola vez y chateas en la terminal sin enviar datos a internet. Desde tu propio programa también puedes usar el mismo modelo enviando peticiones a `localhost:11434/api/chat`."
     },
     "fr": {
       "what": "Outil qui télécharge et exécute sur ton ordinateur, en une commande, des modèles ouverts comme Gemma, Qwen, DeepSeek ou Kimi",
@@ -221,7 +229,9 @@
           "purpose": "Longue liste d'interfaces de chat, de plugins d'éditeur, d'outils RAG et de bots qui fonctionnent avec Ollama",
           "example": "Trouver une application de chat de bureau toute prête pour Ollama"
         }
-      ]
+      ],
+      "scenario": "Tu veux faire résumer les données clients de ton entreprise, mais tu n'as pas le droit de les envoyer à un service cloud ; le modèle doit tourner entièrement sur ton ordinateur.",
+      "usage": "Tu installes Ollama et tu tapes `ollama run gemma4` ; le modèle est téléchargé une seule fois et tu discutes dans le terminal sans envoyer de données sur internet. Depuis ton propre programme, tu peux aussi utiliser le même modèle en envoyant des requêtes à `localhost:11434/api/chat`."
     },
     "ar": {
       "what": "أداة تنزّل نماذج مفتوحة مثل Gemma وQwen وDeepSeek وKimi وتشغّلها على حاسوبك بأمر واحد",
@@ -263,7 +273,9 @@
           "purpose": "قائمة طويلة بواجهات المحادثة وإضافات المحررات وأدوات RAG والبوتات التي تعمل مع Ollama",
           "example": "العثور على تطبيق محادثة جاهز لسطح المكتب يعمل مع Ollama"
         }
-      ]
+      ],
+      "scenario": "تريد تلخيص بيانات عملاء شركتك، لكن يُمنع عليك إرسال هذه البيانات إلى خدمة سحابية؛ فيجب أن يعمل النموذج بالكامل على حاسوبك.",
+      "usage": "تثبّت Ollama وتكتب `ollama run gemma4`؛ يُنزَّل النموذج مرة واحدة وتتحاور معه في الطرفية دون إرسال أي بيانات إلى الإنترنت. ويمكنك أيضًا استخدام النموذج نفسه من برنامجك بإرسال طلب إلى العنوان `localhost:11434/api/chat`."
     }
   }
 }

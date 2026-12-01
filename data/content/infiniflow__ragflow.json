@@ -48,7 +48,9 @@
           "purpose": "RAGFlow'u programdan kullanmak için SDK.",
           "example": "Kendi uygulamandan bir bilgi tabanına soru sormak"
         }
-      ]
+      ],
+      "scenario": "Şirketinin yüzlerce sayfalık sözleşme ve teknik belgelerine soru sorabilen bir asistan istiyorsun ama verdiği cevabın hangi belgenin hangi kısmından geldiğini de görmen gerekiyor.",
+      "usage": "`docker compose -f docker-compose.yml up -d` ile RAGFlow'u kendi sunucunda başlatır, web arayüzünden bir bilgi tabanı oluşturup belgelerini yüklersin; sorduğun her soruya, alıntı yaptığı belge parçalarını gösteren bir yanıt alırsın."
     },
     "en": {
       "what": "Open-source RAG engine and agent context layer that understands complex documents and gives answers with citations",
@@ -86,7 +88,9 @@
           "purpose": "SDK for using RAGFlow from code.",
           "example": "Query a knowledge base from your own application"
         }
-      ]
+      ],
+      "scenario": "You want an assistant that can answer questions about your company's hundreds of pages of contracts and technical documents, but you also need to see which part of which document each answer came from.",
+      "usage": "You start RAGFlow on your own server with `docker compose -f docker-compose.yml up -d`, create a knowledge base in the web interface and upload your documents. Every question you ask gets an answer that shows the document passages it quoted."
     },
     "de": {
       "what": "Open-Source-RAG-Engine und Kontext-Infrastruktur für Agenten, die komplexe Dokumente versteht und Antworten mit Quellenangaben liefert",
@@ -124,7 +128,9 @@
           "purpose": "SDK, um RAGFlow per Programm zu nutzen.",
           "example": "Aus der eigenen Anwendung heraus eine Wissensbasis abfragen"
         }
-      ]
+      ],
+      "scenario": "Du willst einen Assistenten, der Fragen zu den hunderte Seiten langen Verträgen und technischen Unterlagen deiner Firma beantwortet. Dabei musst du aber auch sehen, aus welchem Teil welches Dokuments die Antwort stammt.",
+      "usage": "Mit `docker compose -f docker-compose.yml up -d` startest du RAGFlow auf deinem eigenen Server, legst in der Weboberfläche eine Wissensdatenbank an und lädst deine Dokumente hoch. Zu jeder Frage bekommst du eine Antwort, die die zitierten Dokumentabschnitte anzeigt."
     },
     "es": {
       "what": "Motor RAG de código abierto que entiende documentos complejos y responde citando las fuentes, además de infraestructura de contexto para agentes",
@@ -162,7 +168,9 @@
           "purpose": "SDK para usar RAGFlow desde código.",
           "example": "Consultar una base de conocimiento desde tu propia aplicación"
         }
-      ]
+      ],
+      "scenario": "Quieres un asistente que responda preguntas sobre cientos de páginas de contratos y documentos técnicos de tu empresa, pero también necesitas ver de qué documento y de qué parte sale cada respuesta.",
+      "usage": "Con `docker compose -f docker-compose.yml up -d` arrancas RAGFlow en tu propio servidor, creas una base de conocimiento desde la interfaz web y subes tus documentos; cada pregunta que haces recibe una respuesta que muestra los fragmentos de documento que citó."
     },
     "fr": {
       "what": "Moteur RAG open source qui comprend les documents complexes et donne des réponses avec sources, ainsi qu'une infrastructure de contexte pour agents",
@@ -200,7 +208,9 @@
           "purpose": "SDK pour utiliser RAGFlow depuis un programme.",
           "example": "Interroger une base de connaissances depuis ta propre application"
         }
-      ]
+      ],
+      "scenario": "Tu veux un assistant capable de répondre à des questions sur les centaines de pages de contrats et de documents techniques de ton entreprise, mais tu veux aussi voir de quel document et de quelle partie vient chaque réponse.",
+      "usage": "Tu lances RAGFlow sur ton propre serveur avec `docker compose -f docker-compose.yml up -d`, tu crées une base de connaissances depuis l'interface web et tu y charges tes documents ; pour chaque question, tu obtiens une réponse qui affiche les extraits de documents qu'elle cite."
     },
     "ar": {
       "what": "محرك RAG مفتوح المصدر وبنية سياق للوكلاء، يفهم المستندات المعقدة ويقدّم إجابات تذكر مصادرها",
@@ -238,7 +248,9 @@
           "purpose": "SDK لاستخدام RAGFlow برمجيًا.",
           "example": "طرح سؤال على قاعدة معرفة من تطبيقك"
         }
-      ]
+      ],
+      "scenario": "تريد مساعدًا يجيب عن أسئلة تخص مئات الصفحات من عقود شركتك ووثائقها التقنية، لكنك تحتاج أيضًا أن ترى من أي وثيقة ومن أي جزء جاءت الإجابة.",
+      "usage": "تشغّل RAGFlow على خادمك بالأمر `docker compose -f docker-compose.yml up -d`، ثم تنشئ قاعدة معرفة من واجهة الويب وترفع وثائقك؛ فتحصل عن كل سؤال تطرحه على إجابة تعرض مقاطع الوثائق التي اقتبست منها."
     }
   }
 }

@@ -48,7 +48,9 @@
           "purpose": "Yazılım beta aşamasında; sonuçlar ortama göre değişebilir.",
           "example": "Gerçek kullanıma geçmeden önce kendi evinde denemek"
         }
-      ]
+      ],
+      "scenario": "Yalnız yaşayan yaşlı bir yakının evde düşerse haberin olsun istiyorsun ama odasına kamera koymak ona rahatsız edici geliyor.",
+      "usage": "Desteklenen bir ESP32 kartını WiFi algılayıcısı olarak kurar, `npx @ruvnet/ruview@0.9.1 doctor` ile kurulumu kontrol edip `npx @ruvnet/ruview@0.9.1 esp32 --watch` ile canlı izlemeyi açarsın; ekranda odadaki varlık ve hareket bilgisini kamerasız görürsün."
     },
     "en": {
       "what": "A platform that detects presence, movement, breathing and heartbeat from ordinary WiFi signals, without a camera",
@@ -86,7 +88,9 @@
           "purpose": "The software is in beta; results can vary by environment",
           "example": "Trying it at home before moving to real use"
         }
-      ]
+      ],
+      "scenario": "You want to know if an elderly relative who lives alone falls at home, but putting a camera in their room feels intrusive to them.",
+      "usage": "You set up a supported ESP32 board as a WiFi sensor, check the setup with `npx @ruvnet/ruview@0.9.1 doctor`, and start live monitoring with `npx @ruvnet/ruview@0.9.1 esp32 --watch`. On screen you see presence and movement in the room without a camera."
     },
     "de": {
       "what": "Plattform, die aus gewöhnlichen WLAN-Signalen ohne Kamera Anwesenheit, Bewegung, Atmung und Herzschlag erkennt",
@@ -124,7 +128,9 @@
           "purpose": "Die Software befindet sich in der Beta-Phase; Ergebnisse können je nach Umgebung variieren.",
           "example": "Zu Hause selbst ausprobieren, bevor du sie im Ernst einsetzt"
         }
-      ]
+      ],
+      "scenario": "Du willst benachrichtigt werden, wenn ein älterer Verwandter, der allein lebt, zu Hause stürzt. Eine Kamera in seinem Zimmer wäre ihm aber unangenehm.",
+      "usage": "Du richtest ein unterstütztes ESP32-Board als WiFi-Sensor ein, prüfst die Einrichtung mit `npx @ruvnet/ruview@0.9.1 doctor` und öffnest die Live-Überwachung mit `npx @ruvnet/ruview@0.9.1 esp32 --watch`. Auf dem Bildschirm siehst du Anwesenheit und Bewegung im Raum, ganz ohne Kamera."
     },
     "es": {
       "what": "Plataforma que detecta presencia, movimiento, respiración y latidos del corazón a partir de señales WiFi corrientes, sin usar cámara",
@@ -162,7 +168,9 @@
           "purpose": "El software está en fase beta; los resultados pueden variar según el entorno.",
           "example": "Probarlo en tu propia casa antes de pasar a un uso real"
         }
-      ]
+      ],
+      "scenario": "Quieres enterarte si un familiar mayor que vive solo se cae en casa, pero a esa persona le incomoda que pongas una cámara en su cuarto.",
+      "usage": "Montas una placa ESP32 compatible como sensor WiFi, revisas la instalación con `npx @ruvnet/ruview@0.9.1 doctor` y abres la monitorización en vivo con `npx @ruvnet/ruview@0.9.1 esp32 --watch`; en la pantalla ves la presencia y el movimiento en la habitación, sin cámara."
     },
     "fr": {
       "what": "Plateforme qui détecte la présence, le mouvement, la respiration et le rythme cardiaque à partir de simples signaux WiFi, sans caméra",
@@ -200,7 +208,9 @@
           "purpose": "Le logiciel est en bêta ; les résultats peuvent varier selon l'environnement.",
           "example": "L'essayer chez toi avant de passer à un usage réel"
         }
-      ]
+      ],
+      "scenario": "Un proche âgé vit seul et tu veux être prévenu s'il tombe à la maison, mais il trouve gênant d'avoir une caméra dans sa chambre.",
+      "usage": "Tu installes une carte ESP32 compatible comme capteur WiFi, tu vérifies l'installation avec `npx @ruvnet/ruview@0.9.1 doctor` et tu ouvres le suivi en direct avec `npx @ruvnet/ruview@0.9.1 esp32 --watch` ; à l'écran, tu vois la présence et les mouvements dans la pièce, sans caméra."
     },
     "ar": {
       "what": "منصة تكتشف الحضور والحركة والتنفس ونبض القلب من إشارات WiFi العادية دون كاميرا",
@@ -238,7 +248,9 @@
           "purpose": "البرنامج في مرحلة بيتا؛ وقد تختلف النتائج حسب البيئة",
           "example": "تجربته في بيتك قبل الاستخدام الفعلي"
         }
-      ]
+      ],
+      "scenario": "تريد أن تعرف إن سقط قريب مسن يعيش وحده في البيت، لكن وضع كاميرا في غرفته يزعجه.",
+      "usage": "تركّب لوحة ESP32 مدعومة كمستشعر WiFi، وتتحقق من التركيب بالأمر `npx @ruvnet/ruview@0.9.1 doctor` وتفتح المراقبة الحية بالأمر `npx @ruvnet/ruview@0.9.1 esp32 --watch`؛ فترى على الشاشة وجود الشخص وحركته في الغرفة دون كاميرا."
     }
   }
 }

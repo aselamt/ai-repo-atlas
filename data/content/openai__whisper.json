@@ -43,7 +43,9 @@
           "purpose": "Modelin eğitim verisi, başarımı ve sınırları hakkında bilgi kartı.",
           "example": "Bir dilde ne kadar iyi sonuç verdiğini kontrol etmek"
         }
-      ]
+      ],
+      "scenario": "Bir saatlik toplantı ya da röportaj kaydının yazılı dökümüne ihtiyacın var, ama kaydı bir internet servisine yüklemek istemiyorsun.",
+      "usage": "`brew install ffmpeg` ve `pip install -U openai-whisper` ile kurup `whisper kayit.mp3 --model turbo` çalıştırırsın; kayıt kendi bilgisayarında yazıya dökülür ve metin dosyası olarak elinde olur."
     },
     "en": {
       "what": "OpenAI's multilingual speech recognition model: it turns audio into text, translates to English and identifies the spoken language",
@@ -77,7 +79,9 @@
           "purpose": "A model card on the model's training data, performance and limits",
           "example": "Checking how well it does in a given language"
         }
-      ]
+      ],
+      "scenario": "You need a written transcript of an hour-long meeting or interview recording, but you don't want to upload the recording to an online service.",
+      "usage": "You install it with `brew install ffmpeg` and `pip install -U openai-whisper`, then run `whisper kayit.mp3 --model turbo`. The recording is transcribed on your own computer and you end up with the text as a file."
     },
     "de": {
       "what": "Mehrsprachiges Spracherkennungsmodell von OpenAI: wandelt Sprache in Text um, übersetzt ins Englische und erkennt die gesprochene Sprache",
@@ -111,7 +115,9 @@
           "purpose": "Modellkarte mit Informationen zu Trainingsdaten, Leistung und Grenzen des Modells.",
           "example": "Prüfen, wie gut es bei einer bestimmten Sprache abschneidet"
         }
-      ]
+      ],
+      "scenario": "Du brauchst das Transkript einer einstündigen Besprechungs- oder Interviewaufnahme, willst die Aufnahme aber nicht auf einen Internetdienst hochladen.",
+      "usage": "Du installierst mit `brew install ffmpeg` und `pip install -U openai-whisper` und führst `whisper kayit.mp3 --model turbo` aus. Die Aufnahme wird auf deinem Rechner in Text umgewandelt, und du hast das Ergebnis als Textdatei."
     },
     "es": {
       "what": "Modelo multilingüe de reconocimiento de voz de OpenAI: convierte audio en texto, lo traduce al inglés e identifica el idioma hablado",
@@ -145,7 +151,9 @@
           "purpose": "Ficha informativa sobre los datos de entrenamiento, el rendimiento y los límites del modelo.",
           "example": "Comprobar qué tal funciona en un idioma"
         }
-      ]
+      ],
+      "scenario": "Necesitas la transcripción de una grabación de una hora de una reunión o una entrevista, pero no quieres subir la grabación a un servicio de internet.",
+      "usage": "Lo instalas con `brew install ffmpeg` y `pip install -U openai-whisper` y ejecutas `whisper kayit.mp3 --model turbo`; la grabación se transcribe en tu propio ordenador y te queda el texto como archivo."
     },
     "fr": {
       "what": "Modèle multilingue de reconnaissance vocale d'OpenAI : transcrit la voix en texte, traduit vers l'anglais et reconnaît la langue parlée",
@@ -179,7 +187,9 @@
           "purpose": "Fiche d'information sur les données d'entraînement du modèle, ses performances et ses limites.",
           "example": "Vérifier la qualité des résultats dans une langue donnée"
         }
-      ]
+      ],
+      "scenario": "Tu as besoin de la transcription écrite d'un enregistrement d'une heure, réunion ou interview, mais tu ne veux pas envoyer l'enregistrement à un service en ligne.",
+      "usage": "Tu l'installes avec `brew install ffmpeg` et `pip install -U openai-whisper`, puis tu lances `whisper kayit.mp3 --model turbo` ; l'enregistrement est transcrit sur ton ordinateur et tu obtiens le texte sous forme de fichier."
     },
     "ar": {
       "what": "نموذج OpenAI متعدد اللغات للتعرف على الكلام: يحوّل الصوت إلى نص ويترجمه إلى الإنجليزية ويتعرف على اللغة المنطوقة",
@@ -213,7 +223,9 @@
           "purpose": "بطاقة معلومات عن بيانات تدريب النموذج وأدائه وحدوده",
           "example": "التحقق من مدى جودة نتائجه في لغة ما"
         }
-      ]
+      ],
+      "scenario": "تحتاج إلى نص مكتوب لتسجيل اجتماع أو مقابلة مدته ساعة، لكنك لا تريد رفع التسجيل إلى خدمة على الإنترنت.",
+      "usage": "تثبّته بالأمرين `brew install ffmpeg` و`pip install -U openai-whisper` ثم تشغّل `whisper kayit.mp3 --model turbo`؛ يُفرَّغ التسجيل نصًا على حاسوبك ويصبح النص بين يديك كملف نصي."
     }
   }
 }

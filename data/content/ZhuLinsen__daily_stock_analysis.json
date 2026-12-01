@@ -43,7 +43,9 @@
           "purpose": "Kodlama ajanlarının bu sistemi kullanması için skill tanımı (stock_analyzer)",
           "example": "Bir ajandan izleme listesindeki hisseler için günlük rapor istemek"
         }
-      ]
+      ],
+      "scenario": "Takip ettiğin birkaç hisseye her sabah tek tek bakmaya vaktin yok ve kısa bir özetin telefonuna kendiliğinden gelmesini istiyorsun.",
+      "usage": "Depoyu fork'layıp GitHub Secrets'a `STOCK_LIST` ile hisse kodlarını ve `GEMINI_API_KEY` gibi bir model anahtarını eklersin, Actions'ı açarsın; her gün analiz özeti Telegram, e-posta gibi seçtiğin kanala gelir. Bu bir yatırım tavsiyesi değildir."
     },
     "en": {
       "what": "System that analyzes the stocks you follow with AI every day and sends a decision summary to channels such as Telegram, Slack and email",
@@ -77,7 +79,9 @@
           "purpose": "A skill definition (stock_analyzer) so coding agents can use this system",
           "example": "Ask an agent for a daily report on the stocks in your watchlist"
         }
-      ]
+      ],
+      "scenario": "You don't have time to check the few stocks you follow one by one every morning, and you want a short summary to arrive on your phone by itself.",
+      "usage": "Fork the repo, add the stock codes as `STOCK_LIST` and a model key such as `GEMINI_API_KEY` to GitHub Secrets, and turn on Actions. Every day the analysis summary arrives on the channel you chose, such as Telegram or email. This is not investment advice."
     },
     "de": {
       "what": "System, das die von dir beobachteten Aktien täglich per KI analysiert und eine Entscheidungszusammenfassung an Kanäle wie Telegram, Slack oder E-Mail schickt",
@@ -111,7 +115,9 @@
           "purpose": "Skill-Definition (stock_analyzer), damit Coding-Agenten dieses System nutzen können",
           "example": "Einen Agenten um einen Tagesbericht für die Aktien auf der Beobachtungsliste bitten"
         }
-      ]
+      ],
+      "scenario": "Du hast keine Zeit, jeden Morgen einzeln nach den paar Aktien zu sehen, die du verfolgst, und möchtest, dass dir eine kurze Zusammenfassung automatisch aufs Handy kommt.",
+      "usage": "Du forkst das Repo, trägst in den GitHub Secrets mit `STOCK_LIST` die Aktienkürzel und einen Modellschlüssel wie `GEMINI_API_KEY` ein und aktivierst Actions; jeden Tag kommt die Analyse-Zusammenfassung über den gewählten Kanal wie Telegram oder E-Mail. Das ist keine Anlageberatung."
     },
     "es": {
       "what": "Sistema que analiza cada día con IA las acciones que sigues y envía el resumen de decisión por canales como Telegram, Slack y correo",
@@ -145,7 +151,9 @@
           "purpose": "Definición de skill (stock_analyzer) para que los agentes de programación usen este sistema",
           "example": "Pedirle a un agente un informe diario de las acciones de tu lista de seguimiento"
         }
-      ]
+      ],
+      "scenario": "No tienes tiempo de mirar una por una cada mañana las acciones que sigues, y quieres que te llegue solo un resumen corto al móvil.",
+      "usage": "Haces un fork del repositorio, añades a los GitHub Secrets `STOCK_LIST` con los códigos de las acciones y una clave de modelo como `GEMINI_API_KEY`, y activas Actions; cada día el resumen del análisis llega al canal que elijas, como Telegram o el correo. Esto no es una recomendación de inversión."
     },
     "fr": {
       "what": "Système qui analyse chaque jour par IA les actions que tu suis et envoie un résumé de décision sur Telegram, Slack, par e-mail ou d'autres canaux",
@@ -179,7 +187,9 @@
           "purpose": "Définition de skill pour que des agents de code utilisent ce système (stock_analyzer)",
           "example": "Demander à un agent un rapport quotidien sur les actions de ta liste de suivi"
         }
-      ]
+      ],
+      "scenario": "Tu n'as pas le temps de consulter chaque matin, une par une, les quelques actions que tu suis, et tu voudrais qu'un court résumé arrive tout seul sur ton téléphone.",
+      "usage": "Tu fais un fork du dépôt, tu ajoutes dans les GitHub Secrets `STOCK_LIST` avec les codes des actions et une clé de modèle comme `GEMINI_API_KEY`, puis tu actives Actions ; chaque jour, le résumé de l'analyse arrive sur le canal que tu as choisi, comme Telegram ou l'e-mail. Ce n'est pas un conseil en investissement."
     },
     "ar": {
       "what": "نظام يحلل الأسهم التي تتابعها بالذكاء الاصطناعي كل يوم ويرسل ملخص القرار إلى قنوات مثل Telegram وSlack والبريد",
@@ -213,7 +223,9 @@
           "purpose": "تعريف skill (stock_analyzer) ليستخدم وكلاء البرمجة هذا النظام",
           "example": "أن تطلب من وكيل تقريرًا يوميًا عن الأسهم في قائمة المتابعة"
         }
-      ]
+      ],
+      "scenario": "ليس لديك وقت لتفقّد الأسهم القليلة التي تتابعها واحدًا واحدًا كل صباح، وتريد أن يصلك ملخص قصير إلى هاتفك تلقائيًا.",
+      "usage": "تنسخ المستودع بـ fork وتضيف إلى GitHub Secrets رموز الأسهم في `STOCK_LIST` ومفتاح نموذج مثل `GEMINI_API_KEY`، ثم تفعّل Actions؛ فيصلك ملخص التحليل كل يوم عبر القناة التي تختارها مثل Telegram أو البريد الإلكتروني. هذه ليست نصيحة استثمارية."
     }
   }
 }

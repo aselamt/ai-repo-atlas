@@ -48,7 +48,9 @@
           "purpose": "Başlatma ayarlarını değiştirdiğin dosyalar",
           "example": "Düşük bellekli ekran kartı için başlatma seçeneği eklemek"
         }
-      ]
+      ],
+      "scenario": "Bir sunum için birkaç özgün görsel lazım ama çevrimiçi görsel sitelerine aylık ücret ödemek ya da her denemede kredi saymak istemiyorsun.",
+      "usage": "Depoyu indirip `./webui.sh` (Windows'ta `webui-user.bat`) ile başlatırsın; tarayıcıda açılan sayfanın txt2img bölümüne ne istediğini yazarsın ve görseller kendi ekran kartında üretilir."
     },
     "en": {
       "what": "A browser-based interface for generating images from text or from other images on your own computer with Stable Diffusion",
@@ -86,7 +88,9 @@
           "purpose": "The files where you change startup settings",
           "example": "Adding a startup option for a low-memory graphics card"
         }
-      ]
+      ],
+      "scenario": "You need a few original images for a presentation, but you don't want to pay a monthly fee to online image sites or count credits on every try.",
+      "usage": "Download the repo and start it with `./webui.sh` (`webui-user.bat` on Windows). In the txt2img tab of the page that opens in your browser, type what you want, and the images are generated on your own graphics card."
     },
     "de": {
       "what": "Im Browser geöffnete Oberfläche, mit der du mit Stable Diffusion auf dem eigenen Rechner Bilder aus Text oder aus anderen Bildern erzeugst",
@@ -124,7 +128,9 @@
           "purpose": "Dateien, in denen du die Starteinstellungen änderst",
           "example": "Eine Startoption für eine Grafikkarte mit wenig Speicher hinzufügen"
         }
-      ]
+      ],
+      "scenario": "Du brauchst für eine Präsentation ein paar eigene Bilder, willst aber weder monatlich für Online-Bildseiten zahlen noch bei jedem Versuch Credits zählen.",
+      "usage": "Du lädst das Repo herunter und startest es mit `./webui.sh` (unter Windows mit `webui-user.bat`); im Bereich txt2img der Seite, die sich im Browser öffnet, tippst du ein, was du willst, und die Bilder entstehen auf deiner eigenen Grafikkarte."
     },
     "es": {
       "what": "Interfaz que se abre en el navegador para generar imágenes a partir de texto o de otra imagen con Stable Diffusion en tu propio ordenador",
@@ -162,7 +168,9 @@
           "purpose": "Archivos donde cambias los ajustes de arranque",
           "example": "Añadir una opción de arranque para una tarjeta gráfica con poca memoria"
         }
-      ]
+      ],
+      "scenario": "Necesitas varias imágenes originales para una presentación, pero no quieres pagar una suscripción mensual a sitios de imágenes en línea ni ir contando créditos en cada intento.",
+      "usage": "Descargas el repositorio y lo arrancas con `./webui.sh` (en Windows, `webui-user.bat`); en la sección txt2img de la página que se abre en el navegador escribes lo que quieres y las imágenes se generan en tu propia tarjeta gráfica."
     },
     "fr": {
       "what": "Interface qui s'ouvre dans le navigateur pour générer des images à partir de texte ou d'images avec Stable Diffusion, sur ton propre ordinateur",
@@ -200,7 +208,9 @@
           "purpose": "Fichiers où tu modifies les réglages de démarrage",
           "example": "Ajouter une option de lancement pour une carte graphique à faible mémoire"
         }
-      ]
+      ],
+      "scenario": "Tu as besoin de quelques images originales pour une présentation, mais tu ne veux ni payer un abonnement mensuel à un site de génération d'images en ligne, ni compter tes crédits à chaque essai.",
+      "usage": "Tu télécharges le dépôt et tu le lances avec `./webui.sh` (`webui-user.bat` sous Windows) ; dans la page qui s'ouvre dans le navigateur, tu écris ce que tu veux dans la section txt2img, et les images sont générées sur ta propre carte graphique."
     },
     "ar": {
       "what": "واجهة تُفتح في المتصفح لتوليد الصور من النص أو من صورة بـ Stable Diffusion على حاسوبك",
@@ -238,7 +248,9 @@
           "purpose": "الملفان اللذان تغيّر فيهما إعدادات التشغيل",
           "example": "إضافة خيار تشغيل لبطاقة رسوميات ذات ذاكرة قليلة"
         }
-      ]
+      ],
+      "scenario": "تحتاج إلى بضع صور أصلية لعرض تقديمي، لكنك لا تريد دفع اشتراك شهري لمواقع الصور عبر الإنترنت ولا احتساب الرصيد في كل محاولة.",
+      "usage": "تنزّل المستودع وتشغّله بـ `./webui.sh` (في Windows بـ `webui-user.bat`)؛ ثم تكتب ما تريده في قسم txt2img في الصفحة التي تُفتح في المتصفح، فتُنشأ الصور على بطاقة الرسوميات لديك."
     }
   }
 }

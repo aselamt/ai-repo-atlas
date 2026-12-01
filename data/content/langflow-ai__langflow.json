@@ -38,7 +38,9 @@
           "purpose": "Kurulum, bileşenler ve dağıtım belgeleri",
           "example": "Kimlik doğrulama ayarlarını öğrenmek"
         }
-      ]
+      ],
+      "scenario": "Bir ajanın hangi adımda hangi aracı kullanacağını kafanda çizdin ama bunu Python koduna dökmeden önce görsel olarak deneyip çalışıp çalışmadığını görmek istiyorsun.",
+      "usage": "`uv pip install langflow -U` ile kurup `uv run langflow run` dersin, tarayıcıda `http://127.0.0.1:7860` açılır; kutuları bağlayarak akışı kurar, deneme alanında (playground) test eder, sonra API ya da MCP sunucusu olarak yayınlarsın."
     },
     "en": {
       "what": "A tool for visually building AI agents and workflows by connecting boxes, and publishing them as an API or MCP server",
@@ -68,7 +70,9 @@
           "purpose": "Docs on setup, components and deployment",
           "example": "Learning the authentication settings"
         }
-      ]
+      ],
+      "scenario": "You've sketched in your head which tool an agent should use at which step, but before turning it into Python code you want to try it out visually and see whether it works.",
+      "usage": "You install it with `uv pip install langflow -U` and run `uv run langflow run`, and `http://127.0.0.1:7860` opens in your browser. You connect boxes to build the flow, test it in the playground, then publish it as an API or an MCP server."
     },
     "de": {
       "what": "Tool, mit dem du KI-Agenten und Workflows visuell aus verbundenen Kästchen baust und als API oder MCP-Server veröffentlichst",
@@ -98,7 +102,9 @@
           "purpose": "Dokumentation zu Installation, Komponenten und Bereitstellung",
           "example": "Die Einstellungen zur Authentifizierung kennenlernen"
         }
-      ]
+      ],
+      "scenario": "Du hast dir im Kopf aufgezeichnet, welcher Agent in welchem Schritt welches Werkzeug nutzt. Bevor du das in Python-Code gießt, willst du es visuell ausprobieren und sehen, ob es funktioniert.",
+      "usage": "Du installierst mit `uv pip install langflow -U` und startest mit `uv run langflow run`. Im Browser öffnet sich `http://127.0.0.1:7860`. Dort verbindest du Boxen zu einem Ablauf, testest ihn im Playground und veröffentlichst ihn danach als API oder MCP-Server."
     },
     "es": {
       "what": "Herramienta para montar visualmente agentes de IA y flujos de trabajo conectando cajas, y publicarlos como API o servidor MCP",
@@ -128,7 +134,9 @@
           "purpose": "Documentación de instalación, componentes y despliegue",
           "example": "Aprender los ajustes de autenticación"
         }
-      ]
+      ],
+      "scenario": "Ya tienes en la cabeza qué herramienta debe usar un agente en cada paso, pero antes de pasarlo a código Python quieres probarlo de forma visual y comprobar si funciona.",
+      "usage": "Lo instalas con `uv pip install langflow -U` y ejecutas `uv run langflow run`; en el navegador se abre `http://127.0.0.1:7860`. Conectas cajas para armar el flujo, lo pruebas en el área de pruebas (playground) y luego lo publicas como API o como servidor MCP."
     },
     "fr": {
       "what": "Outil pour construire visuellement des agents IA et des workflows en reliant des blocs, puis les publier comme API ou serveur MCP",
@@ -158,7 +166,9 @@
           "purpose": "Documentation d'installation, de composants et de déploiement",
           "example": "Apprendre à régler l'authentification"
         }
-      ]
+      ],
+      "scenario": "Tu as dessiné dans ta tête à quelle étape un agent utilise quel outil, mais avant de passer au code Python, tu veux l'essayer visuellement pour voir si ça marche.",
+      "usage": "Tu l'installes avec `uv pip install langflow -U`, tu lances `uv run langflow run` et `http://127.0.0.1:7860` s'ouvre dans le navigateur ; tu construis le flux en reliant des blocs, tu le testes dans la zone d'essai (playground), puis tu le publies comme API ou serveur MCP."
     },
     "ar": {
       "what": "أداة لبناء وكلاء الذكاء الاصطناعي وسير العمل بصريًا بوصل الصناديق ثم نشرها كـ API أو خادم MCP",
@@ -188,7 +198,9 @@
           "purpose": "وثائق التثبيت والمكونات والنشر",
           "example": "معرفة إعدادات المصادقة"
         }
-      ]
+      ],
+      "scenario": "رسمتَ في ذهنك أي أداة سيستخدمها الوكيل في أي خطوة، لكنك تريد تجربة ذلك بصريًا ومعرفة هل يعمل قبل أن تحوّله إلى شيفرة Python.",
+      "usage": "تثبّته بالأمر `uv pip install langflow -U` ثم تشغّل `uv run langflow run`، فيُفتح `http://127.0.0.1:7860` في المتصفح؛ تبني التدفق بربط الصناديق، وتختبره في منطقة التجربة (playground)، ثم تنشره كواجهة API أو كخادم MCP."
     }
   }
 }

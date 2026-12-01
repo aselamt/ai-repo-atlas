@@ -38,7 +38,9 @@
           "purpose": "Rehber sitesini kendi bilgisayarında çalıştırma",
           "example": "pnpm dev ile siteyi açıp http://localhost:3000 adresinden incelersin"
         }
-      ]
+      ],
+      "scenario": "Modelden aldığın cevaplar her seferinde farklı ve dağınık çıkıyor; sorunun soruyu nasıl sorduğunda olduğundan şüpheleniyorsun.",
+      "usage": "Önce \"Basics of Prompting\" rehberini okuyup few-shot (birkaç örnek vererek sorma) gibi teknikleri öğrenirsin, sonra `pe-lecture.ipynb` defterini açıp örnek istemleri kendin çalıştırarak farkı görürsün."
     },
     "en": {
       "what": "Guides, papers and example notebooks on prompt engineering, context engineering, RAG and AI agents",
@@ -68,7 +70,9 @@
           "purpose": "Running the guide site on your own computer",
           "example": "You open the site with pnpm dev and browse it at http://localhost:3000"
         }
-      ]
+      ],
+      "scenario": "The answers you get from the model come out different and messy every time, and you suspect the problem is in how you ask the question.",
+      "usage": "First read the \"Basics of Prompting\" guide and learn techniques like few-shot (asking with a few examples given). Then open the `pe-lecture.ipynb` notebook and run the example prompts yourself to see the difference."
     },
     "de": {
       "what": "Anleitungen, Artikel und Beispiel-Notebooks zu Prompt Engineering, Context Engineering, RAG und KI-Agenten",
@@ -98,7 +102,9 @@
           "purpose": "Die Anleitungsseite auf dem eigenen Rechner ausführen",
           "example": "Mit pnpm dev öffnest du die Seite und siehst sie dir unter http://localhost:3000 an"
         }
-      ]
+      ],
+      "scenario": "Die Antworten, die du vom Modell bekommst, sind jedes Mal anders und unordentlich; du vermutest, dass es daran liegt, wie du die Frage stellst.",
+      "usage": "Du liest zuerst den Leitfaden „Basics of Prompting“ und lernst Techniken wie Few-Shot (mit ein paar Beispielen fragen); dann öffnest du das Notebook `pe-lecture.ipynb`, führst die Beispiel-Prompts selbst aus und siehst den Unterschied."
     },
     "es": {
       "what": "Guías, artículos y cuadernos de ejemplo sobre ingeniería de prompts, ingeniería de contexto, RAG y agentes de IA",
@@ -128,7 +134,9 @@
           "purpose": "Ejecutar el sitio de la guía en tu propio equipo",
           "example": "Con pnpm dev abres el sitio y lo revisas en http://localhost:3000"
         }
-      ]
+      ],
+      "scenario": "Las respuestas que te da el modelo salen distintas y desordenadas cada vez; sospechas que el problema está en cómo haces la pregunta.",
+      "usage": "Primero lees la guía \"Basics of Prompting\" y aprendes técnicas como few-shot (preguntar dando unos cuantos ejemplos); luego abres el cuaderno `pe-lecture.ipynb` y ejecutas tú mismo los prompts de ejemplo para ver la diferencia."
     },
     "fr": {
       "what": "Guides, articles et notebooks d'exemples sur le prompt engineering, le context engineering, le RAG et les agents IA",
@@ -158,7 +166,9 @@
           "purpose": "Exécuter le site du guide sur ton propre ordinateur",
           "example": "Avec pnpm dev, tu ouvres le site et tu le parcours à l'adresse http://localhost:3000"
         }
-      ]
+      ],
+      "scenario": "Les réponses que tu obtiens du modèle sont différentes et désordonnées à chaque fois ; tu soupçonnes que le problème vient de la façon dont tu poses la question.",
+      "usage": "Tu lis d'abord le guide « Basics of Prompting » pour apprendre des techniques comme le few-shot (poser la question en donnant quelques exemples), puis tu ouvres le notebook `pe-lecture.ipynb` et tu exécutes toi-même les prompts d'exemple pour voir la différence."
     },
     "ar": {
       "what": "أدلة ومقالات ودفاتر أمثلة عن هندسة الأوامر (prompts) وهندسة السياق وRAG ووكلاء الذكاء الاصطناعي",
@@ -188,7 +198,9 @@
           "purpose": "تشغيل موقع الدليل على حاسوبك",
           "example": "بـ pnpm dev تفتح الموقع وتتصفحه على http://localhost:3000"
         }
-      ]
+      ],
+      "scenario": "الإجابات التي تحصل عليها من النموذج تأتي مختلفة ومبعثرة في كل مرة، وتشك في أن المشكلة في طريقة طرحك للسؤال.",
+      "usage": "تقرأ أولًا دليل \"Basics of Prompting\" وتتعلم تقنيات مثل few-shot (السؤال مع تقديم بضعة أمثلة)، ثم تفتح الدفتر `pe-lecture.ipynb` وتشغّل الموجّهات النموذجية بنفسك لترى الفرق."
     }
   }
 }

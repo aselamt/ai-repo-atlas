@@ -43,7 +43,9 @@
           "purpose": "Kursta kullanılan yol haritası görselleri",
           "example": "Yol haritası şemasını indirip öğrenme planına göre işaretlersin"
         }
-      ]
+      ],
+      "scenario": "Büyük dil modellerinin nasıl eğitildiğini merak ediyorsun ve kendi verinle küçük bir model denemek istiyorsun, ama güçlü bir ekran kartın yok ve nereden başlayacağını bilmiyorsun.",
+      "usage": "Kursun yol haritasını takip ederken Colab defterlerini tek tıkla açarsın: örneğin \"Fine-tune Llama 3.1 with Unsloth\" defteriyle modeli kendi verinle eğitir, AutoQuant ile GGUF biçimine küçültüp kendi bilgisayarında çalıştırırsın."
     },
     "en": {
       "what": "Free course that teaches large language models from the basics to fine-tuning and app building, with roadmaps and Colab notebooks",
@@ -77,7 +79,9 @@
           "purpose": "The roadmap images used in the course",
           "example": "You download the roadmap diagram and check things off as you learn"
         }
-      ]
+      ],
+      "scenario": "You're curious how large language models are trained and want to try a small model on your own data, but you don't have a powerful graphics card and don't know where to start.",
+      "usage": "As you follow the course roadmap, you open the Colab notebooks with one click. For example, with the \"Fine-tune Llama 3.1 with Unsloth\" notebook you train the model on your own data, then shrink it to GGUF format with AutoQuant and run it on your own computer."
     },
     "de": {
       "what": "Kostenloser Kurs mit Roadmaps und Colab-Notebooks, der große Sprachmodelle von den Grundlagen über das Fine-Tuning bis zur Anwendungsentwicklung erklärt",
@@ -111,7 +115,9 @@
           "purpose": "Roadmap-Grafiken, die im Kurs verwendet werden",
           "example": "Du lädst das Roadmap-Schema herunter und hakst es nach deinem Lernplan ab"
         }
-      ]
+      ],
+      "scenario": "Du fragst dich, wie große Sprachmodelle trainiert werden, und willst mit deinen eigenen Daten ein kleines Modell ausprobieren. Du hast aber keine starke Grafikkarte und weißt nicht, wo du anfangen sollst.",
+      "usage": "Du folgst der Roadmap des Kurses und öffnest die Colab-Notebooks mit einem Klick. Mit dem Notebook „Fine-tune Llama 3.1 with Unsloth“ trainierst du das Modell zum Beispiel mit deinen eigenen Daten, verkleinerst es mit AutoQuant ins GGUF-Format und lässt es auf deinem eigenen Rechner laufen."
     },
     "es": {
       "what": "Curso gratuito sobre modelos de lenguaje grandes, desde los fundamentos hasta el ajuste fino y el desarrollo de aplicaciones, con hojas de ruta y cuadernos de Colab",
@@ -145,7 +151,9 @@
           "purpose": "Imágenes de las hojas de ruta usadas en el curso",
           "example": "Descargas el esquema de la hoja de ruta y vas marcando tu plan de aprendizaje"
         }
-      ]
+      ],
+      "scenario": "Te da curiosidad cómo se entrenan los modelos de lenguaje grandes y quieres probar un modelo pequeño con tus propios datos, pero no tienes una tarjeta gráfica potente y no sabes por dónde empezar.",
+      "usage": "Mientras sigues la hoja de ruta del curso, abres los notebooks de Colab con un clic: por ejemplo, con el notebook \"Fine-tune Llama 3.1 with Unsloth\" entrenas el modelo con tus datos, lo reduces al formato GGUF con AutoQuant y lo ejecutas en tu propio ordenador."
     },
     "fr": {
       "what": "Cours gratuit qui enseigne les grands modèles de langage, des bases au fine-tuning et au développement d'applications, avec des feuilles de route et des notebooks Colab",
@@ -179,7 +187,9 @@
           "purpose": "Images des feuilles de route utilisées dans le cours",
           "example": "Tu télécharges le schéma de la feuille de route et tu y marques ta progression selon ton plan d'apprentissage"
         }
-      ]
+      ],
+      "scenario": "Tu te demandes comment les grands modèles de langage sont entraînés et tu voudrais essayer un petit modèle avec tes propres données, mais tu n'as pas de carte graphique puissante et tu ne sais pas par où commencer.",
+      "usage": "En suivant la feuille de route du cours, tu ouvres les notebooks Colab en un clic : par exemple, avec le notebook « Fine-tune Llama 3.1 with Unsloth », tu entraînes le modèle avec tes propres données, puis tu le réduis au format GGUF avec AutoQuant pour le faire tourner sur ton ordinateur."
     },
     "ar": {
       "what": "دورة مجانية تشرح نماذج اللغة الكبيرة من الأساس إلى الضبط الدقيق وبناء التطبيقات بخرائط طريق ودفاتر Colab",
@@ -213,7 +223,9 @@
           "purpose": "صور خرائط الطريق المستخدمة في الدورة",
           "example": "تنزّل مخطط خريطة الطريق وتعلّم عليه وفق خطتك التعليمية"
         }
-      ]
+      ],
+      "scenario": "تتساءل كيف تُدرَّب النماذج اللغوية الكبيرة وتريد تجربة نموذج صغير ببياناتك، لكن ليس لديك بطاقة رسوميات قوية ولا تعرف من أين تبدأ.",
+      "usage": "وأنت تتبع خارطة طريق الدورة تفتح دفاتر Colab بنقرة واحدة: فمثلًا بدفتر \"Fine-tune Llama 3.1 with Unsloth\" تدرّب النموذج على بياناتك، ثم تصغّره إلى صيغة GGUF باستخدام AutoQuant وتشغّله على حاسوبك."
     }
   }
 }

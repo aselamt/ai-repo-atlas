@@ -38,7 +38,9 @@
           "purpose": "Kurulum ve kullanım belgeleri",
           "example": "Kendi sunucunda kayıtları kapatma ve yedekleme ayarlarını öğrenmek"
         }
-      ]
+      ],
+      "scenario": "Her hafta blog yazısı, müşteri araştırması ve toplantı özeti hazırlamak saatlerini alıyor ve bu tekrar eden işleri devretmek istiyorsun.",
+      "usage": "Platformu `docker run` ile kendi sunucunda başlatıp `localhost:3000` adresinde hesap açarsın; Otto'ya işi düz yazıyla anlatırsın, o işi uygun uzman ajanlara dağıtır. Model anahtarlarını sen sağlarsın."
     },
     "en": {
       "what": "An agent platform where AI specialists run by a coordinator called Otto handle content, sales, research and recurring work",
@@ -68,7 +70,9 @@
           "purpose": "Install and usage docs",
           "example": "Learning how to turn off sign-ups and set up backups on your own server"
         }
-      ]
+      ],
+      "scenario": "Writing blog posts, researching customers and preparing meeting summaries takes hours every week, and you want to hand off these repetitive tasks.",
+      "usage": "Start the platform on your own server with `docker run` and create an account at `localhost:3000`. Describe the job to Otto in plain text, and it hands the work out to the right specialist agents. You provide the model keys yourself."
     },
     "de": {
       "what": "Agentenplattform, auf der KI-Spezialisten unter der Leitung des Koordinators Otto Inhalte, Vertrieb, Recherche und wiederkehrende Aufgaben erledigen",
@@ -98,7 +102,9 @@
           "purpose": "Dokumentation zu Installation und Nutzung",
           "example": "Lernen, wie du auf dem eigenen Server die Registrierung abschaltest und Backups einrichtest"
         }
-      ]
+      ],
+      "scenario": "Jede Woche Blogartikel, Kundenrecherche und Besprechungszusammenfassungen vorzubereiten kostet dich Stunden, und du willst diese wiederkehrenden Aufgaben abgeben.",
+      "usage": "Du startest die Plattform mit `docker run` auf deinem eigenen Server und legst unter `localhost:3000` ein Konto an; du beschreibst Otto die Aufgabe in einfachem Text, und er verteilt sie an passende Spezialagenten. Die Modellschlüssel stellst du selbst."
     },
     "es": {
       "what": "Plataforma de agentes que, con un coordinador llamado Otto y varios especialistas de IA, se encarga de contenido, ventas, investigación y tareas repetitivas",
@@ -128,7 +134,9 @@
           "purpose": "Documentación de instalación y uso",
           "example": "Aprender a desactivar los registros y configurar las copias de seguridad en tu servidor"
         }
-      ]
+      ],
+      "scenario": "Preparar cada semana una entrada de blog, una investigación de clientes y un resumen de reuniones te lleva horas, y quieres delegar estas tareas repetitivas.",
+      "usage": "Arrancas la plataforma en tu propio servidor con `docker run` y creas una cuenta en `localhost:3000`; le describes la tarea a Otto con texto normal y él la reparte entre los agentes especialistas adecuados. Las claves de los modelos las pones tú."
     },
     "fr": {
       "what": "Plateforme d'agents où un coordinateur nommé Otto dirige des experts IA pour mener des tâches de contenu, de vente, de recherche et des tâches répétitives",
@@ -158,7 +166,9 @@
           "purpose": "Documentation d'installation et d'utilisation",
           "example": "Apprendre à désactiver les inscriptions et à régler les sauvegardes sur ton serveur"
         }
-      ]
+      ],
+      "scenario": "Préparer chaque semaine un article de blog, une étude client et un compte rendu de réunion te prend des heures, et tu veux déléguer ces tâches répétitives.",
+      "usage": "Tu démarres la plateforme sur ton propre serveur avec `docker run` et tu crées un compte sur `localhost:3000` ; tu décris le travail à Otto en langage courant, et il le répartit entre les agents spécialisés adaptés. Les clés des modèles, c'est à toi de les fournir."
     },
     "ar": {
       "what": "منصة وكلاء تنجز المحتوى والمبيعات والبحث والأعمال المتكررة عبر خبراء ذكاء اصطناعي ينسّق بينهم منسّق اسمه Otto",
@@ -188,7 +198,9 @@
           "purpose": "وثائق التثبيت والاستخدام",
           "example": "معرفة كيف تغلق التسجيل على خادمك وتضبط النسخ الاحتياطي"
         }
-      ]
+      ],
+      "scenario": "إعداد مقالة مدونة وبحث عن العملاء وملخص اجتماع كل أسبوع يستهلك ساعات من وقتك، وتريد تفويض هذه الأعمال المتكررة.",
+      "usage": "تشغّل المنصة على خادمك بـ `docker run` وتنشئ حسابًا على العنوان `localhost:3000`؛ تشرح لـ Otto العمل بنص عادي، فيوزّعه على الوكلاء المتخصصين المناسبين. مفاتيح النماذج عليك توفيرها."
     }
   }
 }

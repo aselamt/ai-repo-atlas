@@ -48,7 +48,9 @@
           "purpose": "İncelenen uygulamalardan, ajan eğitimi için pekiştirmeli öğrenme (RL) ortamı kurma bölümü",
           "example": "Bir web uygulamasının ajanların deneme yapabileceği bir kopyasını hazırlamak"
         }
-      ]
+      ],
+      "scenario": "Bir masaüstü uygulamasında çok beğendiğin bir özellik var ve kendi projende benzerini yapmak istiyorsun, ama uygulamanın kaynak kodu açık değil.",
+      "usage": "`npx rea-agents setup` ile REA'yı kodlama ajanına MCP aracı olarak kaydedersin; ardından ajandan o özelliği incelemesini istersin, ajan derlenmiş dosyalardan sözde kod ve fonksiyon çağrılarını çıkarıp özelliğin nasıl çalıştığını sana anlatır."
     },
     "en": {
       "what": "An MCP tool that lets an AI agent work out how an app works by inspecting it down to its compiled files, without the source code",
@@ -86,7 +88,9 @@
           "purpose": "A section on building a reinforcement learning (RL) environment for agent training from the inspected apps",
           "example": "Preparing a copy of a web app that agents can practice on"
         }
-      ]
+      ],
+      "scenario": "There's a feature in a desktop app that you really like and you want to build something similar in your own project, but the app's source code isn't open.",
+      "usage": "You register REA with your coding agent as an MCP tool using `npx rea-agents setup`, then ask the agent to examine that feature. The agent extracts pseudocode and function calls from the compiled files and explains how the feature works."
     },
     "de": {
       "what": "MCP-Tool, mit dem ein KI-Agent eine Anwendung ohne Quellcode bis hinunter zu den kompilierten Dateien untersuchen und ihre Funktionsweise nachvollziehen kann",
@@ -124,7 +128,9 @@
           "purpose": "Abschnitt dazu, aus analysierten Anwendungen eine Umgebung für Reinforcement Learning (RL) zum Training von Agenten zu bauen",
           "example": "Eine Kopie einer Web-App vorbereiten, in der Agenten üben können"
         }
-      ]
+      ],
+      "scenario": "In einer Desktop-App gibt es eine Funktion, die dir sehr gefällt, und du willst etwas Ähnliches in deinem eigenen Projekt bauen. Der Quellcode der App ist aber nicht offen.",
+      "usage": "Mit `npx rea-agents setup` registrierst du REA als MCP-Werkzeug bei deinem Coding-Agenten. Dann bittest du den Agenten, die Funktion zu untersuchen: Er holt aus den kompilierten Dateien Pseudocode und Funktionsaufrufe und erklärt dir, wie die Funktion arbeitet."
     },
     "es": {
       "what": "Herramienta MCP que permite a un agente de IA analizar una aplicación sin su código fuente, hasta los archivos compilados, para entender cómo funciona",
@@ -162,7 +168,9 @@
           "purpose": "Sección sobre cómo montar, a partir de las aplicaciones analizadas, un entorno de aprendizaje por refuerzo (RL) para entrenar agentes",
           "example": "Preparar una copia de una aplicación web donde los agentes puedan hacer pruebas"
         }
-      ]
+      ],
+      "scenario": "Hay una función de una aplicación de escritorio que te gusta mucho y quieres hacer algo parecido en tu propio proyecto, pero el código fuente de la aplicación no es abierto.",
+      "usage": "Con `npx rea-agents setup` registras REA como herramienta MCP en tu agente de programación; luego le pides al agente que examine esa función, y él extrae pseudocódigo y llamadas a funciones de los archivos compilados y te explica cómo funciona."
     },
     "fr": {
       "what": "Outil MCP qui permet à un agent IA d'analyser une application sans son code source, jusqu'à ses fichiers compilés, pour comprendre son fonctionnement",
@@ -200,7 +208,9 @@
           "purpose": "Section sur la création d'un environnement d'apprentissage par renforcement (RL) à partir des applications analysées, pour entraîner des agents",
           "example": "Préparer une copie d'une application web où les agents peuvent s'entraîner"
         }
-      ]
+      ],
+      "scenario": "Une application de bureau a une fonctionnalité que tu adores et tu veux en faire une semblable dans ton propre projet, mais le code source de l'application n'est pas ouvert.",
+      "usage": "Avec `npx rea-agents setup`, tu enregistres REA comme outil MCP auprès de ton agent de code ; tu lui demandes ensuite d'examiner cette fonctionnalité, et l'agent extrait du pseudo-code et des appels de fonctions des fichiers compilés pour t'expliquer comment elle fonctionne."
     },
     "ar": {
       "what": "أداة MCP تتيح لوكيل الذكاء الاصطناعي فحص تطبيق دون شيفرته المصدرية، حتى ملفاته المترجمة، وفهم طريقة عمله",
@@ -238,7 +248,9 @@
           "purpose": "قسم بناء بيئة تعلّم معزَّز (RL) لتدريب الوكلاء انطلاقًا من التطبيقات المفحوصة",
           "example": "تجهيز نسخة من تطبيق ويب يستطيع الوكلاء التجربة عليها"
         }
-      ]
+      ],
+      "scenario": "في أحد تطبيقات سطح المكتب ميزة أعجبتك كثيرًا وتريد صنع مثلها في مشروعك، لكن الشيفرة المصدرية للتطبيق غير مفتوحة.",
+      "usage": "تسجّل REA كأداة MCP لدى وكيل البرمجة بالأمر `npx rea-agents setup`؛ ثم تطلب من الوكيل فحص تلك الميزة، فيستخرج من الملفات المُترجمة شيفرة زائفة واستدعاءات الدوال ويشرح لك كيف تعمل الميزة."
     }
   }
 }

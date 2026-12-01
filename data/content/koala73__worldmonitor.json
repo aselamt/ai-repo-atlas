@@ -53,7 +53,9 @@
           "purpose": "Python, Ruby ve Go için istemci kütüphaneleri",
           "example": "Python betiğinden worldmonitor-sdk ile veri çekersin"
         }
-      ]
+      ],
+      "scenario": "Sabah işe başlamadan dünyada neler olduğuna bakmak istiyorsun ama haber siteleri, deprem kayıtları ve piyasa ekranları arasında sekme sekme gezmekten yoruldun.",
+      "usage": "Terminalde `npx worldmonitor` yazıp canlı haritayı ve yapay zekâyla özetlenmiş haber akışını açarsın; Claude kullanıyorsan `country-briefing` skill'iyle bir ülkenin güncel risk özetini de tek seferde çıkarırsın."
     },
     "en": {
       "what": "AI-assisted monitoring dashboard that shows world news, conflicts, markets and infrastructure events live on a single screen",
@@ -95,7 +97,9 @@
           "purpose": "Client libraries for Python, Ruby and Go",
           "example": "You fetch data from a Python script with worldmonitor-sdk"
         }
-      ]
+      ],
+      "scenario": "You want to check what's happening in the world before you start work in the morning, but you're tired of hopping between news sites, earthquake logs and market screens tab by tab.",
+      "usage": "You type `npx worldmonitor` in the terminal to open the live map and an AI-summarized news feed. If you use Claude, the `country-briefing` skill also gives you a country's current risk summary in one go."
     },
     "de": {
       "what": "KI-gestütztes Monitoring-Dashboard, das Nachrichten, Konflikte, Märkte und Infrastrukturereignisse weltweit live auf einem Bildschirm zeigt",
@@ -137,7 +141,9 @@
           "purpose": "Client-Bibliotheken für Python, Ruby und Go",
           "example": "Aus einem Python-Skript holst du Daten mit worldmonitor-sdk"
         }
-      ]
+      ],
+      "scenario": "Du willst morgens, bevor die Arbeit losgeht, wissen, was in der Welt passiert ist. Aber du hast keine Lust mehr, zwischen Nachrichtenseiten, Erdbebenlisten und Börsenansichten von Tab zu Tab zu springen.",
+      "usage": "Im Terminal gibst du `npx worldmonitor` ein und öffnest damit die Live-Karte und den KI-zusammengefassten Nachrichtenstrom. Wenn du Claude nutzt, holst du dir mit dem Skill `country-briefing` außerdem in einem Rutsch die aktuelle Risikoübersicht für ein Land."
     },
     "es": {
       "what": "Panel de monitoreo con IA que muestra en una sola pantalla, en vivo, noticias, conflictos, mercados y eventos de infraestructura del mundo",
@@ -179,7 +185,9 @@
           "purpose": "Bibliotecas cliente para Python, Ruby y Go",
           "example": "Obtienes datos desde un script de Python con worldmonitor-sdk"
         }
-      ]
+      ],
+      "scenario": "Quieres ver qué está pasando en el mundo antes de empezar a trabajar por la mañana, pero estás cansado de saltar de pestaña en pestaña entre sitios de noticias, registros de terremotos y pantallas de mercados.",
+      "usage": "Escribes `npx worldmonitor` en la terminal y abres el mapa en vivo con un flujo de noticias resumido por inteligencia artificial; si usas Claude, con el skill `country-briefing` también sacas de una sola vez un resumen actualizado de riesgos de un país."
     },
     "fr": {
       "what": "Tableau de bord de veille assisté par IA qui affiche en direct sur un seul écran l'actualité mondiale, les conflits, les marchés et les incidents d'infrastructure",
@@ -221,7 +229,9 @@
           "purpose": "Bibliothèques clientes pour Python, Ruby et Go",
           "example": "Depuis un script Python, tu récupères des données avec worldmonitor-sdk"
         }
-      ]
+      ],
+      "scenario": "Avant de commencer ta journée, tu veux voir ce qui se passe dans le monde, mais tu en as marre de passer d'un onglet à l'autre entre sites d'actualités, relevés de séismes et écrans de marché.",
+      "usage": "Dans le terminal, tu tapes `npx worldmonitor` pour ouvrir la carte en direct et le flux d'actualités résumé par l'IA ; si tu utilises Claude, le skill `country-briefing` te sort aussi en une fois un résumé des risques actuels d'un pays."
     },
     "ar": {
       "what": "لوحة مراقبة مدعومة بالذكاء الاصطناعي تعرض الأخبار والنزاعات والأسواق وأحداث البنية التحتية في العالم مباشرةً على شاشة واحدة",
@@ -263,7 +273,9 @@
           "purpose": "مكتبات عملاء لـ Python وRuby وGo",
           "example": "تجلب البيانات من سكربت بايثون عبر worldmonitor-sdk"
         }
-      ]
+      ],
+      "scenario": "تريد أن تطّلع على ما يجري في العالم قبل أن تبدأ عملك صباحًا، لكنك مللت التنقل بين علامات التبويب لمواقع الأخبار وسجلات الزلازل وشاشات الأسواق.",
+      "usage": "تكتب في الطرفية `npx worldmonitor` فتفتح الخريطة الحية وموجز الأخبار الملخَّص بالذكاء الاصطناعي؛ وإذا كنت تستخدم Claude فيمكنك أيضًا استخراج ملخص المخاطر الحالية لأي دولة دفعة واحدة عبر مهارة `country-briefing`."
     }
   }
 }

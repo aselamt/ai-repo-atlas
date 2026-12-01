@@ -48,7 +48,9 @@
           "purpose": "Farklı ortamlara dağıtım için dosyalar.",
           "example": "OCR'ı bir sunucuda servis olarak çalıştırmak"
         }
-      ]
+      ],
+      "scenario": "Elinde taranmış eski raporlar ve tablolu PDF'ler var; bunları ajanına sormak istiyorsun ama PDF'ten kopyaladığın metin karmakarışık, tablolar dağılıyor.",
+      "usage": "Belgeyi önce resmi sitede deneyip sonuç iyiyse Python paketini kurarsın; PaddleOCR-VL ya da PP-StructureV3 ile PDF'i tablo ve formülleriyle birlikte Markdown veya JSON'a çevirip ajanına verirsin."
     },
     "en": {
       "what": "OCR tool that reads text in PDFs and images in more than 100 languages and turns it into Markdown or JSON data for AI",
@@ -86,7 +88,9 @@
           "purpose": "Files for deploying to different environments.",
           "example": "Run OCR as a service on a server"
         }
-      ]
+      ],
+      "scenario": "You have old scanned reports and PDFs with tables that you want to ask your agent about, but the text you copy from the PDF is a mess and the tables fall apart.",
+      "usage": "First try your document on the official site, and if the result is good, install the Python package. With PaddleOCR-VL or PP-StructureV3 you convert the PDF, tables and formulas included, to Markdown or JSON and give that to your agent."
     },
     "de": {
       "what": "OCR-Werkzeug, das Text in PDFs und Bildern in über 100 Sprachen erkennt und in Markdown oder JSON für KI umwandelt",
@@ -124,7 +128,9 @@
           "purpose": "Dateien für die Bereitstellung in verschiedenen Umgebungen.",
           "example": "OCR auf einem Server als Dienst betreiben"
         }
-      ]
+      ],
+      "scenario": "Du hast alte eingescannte Berichte und PDFs mit Tabellen und willst deinen Agenten dazu befragen, aber der aus dem PDF kopierte Text ist durcheinander und die Tabellen fallen auseinander.",
+      "usage": "Du probierst das Dokument zuerst auf der offiziellen Seite aus und installierst bei gutem Ergebnis das Python-Paket; mit PaddleOCR-VL oder PP-StructureV3 wandelst du das PDF samt Tabellen und Formeln in Markdown oder JSON um und gibst es deinem Agenten."
     },
     "es": {
       "what": "Herramienta de OCR que lee texto de PDF e imágenes en más de 100 idiomas y lo convierte en Markdown o JSON para la IA",
@@ -162,7 +168,9 @@
           "purpose": "Archivos para desplegar en distintos entornos.",
           "example": "Ejecutar el OCR como servicio en un servidor"
         }
-      ]
+      ],
+      "scenario": "Tienes informes antiguos escaneados y PDF con tablas que quieres consultar con tu agente, pero el texto que copias del PDF sale revuelto y las tablas se desarman.",
+      "usage": "Primero pruebas el documento en el sitio oficial y, si el resultado es bueno, instalas el paquete de Python; con PaddleOCR-VL o PP-StructureV3 conviertes el PDF, con sus tablas y fórmulas, a Markdown o JSON y se lo das a tu agente."
     },
     "fr": {
       "what": "Outil d'OCR qui lit le texte des PDF et des images dans plus de 100 langues et le convertit en Markdown ou JSON pour l'IA",
@@ -200,7 +208,9 @@
           "purpose": "Fichiers de déploiement pour différents environnements.",
           "example": "Exécuter l'OCR comme service sur un serveur"
         }
-      ]
+      ],
+      "scenario": "Tu as de vieux rapports scannés et des PDF avec des tableaux que tu veux soumettre à ton agent, mais le texte copié depuis le PDF est un fouillis et les tableaux se défont.",
+      "usage": "Tu essaies d'abord le document sur le site officiel et, si le résultat est bon, tu installes le paquet Python ; avec PaddleOCR-VL ou PP-StructureV3, tu convertis le PDF en Markdown ou en JSON, tableaux et formules compris, et tu le donnes à ton agent."
     },
     "ar": {
       "what": "أداة OCR تقرأ النص في ملفات PDF والصور بأكثر من 100 لغة وتحوّله إلى Markdown أو JSON للذكاء الاصطناعي",
@@ -238,7 +248,9 @@
           "purpose": "ملفات النشر في بيئات مختلفة.",
           "example": "تشغيل OCR كخدمة على خادم"
         }
-      ]
+      ],
+      "scenario": "لديك تقارير قديمة ممسوحة ضوئيًا وملفات PDF فيها جداول؛ تريد أن تسأل وكيلك عنها، لكن النص الذي تنسخه من PDF مشوّش والجداول تتبعثر.",
+      "usage": "تجرّب المستند أولًا على الموقع الرسمي، فإذا كانت النتيجة جيدة تثبّت حزمة Python؛ وبـ PaddleOCR-VL أو PP-StructureV3 تحوّل ملف PDF بجداوله ومعادلاته إلى Markdown أو JSON وتعطيه لوكيلك."
     }
   }
 }

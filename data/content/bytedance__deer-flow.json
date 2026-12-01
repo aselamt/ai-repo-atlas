@@ -53,7 +53,9 @@
           "purpose": "Ajanın kod çalıştırabilmesi nedeniyle güvenlik uyarıları",
           "example": "Sistemi internete açmadan önce bu uyarıları okursun"
         }
-      ]
+      ],
+      "scenario": "Bir sektör hakkında kaynaklı bir rapor ve sunum hazırlaman gerekiyor; tek bir sohbet penceresi bu kadar uzun işte yolu kaybediyor.",
+      "usage": "Depoyu indirip `make setup` ile ayarları yapar, `make docker-init` ve `make docker-start` ile başlatırsın; görevi verdiğinde ana ajan işi alt ajanlara bölüp korumalı alanda (sandbox) yürütür ve sonunda raporu teslim eder."
     },
     "en": {
       "what": "Open-source super-agent infrastructure that carries out long tasks such as research, coding and content creation with sub-agents, memory and a sandbox",
@@ -95,7 +97,9 @@
           "purpose": "Security warnings, because the agent can run code",
           "example": "You read these warnings before exposing the system to the internet"
         }
-      ]
+      ],
+      "scenario": "You need to prepare a sourced report and a presentation about an industry, and a single chat window loses track of a task this long.",
+      "usage": "Download the repo, configure it with `make setup`, and start it with `make docker-init` and `make docker-start`. When you give it a task, the main agent splits the work among subagents, runs them in a sandbox and delivers the report at the end."
     },
     "de": {
       "what": "Open-Source-Infrastruktur für Super-Agenten, die lange Aufgaben wie Recherche, Programmieren und Content-Erstellung mit Sub-Agenten, Gedächtnis und geschützter Sandbox ausführt",
@@ -137,7 +141,9 @@
           "purpose": "Sicherheitshinweise, weil der Agent Code ausführen kann",
           "example": "Diese Hinweise liest du, bevor du das System ins Internet stellst"
         }
-      ]
+      ],
+      "scenario": "Du musst einen Bericht mit Quellen und eine Präsentation über eine Branche erstellen; ein einzelnes Chatfenster verliert bei so einer langen Aufgabe den Faden.",
+      "usage": "Du lädst das Repo herunter, richtest mit `make setup` alles ein und startest mit `make docker-init` und `make docker-start`; wenn du die Aufgabe gibst, teilt der Hauptagent sie auf Subagenten auf, führt sie in einer geschützten Umgebung (Sandbox) aus und liefert am Ende den Bericht."
     },
     "es": {
       "what": "Infraestructura de código abierto de superagente que lleva a cabo tareas largas, como investigación, programación y creación de contenido, con subagentes, memoria y un entorno aislado",
@@ -179,7 +185,9 @@
           "purpose": "Advertencias de seguridad, porque el agente puede ejecutar código",
           "example": "Lees estas advertencias antes de exponer el sistema a internet"
         }
-      ]
+      ],
+      "scenario": "Tienes que preparar un informe con fuentes y una presentación sobre un sector, y una sola ventana de chat se pierde en un trabajo tan largo.",
+      "usage": "Descargas el repositorio, lo configuras con `make setup` y lo arrancas con `make docker-init` y `make docker-start`; al darle la tarea, el agente principal la divide entre subagentes que trabajan en un entorno aislado (sandbox) y al final te entrega el informe."
     },
     "fr": {
       "what": "Infrastructure open source de super-agent qui mène de longues tâches (recherche, code, création de contenu) avec des sous-agents, de la mémoire et un bac à sable",
@@ -221,7 +229,9 @@
           "purpose": "Avertissements de sécurité, car l'agent peut exécuter du code",
           "example": "Tu lis ces avertissements avant d'exposer le système sur Internet"
         }
-      ]
+      ],
+      "scenario": "Tu dois préparer un rapport sourcé et une présentation sur un secteur ; une seule fenêtre de discussion perd le fil sur un travail aussi long.",
+      "usage": "Tu télécharges le dépôt, tu règles les paramètres avec `make setup` et tu le démarres avec `make docker-init` et `make docker-start` ; quand tu donnes la tâche, l'agent principal la découpe entre des sous-agents, l'exécute dans un environnement protégé (sandbox) et te livre le rapport à la fin."
     },
     "ar": {
       "what": "بنية وكيل خارق مفتوحة المصدر تنفّذ الأعمال الطويلة مثل البحث وكتابة الكود وإنتاج المحتوى بوكلاء فرعيين وذاكرة ومساحة معزولة",
@@ -263,7 +273,9 @@
           "purpose": "تحذيرات أمنية لأن الوكيل يستطيع تنفيذ الكود",
           "example": "تقرأ هذه التحذيرات قبل أن تفتح النظام على الإنترنت"
         }
-      ]
+      ],
+      "scenario": "عليك إعداد تقرير موثّق بالمصادر وعرض تقديمي عن قطاع ما؛ ونافذة محادثة واحدة تضيع منها الطريق في عمل بهذا الطول.",
+      "usage": "تنزّل المستودع وتضبط الإعدادات بـ `make setup` وتشغّله بـ `make docker-init` و`make docker-start`؛ وعندما تعطيه المهمة يقسّم الوكيل الرئيسي العمل على وكلاء فرعيين وينفّذه في بيئة معزولة (sandbox) ويسلّم التقرير في النهاية."
     }
   }
 }

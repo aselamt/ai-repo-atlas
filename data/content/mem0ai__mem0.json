@@ -43,7 +43,9 @@
           "purpose": "Farklı kullanım örnekleri",
           "example": "Müşteri destek botunun geçmiş talepleri hatırlamasını sağlamak"
         }
-      ]
+      ],
+      "scenario": "Yazdığın sohbet botu her yeni konuşmada kullanıcının adını, tercihlerini ve geçen hafta ne konuştuğunuzu unutuyor; kullanıcılar aynı şeyi tekrar tekrar anlatmaktan sıkılıyor.",
+      "usage": "`pip install mem0ai` ile kurup bir `Memory()` nesnesi oluşturursun; her yanıttan önce `memory.search(...)` ile o kullanıcıya ait ilgili anıları çekip isteme eklersin, konuşma bitince `memory.add(...)` ile kaydedersin. Böylece bot sonraki oturumda da hatırlar."
     },
     "en": {
       "what": "Memory layer that gives AI agents and apps persistent memory across sessions",
@@ -77,7 +79,9 @@
           "purpose": "Different usage examples",
           "example": "Let a customer support bot remember past requests"
         }
-      ]
+      ],
+      "scenario": "The chatbot you wrote forgets the user's name, their preferences and what you talked about last week in every new conversation, and users are tired of explaining the same thing again and again.",
+      "usage": "You install it with `pip install mem0ai` and create a `Memory()` object. Before each reply you pull that user's relevant memories with `memory.search(...)` and add them to the prompt, and when the conversation ends you save it with `memory.add(...)`. That way the bot remembers in the next session too."
     },
     "de": {
       "what": "Speicherschicht, die KI-Agenten und Anwendungen ein dauerhaftes Gedächtnis über Sitzungen hinweg gibt",
@@ -111,7 +115,9 @@
           "purpose": "Verschiedene Anwendungsbeispiele",
           "example": "Einen Kundensupport-Bot frühere Anfragen im Gedächtnis behalten lassen"
         }
-      ]
+      ],
+      "scenario": "Der Chatbot, den du geschrieben hast, vergisst in jedem neuen Gespräch den Namen des Nutzers, seine Vorlieben und das, worüber ihr letzte Woche gesprochen habt. Die Nutzer haben es satt, immer dasselbe zu wiederholen.",
+      "usage": "Du installierst mit `pip install mem0ai` und erzeugst ein `Memory()`-Objekt. Vor jeder Antwort holst du mit `memory.search(...)` die passenden Erinnerungen dieses Nutzers und hängst sie an den Prompt. Nach dem Gespräch speicherst du mit `memory.add(...)`. So erinnert sich der Bot auch in der nächsten Sitzung."
     },
     "es": {
       "what": "Capa de memoria que da a los agentes y aplicaciones de IA una memoria persistente entre sesiones",
@@ -145,7 +151,9 @@
           "purpose": "Distintos ejemplos de uso",
           "example": "Hacer que un bot de atención al cliente recuerde las solicitudes anteriores"
         }
-      ]
+      ],
+      "scenario": "El chatbot que escribiste olvida en cada conversación nueva el nombre del usuario, sus preferencias y de qué hablaron la semana pasada; los usuarios se cansan de repetir lo mismo una y otra vez.",
+      "usage": "Lo instalas con `pip install mem0ai` y creas un objeto `Memory()`; antes de cada respuesta traes con `memory.search(...)` los recuerdos relevantes de ese usuario y los añades al prompt, y al terminar la conversación los guardas con `memory.add(...)`. Así el bot se acuerda también en la siguiente sesión."
     },
     "fr": {
       "what": "Couche de mémoire qui donne aux agents IA et aux applications une mémoire persistante entre les sessions",
@@ -179,7 +187,9 @@
           "purpose": "Différents exemples d'usage",
           "example": "Faire en sorte que le bot de support client se souvienne des demandes passées"
         }
-      ]
+      ],
+      "scenario": "Le chatbot que tu as écrit oublie à chaque nouvelle conversation le prénom de l'utilisateur, ses préférences et ce dont vous avez parlé la semaine dernière ; les utilisateurs en ont assez de répéter les mêmes choses.",
+      "usage": "Tu l'installes avec `pip install mem0ai` et tu crées un objet `Memory()` ; avant chaque réponse, tu récupères avec `memory.search(...)` les souvenirs pertinents de cet utilisateur et tu les ajoutes à la requête, puis tu les enregistres avec `memory.add(...)` à la fin de la conversation. Le bot s'en souvient ainsi à la session suivante."
     },
     "ar": {
       "what": "طبقة ذاكرة تضيف ذاكرة دائمة بين الجلسات إلى وكلاء الذكاء الاصطناعي وتطبيقاتهم",
@@ -213,7 +223,9 @@
           "purpose": "أمثلة استخدام مختلفة",
           "example": "جعل روبوت دعم العملاء يتذكر الطلبات السابقة"
         }
-      ]
+      ],
+      "scenario": "روبوت المحادثة الذي كتبته ينسى في كل محادثة جديدة اسم المستخدم وتفضيلاته وما تحدثتما عنه الأسبوع الماضي، والمستخدمون يملّون من تكرار الكلام نفسه.",
+      "usage": "تثبّته بالأمر `pip install mem0ai` وتنشئ كائن `Memory()`؛ وقبل كل إجابة تجلب الذكريات المتعلقة بذلك المستخدم عبر `memory.search(...)` وتضيفها إلى الطلب، وعند انتهاء المحادثة تحفظها عبر `memory.add(...)`. وهكذا يتذكّر الروبوت في الجلسة التالية أيضًا."
     }
   }
 }

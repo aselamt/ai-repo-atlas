@@ -48,7 +48,9 @@
           "purpose": "Skill'lerin gerektiğinde kullandığı kontrol listeleri",
           "example": "\"Bitti\" sayılmanın koşullarına bakmak"
         }
-      ]
+      ],
+      "scenario": "Ajana \"üye girişi ekle\" dediğinde plan yapmadan doğrudan koda dalıyor, test yazmıyor ve sonunda neyi değiştirdiğini sen çözmek zorunda kalıyorsun.",
+      "usage": "Paketi Claude Code'a eklenti olarak kurar, önce `/spec` ile şartname, `/plan` ile küçük görevler çıkarırsın; sonra `/build`, `/test` ve `/review` ile her adımı test edilmiş ve gözden geçirilmiş biçimde ilerletirsin."
     },
     "en": {
       "what": "A pack of 26 skills that teach coding agents senior engineers' workflows and quality checks",
@@ -86,7 +88,9 @@
           "purpose": "Checklists the skills use when needed",
           "example": "Looking at what counts as \"done\""
         }
-      ]
+      ],
+      "scenario": "When you tell the agent \"add user login\", it dives straight into code without planning, writes no tests, and you're left figuring out what it changed.",
+      "usage": "Install the package as a plugin in Claude Code. First get a spec with `/spec` and small tasks with `/plan`. Then move forward step by step, with each step tested and reviewed, using `/build`, `/test` and `/review`."
     },
     "de": {
       "what": "Paket aus 26 Skills, das Coding-Agenten die Arbeitsabläufe und Qualitätsprüfungen erfahrener Ingenieure beibringt",
@@ -124,7 +128,9 @@
           "purpose": "Checklisten, die die Skills bei Bedarf nutzen",
           "example": "Nachsehen, wann etwas als „fertig“ gilt"
         }
-      ]
+      ],
+      "scenario": "Wenn du dem Agenten sagst „Füge einen Mitglieder-Login hinzu“, stürzt er sich ohne Plan direkt in den Code, schreibt keine Tests, und am Ende musst du selbst herausfinden, was er geändert hat.",
+      "usage": "Du installierst das Paket als Plugin in Claude Code, lässt mit `/spec` zuerst eine Spezifikation und mit `/plan` kleine Aufgaben erstellen; dann gehst du mit `/build`, `/test` und `/review` jeden Schritt getestet und geprüft weiter."
     },
     "es": {
       "what": "Paquete de 26 skills que enseña a los agentes de programación los flujos de trabajo y los controles de calidad de los ingenieros sénior",
@@ -162,7 +168,9 @@
           "purpose": "Listas de comprobación que los skills usan cuando hace falta",
           "example": "Consultar las condiciones para dar algo por «terminado»"
         }
-      ]
+      ],
+      "scenario": "Cuando le dices al agente \"añade el inicio de sesión de usuarios\", se lanza directo al código sin hacer un plan ni escribir pruebas, y al final te toca a ti descifrar qué cambió.",
+      "usage": "Instalas el paquete como plugin en Claude Code y sacas primero una especificación con `/spec` y tareas pequeñas con `/plan`; después avanzas con `/build`, `/test` y `/review`, de modo que cada paso queda probado y revisado."
     },
     "fr": {
       "what": "Pack de 26 skills qui enseigne aux agents de code les méthodes de travail et les contrôles qualité des ingénieurs seniors",
@@ -200,7 +208,9 @@
           "purpose": "Listes de contrôle que les skills utilisent au besoin",
           "example": "Consulter les conditions pour considérer un travail comme « terminé »"
         }
-      ]
+      ],
+      "scenario": "Quand tu dis à l'agent « ajoute la connexion des membres », il se jette directement sur le code sans faire de plan ni écrire de tests, et à la fin c'est à toi de comprendre ce qu'il a changé.",
+      "usage": "Tu installes le paquet comme plugin de Claude Code, puis tu produis d'abord un cahier des charges avec `/spec` et de petites tâches avec `/plan` ; ensuite, avec `/build`, `/test` et `/review`, tu fais avancer chaque étape en la testant et en la relisant."
     },
     "ar": {
       "what": "حزمة من 26 skill تعلّم وكلاء البرمجة سير عمل المهندسين الكبار وفحوص الجودة",
@@ -238,7 +248,9 @@
           "purpose": "قوائم تحقق تستخدمها الـ skills عند الحاجة",
           "example": "الاطلاع على شروط اعتبار العمل «منتهيًا»"
         }
-      ]
+      ],
+      "scenario": "عندما تقول للوكيل \"أضف تسجيل دخول الأعضاء\" يقفز مباشرة إلى الشيفرة دون تخطيط ولا يكتب اختبارات، وفي النهاية تضطر أنت إلى استنتاج ما غيّره.",
+      "usage": "تثبّت الحزمة إضافةً في Claude Code، وتُعدّ أولًا المواصفات بـ `/spec` ثم مهامّ صغيرة بـ `/plan`؛ بعد ذلك تتقدم بكل خطوة مختبَرة ومراجَعة بـ `/build` و`/test` و`/review`."
     }
   }
 }

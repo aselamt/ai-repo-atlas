@@ -53,7 +53,9 @@
           "purpose": "Yeni skill yazmayı ve skill'in gerçekten işe yaradığını test etmeyi öğretir",
           "example": "Kendi ekibin için bir kod inceleme skill'i hazırlamak"
         }
-      ]
+      ],
+      "scenario": "Claude Code'a büyük bir özellik yaptırdığında hemen kod yazmaya girişiyor, yarıda bir yerde yolunu kaybediyor ve test etmeden \"bitti\" diyor.",
+      "usage": "`/plugin install superpowers@claude-plugins-official` ile kurarsın; sonra isteğini yazdığında önce `brainstorming` skill'i soru sorarak tasarımı netleştirir, `writing-plans` işi küçük adımlara böler, `test-driven-development` her adımı önce testle yazdırır."
     },
     "en": {
       "what": "A skill pack that gives coding agents an orderly way of working: brainstorming, writing a plan, and tests first",
@@ -95,7 +97,9 @@
           "purpose": "Teaches how to write a new skill and test that it actually works",
           "example": "Preparing a code review skill for your own team"
         }
-      ]
+      ],
+      "scenario": "When you have Claude Code build a big feature, it jumps straight into writing code, loses its way partway through and says \"done\" without testing.",
+      "usage": "You install it with `/plugin install superpowers@claude-plugins-official`. Then when you write your request, the `brainstorming` skill first asks questions to clarify the design, `writing-plans` breaks the work into small steps, and `test-driven-development` makes it write each step with a test first."
     },
     "de": {
       "what": "Skill-Paket, das Coding-Agenten eine geordnete Arbeitsweise mit Brainstorming, Planschreiben und Tests zuerst beibringt",
@@ -137,7 +141,9 @@
           "purpose": "Zeigt, wie man neue Skills schreibt und testet, ob ein Skill wirklich etwas bringt",
           "example": "Einen Code-Review-Skill für dein eigenes Team erstellen"
         }
-      ]
+      ],
+      "scenario": "Wenn du Claude Code ein großes Feature bauen lässt, fängt es sofort an zu programmieren, verliert mittendrin den Faden und meldet „fertig“, ohne zu testen.",
+      "usage": "Du installierst mit `/plugin install superpowers@claude-plugins-official`. Wenn du dann deinen Wunsch schreibst, klärt zuerst der Skill `brainstorming` durch Fragen das Design, `writing-plans` zerlegt die Arbeit in kleine Schritte, und `test-driven-development` lässt jeden Schritt zuerst mit einem Test schreiben."
     },
     "es": {
       "what": "Paquete de skills que da a los agentes de programación un método de trabajo ordenado: lluvia de ideas, redacción de planes y pruebas primero",
@@ -179,7 +185,9 @@
           "purpose": "Enseña a escribir skills nuevos y a comprobar que de verdad funcionan",
           "example": "Preparar un skill de revisión de código para tu equipo"
         }
-      ]
+      ],
+      "scenario": "Cuando le pides a Claude Code una función grande, se pone a escribir código enseguida, se pierde a mitad de camino y dice \"listo\" sin haber probado nada.",
+      "usage": "Lo instalas con `/plugin install superpowers@claude-plugins-official`; después, cuando escribes lo que quieres, primero el skill `brainstorming` aclara el diseño haciéndote preguntas, `writing-plans` divide el trabajo en pasos pequeños y `test-driven-development` hace que cada paso se escriba primero con su prueba."
     },
     "fr": {
       "what": "Ensemble de skills qui donne aux agents de code une méthode de travail ordonnée : brainstorming, rédaction de plans, tests d'abord",
@@ -221,7 +229,9 @@
           "purpose": "Apprend à écrire de nouveaux skills et à tester qu'ils servent vraiment",
           "example": "Préparer un skill de revue de code pour ton équipe"
         }
-      ]
+      ],
+      "scenario": "Quand tu fais construire une grosse fonctionnalité par Claude Code, il se lance tout de suite dans le code, se perd en route et dit « terminé » sans avoir testé.",
+      "usage": "Tu l'installes avec `/plugin install superpowers@claude-plugins-official` ; ensuite, quand tu écris ta demande, le skill `brainstorming` précise d'abord la conception en posant des questions, `writing-plans` découpe le travail en petites étapes et `test-driven-development` fait écrire chaque étape d'abord avec un test."
     },
     "ar": {
       "what": "حزمة skills تمنح وكلاء البرمجة أسلوب عمل منظّمًا: عصف ذهني وكتابة خطط واختبار أولًا",
@@ -263,7 +273,9 @@
           "purpose": "يعلّمك كتابة skill جديد واختبار أنه ينفع فعلًا",
           "example": "إعداد skill لمراجعة الشيفرة لفريقك"
         }
-      ]
+      ],
+      "scenario": "عندما تكلّف Claude Code بميزة كبيرة، يبدأ بكتابة الشيفرة فورًا، ويضيع منه الطريق في منتصف العمل، ثم يقول \"انتهى\" دون أن يختبر.",
+      "usage": "تثبّته بالأمر `/plugin install superpowers@claude-plugins-official`؛ ثم عندما تكتب طلبك، توضّح مهارة `brainstorming` التصميم أولًا بطرح الأسئلة، وتقسّم `writing-plans` العمل إلى خطوات صغيرة، وتجعل `test-driven-development` الوكيل يكتب كل خطوة بدءًا بالاختبار."
     }
   }
 }

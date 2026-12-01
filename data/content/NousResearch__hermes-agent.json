@@ -48,7 +48,9 @@
           "purpose": "OpenClaw ya da başka bir ajandan geçiş rehberi",
           "example": "Eski asistanının ayarlarını Hermes'e taşımak"
         }
-      ]
+      ],
+      "scenario": "Her gün aynı e-posta ve araştırma işlerini bir asistana yaptırıyorsun, ama her yeni sohbette ona kim olduğunu ve neyi nasıl sevdiğini baştan anlatmak zorunda kalıyorsun.",
+      "usage": "Kurulum betiğiyle yükleyip `hermes setup` ile ayarları yapar, `hermes` ile sohbete başlarsın; `hermes gateway` ile Telegram gibi bir uygulamayı bağlarsan telefondan da yazarsın, ajan oturumlar arası bellek tutar ve sık yaptığın işleri skill'e çevirir."
     },
     "en": {
       "what": "A self-improving AI agent that builds skills from its experience, keeps persistent memory and gets to know you over time",
@@ -86,7 +88,9 @@
           "purpose": "A migration guide from OpenClaw or another agent",
           "example": "Moving your old assistant's settings over to Hermes"
         }
-      ]
+      ],
+      "scenario": "You have an assistant do the same email and research tasks every day, but in every new chat you have to explain again who you are and what you like and how.",
+      "usage": "Install it with the setup script, configure it with `hermes setup` and start chatting with `hermes`. If you connect an app like Telegram with `hermes gateway`, you can write to it from your phone too. The agent keeps memory across sessions and turns tasks you do often into skills."
     },
     "de": {
       "what": "Sich selbst verbessernder KI-Agent, der aus Erfahrung Skills erzeugt, ein dauerhaftes Gedächtnis führt und dich mit der Zeit kennenlernt",
@@ -124,7 +128,9 @@
           "purpose": "Umzugsanleitung von OpenClaw oder einem anderen Agenten",
           "example": "Die Einstellungen deines alten Assistenten zu Hermes mitnehmen"
         }
-      ]
+      ],
+      "scenario": "Du lässt einen Assistenten jeden Tag dieselben E-Mail- und Recherche-Aufgaben erledigen, musst ihm aber in jedem neuen Chat wieder von vorn erklären, wer du bist und was du magst.",
+      "usage": "Du installierst per Installationsskript, richtest alles mit `hermes setup` ein und startest den Chat mit `hermes`; verbindest du mit `hermes gateway` eine App wie Telegram, kannst du auch vom Handy aus schreiben. Der Agent behält ein Gedächtnis über Sitzungen hinweg und macht aus Aufgaben, die du oft erledigst, Skills."
     },
     "es": {
       "what": "Agente de IA que se mejora a sí mismo: crea skills a partir de su experiencia, guarda memoria persistente y te va conociendo con el tiempo",
@@ -162,7 +168,9 @@
           "purpose": "Guía de migración desde OpenClaw u otro agente",
           "example": "Trasladar a Hermes la configuración de tu asistente anterior"
         }
-      ]
+      ],
+      "scenario": "Cada día le encargas a un asistente las mismas tareas de correo e investigación, pero en cada conversación nueva tienes que volver a explicarle quién eres y qué te gusta y cómo.",
+      "usage": "Lo instalas con el script de instalación, lo configuras con `hermes setup` y empiezas a chatear con `hermes`; si con `hermes gateway` conectas una aplicación como Telegram, también le escribes desde el móvil. El agente conserva memoria entre sesiones y convierte en skills las tareas que haces a menudo."
     },
     "fr": {
       "what": "Agent IA qui s'améliore tout seul : il crée des skills à partir de son expérience, garde une mémoire durable et te connaît de mieux en mieux",
@@ -200,7 +208,9 @@
           "purpose": "Guide de migration depuis OpenClaw ou un autre agent",
           "example": "Transférer les réglages de ton ancien assistant vers Hermes"
         }
-      ]
+      ],
+      "scenario": "Tu confies chaque jour les mêmes tâches d'e-mails et de recherche à un assistant, mais à chaque nouvelle discussion tu dois lui réexpliquer qui tu es et comment tu aimes que les choses soient faites.",
+      "usage": "Tu l'installes avec le script d'installation, tu règles les paramètres avec `hermes setup` et tu démarres la discussion avec `hermes` ; si tu connectes une application comme Telegram avec `hermes gateway`, tu peux aussi écrire depuis ton téléphone. L'agent garde une mémoire entre les sessions et transforme tes tâches fréquentes en skills."
     },
     "ar": {
       "what": "وكيل ذكاء اصطناعي يطوّر نفسه: يصنع skills من خبراته ويحتفظ بذاكرة دائمة ويتعرّف عليك بمرور الوقت",
@@ -238,7 +248,9 @@
           "purpose": "دليل الانتقال من OpenClaw أو وكيل آخر",
           "example": "نقل إعدادات مساعدك القديم إلى Hermes"
         }
-      ]
+      ],
+      "scenario": "تكلّف مساعدًا كل يوم بالمهام نفسها من بريد إلكتروني وبحث، لكنك مضطر في كل محادثة جديدة إلى إعادة شرح من أنت وما الذي تفضّله من البداية.",
+      "usage": "تثبّته بسكربت التثبيت وتضبط الإعدادات بـ `hermes setup` وتبدأ المحادثة بـ `hermes`؛ وإذا ربطت تطبيقًا مثل Telegram بـ `hermes gateway` تستطيع الكتابة من الهاتف أيضًا، ويحتفظ الوكيل بذاكرة بين الجلسات ويحوّل مهامك المتكررة إلى skill."
     }
   }
 }

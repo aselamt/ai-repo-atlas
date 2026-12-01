@@ -43,7 +43,9 @@
           "purpose": "Katkı kuralları ve sürüm notları",
           "example": "Yeni sürümde neyin değiştiğini görmek"
         }
-      ]
+      ],
+      "scenario": "Müşteri yorumlarını olumlu ve olumsuz diye ayıran küçük bir model eğitmek istiyorsun ama hangi araçla başlayacağını bilmiyorsun.",
+      "usage": "`pip install tensorflow` ile kurarsın (ekran kartın yoksa `pip install tensorflow-cpu`), Python'da `import tensorflow as tf` yazıp `tf.add(1, 2)` gibi basit bir işlemle kurulumu denersin; sonra TensorFlow eğitimlerindeki örneklerden kendi modelini kurarsın."
     },
     "en": {
       "what": "Google's open-source machine learning library for training and running models",
@@ -77,7 +79,9 @@
           "purpose": "Contribution rules and release notes",
           "example": "Seeing what changed in the new release"
         }
-      ]
+      ],
+      "scenario": "You want to train a small model that sorts customer reviews into positive and negative, but you don't know which tool to start with.",
+      "usage": "You install it with `pip install tensorflow` (or `pip install tensorflow-cpu` if you don't have a graphics card), then type `import tensorflow as tf` in Python and test the setup with a simple operation like `tf.add(1, 2)`. After that you build your own model from the examples in the TensorFlow tutorials."
     },
     "de": {
       "what": "Von Google entwickelte quelloffene Bibliothek für maschinelles Lernen, mit der man Modelle trainiert und ausführt",
@@ -111,7 +115,9 @@
           "purpose": "Beitragsregeln und Versionshinweise",
           "example": "Sehen, was sich in der neuen Version geändert hat"
         }
-      ]
+      ],
+      "scenario": "Du willst ein kleines Modell trainieren, das Kundenrezensionen in positiv und negativ einteilt, weißt aber nicht, mit welchem Werkzeug du anfangen sollst.",
+      "usage": "Du installierst mit `pip install tensorflow` (ohne Grafikkarte mit `pip install tensorflow-cpu`), schreibst in Python `import tensorflow as tf` und testest die Installation mit einer einfachen Operation wie `tf.add(1, 2)`. Danach baust du aus den Beispielen der TensorFlow-Tutorials dein eigenes Modell."
     },
     "es": {
       "what": "Biblioteca de aprendizaje automático de código abierto, desarrollada por Google, para entrenar y ejecutar modelos",
@@ -145,7 +151,9 @@
           "purpose": "Normas de contribución y notas de versión",
           "example": "Ver qué ha cambiado en la versión nueva"
         }
-      ]
+      ],
+      "scenario": "Quieres entrenar un modelo pequeño que separe las reseñas de clientes en positivas y negativas, pero no sabes con qué herramienta empezar.",
+      "usage": "Lo instalas con `pip install tensorflow` (si no tienes tarjeta gráfica, `pip install tensorflow-cpu`), escribes `import tensorflow as tf` en Python y pruebas la instalación con una operación simple como `tf.add(1, 2)`; después armas tu propio modelo a partir de los ejemplos de los tutoriales de TensorFlow."
     },
     "fr": {
       "what": "Bibliothèque open source de machine learning développée par Google, pour entraîner et exécuter des modèles",
@@ -179,7 +187,9 @@
           "purpose": "Règles de contribution et notes de version",
           "example": "Voir ce qui a changé dans la nouvelle version"
         }
-      ]
+      ],
+      "scenario": "Tu veux entraîner un petit modèle qui classe les avis clients en positifs et négatifs, mais tu ne sais pas avec quel outil commencer.",
+      "usage": "Tu l'installes avec `pip install tensorflow` (sans carte graphique, `pip install tensorflow-cpu`), tu tapes `import tensorflow as tf` en Python et tu testes l'installation avec une opération simple comme `tf.add(1, 2)` ; ensuite tu construis ton propre modèle à partir des exemples des tutoriels TensorFlow."
     },
     "ar": {
       "what": "مكتبة تعلّم آلي مفتوحة المصدر من Google لتدريب النماذج وتشغيلها",
@@ -213,7 +223,9 @@
           "purpose": "قواعد المساهمة وملاحظات الإصدارات",
           "example": "معرفة ما تغيّر في الإصدار الجديد"
         }
-      ]
+      ],
+      "scenario": "تريد تدريب نموذج صغير يصنّف تعليقات العملاء إلى إيجابية وسلبية، لكنك لا تعرف بأي أداة تبدأ.",
+      "usage": "تثبّته بالأمر `pip install tensorflow` (وإن لم تكن لديك بطاقة رسوميات فاستخدم `pip install tensorflow-cpu`)، وتكتب في Python السطر `import tensorflow as tf` وتجرّب التثبيت بعملية بسيطة مثل `tf.add(1, 2)`؛ ثم تبني نموذجك من أمثلة دروس TensorFlow."
     }
   }
 }

@@ -33,7 +33,9 @@
           "purpose": "Belgeler ve öğrenme kaynakları bağlantıları",
           "example": "Kavramları belgelerden öğrenmek"
         }
-      ]
+      ],
+      "scenario": "Bir müşteri destek botu yazmaya başladın ama bugün OpenAI ile kurduğun kodu yarın Claude'a ya da başka bir modele geçirmek zorunda kalırsan her şeyi baştan yazmak istemiyorsun.",
+      "usage": "`uv add langchain` ile kurar, modeli `init_chat_model(\"openai:gpt-5.5\")` gibi tek satırla seçersin; model değiştirmek istediğinde yalnızca bu satırdaki adı değiştirirsin, geri kalan kod aynı kalır."
     },
     "en": {
       "what": "A Python framework for building agents and large language model apps from ready-made components and model connections",
@@ -59,7 +61,9 @@
           "purpose": "Links to the docs and learning resources",
           "example": "Learning the concepts from the docs"
         }
-      ]
+      ],
+      "scenario": "You've started building a customer support bot, but if you have to move the code you wrote on OpenAI today over to Claude or another model tomorrow, you don't want to rewrite everything.",
+      "usage": "You install it with `uv add langchain` and pick the model in one line, like `init_chat_model(\"openai:gpt-5.5\")`. When you want to switch models, you only change the name on that line and the rest of the code stays the same."
     },
     "de": {
       "what": "Python-Framework, mit dem sich Agenten und Anwendungen auf Basis großer Sprachmodelle aus fertigen Bausteinen und Modellanbindungen bauen lassen",
@@ -85,7 +89,9 @@
           "purpose": "Links zu Dokumentation und Lernmaterial",
           "example": "Konzepte in der Dokumentation nachlernen"
         }
-      ]
+      ],
+      "scenario": "Du hast angefangen, einen Kundensupport-Bot zu schreiben. Wenn du den heute mit OpenAI gebauten Code morgen auf Claude oder ein anderes Modell umstellen musst, willst du nicht alles neu schreiben.",
+      "usage": "Du installierst mit `uv add langchain` und wählst das Modell in einer einzigen Zeile, etwa `init_chat_model(\"openai:gpt-5.5\")`. Willst du das Modell wechseln, änderst du nur den Namen in dieser Zeile, der übrige Code bleibt gleich."
     },
     "es": {
       "what": "Framework de Python para construir agentes y aplicaciones con modelos de lenguaje a partir de componentes ya hechos y conexiones con modelos",
@@ -111,7 +117,9 @@
           "purpose": "Enlaces a la documentación y a recursos para aprender",
           "example": "Aprender los conceptos en la documentación"
         }
-      ]
+      ],
+      "scenario": "Empezaste a escribir un bot de atención al cliente, pero si mañana tienes que pasar el código que hoy montaste con OpenAI a Claude o a otro modelo, no quieres reescribirlo todo desde cero.",
+      "usage": "Lo instalas con `uv add langchain` y eliges el modelo con una sola línea como `init_chat_model(\"openai:gpt-5.5\")`; cuando quieras cambiar de modelo, solo cambias el nombre en esa línea y el resto del código queda igual."
     },
     "fr": {
       "what": "Framework Python pour construire des agents et des applications de grands modèles de langage avec des composants et des connexions de modèles prêts à l'emploi",
@@ -137,7 +145,9 @@
           "purpose": "Liens vers la documentation et des ressources d'apprentissage",
           "example": "Apprendre les concepts dans la documentation"
         }
-      ]
+      ],
+      "scenario": "Tu as commencé à écrire un bot de support client, mais si le code que tu as construit aujourd'hui avec OpenAI doit passer demain à Claude ou à un autre modèle, tu ne veux pas tout réécrire.",
+      "usage": "Tu l'installes avec `uv add langchain` et tu choisis le modèle en une ligne, comme `init_chat_model(\"openai:gpt-5.5\")` ; pour changer de modèle, tu modifies seulement le nom sur cette ligne, le reste du code ne bouge pas."
     },
     "ar": {
       "what": "إطار Python لبناء الوكلاء وتطبيقات النماذج اللغوية الكبيرة بمكونات جاهزة وروابط للنماذج",
@@ -163,7 +173,9 @@
           "purpose": "روابط الوثائق ومصادر التعلّم",
           "example": "تعلّم المفاهيم من الوثائق"
         }
-      ]
+      ],
+      "scenario": "بدأت تكتب روبوت دعم للعملاء، لكنك لا تريد إعادة كتابة كل شيء من الصفر إذا اضطررت غدًا إلى نقل الشيفرة التي بنيتها اليوم على OpenAI إلى Claude أو إلى نموذج آخر.",
+      "usage": "تثبّته بالأمر `uv add langchain` وتختار النموذج بسطر واحد مثل `init_chat_model(\"openai:gpt-5.5\")`؛ وعندما تريد تغيير النموذج تبدّل الاسم في هذا السطر فقط، ويبقى باقي الشيفرة كما هو."
     }
   }
 }

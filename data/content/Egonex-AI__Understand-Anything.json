@@ -48,7 +48,9 @@
           "purpose": "Grafik bir JSON dosyasıdır; bir kez commit edilince ekip analizi yeniden çalıştırmaz.",
           "example": "Grafiği depoya ekleyip ekibin hazır kullanmasını sağlamak"
         }
-      ]
+      ],
+      "scenario": "Yeni işe başladın ve senden ödeme akışındaki bir hatayı düzeltmeni istediler, ama yüzlerce dosyalık projede hangi dosyadan başlayacağını bilmiyorsun.",
+      "usage": "`/plugin marketplace add Egonex-AI/Understand-Anything` ve `/plugin install understand-anything` ile kurup `/understand` çalıştırırsın; çıkan grafiği tarayıcıda gezip dosyaların düz dille özetini okur, \"ödeme akışı hangi dosyalardan geçiyor?\" diye sorarsın. İlk analiz büyük projelerde çok token harcayabilir."
     },
     "en": {
       "what": "Agent plugin that turns a codebase or knowledge base into an interactive knowledge graph you can explore and query",
@@ -86,7 +88,9 @@
           "purpose": "The graph is a JSON file; once it is committed, the team does not need to rerun the analysis.",
           "example": "Add the graph to the repo so the team can use it right away"
         }
-      ]
+      ],
+      "scenario": "You just started a new job and were asked to fix a bug in the payment flow, but in a project with hundreds of files you don't know which one to start with.",
+      "usage": "Install it with `/plugin marketplace add Egonex-AI/Understand-Anything` and `/plugin install understand-anything`, then run `/understand`. Browse the resulting graph in your browser, read plain-language summaries of the files, and ask \"which files does the payment flow go through?\". The first analysis can use a lot of tokens on large projects."
     },
     "de": {
       "what": "Agent-Plugin, das eine Codebasis oder Wissensbasis in einen interaktiven, durchsuch- und abfragbaren Wissensgraphen verwandelt",
@@ -124,7 +128,9 @@
           "purpose": "Der Graph ist eine JSON-Datei; wird sie einmal committet, muss das Team die Analyse nicht erneut ausführen.",
           "example": "Den Graphen ins Repo legen, damit das Team ihn sofort nutzen kann"
         }
-      ]
+      ],
+      "scenario": "Du hast gerade erst angefangen und sollst einen Fehler im Zahlungsablauf beheben, weißt aber in einem Projekt mit Hunderten Dateien nicht, wo du anfangen sollst.",
+      "usage": "Du installierst mit `/plugin marketplace add Egonex-AI/Understand-Anything` und `/plugin install understand-anything` und führst `/understand` aus; im Browser stöberst du im entstandenen Graphen, liest die Kurzfassungen der Dateien in einfacher Sprache und fragst zum Beispiel „Welche Dateien gehören zum Zahlungsablauf?“. Die erste Analyse kann bei großen Projekten viele Tokens verbrauchen."
     },
     "es": {
       "what": "Plugin de agente que convierte un código base o una base de conocimiento en un grafo de conocimiento interactivo que se puede recorrer y consultar",
@@ -162,7 +168,9 @@
           "purpose": "El grafo es un archivo JSON; una vez que se hace commit, el equipo no necesita repetir el análisis.",
           "example": "Subir el grafo al repositorio para que el equipo lo use ya hecho"
         }
-      ]
+      ],
+      "scenario": "Acabas de entrar en un trabajo y te piden arreglar un error en el flujo de pagos, pero en un proyecto de cientos de archivos no sabes por cuál empezar.",
+      "usage": "Lo instalas con `/plugin marketplace add Egonex-AI/Understand-Anything` y `/plugin install understand-anything`, y ejecutas `/understand`; recorres el grafo resultante en el navegador, lees el resumen en lenguaje sencillo de cada archivo y preguntas \"¿por qué archivos pasa el flujo de pagos?\". El primer análisis puede gastar muchos tokens en proyectos grandes."
     },
     "fr": {
       "what": "Plugin d'agent qui transforme une base de code ou une base de connaissances en graphe de connaissances interactif, navigable et interrogeable",
@@ -200,7 +208,9 @@
           "purpose": "Le graphe est un fichier JSON ; une fois commité, l'équipe n'a pas à relancer l'analyse.",
           "example": "Ajouter le graphe au dépôt pour que l'équipe l'utilise tel quel"
         }
-      ]
+      ],
+      "scenario": "Tu viens de commencer un nouveau poste et on te demande de corriger un bug dans le flux de paiement, mais dans un projet de plusieurs centaines de fichiers, tu ne sais pas par quel fichier commencer.",
+      "usage": "Tu l'installes avec `/plugin marketplace add Egonex-AI/Understand-Anything` et `/plugin install understand-anything`, puis tu lances `/understand` ; tu parcours le graphe obtenu dans le navigateur, tu lis les résumés des fichiers en langage simple et tu demandes par exemple « quels fichiers traversent le flux de paiement ? ». La première analyse peut consommer beaucoup de tokens sur les gros projets."
     },
     "ar": {
       "what": "إضافة للوكلاء تحوّل قاعدة الكود أو قاعدة المعرفة إلى رسم معرفي تفاعلي يمكن التنقل فيه والاستعلام عنه",
@@ -238,7 +248,9 @@
           "purpose": "الرسم ملف JSON؛ وعند إيداعه (commit) مرة واحدة لا يعيد الفريق التحليل.",
           "example": "إضافة الرسم إلى المستودع ليستخدمه الفريق جاهزًا"
         }
-      ]
+      ],
+      "scenario": "بدأت عملًا جديدًا وطلبوا منك إصلاح خطأ في مسار الدفع، لكنك لا تعرف من أي ملف تبدأ في مشروع من مئات الملفات.",
+      "usage": "تثبّته بـ `/plugin marketplace add Egonex-AI/Understand-Anything` و`/plugin install understand-anything` ثم تشغّل `/understand`؛ تتصفح المخطط الناتج في المتصفح وتقرأ ملخصات الملفات بلغة بسيطة، وتسأل: \"ما الملفات التي يمر بها مسار الدفع؟\". قد يستهلك التحليل الأول كثيرًا من الرموز (tokens) في المشاريع الكبيرة."
     }
   }
 }

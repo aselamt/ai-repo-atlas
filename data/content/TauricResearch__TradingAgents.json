@@ -43,7 +43,9 @@
           "purpose": "Çatıyı Python kodundan kullanma",
           "example": "Analizi bir betiğe eklemek"
         }
-      ]
+      ],
+      "scenario": "Çok ajanlı sistemlerde ajanların gerçekten nasıl tartışıp ortak karara vardığını merak ediyorsun ve bunu somut bir örnekte izlemek istiyorsun.",
+      "usage": "Depoyu klonlayıp `pip install .` ile kurar, `tradingagents` komutunu çalıştırırsın; hisse, tarih ve model seçince analist, araştırmacı ve risk ajanlarının raporlarını sırayla görürsün. Çıktı yatırım tavsiyesi değildir."
     },
     "en": {
       "what": "A research framework where agents in roles like analyst, researcher, trader and risk manager analyze the market together",
@@ -77,7 +79,9 @@
           "purpose": "Using the framework from Python code",
           "example": "Adding the analysis to a script"
         }
-      ]
+      ],
+      "scenario": "You're curious how agents in multi-agent systems really debate and reach a shared decision, and you want to watch it in a concrete example.",
+      "usage": "Clone the repo, install it with `pip install .` and run the `tradingagents` command. After you pick a stock, a date and a model, you see the reports of the analyst, researcher and risk agents one after another. The output is not investment advice."
     },
     "de": {
       "what": "Forschungsframework, in dem Agenten in den Rollen Analyst, Forscher, Trader und Risikomanager gemeinsam Marktanalysen erstellen",
@@ -111,7 +115,9 @@
           "purpose": "Das Framework aus Python-Code nutzen",
           "example": "Die Analyse in ein Skript einbauen"
         }
-      ]
+      ],
+      "scenario": "Du bist neugierig, wie Agenten in Multi-Agenten-Systemen wirklich diskutieren und zu einer gemeinsamen Entscheidung kommen, und willst das an einem konkreten Beispiel beobachten.",
+      "usage": "Du klonst das Repo, installierst mit `pip install .` und führst den Befehl `tradingagents` aus; nach Auswahl von Aktie, Datum und Modell siehst du nacheinander die Berichte der Analysten-, Forscher- und Risikoagenten. Die Ausgabe ist keine Anlageberatung."
     },
     "es": {
       "what": "Framework de investigación en el que agentes con los roles de analista, investigador, operador y gestor de riesgos analizan juntos el mercado",
@@ -145,7 +151,9 @@
           "purpose": "Usar el framework desde código Python",
           "example": "Añadir el análisis a un script"
         }
-      ]
+      ],
+      "scenario": "Tienes curiosidad por cómo discuten de verdad los agentes de un sistema multiagente hasta llegar a una decisión común, y quieres verlo en un ejemplo concreto.",
+      "usage": "Clonas el repositorio, lo instalas con `pip install .` y ejecutas el comando `tradingagents`; al elegir la acción, la fecha y el modelo, ves uno tras otro los informes de los agentes analistas, investigadores y de riesgo. El resultado no es una recomendación de inversión."
     },
     "fr": {
       "what": "Framework de recherche où des agents aux rôles d'analyste, de chercheur, de trader et de gestionnaire de risques analysent ensemble le marché",
@@ -179,7 +187,9 @@
           "purpose": "Utiliser le framework depuis du code Python",
           "example": "Ajouter l'analyse à un script"
         }
-      ]
+      ],
+      "scenario": "Tu es curieux de savoir comment des agents débattent vraiment et arrivent à une décision commune dans les systèmes multi-agents, et tu veux le voir sur un exemple concret.",
+      "usage": "Tu clones le dépôt, tu l'installes avec `pip install .` et tu lances la commande `tradingagents` ; après avoir choisi l'action, la date et le modèle, tu vois à la suite les rapports des agents analystes, chercheurs et risque. Le résultat n'est pas un conseil en investissement."
     },
     "ar": {
       "what": "إطار بحثي يحلّل فيه وكلاء بأدوار محلل وباحث ومتداول ومدير مخاطر السوق معًا",
@@ -213,7 +223,9 @@
           "purpose": "استخدام الإطار من شيفرة Python",
           "example": "إضافة التحليل إلى سكربت"
         }
-      ]
+      ],
+      "scenario": "تتساءل كيف يتناقش الوكلاء فعلًا في الأنظمة متعددة الوكلاء ويصلون إلى قرار مشترك، وتريد أن ترى ذلك في مثال ملموس.",
+      "usage": "تستنسخ المستودع وتثبّته بـ `pip install .` وتشغّل الأمر `tradingagents`؛ وعند اختيار السهم والتاريخ والنموذج ترى تباعًا تقارير المحللين والباحثين ووكلاء المخاطر. المخرجات ليست نصيحة استثمارية."
     }
   }
 }

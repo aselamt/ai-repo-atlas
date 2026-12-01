@@ -38,7 +38,9 @@
           "purpose": "Metni kendi üslubuna uydurma",
           "example": "Önceki bir yazını örnek verip yeni metni o tonda yeniden yazdırmak"
         }
-      ]
+      ],
+      "scenario": "Yapay zekâyla bir LinkedIn duyurusu yazdırdın ama metin \"X değil, Y\" kalıplarıyla ve abartılı kapanışlarla dolu, okuyan hemen fark edecek.",
+      "usage": "`npx skills add blader/humanizer` ile skill'i ajanına kurar, sonra `/humanizer` yazıp metni yapıştırırsın; anlamı aynı kalan ama daha doğal okunan bir sürüm alırsın."
     },
     "en": {
       "what": "Agent skill that removes AI-writing traces from text and rewrites it to sound human-written without changing the meaning",
@@ -68,7 +70,9 @@
           "purpose": "Adapting the text to your own style",
           "example": "Give an earlier piece of your writing as an example and have the new text rewritten in that tone"
         }
-      ]
+      ],
+      "scenario": "You had AI write a LinkedIn announcement, but the text is full of \"not X, but Y\" patterns and over-the-top endings, and readers will spot it right away.",
+      "usage": "Install the skill in your agent with `npx skills add blader/humanizer`, then type `/humanizer` and paste your text. You get a version that keeps the same meaning but reads more naturally."
     },
     "de": {
       "what": "Agent-Skill, der Spuren von KI-Schreibstil aus Texten entfernt und sie ohne Bedeutungsänderung so umschreibt, als hätte ein Mensch sie geschrieben",
@@ -98,7 +102,9 @@
           "purpose": "Den Text an den eigenen Stil anpassen",
           "example": "Einen früheren eigenen Text als Beispiel angeben und den neuen Text in diesem Ton umschreiben lassen"
         }
-      ]
+      ],
+      "scenario": "Du hast eine LinkedIn-Ankündigung von einer KI schreiben lassen, aber der Text ist voll von Mustern wie „nicht X, sondern Y“ und übertriebenen Schlussformeln, und jeder Leser merkt es sofort.",
+      "usage": "Du installierst den Skill mit `npx skills add blader/humanizer` für deinen Agenten, tippst `/humanizer` und fügst den Text ein; du bekommst eine Fassung, die dasselbe bedeutet, aber natürlicher klingt."
     },
     "es": {
       "what": "Skill de agente que elimina los rastros de escritura de IA de un texto y lo reescribe como si lo hubiera escrito una persona, sin cambiar el significado",
@@ -128,7 +134,9 @@
           "purpose": "Adaptar el texto a tu propio estilo",
           "example": "Darle un texto tuyo anterior como ejemplo y pedir que reescriba el texto nuevo con ese tono"
         }
-      ]
+      ],
+      "scenario": "Hiciste que una IA te escribiera un anuncio para LinkedIn, pero el texto está lleno de fórmulas del tipo \"no es X, es Y\" y de cierres exagerados, y quien lo lea lo notará enseguida.",
+      "usage": "Instalas el skill en tu agente con `npx skills add blader/humanizer`, escribes `/humanizer` y pegas el texto; obtienes una versión con el mismo sentido pero que suena más natural."
     },
     "fr": {
       "what": "Skill d'agent qui efface les traces d'écriture d'IA d'un texte et le réécrit comme s'il avait été écrit par un humain, sans en changer le sens",
@@ -158,7 +166,9 @@
           "purpose": "Adapter le texte à ton propre style",
           "example": "Donner un de tes anciens textes en exemple et faire réécrire le nouveau dans ce ton"
         }
-      ]
+      ],
+      "scenario": "Tu as fait écrire une annonce LinkedIn par une IA, mais le texte est plein de tournures « pas X, mais Y » et de conclusions exagérées, et le lecteur le remarquera tout de suite.",
+      "usage": "Tu installes le skill sur ton agent avec `npx skills add blader/humanizer`, puis tu tapes `/humanizer` et tu colles le texte ; tu obtiens une version qui garde le même sens mais se lit plus naturellement."
     },
     "ar": {
       "what": "skill للوكلاء يزيل آثار الكتابة الآلية من النص ويعيد صياغته كأن كاتبًا بشريًا كتبه دون تغيير المعنى",
@@ -188,7 +198,9 @@
           "purpose": "مواءمة النص مع أسلوبك الخاص",
           "example": "إعطاء نص سابق لك مثالًا ليُعاد كتابة النص الجديد بنبرته"
         }
-      ]
+      ],
+      "scenario": "جعلت الذكاء الاصطناعي يكتب لك إعلانًا على LinkedIn، لكن النص مليء بقوالب \"ليس X بل Y\" وبخواتيم مبالغ فيها، وسيلاحظ القارئ ذلك فورًا.",
+      "usage": "تثبّت الـ skill لوكيلك بـ `npx skills add blader/humanizer` ثم تكتب `/humanizer` وتلصق النص؛ فتحصل على نسخة يبقى معناها كما هو ويبدو أسلوبها أكثر طبيعية."
     }
   }
 }

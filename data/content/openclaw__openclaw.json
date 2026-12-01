@@ -48,7 +48,9 @@
           "purpose": "Kanal kurulumu, Gateway ve sorun giderme belgeleri",
           "example": "WhatsApp bağlantısının adım adım nasıl kurulacağını okumak"
         }
-      ]
+      ],
+      "scenario": "Dışarıdasın ve evdeki bilgisayarında bir dosyayı bulmak ya da küçük bir işi başlatmak istiyorsun, ama elinde yalnızca telefonundaki WhatsApp ya da Telegram var.",
+      "usage": "`npm install -g openclaw@latest --allow-scripts=openclaw` ile kurup `openclaw onboard --install-daemon` ile ilk ayarı yaparsın; sonra asistana bağladığın mesajlaşma uygulamasından yazdığında bilgisayarındaki asistan işi yapar ve cevabı aynı sohbete gönderir."
     },
     "en": {
       "what": "An open-source personal AI assistant that runs on your own computer and that you can talk to from chat apps like WhatsApp, Telegram and Slack",
@@ -86,7 +88,9 @@
           "purpose": "Docs on channel setup, the Gateway and troubleshooting",
           "example": "Reading how to set up the WhatsApp connection step by step"
         }
-      ]
+      ],
+      "scenario": "You're out and about and want to find a file on your computer at home or start a small job, but all you have is WhatsApp or Telegram on your phone.",
+      "usage": "You install it with `npm install -g openclaw@latest --allow-scripts=openclaw` and do the first setup with `openclaw onboard --install-daemon`. Then when you write from the messaging app you've linked to the assistant, the assistant on your computer does the job and sends the reply to the same chat."
     },
     "de": {
       "what": "Quelloffener persönlicher KI-Assistent, der auf deinem eigenen Rechner läuft und mit dem du über Chat-Apps wie WhatsApp, Telegram oder Slack sprechen kannst",
@@ -124,7 +128,9 @@
           "purpose": "Dokumentation zu Kanaleinrichtung, Gateway und Fehlersuche",
           "example": "Nachlesen, wie die WhatsApp-Verbindung Schritt für Schritt eingerichtet wird"
         }
-      ]
+      ],
+      "scenario": "Du bist unterwegs und willst auf deinem Rechner zu Hause eine Datei finden oder eine kleine Aufgabe starten. Du hast aber nur WhatsApp oder Telegram auf dem Handy.",
+      "usage": "Du installierst mit `npm install -g openclaw@latest --allow-scripts=openclaw` und richtest alles beim ersten Mal mit `openclaw onboard --install-daemon` ein. Wenn du dann über die mit dem Assistenten verbundene Messaging-App schreibst, erledigt der Assistent auf deinem Rechner die Aufgabe und schickt die Antwort in denselben Chat."
     },
     "es": {
       "what": "Asistente personal de IA de código abierto que corre en tu ordenador y con el que puedes hablar desde apps de chat como WhatsApp, Telegram o Slack",
@@ -162,7 +168,9 @@
           "purpose": "Documentación sobre configuración de canales, Gateway y solución de problemas",
           "example": "Leer paso a paso cómo configurar la conexión con WhatsApp"
         }
-      ]
+      ],
+      "scenario": "Estás fuera de casa y quieres encontrar un archivo en tu ordenador de casa o lanzar una tarea pequeña, pero solo tienes WhatsApp o Telegram en el móvil.",
+      "usage": "Lo instalas con `npm install -g openclaw@latest --allow-scripts=openclaw` y haces la configuración inicial con `openclaw onboard --install-daemon`; después, cuando escribes desde la aplicación de mensajería que conectaste al asistente, el asistente de tu ordenador hace la tarea y manda la respuesta al mismo chat."
     },
     "fr": {
       "what": "Assistant IA personnel open source qui tourne sur ton ordinateur et avec lequel tu peux discuter depuis WhatsApp, Telegram, Slack et d'autres applications de messagerie",
@@ -200,7 +208,9 @@
           "purpose": "Documentation sur la configuration des canaux, le Gateway et le dépannage",
           "example": "Lire pas à pas comment configurer la connexion WhatsApp"
         }
-      ]
+      ],
+      "scenario": "Tu es dehors et tu veux retrouver un fichier sur ton ordinateur à la maison ou lancer une petite tâche, mais tu n'as que WhatsApp ou Telegram sur ton téléphone.",
+      "usage": "Tu l'installes avec `npm install -g openclaw@latest --allow-scripts=openclaw` et tu fais la première configuration avec `openclaw onboard --install-daemon` ; ensuite, quand tu écris depuis l'application de messagerie reliée à l'assistant, l'assistant sur ton ordinateur fait la tâche et envoie la réponse dans la même conversation."
     },
     "ar": {
       "what": "مساعد ذكاء اصطناعي شخصي مفتوح المصدر يعمل على حاسوبك ويمكنك محادثته عبر تطبيقات مثل WhatsApp وTelegram وSlack",
@@ -238,7 +248,9 @@
           "purpose": "وثائق إعداد القنوات وGateway وحل المشكلات",
           "example": "قراءة خطوات ربط WhatsApp خطوة بخطوة"
         }
-      ]
+      ],
+      "scenario": "أنت خارج المنزل وتريد العثور على ملف في حاسوبك بالبيت أو بدء مهمة صغيرة، لكن كل ما معك هو WhatsApp أو Telegram على هاتفك.",
+      "usage": "تثبّته بالأمر `npm install -g openclaw@latest --allow-scripts=openclaw` وتجري الإعداد الأول بـ `openclaw onboard --install-daemon`؛ ثم عندما تكتب من تطبيق المراسلة الذي ربطته بالمساعد، ينفّذ المساعد على حاسوبك المهمة ويرسل الجواب إلى المحادثة نفسها."
     }
   }
 }

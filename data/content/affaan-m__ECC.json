@@ -48,7 +48,9 @@
           "purpose": "Daha az jeton (token) harcamak için öneriler",
           "example": "Uzun oturumlarda maliyeti düşürmek"
         }
-      ]
+      ],
+      "scenario": "Claude Code'u yeni kurdun; güvenlik incelemesi, test öncelikli geliştirme ve kod inceleme alt ajanı gibi ayarları tek tek yazmak günlerini alacak.",
+      "usage": "`npx ecc-universal@2.2.3 setup` ile kılavuzlu kurulumu çalıştırır, kapsamı ve kanca profilini seçersin; yeni oturumda `/plugin list` ile `ecc@ecc` eklentisinin açık olduğunu görür, hazır skill, alt ajan ve komutları kullanmaya başlarsın."
     },
     "en": {
       "what": "A large configuration pack for agents like Claude Code, Codex, Cursor and OpenCode, with skills, sub-agents, commands, hooks and rules",
@@ -86,7 +88,9 @@
           "purpose": "Tips for spending fewer tokens",
           "example": "Cutting costs in long sessions"
         }
-      ]
+      ],
+      "scenario": "You just set up Claude Code, and writing settings one by one, like security review, test-first development and a code-review subagent, would take you days.",
+      "usage": "Run the guided setup with `npx ecc-universal@2.2.3 setup` and choose the scope and hook profile. In a new session, check with `/plugin list` that the `ecc@ecc` plugin is on, and start using the ready-made skills, subagents and commands."
     },
     "de": {
       "what": "Großes Konfigurationspaket mit Skills, Subagenten, Befehlen, Hooks und Regeln für Agenten wie Claude Code, Codex, Cursor und OpenCode",
@@ -124,7 +128,9 @@
           "purpose": "Tipps, um weniger Token zu verbrauchen",
           "example": "Die Kosten bei langen Sitzungen senken"
         }
-      ]
+      ],
+      "scenario": "Du hast Claude Code gerade erst installiert; Einstellungen wie Sicherheitsprüfung, testgetriebene Entwicklung und einen Code-Review-Subagenten einzeln zu schreiben würde dich Tage kosten.",
+      "usage": "Du führst mit `npx ecc-universal@2.2.3 setup` die geführte Installation aus und wählst Umfang und Hook-Profil; in der neuen Sitzung siehst du mit `/plugin list`, dass das Plugin `ecc@ecc` aktiv ist, und kannst die fertigen Skills, Subagenten und Befehle nutzen."
     },
     "es": {
       "what": "Gran paquete de configuración con skills, subagentes, comandos, hooks y reglas para agentes como Claude Code, Codex, Cursor y OpenCode",
@@ -162,7 +168,9 @@
           "purpose": "Recomendaciones para gastar menos tokens",
           "example": "Reducir el coste en sesiones largas"
         }
-      ]
+      ],
+      "scenario": "Acabas de instalar Claude Code; escribir una por una configuraciones como la revisión de seguridad, el desarrollo guiado por pruebas o un subagente de revisión de código te llevaría días.",
+      "usage": "Ejecutas la instalación guiada con `npx ecc-universal@2.2.3 setup` y eliges el alcance y el perfil de hooks; en la sesión nueva compruebas con `/plugin list` que el plugin `ecc@ecc` está activo y empiezas a usar los skills, subagentes y comandos ya preparados."
     },
     "fr": {
       "what": "Grand ensemble de réglages avec skills, sous-agents, commandes, hooks et règles pour des agents comme Claude Code, Codex, Cursor ou OpenCode",
@@ -200,7 +208,9 @@
           "purpose": "Conseils pour consommer moins de jetons (tokens)",
           "example": "Réduire les coûts lors de longues sessions"
         }
-      ]
+      ],
+      "scenario": "Tu viens d'installer Claude Code ; écrire un par un des réglages comme la revue de sécurité, le développement piloté par les tests et un sous-agent de revue de code va te prendre des jours.",
+      "usage": "Tu lances l'installation guidée avec `npx ecc-universal@2.2.3 setup` et tu choisis la portée et le profil de hooks ; dans une nouvelle session, tu vois avec `/plugin list` que le plugin `ecc@ecc` est activé, et tu peux commencer à utiliser les skills, sous-agents et commandes prêts à l'emploi."
     },
     "ar": {
       "what": "حزمة إعدادات كبيرة لوكلاء مثل Claude Code وCodex وCursor وOpenCode، تضم skills ووكلاء فرعيين وأوامر وخطافات وقواعد",
@@ -238,7 +248,9 @@
           "purpose": "نصائح لاستهلاك عدد أقل من الرموز (tokens)",
           "example": "خفض التكلفة في الجلسات الطويلة"
         }
-      ]
+      ],
+      "scenario": "ثبّتَّ Claude Code للتو؛ وكتابة إعدادات مثل المراجعة الأمنية والتطوير القائم على الاختبار ووكيل فرعي لمراجعة الشيفرة واحدة تلو الأخرى ستستغرق أيامًا.",
+      "usage": "تشغّل التثبيت الموجَّه بـ `npx ecc-universal@2.2.3 setup` وتختار النطاق وملف الخطافات (hooks)؛ وفي جلسة جديدة ترى بـ `/plugin list` أن إضافة `ecc@ecc` مفعّلة، فتبدأ باستخدام الـ skills والوكلاء الفرعيين والأوامر الجاهزة."
     }
   }
 }

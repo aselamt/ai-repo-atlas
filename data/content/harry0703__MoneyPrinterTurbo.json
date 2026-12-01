@@ -38,7 +38,9 @@
           "purpose": "İngilizce README (ana README Çince)",
           "example": "Kurulum adımlarını İngilizce okumak"
         }
-      ]
+      ],
+      "scenario": "Her gün TikTok için kısa video çıkarmak istiyorsun ama metin yazmak, görüntü bulmak, seslendirmek ve altyazı eklemek saatler sürüyor.",
+      "usage": "Ayar dosyasına dil modeli ve görüntü kaynağı anahtarlarını yazıp tarayıcı arayüzünü açarsın, \"sağlıklı beslenme\" gibi bir konu girersin; seslendirmeli, altyazılı ve müzikli dikey bir video hazır çıkar."
     },
     "en": {
       "what": "A tool that automatically makes HD short videos from a topic or keyword, with script, voiceover, footage, subtitles and music",
@@ -68,7 +70,9 @@
           "purpose": "The English README (the main README is in Chinese)",
           "example": "Reading the install steps in English"
         }
-      ]
+      ],
+      "scenario": "You want to put out short videos for TikTok every day, but writing the text, finding footage, recording the voiceover and adding subtitles takes hours.",
+      "usage": "Write your language model and footage source keys into the config file, open the browser interface and enter a topic like \"healthy eating\". A vertical video with voiceover, subtitles and music comes out ready."
     },
     "de": {
       "what": "Tool, das aus einem Thema oder Stichwort automatisch kurze HD-Videos mit Text, Sprachausgabe, Bildmaterial, Untertiteln und Musik erzeugt",
@@ -98,7 +102,9 @@
           "purpose": "Englische README (die Haupt-README ist auf Chinesisch)",
           "example": "Die Installationsschritte auf Englisch lesen"
         }
-      ]
+      ],
+      "scenario": "Du willst jeden Tag ein kurzes Video für TikTok machen, aber Text schreiben, Bilder suchen, vertonen und Untertitel einfügen dauert Stunden.",
+      "usage": "Du trägst in der Konfigurationsdatei die Schlüssel für Sprachmodell und Bildquelle ein, öffnest die Browser-Oberfläche und gibst ein Thema wie „gesunde Ernährung“ ein; heraus kommt ein fertiges Hochformat-Video mit Sprecherstimme, Untertiteln und Musik."
     },
     "es": {
       "what": "Herramienta que genera automáticamente vídeos cortos en HD a partir de un tema o una palabra clave, con texto, locución, imágenes, subtítulos y música",
@@ -128,7 +134,9 @@
           "purpose": "README en inglés (el README principal está en chino)",
           "example": "Leer los pasos de instalación en inglés"
         }
-      ]
+      ],
+      "scenario": "Quieres sacar cada día un vídeo corto para TikTok, pero escribir el texto, buscar imágenes, poner la voz y añadir subtítulos te lleva horas.",
+      "usage": "Escribes en el archivo de configuración las claves del modelo de lenguaje y de la fuente de imágenes, abres la interfaz del navegador e introduces un tema como \"alimentación saludable\"; te sale listo un vídeo vertical con voz, subtítulos y música."
     },
     "fr": {
       "what": "Outil qui génère automatiquement une courte vidéo HD, avec texte, voix off, images, sous-titres et musique, à partir d'un sujet ou d'un mot-clé",
@@ -158,7 +166,9 @@
           "purpose": "README en anglais (le README principal est en chinois)",
           "example": "Lire les étapes d'installation en anglais"
         }
-      ]
+      ],
+      "scenario": "Tu veux sortir chaque jour une courte vidéo pour TikTok, mais écrire le texte, trouver les images, faire la voix off et ajouter les sous-titres prend des heures.",
+      "usage": "Tu écris dans le fichier de configuration les clés du modèle de langage et de la source d'images, tu ouvres l'interface dans le navigateur et tu entres un sujet comme « alimentation saine » ; une vidéo verticale avec voix off, sous-titres et musique est prête."
     },
     "ar": {
       "what": "أداة تولّد تلقائيًا فيديوهات قصيرة عالية الدقة من موضوع أو كلمة مفتاحية بنص وتعليق صوتي وصور وترجمة وموسيقى",
@@ -188,7 +198,9 @@
           "purpose": "README بالإنجليزية (README الرئيسي بالصينية)",
           "example": "قراءة خطوات التثبيت بالإنجليزية"
         }
-      ]
+      ],
+      "scenario": "تريد إنتاج فيديو قصير لـ TikTok كل يوم، لكن كتابة النص وإيجاد المشاهد والتعليق الصوتي وإضافة الترجمة النصية تستغرق ساعات.",
+      "usage": "تكتب في ملف الإعدادات مفاتيح نموذج اللغة ومصدر المشاهد وتفتح واجهة المتصفح وتدخل موضوعًا مثل \"التغذية الصحية\"؛ فيجهز لك فيديو عموديًا بتعليق صوتي وترجمة نصية وموسيقى."
     }
   }
 }

@@ -53,7 +53,9 @@
           "purpose": "Masaüstü uygulaması",
           "example": "Ağ geçidini ayrı bir masaüstü penceresinden yönetirsin"
         }
-      ]
+      ],
+      "scenario": "Claude Code ile çalışırken ücretsiz kotan günün ortasında bitiyor ve iş yarıda kalıyor.",
+      "usage": "OmniRoute'u kurup birkaç sağlayıcı bağlarsın, önce ücretsiz sonra ücretli modeli deneyen bir combo (sıralı model grubu) tanımlarsın; aracını `http://localhost:20128/v1` adresine yönlendirince kota dolduğunda istek kendiliğinden sıradaki modele gider."
     },
     "en": {
       "what": "Gateway that puts hundreds of AI providers behind a single OpenAI-compatible address and switches to another model when a quota runs out",
@@ -95,7 +97,9 @@
           "purpose": "Desktop app",
           "example": "You manage the gateway from its own desktop window"
         }
-      ]
+      ],
+      "scenario": "While working with Claude Code, your free quota runs out in the middle of the day and your work stops halfway.",
+      "usage": "Install OmniRoute and connect a few providers. Define a combo (an ordered group of models) that tries the free model first and then the paid one. Point your tool to `http://localhost:20128/v1`, and when the quota runs out, requests automatically go to the next model."
     },
     "de": {
       "what": "Gateway, das Hunderte KI-Anbieter hinter einer einzigen OpenAI-kompatiblen Adresse bündelt und bei aufgebrauchtem Kontingent auf ein anderes Modell wechselt",
@@ -137,7 +141,9 @@
           "purpose": "Desktop-App",
           "example": "Du verwaltest das Gateway in einem eigenen Desktop-Fenster"
         }
-      ]
+      ],
+      "scenario": "Wenn du mit Claude Code arbeitest, ist dein kostenloses Kontingent mitten am Tag aufgebraucht, und die Arbeit bleibt halb fertig liegen.",
+      "usage": "Du installierst OmniRoute, verbindest ein paar Anbieter und definierst eine Combo (geordnete Modellgruppe), die erst das kostenlose und dann das kostenpflichtige Modell probiert; zeigst du dein Tool auf `http://localhost:20128/v1`, geht die Anfrage bei erschöpftem Kontingent automatisch an das nächste Modell."
     },
     "es": {
       "what": "Puerta de enlace que reúne cientos de proveedores de IA tras una sola dirección compatible con OpenAI y cambia a otro modelo cuando se agota la cuota",
@@ -179,7 +185,9 @@
           "purpose": "Aplicación de escritorio",
           "example": "Gestionas la puerta de enlace desde una ventana de escritorio aparte"
         }
-      ]
+      ],
+      "scenario": "Cuando trabajas con Claude Code, tu cuota gratuita se acaba a mitad del día y el trabajo se queda a medias.",
+      "usage": "Instalas OmniRoute, conectas varios proveedores y defines un combo (grupo ordenado de modelos) que prueba primero el modelo gratuito y después el de pago; cuando apuntas tu herramienta a `http://localhost:20128/v1`, al agotarse la cuota la petición pasa sola al siguiente modelo."
     },
     "fr": {
       "what": "Passerelle qui regroupe des centaines de fournisseurs d'IA derrière une seule adresse compatible OpenAI et bascule sur un autre modèle quand le quota est épuisé",
@@ -221,7 +229,9 @@
           "purpose": "Application de bureau",
           "example": "Tu gères la passerelle depuis une fenêtre de bureau à part"
         }
-      ]
+      ],
+      "scenario": "En travaillant avec Claude Code, ton quota gratuit s'épuise en milieu de journée et le travail reste en plan.",
+      "usage": "Tu installes OmniRoute, tu connectes quelques fournisseurs et tu définis un combo (groupe de modèles ordonné) qui essaie d'abord le gratuit puis le payant ; tu pointes ton outil vers `http://localhost:20128/v1`, et quand le quota est épuisé, la requête passe d'elle-même au modèle suivant."
     },
     "ar": {
       "what": "بوابة تجمع مئات مزوّدي الذكاء الاصطناعي خلف عنوان واحد متوافق مع OpenAI، وتنتقل إلى نموذج آخر عند نفاد الحصة",
@@ -263,7 +273,9 @@
           "purpose": "تطبيق سطح المكتب",
           "example": "تدير البوابة من نافذة سطح مكتب مستقلة"
         }
-      ]
+      ],
+      "scenario": "أثناء عملك مع Claude Code تنفد حصتك المجانية في منتصف اليوم فيتوقف العمل في منتصفه.",
+      "usage": "تثبّت OmniRoute وتربط عدة مزوّدين، وتعرّف combo (مجموعة نماذج مرتبة) تجرّب النموذج المجاني أولًا ثم المدفوع؛ وعندما توجّه أداتك إلى العنوان `http://localhost:20128/v1` ينتقل الطلب تلقائيًا إلى النموذج التالي حين تنفد الحصة."
     }
   }
 }

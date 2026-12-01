@@ -43,7 +43,9 @@
           "purpose": "README'nin Türkçe çevirisi (20'den fazla dilde çevirisi var)",
           "example": "Kurulum adımlarını Türkçe okumak"
         }
-      ]
+      ],
+      "scenario": "Claude Code tarzı bir kodlama ajanı kullanmak istiyorsun ama tek bir şirketin modeline ve fiyatına bağlı kalmak istemiyorsun.",
+      "usage": "`brew install anomalyco/tap/opencode-v2` ya da `npm i -g @opencode/cli@latest` ile kurarsın; `Tab` tuşuyla dosya değiştirmeyen plan ajanında projeyi inceler, hazır olunca tam yetkili build ajanına geçersin."
     },
     "en": {
       "what": "An open-source coding agent for the terminal and desktop that works with different models",
@@ -77,7 +79,9 @@
           "purpose": "A translation of the README (it has translations in more than 20 languages)",
           "example": "Reading the install steps in your own language"
         }
-      ]
+      ],
+      "scenario": "You want to use a coding agent like Claude Code, but you don't want to be tied to one company's model and pricing.",
+      "usage": "Install it with `brew install anomalyco/tap/opencode-v2` or `npm i -g @opencode/cli@latest`. With the `Tab` key, you explore the project in the plan agent, which doesn't change files, and when you're ready, switch to the build agent with full permissions."
     },
     "de": {
       "what": "Quelloffener Coding-Agent für Terminal und Desktop, der mit verschiedenen Modellen genutzt werden kann",
@@ -111,7 +115,9 @@
           "purpose": "Türkische Übersetzung der README (es gibt Übersetzungen in über 20 Sprachen)",
           "example": "Die Installationsschritte auf Türkisch lesen"
         }
-      ]
+      ],
+      "scenario": "Du willst einen Coding-Agenten im Stil von Claude Code nutzen, dich aber nicht an das Modell und den Preis eines einzigen Unternehmens binden.",
+      "usage": "Du installierst mit `brew install anomalyco/tap/opencode-v2` oder `npm i -g @opencode/cli@latest`; mit der `Tab`-Taste untersuchst du das Projekt im Plan-Agenten, der keine Dateien verändert, und wechselst, wenn du bereit bist, zum Build-Agenten mit vollen Rechten."
     },
     "es": {
       "what": "Agente de programación de código abierto que funciona en la terminal y en el escritorio y se puede usar con distintos modelos",
@@ -145,7 +151,9 @@
           "purpose": "Traducción del README al turco (hay traducciones a más de 20 idiomas)",
           "example": "Leer los pasos de instalación en turco"
         }
-      ]
+      ],
+      "scenario": "Quieres usar un agente de programación al estilo de Claude Code, pero sin depender del modelo ni del precio de una sola empresa.",
+      "usage": "Lo instalas con `brew install anomalyco/tap/opencode-v2` o con `npm i -g @opencode/cli@latest`; con la tecla `Tab` revisas el proyecto en el agente de plan, que no modifica archivos, y cuando estás listo cambias al agente build, con permisos completos."
     },
     "fr": {
       "what": "Agent de code open source qui tourne dans le terminal et sur le bureau, utilisable avec différents modèles",
@@ -179,7 +187,9 @@
           "purpose": "Traduction du README en turc (traduit dans plus de 20 langues)",
           "example": "Lire les étapes d'installation en turc"
         }
-      ]
+      ],
+      "scenario": "Tu veux utiliser un agent de code à la Claude Code, mais sans dépendre du modèle et du prix d'une seule entreprise.",
+      "usage": "Tu l'installes avec `brew install anomalyco/tap/opencode-v2` ou `npm i -g @opencode/cli@latest` ; avec la touche `Tab`, tu examines le projet dans l'agent de plan, qui ne modifie aucun fichier, puis tu passes à l'agent build, qui a tous les droits, quand tu es prêt."
     },
     "ar": {
       "what": "وكيل برمجة مفتوح المصدر يعمل في الطرفية وعلى سطح المكتب ويمكن استخدامه مع نماذج مختلفة",
@@ -213,7 +223,9 @@
           "purpose": "ترجمة README إلى التركية (وله ترجمات بأكثر من 20 لغة)",
           "example": "قراءة خطوات التثبيت بالتركية"
         }
-      ]
+      ],
+      "scenario": "تريد استخدام وكيل برمجة على طريقة Claude Code، لكنك لا تريد الارتباط بنموذج شركة واحدة وبأسعارها.",
+      "usage": "تثبّته بـ `brew install anomalyco/tap/opencode-v2` أو `npm i -g @opencode/cli@latest`؛ وبمفتاح `Tab` تفحص المشروع في وكيل التخطيط الذي لا يعدّل الملفات، وعندما تكون جاهزًا تنتقل إلى وكيل build كامل الصلاحيات."
     }
   }
 }

@@ -53,7 +53,9 @@
           "purpose": "Kursun Türkçe dahil onlarca dile çevirisi",
           "example": "Dersleri kendi dilinde okumak için translations klasörünü açarsın"
         }
-      ]
+      ],
+      "scenario": "Herkes \"ajan\"dan bahsediyor ama bir ajanın araç çağırmasının, plan yapmasının ya da başka ajanlarla çalışmasının nasıl kodlandığını hiç görmedin.",
+      "usage": "Depoyu çatallayıp `00-course-setup` dersindeki adımlarla Python ortamını ve Microsoft Foundry bağlantısını hazırlarsın; sonra 18 dersi sırayla okuyup her dersteki Microsoft Agent Framework örnek kodunu çalıştırarak araç kullanan, RAG yapan ve birlikte çalışan ajanlar yazarsın."
     },
     "en": {
       "what": "Microsoft's free 18-lesson course on building AI agents from scratch; each lesson has text, video and Python code",
@@ -95,7 +97,9 @@
           "purpose": "Translations of the course into dozens of languages, including Turkish",
           "example": "You open the translations folder to read the lessons in your own language"
         }
-      ]
+      ],
+      "scenario": "Everyone talks about \"agents\", but you've never seen how it's coded for an agent to call tools, make plans or work with other agents.",
+      "usage": "You fork the repo and set up the Python environment and the Microsoft Foundry connection using the steps in the `00-course-setup` lesson. Then you read the 18 lessons in order and run the Microsoft Agent Framework example code in each one, writing agents that use tools, do RAG and work together."
     },
     "de": {
       "what": "Microsofts kostenloser Kurs mit 18 Lektionen, der die Entwicklung von KI-Agenten von Grund auf erklärt; jede Lektion hat Text, Video und Python-Code",
@@ -137,7 +141,9 @@
           "purpose": "Übersetzungen des Kurses in Dutzende Sprachen, darunter Türkisch",
           "example": "Um die Lektionen in deiner Sprache zu lesen, öffnest du den Ordner translations"
         }
-      ]
+      ],
+      "scenario": "Alle reden von „Agenten“, aber du hast nie gesehen, wie man programmiert, dass ein Agent Werkzeuge aufruft, plant oder mit anderen Agenten zusammenarbeitet.",
+      "usage": "Du forkst das Repository und richtest mit den Schritten der Lektion `00-course-setup` die Python-Umgebung und die Verbindung zu Microsoft Foundry ein. Dann liest du die 18 Lektionen der Reihe nach und führst in jeder den Beispielcode für das Microsoft Agent Framework aus. So schreibst du Agenten, die Werkzeuge nutzen, RAG machen und zusammenarbeiten."
     },
     "es": {
       "what": "Curso gratuito de Microsoft de 18 lecciones que enseña desde cero a desarrollar agentes de IA; cada lección tiene texto, vídeo y código en Python",
@@ -179,7 +185,9 @@
           "purpose": "Traducciones del curso a decenas de idiomas, incluido el turco",
           "example": "Abres la carpeta translations para leer las lecciones en tu idioma"
         }
-      ]
+      ],
+      "scenario": "Todo el mundo habla de \"agentes\", pero nunca has visto cómo se programa que un agente llame a herramientas, haga planes o trabaje con otros agentes.",
+      "usage": "Haces un fork del repositorio y preparas el entorno de Python y la conexión con Microsoft Foundry siguiendo los pasos de la lección `00-course-setup`; después lees las 18 lecciones en orden y ejecutas el código de ejemplo de Microsoft Agent Framework de cada una para escribir agentes que usan herramientas, hacen RAG y trabajan en conjunto."
     },
     "fr": {
       "what": "Cours gratuit de Microsoft en 18 leçons pour apprendre à développer des agents IA depuis zéro ; chaque leçon propose du texte, de la vidéo et du code Python",
@@ -221,7 +229,9 @@
           "purpose": "Traductions du cours dans des dizaines de langues, dont le turc",
           "example": "Tu ouvres le dossier translations pour lire les leçons dans ta langue"
         }
-      ]
+      ],
+      "scenario": "Tout le monde parle d'« agents », mais tu n'as jamais vu comment on code l'appel d'un outil par un agent, sa planification ou son travail avec d'autres agents.",
+      "usage": "Tu fais un fork du dépôt et tu prépares l'environnement Python et la connexion à Microsoft Foundry en suivant les étapes de la leçon `00-course-setup` ; puis tu lis les 18 leçons dans l'ordre et tu exécutes le code d'exemple Microsoft Agent Framework de chacune pour écrire des agents qui utilisent des outils, font du RAG et travaillent ensemble."
     },
     "ar": {
       "what": "دورة Microsoft المجانية من 18 درسًا لتعلّم تطوير وكلاء الذكاء الاصطناعي من الصفر، وفي كل درس نص وفيديو وكود Python",
@@ -263,7 +273,9 @@
           "purpose": "ترجمات الدورة إلى عشرات اللغات منها التركية",
           "example": "تفتح مجلد translations لتقرأ الدروس بلغتك"
         }
-      ]
+      ],
+      "scenario": "الجميع يتحدث عن \"الوكلاء\"، لكنك لم ترَ قط كيف تُبرمج قدرة الوكيل على استدعاء الأدوات والتخطيط والعمل مع وكلاء آخرين.",
+      "usage": "تنسخ المستودع (fork) وتجهّز بيئة Python والاتصال بـ Microsoft Foundry وفق خطوات الدرس `00-course-setup`؛ ثم تقرأ الدروس الـ 18 بالترتيب وتشغّل في كل درس شيفرة Microsoft Agent Framework التجريبية لتكتب وكلاء يستخدمون الأدوات وينفذون RAG ويعملون معًا."
     }
   }
 }

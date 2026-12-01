@@ -48,7 +48,9 @@
           "purpose": "Web sitesinden, ajan öğretmenle ya da yerel kod çalıştırarak öğrenme seçenekleri",
           "example": "Hiçbir şey kurmadan aiengineeringfromscratch.com'da bir derse başlamak"
         }
-      ]
+      ],
+      "scenario": "Hazır bir kütüphaneyle RAG kurdun ama arama sonuçlarının neden kötü geldiğini anlayamıyorsun, çünkü içeride ne olduğunu hiç kendin yazmadın.",
+      "usage": "Dersleri sırayla okuyup kodlarsın, bitirdiğin projeyi `python3 scripts/project_test.py retrieval-evaluation-lab` gibi bir komutla test ettirirsin; dersleri kodlama ajanından kullanmak istersen `npx skills add rohitg00/ai-engineering-from-scratch` ile skill olarak eklersin."
     },
     "en": {
       "what": "Free 542-lesson course that teaches AI engineering from scratch by writing code, from model internals to retrieval pipelines and agents",
@@ -86,7 +88,9 @@
           "purpose": "Options to learn from the website, with an agent teacher, or by running code locally",
           "example": "Start a lesson on aiengineeringfromscratch.com without installing anything"
         }
-      ]
+      ],
+      "scenario": "You set up RAG with a ready-made library, but you can't figure out why the search results come out poor, because you never wrote what's inside yourself.",
+      "usage": "You read and code the lessons in order, and test a finished project with a command like `python3 scripts/project_test.py retrieval-evaluation-lab`. If you want to use the lessons from a coding agent, you add them as a skill with `npx skills add rohitg00/ai-engineering-from-scratch`."
     },
     "de": {
       "what": "Kostenloser Kurs mit 542 Lektionen, der KI-Engineering vom Modellaufbau über Suchpipelines bis zu Agenten durch Programmieren von Grund auf lehrt",
@@ -124,7 +128,9 @@
           "purpose": "Möglichkeiten zum Lernen über die Website, mit einem Agenten als Lehrer oder durch lokales Ausführen von Code",
           "example": "Ohne Installation auf aiengineeringfromscratch.com mit einer Lektion beginnen"
         }
-      ]
+      ],
+      "scenario": "Du hast RAG mit einer fertigen Bibliothek aufgebaut, verstehst aber nicht, warum die Suchergebnisse schlecht sind, weil du nie selbst geschrieben hast, was darin passiert.",
+      "usage": "Du liest die Lektionen der Reihe nach und programmierst sie mit. Das fertige Projekt lässt du mit einem Befehl wie `python3 scripts/project_test.py retrieval-evaluation-lab` testen. Willst du die Lektionen über deinen Coding-Agenten nutzen, fügst du sie mit `npx skills add rohitg00/ai-engineering-from-scratch` als Skill hinzu."
     },
     "es": {
       "what": "Curso gratuito de 542 lecciones que enseña ingeniería de IA desde cero escribiendo código, desde el interior de los modelos hasta los pipelines de búsqueda de datos y los agentes",
@@ -162,7 +168,9 @@
           "purpose": "Opciones para aprender desde el sitio web, con el agente como profesor o ejecutando código en local",
           "example": "Empezar una lección en aiengineeringfromscratch.com sin instalar nada"
         }
-      ]
+      ],
+      "scenario": "Montaste un RAG con una biblioteca ya hecha, pero no entiendes por qué los resultados de búsqueda salen mal, porque nunca escribiste tú mismo lo que pasa por dentro.",
+      "usage": "Lees y programas las lecciones en orden y pruebas el proyecto que terminaste con un comando como `python3 scripts/project_test.py retrieval-evaluation-lab`; si quieres usar las lecciones desde un agente de programación, las añades como skill con `npx skills add rohitg00/ai-engineering-from-scratch`."
     },
     "fr": {
       "what": "Cours gratuit de 542 leçons qui enseigne l'ingénierie de l'IA en écrivant le code depuis zéro, de la structure interne des modèles aux pipelines de recherche de données et aux agents",
@@ -200,7 +208,9 @@
           "purpose": "Options d'apprentissage : depuis le site web, avec un enseignant agent ou en exécutant le code en local",
           "example": "Commencer une leçon sur aiengineeringfromscratch.com sans rien installer"
         }
-      ]
+      ],
+      "scenario": "Tu as monté un RAG avec une bibliothèque toute faite, mais tu ne comprends pas pourquoi les résultats de recherche sont mauvais, car tu n'as jamais écrit toi-même ce qui se passe à l'intérieur.",
+      "usage": "Tu lis et codes les leçons dans l'ordre, puis tu fais tester le projet terminé avec une commande comme `python3 scripts/project_test.py retrieval-evaluation-lab` ; si tu veux utiliser les leçons depuis un agent de code, tu les ajoutes comme skill avec `npx skills add rohitg00/ai-engineering-from-scratch`."
     },
     "ar": {
       "what": "دورة مجانية من 542 درسًا تعلّمك هندسة الذكاء الاصطناعي من الصفر بكتابة الكود، من بنية النموذج الداخلية إلى خطوط البحث عن البيانات والوكلاء",
@@ -238,7 +248,9 @@
           "purpose": "خيارات التعلّم من الموقع أو مع وكيل معلم أو بتشغيل الكود محليًا",
           "example": "بدء درس في aiengineeringfromscratch.com دون تثبيت أي شيء"
         }
-      ]
+      ],
+      "scenario": "بنيتَ RAG بمكتبة جاهزة، لكنك لا تفهم لماذا تأتي نتائج البحث سيئة، لأنك لم تكتب بنفسك قط ما يجري في الداخل.",
+      "usage": "تقرأ الدروس وتبرمجها بالترتيب، وتختبر المشروع الذي أنهيته بأمر مثل `python3 scripts/project_test.py retrieval-evaluation-lab`؛ وإن أردت استخدام الدروس من وكيل البرمجة فأضفها كمهارة بالأمر `npx skills add rohitg00/ai-engineering-from-scratch`."
     }
   }
 }

@@ -48,7 +48,9 @@
           "purpose": "Desteklenen ajanlar: terminalde çalışan her ajan (Claude Code, Codex, Cursor, Copilot ve diğerleri)",
           "example": "Mevcut aboneliğindeki ajanı Orca içinde kullanmak"
         }
-      ]
+      ],
+      "scenario": "Bir ajana hata düzeltmesi, ötekine yeni bir özellik yaptırmak istiyorsun ama ikisi aynı klasörde çalışınca birbirinin dosyalarını bozuyor.",
+      "usage": "`brew install --cask stablyai/orca/orca` ile masaüstü uygulamasını kurarsın; her ajan kendi worktree'sinde (projenin ayrı çalışma kopyası) çalışır, sen de değişiklikleri tek pencereden izleyip karşılaştırırsın."
     },
     "en": {
       "what": "An app that runs coding agents like Claude Code and Codex in parallel with your own subscriptions, each in its own working copy",
@@ -86,7 +88,9 @@
           "purpose": "Supported agents: any agent that runs in the terminal (Claude Code, Codex, Cursor, Copilot and others)",
           "example": "Using the agent from your existing subscription inside Orca"
         }
-      ]
+      ],
+      "scenario": "You want one agent to fix a bug and another to build a new feature, but when both work in the same folder they break each other's files.",
+      "usage": "You install the desktop app with `brew install --cask stablyai/orca/orca`. Each agent works in its own worktree (a separate working copy of the project), and you follow and compare the changes from a single window."
     },
     "de": {
       "what": "App, die Coding-Agenten wie Claude Code und Codex mit deinem eigenen Abo parallel ausführt, jeden in einer eigenen Arbeitskopie",
@@ -124,7 +128,9 @@
           "purpose": "Unterstützte Agenten: jeder Agent, der im Terminal läuft (Claude Code, Codex, Cursor, Copilot und weitere)",
           "example": "Den Agenten deines bestehenden Abos in Orca nutzen"
         }
-      ]
+      ],
+      "scenario": "Du willst, dass ein Agent einen Fehler behebt und ein anderer ein neues Feature baut. Arbeiten beide im selben Ordner, zerstören sie sich aber gegenseitig die Dateien.",
+      "usage": "Du installierst die Desktop-App mit `brew install --cask stablyai/orca/orca`. Jeder Agent arbeitet in seinem eigenen Worktree (einer separaten Arbeitskopie des Projekts), und du verfolgst und vergleichst die Änderungen in einem einzigen Fenster."
     },
     "es": {
       "what": "Aplicación que ejecuta en paralelo agentes de programación como Claude Code o Codex con tu propia suscripción, cada uno en su propia copia de trabajo",
@@ -162,7 +168,9 @@
           "purpose": "Agentes compatibles: cualquier agente que funcione en la terminal (Claude Code, Codex, Cursor, Copilot y otros)",
           "example": "Usar dentro de Orca el agente de tu suscripción actual"
         }
-      ]
+      ],
+      "scenario": "Quieres que un agente arregle un error y otro haga una función nueva, pero cuando los dos trabajan en la misma carpeta se estropean los archivos del otro.",
+      "usage": "Instalas la aplicación de escritorio con `brew install --cask stablyai/orca/orca`; cada agente trabaja en su propio worktree (una copia de trabajo aparte del proyecto) y tú sigues y comparas los cambios desde una sola ventana."
     },
     "fr": {
       "what": "Application qui fait tourner en parallèle, avec ton propre abonnement, des agents de code comme Claude Code ou Codex, chacun dans sa propre copie de travail",
@@ -200,7 +208,9 @@
           "purpose": "Agents pris en charge : tout agent qui tourne dans le terminal (Claude Code, Codex, Cursor, Copilot et d'autres)",
           "example": "Utiliser dans Orca l'agent de ton abonnement actuel"
         }
-      ]
+      ],
+      "scenario": "Tu veux qu'un agent corrige un bug et qu'un autre fasse une nouvelle fonctionnalité, mais quand les deux travaillent dans le même dossier, ils abîment les fichiers l'un de l'autre.",
+      "usage": "Tu installes l'application de bureau avec `brew install --cask stablyai/orca/orca` ; chaque agent travaille dans son propre worktree (une copie de travail séparée du projet), et toi tu suis et compare les changements depuis une seule fenêtre."
     },
     "ar": {
       "what": "تطبيق يشغّل وكلاء البرمجة مثل Claude Code وCodex باشتراكك على التوازي، كل وكيل في نسخة عمل منفصلة",
@@ -238,7 +248,9 @@
           "purpose": "الوكلاء المدعومون: كل وكيل يعمل في الطرفية (Claude Code وCodex وCursor وCopilot وغيرها)",
           "example": "استخدام الوكيل المشمول باشتراكك الحالي داخل Orca"
         }
-      ]
+      ],
+      "scenario": "تريد أن يصلح وكيل خطأ ويضيف آخر ميزة جديدة، لكنهما عندما يعملان في المجلد نفسه يفسد كل منهما ملفات الآخر.",
+      "usage": "تثبّت تطبيق سطح المكتب بالأمر `brew install --cask stablyai/orca/orca`؛ يعمل كل وكيل في worktree الخاص به (نسخة عمل منفصلة من المشروع)، وتتابع التغييرات وتقارنها من نافذة واحدة."
     }
   }
 }

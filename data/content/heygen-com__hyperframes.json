@@ -53,7 +53,9 @@
           "purpose": "Hazır video projesi örnekleri",
           "example": "Bir örneği kopyalayıp metin ve görselleri değiştirerek kendi videonu yaparsın"
         }
-      ]
+      ],
+      "scenario": "Ürünün için kısa bir tanıtım videosu lazım ama video kurgu programı bilmiyorsun, yine de her karesini sonradan değiştirebilmek istiyorsun.",
+      "usage": "`npx hyperframes init my-video` ile proje açar, ajanına videoyu tarif edersin; HTML ve CSS olarak yazılan sahneleri tarayıcıda önizler, `npx hyperframes render` ile MP4'e dönüştürürsün."
     },
     "en": {
       "what": "Open-source framework that works with AI agents to produce frame-by-frame editable MP4 videos from HTML, CSS and animations",
@@ -95,7 +97,9 @@
           "purpose": "Ready-made video project examples",
           "example": "You copy an example and change the text and images to make your own video"
         }
-      ]
+      ],
+      "scenario": "You need a short promo video for your product, but you don't know video editing software, and you still want to be able to change every frame afterward.",
+      "usage": "Open a project with `npx hyperframes init my-video` and describe the video to your agent. Preview the scenes, written as HTML and CSS, in your browser, and convert them to MP4 with `npx hyperframes render`."
     },
     "de": {
       "what": "Open-Source-Framework, das mit KI-Agenten aus HTML, CSS und Animationen Bild für Bild bearbeitbare MP4-Videos erzeugt",
@@ -137,7 +141,9 @@
           "purpose": "Fertige Beispiele für Videoprojekte",
           "example": "Ein Beispiel kopieren und Texte und Bilder austauschen, um dein eigenes Video zu machen"
         }
-      ]
+      ],
+      "scenario": "Du brauchst ein kurzes Vorstellungsvideo für dein Produkt, kennst dich mit Videoschnitt aber nicht aus und willst trotzdem jedes Bild später noch ändern können.",
+      "usage": "Du legst mit `npx hyperframes init my-video` ein Projekt an und beschreibst deinem Agenten das Video; die als HTML und CSS geschriebenen Szenen siehst du in der Browser-Vorschau und wandelst sie mit `npx hyperframes render` in MP4 um."
     },
     "es": {
       "what": "Framework de código abierto que trabaja con agentes de IA y genera vídeos MP4 editables fotograma a fotograma a partir de HTML, CSS y animaciones",
@@ -179,7 +185,9 @@
           "purpose": "Ejemplos de proyectos de vídeo ya hechos",
           "example": "Copias un ejemplo y cambias los textos y las imágenes para hacer tu propio vídeo"
         }
-      ]
+      ],
+      "scenario": "Necesitas un vídeo corto de presentación de tu producto, pero no sabes usar un programa de edición de vídeo y aun así quieres poder cambiar cada fotograma después.",
+      "usage": "Creas el proyecto con `npx hyperframes init my-video` y le describes el vídeo a tu agente; previsualizas en el navegador las escenas, escritas en HTML y CSS, y las conviertes a MP4 con `npx hyperframes render`."
     },
     "fr": {
       "what": "Framework open source qui produit des vidéos MP4 modifiables image par image à partir de HTML, CSS et d'animations, et fonctionne avec des agents IA",
@@ -221,7 +229,9 @@
           "purpose": "Exemples de projets vidéo prêts à l'emploi",
           "example": "Tu copies un exemple et tu changes textes et visuels pour faire ta propre vidéo"
         }
-      ]
+      ],
+      "scenario": "Il te faut une courte vidéo de présentation pour ton produit, mais tu ne connais aucun logiciel de montage vidéo, et tu veux quand même pouvoir modifier chaque image après coup.",
+      "usage": "Tu crées un projet avec `npx hyperframes init my-video` et tu décris la vidéo à ton agent ; tu prévisualises dans le navigateur les scènes écrites en HTML et CSS, et tu les convertis en MP4 avec `npx hyperframes render`."
     },
     "ar": {
       "what": "إطار عمل مفتوح المصدر يعمل مع وكلاء الذكاء الاصطناعي وينتج فيديوهات MP4 قابلة للتحرير إطارًا بإطار من HTML وCSS والرسوم المتحركة",
@@ -263,7 +273,9 @@
           "purpose": "أمثلة لمشاريع فيديو جاهزة",
           "example": "تنسخ مثالًا وتغيّر النصوص والصور لتصنع فيديوك"
         }
-      ]
+      ],
+      "scenario": "تحتاج إلى فيديو تعريفي قصير لمنتجك، لكنك لا تعرف برامج مونتاج الفيديو، ومع ذلك تريد أن تعدّل كل إطار فيه لاحقًا.",
+      "usage": "تنشئ المشروع بـ `npx hyperframes init my-video` وتصف الفيديو لوكيلك؛ فتعاين في المتصفح المشاهد المكتوبة بـ HTML وCSS، وتحوّلها إلى MP4 بـ `npx hyperframes render`."
     }
   }
 }

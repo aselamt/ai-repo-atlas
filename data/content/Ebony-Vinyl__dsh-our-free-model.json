@@ -48,7 +48,9 @@
           "purpose": "Eklentinin ana kodu",
           "example": "Eklentinin ne yaptığını görmek için kodu kendin incelersin"
         }
-      ]
+      ],
+      "scenario": "dsh ile yeni çıkan bir modeli hemen denemek istiyorsun ama sağlayıcıda hesap açmak, kart bilgisi girmek ve anahtar almakla uğraşmak istemiyorsun.",
+      "usage": "`dsh plugin --profile web add @ebony-vinyl/dsh-our-free-model@2.8.6` ile eklentiyi kurarsın (npm'deki kapsamsız aynı adlı paket bu proje değil); model seçicide yalnızca o an çalışan ücretsiz modeller listelenir."
     },
     "en": {
       "what": "Plugin that adds models such as DeepSeek and Kimi to the dsh agent tool for free, with no login, sign-up or API key",
@@ -86,7 +88,9 @@
           "purpose": "The plugin's main code",
           "example": "You read the code yourself to see what the plugin does"
         }
-      ]
+      ],
+      "scenario": "You want to try a newly released model right away in dsh, but you don't want to deal with creating an account at the provider, entering card details and getting a key.",
+      "usage": "Install the plugin with `dsh plugin --profile web add @ebony-vinyl/dsh-our-free-model@2.8.6` (the unscoped package of the same name on npm is not this project). The model picker lists only the free models that are working at that moment."
     },
     "de": {
       "what": "Plugin, das dem Agenten-Tool dsh ohne Login, Registrierung oder API-Schlüssel kostenlos Modelle wie DeepSeek und Kimi hinzufügt",
@@ -124,7 +128,9 @@
           "purpose": "Der Hauptcode des Plugins",
           "example": "Du siehst dir den Code selbst an, um zu verstehen, was das Plugin tut"
         }
-      ]
+      ],
+      "scenario": "Du willst mit dsh ein frisch erschienenes Modell sofort ausprobieren, aber kein Konto beim Anbieter anlegen, keine Kartendaten eingeben und keinen Schlüssel besorgen.",
+      "usage": "Du installierst das Plugin mit `dsh plugin --profile web add @ebony-vinyl/dsh-our-free-model@2.8.6` (das gleichnamige Paket ohne Scope auf npm ist nicht dieses Projekt); in der Modellauswahl erscheinen nur die kostenlosen Modelle, die gerade laufen."
     },
     "es": {
       "what": "Plugin que añade modelos como DeepSeek y Kimi gratis a la herramienta de agente dsh, sin iniciar sesión, registrarte ni pedir clave de API",
@@ -162,7 +168,9 @@
           "purpose": "Código principal del plugin",
           "example": "Revisas el código tú mismo para ver qué hace el plugin"
         }
-      ]
+      ],
+      "scenario": "Quieres probar de inmediato con dsh un modelo recién salido, pero no quieres crear una cuenta con el proveedor, meter datos de tarjeta ni conseguir una clave.",
+      "usage": "Instalas el plugin con `dsh plugin --profile web add @ebony-vinyl/dsh-our-free-model@2.8.6` (el paquete del mismo nombre sin ámbito en npm no es este proyecto); el selector de modelos solo lista los modelos gratuitos que funcionan en ese momento."
     },
     "fr": {
       "what": "Plugin qui ajoute gratuitement des modèles comme DeepSeek et Kimi à l'outil d'agent dsh, sans connexion, inscription ni clé d'API",
@@ -200,7 +208,9 @@
           "purpose": "Code principal du plugin",
           "example": "Tu lis le code toi-même pour voir ce que fait le plugin"
         }
-      ]
+      ],
+      "scenario": "Tu veux essayer tout de suite un modèle qui vient de sortir avec dsh, mais tu n'as pas envie de créer un compte chez le fournisseur, de saisir une carte bancaire et de récupérer une clé.",
+      "usage": "Tu installes le plugin avec `dsh plugin --profile web add @ebony-vinyl/dsh-our-free-model@2.8.6` (le paquet du même nom sans portée sur npm n'est pas ce projet) ; le sélecteur de modèle ne liste que les modèles gratuits qui fonctionnent à ce moment-là."
     },
     "ar": {
       "what": "إضافة لأداة الوكلاء dsh تضيف نماذج مثل DeepSeek وKimi مجانًا دون تسجيل دخول أو اشتراك أو مفتاح API",
@@ -238,7 +248,9 @@
           "purpose": "الكود الرئيسي للإضافة",
           "example": "تفحص الكود بنفسك لترى ماذا تفعل الإضافة"
         }
-      ]
+      ],
+      "scenario": "تريد تجربة نموذج صدر حديثًا فورًا مع dsh، لكنك لا تريد فتح حساب لدى المزوّد وإدخال بيانات بطاقة والحصول على مفتاح.",
+      "usage": "تثبّت الإضافة بـ `dsh plugin --profile web add @ebony-vinyl/dsh-our-free-model@2.8.6` (الحزمة التي تحمل الاسم نفسه دون نطاق في npm ليست هذا المشروع)؛ ولا يعرض محدّد النماذج سوى النماذج المجانية العاملة حاليًا."
     }
   }
 }

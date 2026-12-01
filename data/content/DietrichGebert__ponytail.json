@@ -53,7 +53,9 @@
           "purpose": "Skill'li ve skill'siz ajan karşılaştırmasının yöntemi ve sonuçları",
           "example": "Kod ve maliyet azalması iddialarının nasıl ölçüldüğünü kontrol etmek"
         }
-      ]
+      ],
+      "scenario": "Ajandan forma bir tarih alanı eklemesini istedin, o da yeni bir kütüphane kurup yüzlerce satırlık bir takvim yazdı; şimdi bunu incelemek sana kaldı.",
+      "usage": "Claude Code'da `/plugin marketplace add DietrichGebert/ponytail` ve ardından eklentiyi kurma komutunu çalıştırırsın; ajan önce var olan çözümü (örneğin tarayıcının kendi tarih alanını) dener, sen de birleştirmeden önce `/ponytail-review` ile değişikliği gözden geçirtirsin."
     },
     "en": {
       "what": "A skill pack that makes an agent act like a senior developer who says \"the best code is the code you never write\" and make the smallest sufficient change",
@@ -95,7 +97,9 @@
           "purpose": "The method and results of comparing the agent with and without the skill",
           "example": "Checking how the claims about less code and lower cost were measured"
         }
-      ]
+      ],
+      "scenario": "You asked your agent to add a date field to a form, and it installed a new library and wrote hundreds of lines of calendar code. Now reviewing that is up to you.",
+      "usage": "In Claude Code, run `/plugin marketplace add DietrichGebert/ponytail`, then the command to install the plugin. The agent first tries an existing solution (for example, the browser's own date field), and before merging you have it review the change with `/ponytail-review`."
     },
     "de": {
       "what": "Skill-Paket, mit dem der Agent wie ein erfahrener Entwickler nach dem Motto „Der beste Code ist der, der nie geschrieben wird“ nur die kleinste ausreichende Änderung macht",
@@ -137,7 +141,9 @@
           "purpose": "Methode und Ergebnisse des Vergleichs zwischen Agent mit und ohne Skill",
           "example": "Nachprüfen, wie die Aussagen zur Code- und Kostenersparnis gemessen wurden"
         }
-      ]
+      ],
+      "scenario": "Du hast den Agenten gebeten, dem Formular ein Datumsfeld hinzuzufügen, und er hat eine neue Bibliothek installiert und einen Kalender mit Hunderten Zeilen geschrieben; jetzt musst du das prüfen.",
+      "usage": "In Claude Code führst du `/plugin marketplace add DietrichGebert/ponytail` und danach den Befehl zum Installieren des Plugins aus; der Agent probiert zuerst die vorhandene Lösung (zum Beispiel das Datumsfeld des Browsers), und vor dem Mergen lässt du die Änderung mit `/ponytail-review` durchsehen."
     },
     "es": {
       "what": "Paquete de skills que hace que el agente haga el cambio mínimo suficiente, como un programador veterano que piensa que el mejor código es el que no se escribe",
@@ -179,7 +185,9 @@
           "purpose": "Método y resultados de la comparación entre el agente con skill y sin él",
           "example": "Comprobar cómo se midió la reducción de código y de coste"
         }
-      ]
+      ],
+      "scenario": "Le pediste al agente que añadiera un campo de fecha al formulario, instaló una biblioteca nueva y escribió un calendario de cientos de líneas; ahora te toca revisarlo a ti.",
+      "usage": "En Claude Code ejecutas `/plugin marketplace add DietrichGebert/ponytail` y luego el comando para instalar el plugin; el agente primero prueba la solución que ya existe (por ejemplo, el campo de fecha del propio navegador) y tú, antes de fusionar, haces que se revise el cambio con `/ponytail-review`."
     },
     "fr": {
       "what": "Ensemble de skills qui pousse l'agent à faire le plus petit changement suffisant, comme un développeur senior pour qui le meilleur code est celui qu'on n'écrit pas",
@@ -221,7 +229,9 @@
           "purpose": "Méthode et résultats de la comparaison entre agent avec et sans le skill",
           "example": "Vérifier comment ont été mesurées les réductions de code et de coût annoncées"
         }
-      ]
+      ],
+      "scenario": "Tu as demandé à ton agent d'ajouter un champ de date à un formulaire ; il a installé une nouvelle bibliothèque et écrit un calendrier de plusieurs centaines de lignes, et c'est à toi de relire tout ça.",
+      "usage": "Dans Claude Code, tu lances `/plugin marketplace add DietrichGebert/ponytail` puis la commande d'installation du plugin ; l'agent essaie d'abord la solution existante (par exemple le champ de date natif du navigateur), et toi, avant de fusionner, tu fais relire la modification avec `/ponytail-review`."
     },
     "ar": {
       "what": "حزمة skills تجعل الوكيل يُجري أصغر تغيير كافٍ كمبرمج خبير يرى أن «أفضل شيفرة هي التي لم تُكتب»",
@@ -263,7 +273,9 @@
           "purpose": "منهج مقارنة الوكيل مع الـ skill وبدونه ونتائجها",
           "example": "التحقق من كيفية قياس ادعاءات تقليل الشيفرة والتكلفة"
         }
-      ]
+      ],
+      "scenario": "طلبت من الوكيل إضافة حقل تاريخ إلى نموذج، فثبّت مكتبة جديدة وكتب تقويمًا من مئات الأسطر؛ والآن صار عليك أنت مراجعته.",
+      "usage": "في Claude Code تشغّل `/plugin marketplace add DietrichGebert/ponytail` ثم أمر تثبيت الإضافة؛ فيجرّب الوكيل أولًا الحل الموجود (مثل حقل التاريخ المدمج في المتصفح)، وقبل الدمج تطلب منه مراجعة التغيير بـ `/ponytail-review`."
     }
   }
 }

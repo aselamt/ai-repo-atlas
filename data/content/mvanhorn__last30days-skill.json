@@ -43,7 +43,9 @@
           "purpose": "Verilerin ve anahtarların nasıl işlendiğini anlatan bölüm",
           "example": "Anahtarlarını macOS Anahtar Zinciri'nde saklamaya karar vermeden önce okumak"
         }
-      ]
+      ],
+      "scenario": "Yarın bir toplantıda yeni çıkan bir ürünü konuşacaksın ve insanların Reddit'te, X'te, YouTube'da son haftalarda gerçekten ne dediğini öğrenmen gerekiyor, ama hepsini tek tek okuyacak vaktin yok.",
+      "usage": "Claude Code'a `/plugin marketplace add mvanhorn/last30days-skill` ve `/plugin install last30days` ile eklersin; sonra `/last30days <konu>` yazarsın, kaynaklar paralel aranır ve en çok etkileşim alan görüşleri bağlantılarıyla birlikte tek bir özette görürsün."
     },
     "en": {
       "what": "Agent skill that researches a topic across Reddit, X, YouTube, HN, Polymarket and the web for the last 30 days and produces a summary with sources",
@@ -77,7 +79,9 @@
           "purpose": "A section on how data and keys are handled",
           "example": "Read it before deciding to store your keys in the macOS Keychain"
         }
-      ]
+      ],
+      "scenario": "You'll be discussing a newly released product in a meeting tomorrow and need to know what people have really been saying on Reddit, X and YouTube in recent weeks, but you don't have time to read it all one by one.",
+      "usage": "You add it to Claude Code with `/plugin marketplace add mvanhorn/last30days-skill` and `/plugin install last30days`, then type `/last30days <topic>`. The sources are searched in parallel, and you get the opinions with the most engagement in one summary, with links."
     },
     "de": {
       "what": "Agent-Skill, der ein Thema der letzten 30 Tage auf Reddit, X, YouTube, HN, Polymarket und im Web recherchiert und eine Zusammenfassung mit Quellen erstellt",
@@ -111,7 +115,9 @@
           "purpose": "Abschnitt dazu, wie Daten und Schlüssel verarbeitet werden",
           "example": "Lesen, bevor du dich entscheidest, deine Schlüssel im macOS-Schlüsselbund zu speichern"
         }
-      ]
+      ],
+      "scenario": "Du sollst morgen in einem Meeting über ein neu erschienenes Produkt sprechen. Dafür musst du wissen, was die Leute in den letzten Wochen auf Reddit, X und YouTube wirklich dazu gesagt haben. Du hast aber keine Zeit, alles einzeln zu lesen.",
+      "usage": "Du fügst es in Claude Code mit `/plugin marketplace add mvanhorn/last30days-skill` und `/plugin install last30days` hinzu und gibst dann `/last30days <Thema>` ein. Die Quellen werden parallel durchsucht, und du siehst die am meisten beachteten Meinungen mit Links in einer einzigen Zusammenfassung."
     },
     "es": {
       "what": "Skill de agente que investiga un tema de los últimos 30 días en Reddit, X, YouTube, HN, Polymarket y la web, y prepara un resumen con fuentes",
@@ -145,7 +151,9 @@
           "purpose": "Sección que explica cómo se tratan los datos y las claves",
           "example": "Leerla antes de decidir si guardas tus claves en el Llavero de macOS"
         }
-      ]
+      ],
+      "scenario": "Mañana tienes que hablar en una reunión de un producto recién lanzado y necesitas saber qué ha dicho la gente de verdad en Reddit, X y YouTube en las últimas semanas, pero no tienes tiempo de leerlo todo uno por uno.",
+      "usage": "Lo añades a Claude Code con `/plugin marketplace add mvanhorn/last30days-skill` y `/plugin install last30days`; después escribes `/last30days <tema>`, las fuentes se buscan en paralelo y ves en un solo resumen las opiniones con más interacción, con sus enlaces."
     },
     "fr": {
       "what": "Skill d'agent qui explore un sujet sur les 30 derniers jours sur Reddit, X, YouTube, HN, Polymarket et le web, et en tire un résumé avec ses sources",
@@ -179,7 +187,9 @@
           "purpose": "Partie qui explique comment les données et les clés sont traitées",
           "example": "La lire avant de décider de stocker tes clés dans le Trousseau macOS"
         }
-      ]
+      ],
+      "scenario": "Demain, en réunion, tu dois parler d'un produit qui vient de sortir et tu as besoin de savoir ce que les gens disent vraiment ces dernières semaines sur Reddit, X et YouTube, mais tu n'as pas le temps de tout lire un par un.",
+      "usage": "Tu l'ajoutes à Claude Code avec `/plugin marketplace add mvanhorn/last30days-skill` et `/plugin install last30days` ; puis tu tapes `/last30days <sujet>`, les sources sont interrogées en parallèle et tu obtiens, dans un seul résumé, les avis qui ont suscité le plus d'engagement, avec leurs liens."
     },
     "ar": {
       "what": "skill للوكلاء يبحث عن موضوع في آخر 30 يومًا على Reddit وX وYouTube وHN وPolymarket والويب ويعدّ ملخصًا بمصادره",
@@ -213,7 +223,9 @@
           "purpose": "قسم يشرح كيف تُعالَج البيانات والمفاتيح",
           "example": "قراءته قبل أن تقرر حفظ مفاتيحك في سلسلة مفاتيح macOS"
         }
-      ]
+      ],
+      "scenario": "ستتحدث غدًا في اجتماع عن منتج صدر حديثًا، وتحتاج أن تعرف ما قاله الناس فعلًا عنه في Reddit وX وYouTube خلال الأسابيع الماضية، لكن ليس لديك وقت لقراءة كل ذلك.",
+      "usage": "تضيفه إلى Claude Code بالأمرين `/plugin marketplace add mvanhorn/last30days-skill` و`/plugin install last30days`؛ ثم تكتب `/last30days <topic>` فتُبحث المصادر بالتوازي، وترى الآراء الأكثر تفاعلًا مع روابطها في ملخص واحد."
     }
   }
 }

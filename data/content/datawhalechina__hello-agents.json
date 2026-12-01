@@ -48,7 +48,9 @@
           "purpose": "README'nin İngilizce sürümü",
           "example": "Çince bilmiyorsan projeyi önce İngilizce özetten tanırsın"
         }
-      ]
+      ],
+      "scenario": "Hazır ajan çerçevelerini kullanıyorsun ama içeride ne döndüğünü bilmediğin için bir şey bozulunca ne yapacağını bilemiyorsun.",
+      "usage": "Kitabı tarayıcıdan bölüm bölüm okursun; örneğin ReAct bölümünde ajanı kendi elinle yazar, bölümlerdeki örnek kodları kendi API anahtarınla çalıştırırsın. Kitabın Çince olduğunu bil."
     },
     "en": {
       "what": "Free Chinese textbook that teaches AI agents step by step, from basic concepts to multi-agent applications",
@@ -86,7 +88,9 @@
           "purpose": "The English version of the README",
           "example": "If you do not know Chinese, you get to know the project from the English summary first"
         }
-      ]
+      ],
+      "scenario": "You use ready-made agent frameworks, but since you don't know what happens inside, you don't know what to do when something breaks.",
+      "usage": "Read the book chapter by chapter in your browser. For example, in the ReAct chapter you write the agent with your own hands, and you run the chapters' example code with your own API key. Note that the book is in Chinese."
     },
     "de": {
       "what": "Kostenloses chinesisches Lehrbuch, das KI-Agenten Schritt für Schritt von den Grundbegriffen bis zu Multi-Agenten-Anwendungen erklärt",
@@ -124,7 +128,9 @@
           "purpose": "Englische Fassung der README",
           "example": "Wenn du kein Chinesisch kannst, lernst du das Projekt zuerst über die englische Zusammenfassung kennen"
         }
-      ]
+      ],
+      "scenario": "Du nutzt fertige Agenten-Frameworks, aber weil du nicht weißt, was darin abläuft, hast du keine Ahnung, was du tun sollst, wenn etwas kaputtgeht.",
+      "usage": "Du liest das Buch im Browser Kapitel für Kapitel; im ReAct-Kapitel schreibst du den Agenten zum Beispiel selbst und führst den Beispielcode der Kapitel mit deinem eigenen API-Schlüssel aus. Beachte, dass das Buch auf Chinesisch ist."
     },
     "es": {
       "what": "Libro de texto gratuito en chino que explica paso a paso los agentes de IA, desde los conceptos básicos hasta las aplicaciones con varios agentes",
@@ -162,7 +168,9 @@
           "purpose": "Versión en inglés del README",
           "example": "Si no sabes chino, conoces primero el proyecto con el resumen en inglés"
         }
-      ]
+      ],
+      "scenario": "Usas frameworks de agentes ya hechos, pero como no sabes qué pasa por dentro, cuando algo se rompe no sabes qué hacer.",
+      "usage": "Lees el libro en el navegador, capítulo a capítulo; por ejemplo, en el capítulo de ReAct escribes tú mismo el agente, y ejecutas con tu propia clave de API el código de ejemplo de los capítulos. Ten en cuenta que el libro está en chino."
     },
     "fr": {
       "what": "Manuel gratuit en chinois qui explique les agents IA pas à pas, des notions de base aux applications multi-agents",
@@ -200,7 +208,9 @@
           "purpose": "Version anglaise du README",
           "example": "Si tu ne lis pas le chinois, tu découvres d'abord le projet via le résumé en anglais"
         }
-      ]
+      ],
+      "scenario": "Tu utilises des frameworks d'agents tout faits, mais comme tu ne sais pas ce qui tourne à l'intérieur, tu ne sais pas quoi faire quand quelque chose casse.",
+      "usage": "Tu lis le livre chapitre par chapitre dans le navigateur ; par exemple, dans le chapitre sur ReAct, tu écris l'agent de tes propres mains et tu exécutes le code d'exemple des chapitres avec ta propre clé API. Sache que le livre est en chinois."
     },
     "ar": {
       "what": "كتاب دراسي مجاني بالصينية يشرح وكلاء الذكاء الاصطناعي خطوة بخطوة من المفاهيم الأساسية إلى التطبيقات متعددة الوكلاء",
@@ -238,7 +248,9 @@
           "purpose": "النسخة الإنجليزية من README",
           "example": "إن كنت لا تعرف الصينية تتعرف على المشروع أولًا من الملخص الإنجليزي"
         }
-      ]
+      ],
+      "scenario": "تستخدم أطر وكلاء جاهزة، لكنك لا تعرف ما يدور بداخلها، فلا تدري ماذا تفعل عندما يتعطل شيء.",
+      "usage": "تقرأ الكتاب في المتصفح فصلًا فصلًا؛ ففي فصل ReAct مثلًا تكتب الوكيل بيدك، وتشغّل الشيفرات النموذجية في الفصول بمفتاح API الخاص بك. اعلم أن الكتاب بالصينية."
     }
   }
 }

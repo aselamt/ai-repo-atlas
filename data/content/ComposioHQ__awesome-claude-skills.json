@@ -43,7 +43,9 @@
           "purpose": "Skill klasör yapısını, temel şablonu ve iyi uygulamaları anlatan bölüm",
           "example": "template-skill klasörünü kopyalayıp SKILL.md dosyasını kendi işine göre doldurmak"
         }
-      ]
+      ],
+      "scenario": "Claude Code'a \"toplantı notlarını Slack kanalına gönder\" demek istiyorsun ama ajan Slack'e ya da Gmail'e bağlanamıyor, yalnızca metni sana veriyor.",
+      "usage": "Eklentiyi `claude --plugin-dir ./connect-apps-plugin` ile yükleyip `/connect-apps:setup` çalıştırırsın; giriş adımını bitirince ajan mesaj gönderme, issue açma gibi işleri o uygulamalarda gerçekten yapar."
     },
     "en": {
       "what": "Curated list of skills for Claude and other coding agents, including hundreds of ready-made Composio-based app automation skills",
@@ -77,7 +79,9 @@
           "purpose": "A section on skill folder structure, the basic template and good practices",
           "example": "Copy the template-skill folder and fill in SKILL.md for your own task"
         }
-      ]
+      ],
+      "scenario": "You want to tell Claude Code \"send the meeting notes to the Slack channel\", but the agent can't connect to Slack or Gmail and just hands you the text.",
+      "usage": "Load the plugin with `claude --plugin-dir ./connect-apps-plugin` and run `/connect-apps:setup`. Once you finish the sign-in step, the agent really does things like sending messages and opening issues in those apps."
     },
     "de": {
       "what": "Kuratierte Skill-Liste für Claude und andere Coding-Agenten; enthält auch Hunderte fertige App-Automatisierungs-Skills auf Basis von Composio",
@@ -111,7 +115,9 @@
           "purpose": "Abschnitt zur Skill-Ordnerstruktur, zur Basisvorlage und zu bewährten Vorgehensweisen",
           "example": "Den Ordner template-skill kopieren und die Datei SKILL.md für die eigene Aufgabe ausfüllen"
         }
-      ]
+      ],
+      "scenario": "Du willst Claude Code sagen „Schick die Besprechungsnotizen in den Slack-Kanal“, aber der Agent kommt weder an Slack noch an Gmail heran und gibt dir nur den Text.",
+      "usage": "Du lädst das Plugin mit `claude --plugin-dir ./connect-apps-plugin` und führst `/connect-apps:setup` aus; sobald die Anmeldung abgeschlossen ist, erledigt der Agent Dinge wie Nachrichten senden oder Issues anlegen tatsächlich in diesen Apps."
     },
     "es": {
       "what": "Lista recopilada de skills para Claude y otros agentes de programación; incluye cientos de skills de automatización de aplicaciones basadas en Composio",
@@ -145,7 +151,9 @@
           "purpose": "Sección sobre la estructura de carpetas de una skill, la plantilla base y las buenas prácticas",
           "example": "Copiar la carpeta template-skill y rellenar SKILL.md según tu trabajo"
         }
-      ]
+      ],
+      "scenario": "Quieres decirle a Claude Code \"envía las notas de la reunión al canal de Slack\", pero el agente no puede conectarse a Slack ni a Gmail y solo te devuelve el texto.",
+      "usage": "Cargas el plugin con `claude --plugin-dir ./connect-apps-plugin` y ejecutas `/connect-apps:setup`; cuando terminas el paso de inicio de sesión, el agente realiza de verdad tareas como enviar mensajes o abrir issues en esas aplicaciones."
     },
     "fr": {
       "what": "Liste de skills sélectionnés pour Claude et d'autres agents de code, avec des centaines de skills d'automatisation d'applications basés sur Composio",
@@ -179,7 +187,9 @@
           "purpose": "Partie qui explique la structure des dossiers de skill, le modèle de base et les bonnes pratiques",
           "example": "Copier le dossier template-skill et remplir SKILL.md selon ton besoin"
         }
-      ]
+      ],
+      "scenario": "Tu veux dire à Claude Code « envoie les notes de réunion sur le canal Slack », mais l'agent ne peut pas se connecter à Slack ni à Gmail : il se contente de te donner le texte.",
+      "usage": "Tu charges le plugin avec `claude --plugin-dir ./connect-apps-plugin` et tu lances `/connect-apps:setup` ; une fois la connexion terminée, l'agent fait vraiment des choses dans ces applications, comme envoyer un message ou ouvrir une issue."
     },
     "ar": {
       "what": "قائمة skills منتقاة لـ Claude ووكلاء البرمجة الآخرين، وفيها مئات skills جاهزة لأتمتة التطبيقات مبنية على Composio",
@@ -213,7 +223,9 @@
           "purpose": "قسم يشرح بنية مجلد الـ skill والقالب الأساسي وأفضل الممارسات",
           "example": "نسخ مجلد template-skill وملء ملف SKILL.md بحسب عملك"
         }
-      ]
+      ],
+      "scenario": "تريد أن تقول لـ Claude Code \"أرسل ملاحظات الاجتماع إلى قناة Slack\"، لكن الوكيل لا يستطيع الاتصال بـ Slack أو Gmail، ويكتفي بتسليمك النص.",
+      "usage": "تحمّل الإضافة بـ `claude --plugin-dir ./connect-apps-plugin` وتشغّل `/connect-apps:setup`؛ وبعد إتمام تسجيل الدخول ينفّذ الوكيل فعلًا مهامّ مثل إرسال الرسائل وفتح issue في تلك التطبيقات."
     }
   }
 }

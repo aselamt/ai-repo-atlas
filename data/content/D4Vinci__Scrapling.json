@@ -48,7 +48,9 @@
           "purpose": "Scrapling'i Docker içinde çalıştırmak için imaj tanımı.",
           "example": "Kazıma işini bir sunucuda konteynerle çalıştırmak"
         }
-      ]
+      ],
+      "scenario": "Bir sitedeki yüzlerce sayfadan alıntı ya da ürün bilgisi toplaman gerekiyor, ama site tasarımını değiştirdiğinde yazdığın seçiciler hep bozuluyor.",
+      "usage": "Tek sayfa için `Fetcher.get(...)` ile sayfayı çekip `.css(...)` ile alanları seçersin; bütün site için bir Spider sınıfı yazıp `start()` ile çalıştırır, sonuçları JSON olarak kaydedersin. Kütüphanenin uyarlanabilir öğe takibi, sayfa değişse de aynı öğeyi bulmaya çalışır."
     },
     "en": {
       "what": "Python web scraping library that handles everything from a single page to a whole site: fast requests, browsers, parsing and crawling spiders",
@@ -86,7 +88,9 @@
           "purpose": "Image definition for running Scrapling inside Docker.",
           "example": "Run a scraping job in a container on a server"
         }
-      ]
+      ],
+      "scenario": "You need to collect quotes or product details from hundreds of pages on a site, but the selectors you wrote keep breaking whenever the site changes its design.",
+      "usage": "For a single page, fetch it with `Fetcher.get(...)` and pick fields with `.css(...)`. For a whole site, write a Spider class, run it with `start()` and save the results as JSON. The library's adaptive element tracking tries to find the same element even after the page changes."
     },
     "de": {
       "what": "Python-Bibliothek fürs Web-Scraping, vom einzelnen Seitenabruf bis zum Crawl ganzer Websites: schnelle Anfragen, Browser, Parser und Crawler-Spiders",
@@ -124,7 +128,9 @@
           "purpose": "Image-Definition, um Scrapling in Docker auszuführen.",
           "example": "Den Scraping-Job auf einem Server in einem Container laufen lassen"
         }
-      ]
+      ],
+      "scenario": "Du musst aus Hunderten Seiten einer Website Zitate oder Produktinfos sammeln, aber deine Selektoren gehen jedes Mal kaputt, wenn die Seite ihr Design ändert.",
+      "usage": "Für eine einzelne Seite holst du sie mit `Fetcher.get(...)` und wählst die Felder mit `.css(...)` aus; für die ganze Website schreibst du eine Spider-Klasse, startest sie mit `start()` und speicherst die Ergebnisse als JSON. Die adaptive Elementverfolgung der Bibliothek versucht, dasselbe Element auch dann zu finden, wenn sich die Seite ändert."
     },
     "es": {
       "what": "Biblioteca de Python para extraer datos web, desde una sola página hasta un sitio completo: peticiones rápidas, navegador, análisis y arañas rastreadoras",
@@ -162,7 +168,9 @@
           "purpose": "Definición de imagen para ejecutar Scrapling dentro de Docker.",
           "example": "Ejecutar el scraping en un servidor con un contenedor"
         }
-      ]
+      ],
+      "scenario": "Tienes que recopilar citas o datos de productos de cientos de páginas de un sitio, pero cada vez que el sitio cambia de diseño se rompen los selectores que escribiste.",
+      "usage": "Para una sola página la descargas con `Fetcher.get(...)` y eliges los campos con `.css(...)`; para todo el sitio escribes una clase Spider, la ejecutas con `start()` y guardas los resultados como JSON. El seguimiento adaptable de elementos de la biblioteca intenta encontrar el mismo elemento aunque la página cambie."
     },
     "fr": {
       "what": "Bibliothèque Python de web scraping, de la page isolée au site entier : requêtes rapides, navigateurs, analyse et spiders",
@@ -200,7 +208,9 @@
           "purpose": "Définition d'image pour exécuter Scrapling dans Docker.",
           "example": "Lancer le scraping dans un conteneur sur un serveur"
         }
-      ]
+      ],
+      "scenario": "Tu dois récupérer des citations ou des infos produit sur des centaines de pages d'un site, mais chaque fois que le site change de design, les sélecteurs que tu as écrits cassent.",
+      "usage": "Pour une seule page, tu la récupères avec `Fetcher.get(...)` et tu sélectionnes les champs avec `.css(...)` ; pour tout le site, tu écris une classe Spider, tu la lances avec `start()` et tu enregistres les résultats en JSON. Le suivi adaptatif des éléments de la bibliothèque essaie de retrouver le même élément même quand la page change."
     },
     "ar": {
       "what": "مكتبة بايثون لكشط الويب تجلب البيانات من صفحة واحدة أو من موقع كامل، وتشمل طلبات سريعة ومتصفحات ومحلل صفحات وعناكب زاحفة",
@@ -238,7 +248,9 @@
           "purpose": "تعريف صورة لتشغيل Scrapling داخل Docker.",
           "example": "تشغيل مهمة الكشط في حاوية على خادم"
         }
-      ]
+      ],
+      "scenario": "عليك جمع مقتطفات أو معلومات منتجات من مئات الصفحات في موقع ما، لكن المحددات التي تكتبها تتعطل كلما غيّر الموقع تصميمه.",
+      "usage": "لصفحة واحدة تجلبها بـ `Fetcher.get(...)` وتحدد الحقول بـ `.css(...)`؛ ولموقع كامل تكتب صنف Spider وتشغّله بـ `start()` وتحفظ النتائج بصيغة JSON. تحاول ميزة تتبّع العناصر التكيفي في المكتبة العثور على العنصر نفسه حتى لو تغيّرت الصفحة."
     }
   }
 }

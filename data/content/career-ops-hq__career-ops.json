@@ -53,7 +53,9 @@
           "purpose": "Aracı kullanıp iş bulanların herkese açık kayıtları",
           "example": "İşe girdiğinde kendi hikâyeni ekleyebilirsin"
         }
-      ]
+      ],
+      "scenario": "Haftada onlarca ilan görüyorsun ama hangisine başvurmaya değdiğini anlamak ve her birine ayrı özgeçmiş yazmak bütün akşamını yiyor.",
+      "usage": "`npx @santifer/career-ops init` ile kurup klasörde `claude` çalıştırırsın, ilan bağlantısını yapıştırırsın; ilanı 1-5 arası puanlar, özgeçmiş ve ön yazı taslağı hazırlar. Başvuruyu yine sen gönderirsin."
     },
     "en": {
       "what": "Job search agent that runs locally, scans job postings, scores them against your resume, and produces application documents and interview prep",
@@ -95,7 +97,9 @@
           "purpose": "Public records from people who found jobs with the tool",
           "example": "When you get hired, you can add your own story"
         }
-      ]
+      ],
+      "scenario": "You see dozens of job postings a week, but figuring out which ones are worth applying to and writing a separate résumé for each takes your whole evening.",
+      "usage": "Install it with `npx @santifer/career-ops init`, run `claude` in the folder and paste the posting link. It scores the posting from 1 to 5 and prepares a draft résumé and cover letter. You still send the application yourself."
     },
     "de": {
       "what": "Lokal laufender Jobsuche-Agent, der Stellenanzeigen durchsucht, nach deinem Lebenslauf bewertet und Bewerbungsunterlagen sowie Interviewvorbereitung erstellt",
@@ -137,7 +141,9 @@
           "purpose": "Öffentliche Berichte von Leuten, die mit dem Tool einen Job gefunden haben",
           "example": "Wenn du eingestellt wirst, kannst du deine eigene Geschichte ergänzen"
         }
-      ]
+      ],
+      "scenario": "Du siehst jede Woche Dutzende Stellenanzeigen, aber herauszufinden, auf welche sich eine Bewerbung lohnt, und für jede einen eigenen Lebenslauf zu schreiben, kostet dich den ganzen Abend.",
+      "usage": "Du installierst mit `npx @santifer/career-ops init`, führst im Ordner `claude` aus und fügst den Link zur Anzeige ein; die Anzeige wird mit 1 bis 5 bewertet, und Entwürfe für Lebenslauf und Anschreiben werden vorbereitet. Die Bewerbung schickst du weiterhin selbst ab."
     },
     "es": {
       "what": "Agente de búsqueda de empleo que se ejecuta en local: revisa ofertas, las puntúa según tu currículum y prepara documentos de candidatura y la preparación de entrevistas",
@@ -179,7 +185,9 @@
           "purpose": "Casos públicos de personas que encontraron trabajo con la herramienta",
           "example": "Cuando consigas empleo, puedes añadir tu propia historia"
         }
-      ]
+      ],
+      "scenario": "Ves decenas de ofertas por semana, pero averiguar a cuál vale la pena postularse y escribir un currículum distinto para cada una te quita toda la tarde.",
+      "usage": "Lo instalas con `npx @santifer/career-ops init`, ejecutas `claude` en la carpeta y pegas el enlace de la oferta; la puntúa del 1 al 5 y prepara borradores de currículum y de carta de presentación. La postulación la envías tú."
     },
     "fr": {
       "what": "Agent de recherche d'emploi qui tourne en local : il parcourt les offres, les note selon ton CV et prépare les documents de candidature et la préparation d'entretien",
@@ -221,7 +229,9 @@
           "purpose": "Récits publics de personnes qui ont trouvé un emploi avec l'outil",
           "example": "Quand tu es embauché, tu peux ajouter ta propre histoire"
         }
-      ]
+      ],
+      "scenario": "Tu vois des dizaines d'offres par semaine, mais comprendre laquelle vaut la peine d'une candidature et écrire un CV pour chacune te prend toute ta soirée.",
+      "usage": "Tu l'installes avec `npx @santifer/career-ops init`, tu lances `claude` dans le dossier et tu colles le lien de l'offre ; il la note de 1 à 5 et prépare un brouillon de CV et de lettre de motivation. C'est toujours toi qui envoies la candidature."
     },
     "ar": {
       "what": "وكيل بحث عن عمل يعمل محليًا: يمسح إعلانات الوظائف ويقيّمها بحسب سيرتك الذاتية ويعدّ مستندات التقديم والتحضير للمقابلة",
@@ -263,7 +273,9 @@
           "purpose": "سجلات عامة لمن وجدوا عملًا باستخدام الأداة",
           "example": "عندما تحصل على عمل يمكنك إضافة قصتك"
         }
-      ]
+      ],
+      "scenario": "ترى عشرات الإعلانات كل أسبوع، لكن معرفة أيها يستحق التقديم وكتابة سيرة ذاتية مستقلة لكل منها يلتهمان أمسيتك كلها.",
+      "usage": "تثبّته بـ `npx @santifer/career-ops init` وتشغّل `claude` في المجلد ثم تلصق رابط الإعلان؛ فيقيّم الإعلان من 1 إلى 5 ويعدّ مسودة سيرة ذاتية وخطاب تقديم. أما إرسال الطلب فتتولاه أنت."
     }
   }
 }

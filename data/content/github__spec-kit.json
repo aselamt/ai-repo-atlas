@@ -48,7 +48,9 @@
           "purpose": "Kurulum, komut ve yöntem belgeleri",
           "example": "Var olan bir projeye Spec Kit eklemeyi öğrenmek"
         }
-      ]
+      ],
+      "scenario": "Ajana \"şu özelliği yap\" dediğinde ne istediğini tam anlamadan kod yazmaya başlıyor ve yarıda her şeyi değiştirmek zorunda kalıyorsun.",
+      "usage": "Ajanında `/speckit-specify` ile önce şartnameyi (ne yapılacağının tarifi) yazdırırsın, ardından plan ve görev listesi adımlarıyla ilerlersin; sonunda ajan, onayladığın plana göre kodu adım adım yazar."
     },
     "en": {
       "what": "A toolkit of ready-made processes and templates that get coding agents to write a spec first, then a plan, then the code",
@@ -86,7 +88,9 @@
           "purpose": "Docs on setup, commands and the method",
           "example": "Learning how to add Spec Kit to an existing project"
         }
-      ]
+      ],
+      "scenario": "When you tell the agent \"build this feature\", it starts writing code without fully understanding what you want, and you have to change everything halfway through.",
+      "usage": "In your agent, first have it write the spec (a description of what to build) with `/speckit-specify`, then go on to the plan and task-list steps. In the end, the agent writes the code step by step according to the plan you approved."
     },
     "de": {
       "what": "Toolkit mit fertigen Abläufen und Vorlagen, damit Coding-Agenten zuerst eine Spezifikation, dann einen Plan und erst danach Code schreiben",
@@ -124,7 +128,9 @@
           "purpose": "Dokumentation zu Installation, Befehlen und Methode",
           "example": "Lernen, wie du Spec Kit zu einem bestehenden Projekt hinzufügst"
         }
-      ]
+      ],
+      "scenario": "Wenn du dem Agenten sagst „Bau dieses Feature“, fängt er an zu programmieren, ohne richtig verstanden zu haben, was du willst, und du musst mittendrin alles ändern.",
+      "usage": "In deinem Agenten lässt du mit `/speckit-specify` zuerst die Spezifikation (die Beschreibung dessen, was gebaut werden soll) schreiben und gehst dann über Plan und Aufgabenliste weiter; am Ende schreibt der Agent den Code Schritt für Schritt nach dem Plan, den du abgenickt hast."
     },
     "es": {
       "what": "Conjunto de herramientas con procesos y plantillas listos para que los agentes de programación escriban primero la especificación, luego el plan y después el código",
@@ -162,7 +168,9 @@
           "purpose": "Documentación de instalación, comandos y metodología",
           "example": "Aprender a añadir Spec Kit a un proyecto existente"
         }
-      ]
+      ],
+      "scenario": "Cuando le dices al agente \"haz esta función\", empieza a escribir código sin entender bien lo que quieres y a mitad de camino tienes que cambiarlo todo.",
+      "usage": "En tu agente haces que primero escriba la especificación (la descripción de qué se va a hacer) con `/speckit-specify` y sigues con los pasos de plan y lista de tareas; al final el agente escribe el código paso a paso según el plan que aprobaste."
     },
     "fr": {
       "what": "Boîte à outils de processus et de modèles qui fait écrire par les agents de code d'abord une spécification, puis un plan et le code",
@@ -200,7 +208,9 @@
           "purpose": "Documentation d'installation, de commandes et de méthode",
           "example": "Apprendre à ajouter Spec Kit à un projet existant"
         }
-      ]
+      ],
+      "scenario": "Quand tu dis à l'agent « fais cette fonctionnalité », il se met à écrire du code sans avoir bien compris ce que tu veux, et tu dois tout changer en cours de route.",
+      "usage": "Dans ton agent, tu lui fais d'abord écrire la spécification (la description de ce qu'il faut faire) avec `/speckit-specify`, puis tu avances avec les étapes de plan et de liste de tâches ; à la fin, l'agent écrit le code pas à pas selon le plan que tu as approuvé."
     },
     "ar": {
       "what": "مجموعة أدوات تقدّم عمليات وقوالب جاهزة تجعل وكلاء البرمجة يكتبون المواصفة أولًا ثم الخطة ثم الشيفرة",
@@ -238,7 +248,9 @@
           "purpose": "وثائق التثبيت والأوامر والمنهج",
           "example": "تعلّم إضافة Spec Kit إلى مشروع قائم"
         }
-      ]
+      ],
+      "scenario": "عندما تقول للوكيل \"نفّذ هذه الميزة\" يبدأ كتابة الشيفرة دون أن يفهم ما تريده تمامًا، وتضطر إلى تغيير كل شيء في منتصف الطريق.",
+      "usage": "تجعل الوكيل يكتب أولًا المواصفات (وصف ما سيُنجز) بـ `/speckit-specify`، ثم تتقدم بخطوتَي الخطة وقائمة المهام؛ وفي النهاية يكتب الوكيل الشيفرة خطوة بخطوة وفق الخطة التي وافقت عليها."
     }
   }
 }

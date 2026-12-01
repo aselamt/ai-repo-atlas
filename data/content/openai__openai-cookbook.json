@@ -38,7 +38,9 @@
           "purpose": "Katkı kuralları",
           "example": "Yeni bir örnek göndermeden önce istenen biçimi kontrol etmek"
         }
-      ]
+      ],
+      "scenario": "OpenAI API ile bir belgeyi sınıflandırmak ya da embedding çıkarmak istiyorsun, ama resmi belgelerdeki kısa örnekler tam olarak senin işini nasıl yapacağını göstermiyor.",
+      "usage": "`OPENAI_API_KEY` ortam değişkenini (ya da proje kökünde bir `.env` dosyası) ayarlar, işine yakın örnek not defterini açıp hücreleri sırayla çalıştırırsın; çalışan kodu kendi verine göre değiştirerek projene taşırsın."
     },
     "en": {
       "what": "Example code and guides for common tasks with the OpenAI API; most examples are Python notebooks",
@@ -68,7 +70,9 @@
           "purpose": "Contribution rules",
           "example": "Check the required format before submitting a new example"
         }
-      ]
+      ],
+      "scenario": "You want to classify a document or generate embeddings with the OpenAI API, but the short examples in the official docs don't show exactly how to do your task.",
+      "usage": "You set the `OPENAI_API_KEY` environment variable (or a `.env` file in the project root), open the example notebook closest to your task and run the cells in order. Then you adapt the working code to your own data and move it into your project."
     },
     "de": {
       "what": "Beispielcode und Anleitungen für häufige Aufgaben mit der OpenAI-API; die meisten Beispiele sind Python-Notebooks",
@@ -98,7 +102,9 @@
           "purpose": "Regeln für Beiträge",
           "example": "Vor dem Einreichen eines neuen Beispiels das geforderte Format prüfen"
         }
-      ]
+      ],
+      "scenario": "Du willst mit der OpenAI-API ein Dokument klassifizieren oder Embeddings erzeugen. Die kurzen Beispiele in der offiziellen Dokumentation zeigen dir aber nicht genau, wie du deine Aufgabe löst.",
+      "usage": "Du setzt die Umgebungsvariable `OPENAI_API_KEY` (oder eine `.env`-Datei im Projektstamm), öffnest ein Beispiel-Notebook, das deiner Aufgabe nahekommt, und führst die Zellen der Reihe nach aus. Den funktionierenden Code passt du an deine Daten an und übernimmst ihn in dein Projekt."
     },
     "es": {
       "what": "Código de ejemplo y guías para las tareas habituales con la API de OpenAI; la mayoría de los ejemplos son cuadernos de Python",
@@ -128,7 +134,9 @@
           "purpose": "Reglas para contribuir",
           "example": "Revisar el formato que se pide antes de enviar un ejemplo nuevo"
         }
-      ]
+      ],
+      "scenario": "Quieres clasificar un documento o sacar embeddings con la API de OpenAI, pero los ejemplos cortos de la documentación oficial no te muestran cómo hacer exactamente lo tuyo.",
+      "usage": "Configuras la variable de entorno `OPENAI_API_KEY` (o un archivo `.env` en la raíz del proyecto), abres el notebook de ejemplo más cercano a lo que necesitas y ejecutas las celdas en orden; luego adaptas el código que funciona a tus datos y lo llevas a tu proyecto."
     },
     "fr": {
       "what": "Exemples de code et guides pour les tâches courantes avec l'API OpenAI ; la plupart des exemples sont des notebooks Python",
@@ -158,7 +166,9 @@
           "purpose": "Règles de contribution",
           "example": "Vérifier le format demandé avant d'envoyer un nouvel exemple"
         }
-      ]
+      ],
+      "scenario": "Tu veux classer un document ou extraire des embeddings avec l'API OpenAI, mais les courts exemples de la documentation officielle ne montrent pas exactement comment faire ce dont tu as besoin.",
+      "usage": "Tu définis la variable d'environnement `OPENAI_API_KEY` (ou un fichier `.env` à la racine du projet), tu ouvres le notebook d'exemple le plus proche de ton besoin et tu exécutes les cellules dans l'ordre ; tu adaptes ensuite le code qui marche à tes données et tu le reprends dans ton projet."
     },
     "ar": {
       "what": "أكواد أمثلة وأدلة للأعمال الشائعة مع OpenAI API؛ معظم الأمثلة دفاتر Python",
@@ -188,7 +198,9 @@
           "purpose": "قواعد المساهمة",
           "example": "التحقق من الصيغة المطلوبة قبل إرسال مثال جديد"
         }
-      ]
+      ],
+      "scenario": "تريد تصنيف مستند أو استخراج embedding بواسطة OpenAI API، لكن الأمثلة القصيرة في الوثائق الرسمية لا تبيّن كيف تُنجز عملك بالضبط.",
+      "usage": "تضبط متغير البيئة `OPENAI_API_KEY` (أو ملف `.env` في جذر المشروع)، وتفتح دفتر الملاحظات التجريبي الأقرب إلى عملك وتشغّل خلاياه بالترتيب؛ ثم تعدّل الشيفرة العاملة وفق بياناتك وتنقلها إلى مشروعك."
     }
   }
 }

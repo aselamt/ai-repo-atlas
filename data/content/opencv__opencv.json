@@ -48,7 +48,9 @@
           "purpose": "Katkı kuralları: her sorun için bir PR, test ve belge ekleme, kod stili",
           "example": "Bir hata düzeltmesi gönderirken testini de aynı PR'a eklersin"
         }
-      ]
+      ],
+      "scenario": "Bir web kamerasıyla otoparka giren arabaları saymak ya da fotoğraflardaki yüzleri bulmak istiyorsun, ama görüntüyü piksel piksel işleyen kodu sıfırdan yazmak gözünü korkutuyor.",
+      "usage": "Kütüphaneyi projene ekleyip `samples` klasöründeki hazır örneklerden kameradan görüntü alanı çalıştırır, kendi işine uyarlarsın; C++ tarafında `#include <opencv2/opencv.hpp>` satırıyla başlar, ayrıntılar için https://docs.opencv.org belgelerine bakarsın."
     },
     "en": {
       "what": "Open-source computer vision library for image and video processing, object recognition and camera calibration",
@@ -86,7 +88,9 @@
           "purpose": "Contribution rules: one PR per issue, add tests and docs, follow the code style",
           "example": "When you send a bug fix, you add its test to the same PR"
         }
-      ]
+      ],
+      "scenario": "You want to count the cars entering a parking lot with a webcam or find the faces in photos, but writing code from scratch that processes images pixel by pixel is intimidating.",
+      "usage": "You add the library to your project, run one of the ready-made examples in the `samples` folder that captures video from a camera, and adapt it to your needs. On the C++ side you start with the line `#include <opencv2/opencv.hpp>`, and for details you look at the https://docs.opencv.org documentation."
     },
     "de": {
       "what": "Open-Source-Bibliothek für Computer Vision: Bild- und Videoverarbeitung, Objekterkennung und Kamerakalibrierung",
@@ -124,7 +128,9 @@
           "purpose": "Regeln für Beiträge: ein PR pro Problem, Tests und Dokumentation hinzufügen, Code-Stil",
           "example": "Wenn du einen Bugfix einreichst, fügst du den Test im selben PR hinzu"
         }
-      ]
+      ],
+      "scenario": "Du willst mit einer Webcam Autos zählen, die auf einen Parkplatz fahren, oder Gesichter in Fotos finden. Code, der Bilder Pixel für Pixel verarbeitet, von Grund auf zu schreiben, schreckt dich aber ab.",
+      "usage": "Du bindest die Bibliothek in dein Projekt ein, führst aus dem Ordner `samples` das fertige Beispiel aus, das Bilder von der Kamera holt, und passt es an deine Aufgabe an. In C++ beginnst du mit der Zeile `#include <opencv2/opencv.hpp>`. Details findest du in der Dokumentation unter https://docs.opencv.org."
     },
     "es": {
       "what": "Biblioteca de visión por computador de código abierto para procesar imágenes y vídeo, reconocer objetos y calibrar cámaras",
@@ -162,7 +168,9 @@
           "purpose": "Reglas para contribuir: un PR por cada problema, añadir pruebas y documentación, estilo de código",
           "example": "Al enviar la corrección de un error, incluyes su prueba en el mismo PR"
         }
-      ]
+      ],
+      "scenario": "Quieres contar los coches que entran a un estacionamiento con una cámara web o encontrar las caras en unas fotos, pero te intimida escribir desde cero el código que procesa la imagen píxel a píxel.",
+      "usage": "Añades la biblioteca a tu proyecto, ejecutas alguno de los ejemplos listos de la carpeta `samples` que toma imagen de la cámara y lo adaptas a lo tuyo; en C++ empiezas con la línea `#include <opencv2/opencv.hpp>` y para los detalles consultas la documentación en https://docs.opencv.org."
     },
     "fr": {
       "what": "Bibliothèque open source de vision par ordinateur pour le traitement d'images et de vidéos, la reconnaissance d'objets et l'étalonnage de caméras",
@@ -200,7 +208,9 @@
           "purpose": "Règles de contribution : une PR par problème, ajout de tests et de documentation, style de code",
           "example": "Quand tu envoies une correction de bug, tu ajoutes son test dans la même PR"
         }
-      ]
+      ],
+      "scenario": "Tu veux compter les voitures qui entrent dans un parking avec une webcam ou trouver les visages dans des photos, mais écrire de zéro le code qui traite l'image pixel par pixel te fait peur.",
+      "usage": "Tu ajoutes la bibliothèque à ton projet, tu lances parmi les exemples prêts à l'emploi du dossier `samples` celui qui capte l'image de la caméra et tu l'adaptes à ton besoin ; côté C++, tu commences avec la ligne `#include <opencv2/opencv.hpp>` et, pour les détails, tu consultes la documentation sur https://docs.opencv.org."
     },
     "ar": {
       "what": "مكتبة رؤية حاسوبية مفتوحة المصدر لمعالجة الصور والفيديو والتعرف على الأجسام ومعايرة الكاميرا",
@@ -238,7 +248,9 @@
           "purpose": "قواعد المساهمة: PR لكل مشكلة، وإضافة الاختبار والوثائق، وأسلوب الكود",
           "example": "عند إرسال إصلاح خطأ تضيف اختباره في الـ PR نفسه"
         }
-      ]
+      ],
+      "scenario": "تريد عدّ السيارات الداخلة إلى موقف سيارات بكاميرا ويب أو العثور على الوجوه في الصور، لكن فكرة كتابة شيفرة تعالج الصورة بكسلًا بكسلًا من الصفر ترهبك.",
+      "usage": "تضيف المكتبة إلى مشروعك وتشغّل من الأمثلة الجاهزة في المجلد `samples` مثال التقاط الصورة من الكاميرا، ثم تكيّفه مع عملك؛ وفي C++ تبدأ بالسطر `#include <opencv2/opencv.hpp>`، وتراجع وثائق https://docs.opencv.org للتفاصيل."
     }
   }
 }

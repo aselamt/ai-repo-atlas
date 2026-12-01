@@ -48,7 +48,9 @@
           "purpose": "Projeye özel kuralların yazıldığı klasör (Cline'ın kendi deposundaki örnek)",
           "example": "Kod stili kurallarını .clinerules içine yazıp ajana uydurmak"
         }
-      ]
+      ],
+      "scenario": "Yapay zekâya kod yazdırmak istiyorsun ama dosyalarına habersiz dokunmasından ve rastgele komut çalıştırmasından çekiniyorsun.",
+      "usage": "VS Code eklentisini kurar ya da terminalde `npm i -g cline` ile CLI'yi yüklersin; düzeltilecek hatayı anlatırsın, Cline her dosya değişikliğini ve komutu önce sana gösterip onayını bekler."
     },
     "en": {
       "what": "Open-source coding agent that edits code and runs terminal commands; available as a CLI, a VS Code extension, a desktop app and an SDK",
@@ -86,7 +88,9 @@
           "purpose": "A folder for project-specific rules (the example in Cline's own repo)",
           "example": "Write code style rules into .clinerules and make the agent follow them"
         }
-      ]
+      ],
+      "scenario": "You want AI to write code for you, but you're wary of it touching your files without telling you and running random commands.",
+      "usage": "Install the VS Code extension, or install the CLI in a terminal with `npm i -g cline`. Describe the bug to fix, and Cline shows you every file change and command first and waits for your approval."
     },
     "de": {
       "what": "Open-Source-Coding-Agent, der Code bearbeitet und Terminalbefehle ausführt; erhältlich als CLI, VS-Code-Erweiterung, Desktop-App und SDK",
@@ -124,7 +128,9 @@
           "purpose": "Ordner für projektspezifische Regeln (Beispiel aus dem Repository von Cline selbst)",
           "example": "Code-Stil-Regeln in .clinerules schreiben, damit sich der Agent daran hält"
         }
-      ]
+      ],
+      "scenario": "Du willst eine KI Code schreiben lassen, scheust aber davor zurück, dass sie unbemerkt deine Dateien anfasst und beliebige Befehle ausführt.",
+      "usage": "Du installierst die VS-Code-Erweiterung oder im Terminal die CLI mit `npm i -g cline`; du beschreibst den zu behebenden Fehler, und Cline zeigt dir jede Dateiänderung und jeden Befehl zuerst und wartet auf deine Zustimmung."
     },
     "es": {
       "what": "Agente de programación de código abierto que edita código y ejecuta comandos de terminal; se ofrece como CLI, extensión de VS Code, aplicación de escritorio y SDK",
@@ -162,7 +168,9 @@
           "purpose": "Carpeta donde se escriben las reglas específicas del proyecto (ejemplo del propio repositorio de Cline)",
           "example": "Escribir las reglas de estilo de código en .clinerules para que el agente las siga"
         }
-      ]
+      ],
+      "scenario": "Quieres que una IA te escriba código, pero te da miedo que toque tus archivos sin avisar y ejecute comandos al azar.",
+      "usage": "Instalas la extensión de VS Code o, en la terminal, el CLI con `npm i -g cline`; le cuentas el error que hay que arreglar y Cline te muestra primero cada cambio de archivo y cada comando y espera tu aprobación."
     },
     "fr": {
       "what": "Agent de code open source qui modifie du code et exécute des commandes de terminal ; disponible en CLI, extension VS Code, application de bureau et SDK",
@@ -200,7 +208,9 @@
           "purpose": "Dossier où s'écrivent les règles propres au projet (exemple du dépôt de Cline lui-même)",
           "example": "Écrire les règles de style de code dans .clinerules pour que l'agent s'y conforme"
         }
-      ]
+      ],
+      "scenario": "Tu veux que l'IA écrive du code, mais tu crains qu'elle touche à tes fichiers à ton insu et lance des commandes au hasard.",
+      "usage": "Tu installes l'extension VS Code ou le CLI dans le terminal avec `npm i -g cline` ; tu décris le bug à corriger, et Cline te montre chaque modification de fichier et chaque commande, puis attend ton accord."
     },
     "ar": {
       "what": "وكيل برمجة مفتوح المصدر يعدّل الكود وينفّذ أوامر الطرفية؛ يُقدَّم كـ CLI وإضافة VS Code وتطبيق سطح مكتب وSDK",
@@ -238,7 +248,9 @@
           "purpose": "مجلد لكتابة القواعد الخاصة بالمشروع (مثال من مستودع Cline نفسه)",
           "example": "كتابة قواعد أسلوب الكود في .clinerules ليلتزم بها الوكيل"
         }
-      ]
+      ],
+      "scenario": "تريد أن يكتب لك الذكاء الاصطناعي الشيفرة، لكنك تخشى أن يلمس ملفاتك دون علمك أو يشغّل أوامر عشوائية.",
+      "usage": "تثبّت إضافة VS Code أو تثبّت CLI في الطرفية بـ `npm i -g cline`؛ تصف الخطأ المراد إصلاحه، ويعرض Cline عليك كل تعديل للملفات وكل أمر أولًا وينتظر موافقتك."
     }
   }
 }

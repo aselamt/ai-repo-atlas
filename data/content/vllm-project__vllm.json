@@ -48,7 +48,9 @@
           "purpose": "vLLM'e katkı veren ajanlar için skill'ler: PR kontrol listesi, Triton çekirdeği yazma gibi.",
           "example": "Ajana PR öncesi kontrol listesini uygulatmak"
         }
-      ]
+      ],
+      "scenario": "Şirket içinde açık bir dil modelini onlarca çalışana sunmak istiyorsun, ama basit bir betikle çalıştırınca istekler sıraya giriyor ve yanıtlar çok yavaş geliyor.",
+      "usage": "`uv pip install vllm` ile kurar, hızlı açılış için `vllm download-kernels` çalıştırırsın; modeli OpenAI uyumlu API sunucusuyla açtığında çalışanların uygulamaları ona OpenAI'ye bağlanır gibi bağlanır, vLLM de gelen istekleri toplu işleyerek GPU'yu verimli kullanır."
     },
     "en": {
       "what": "Inference engine that runs and serves large language models fast and with little memory",
@@ -86,7 +88,9 @@
           "purpose": "Skills for agents that contribute to vLLM, such as a PR checklist and writing Triton kernels.",
           "example": "Have the agent run the pre-PR checklist"
         }
-      ]
+      ],
+      "scenario": "You want to serve an open language model to dozens of employees inside the company, but when you run it with a simple script the requests queue up and the replies come very slowly.",
+      "usage": "You install it with `uv pip install vllm` and run `vllm download-kernels` for a faster startup. When you serve the model with the OpenAI-compatible API server, employees' apps connect to it as if they were connecting to OpenAI, and vLLM uses the GPU efficiently by processing incoming requests in batches."
     },
     "de": {
       "what": "Inferenz-Engine, die große Sprachmodelle schnell und speicherschonend ausführt und bereitstellt",
@@ -124,7 +128,9 @@
           "purpose": "Skills für Agenten, die zu vLLM beitragen: etwa PR-Checkliste oder Triton-Kernel schreiben.",
           "example": "Den Agenten vor dem PR die Checkliste abarbeiten lassen"
         }
-      ]
+      ],
+      "scenario": "Du willst ein offenes Sprachmodell firmenintern Dutzenden Mitarbeitern bereitstellen. Läuft es aber in einem einfachen Skript, stellen sich die Anfragen in eine Schlange, und die Antworten kommen sehr langsam.",
+      "usage": "Du installierst mit `uv pip install vllm` und führst für einen schnellen Start `vllm download-kernels` aus. Startest du das Modell mit dem OpenAI-kompatiblen API-Server, verbinden sich die Anwendungen deiner Mitarbeiter damit, als würden sie sich mit OpenAI verbinden, und vLLM verarbeitet die eingehenden Anfragen gebündelt und nutzt die GPU so effizient."
     },
     "es": {
       "what": "Motor de inferencia que ejecuta y sirve modelos de lenguaje grandes con alta velocidad y poca memoria",
@@ -162,7 +168,9 @@
           "purpose": "Skills para agentes que contribuyen a vLLM: lista de comprobación de PR, escribir núcleos Triton, etc.",
           "example": "Hacer que el agente aplique la lista de comprobación antes de un PR"
         }
-      ]
+      ],
+      "scenario": "Quieres ofrecer un modelo de lenguaje abierto a decenas de empleados dentro de la empresa, pero cuando lo ejecutas con un script simple las peticiones hacen cola y las respuestas llegan muy lentas.",
+      "usage": "Lo instalas con `uv pip install vllm` y, para un arranque rápido, ejecutas `vllm download-kernels`; cuando abres el modelo con el servidor de API compatible con OpenAI, las aplicaciones de los empleados se conectan a él como si se conectaran a OpenAI, y vLLM procesa las peticiones entrantes por lotes para aprovechar bien la GPU."
     },
     "fr": {
       "what": "Moteur d'inférence qui exécute et sert de grands modèles de langage rapidement, avec peu de mémoire",
@@ -200,7 +208,9 @@
           "purpose": "Skills pour les agents qui contribuent à vLLM : liste de contrôle des PR, écriture de noyaux Triton, etc.",
           "example": "Faire appliquer à l'agent la liste de contrôle avant une PR"
         }
-      ]
+      ],
+      "scenario": "Tu veux servir un modèle de langage ouvert à des dizaines d'employés dans l'entreprise, mais quand tu le lances avec un simple script, les requêtes font la queue et les réponses arrivent très lentement.",
+      "usage": "Tu l'installes avec `uv pip install vllm` et, pour un démarrage rapide, tu lances `vllm download-kernels` ; quand tu exposes le modèle avec le serveur d'API compatible OpenAI, les applications des employés s'y connectent comme à OpenAI, et vLLM traite les requêtes par lots pour utiliser le GPU efficacement."
     },
     "ar": {
       "what": "محرك استدلال يشغّل نماذج اللغة الكبيرة ويخدمها بسرعة عالية وذاكرة قليلة",
@@ -238,7 +248,9 @@
           "purpose": "skills للوكلاء المساهمين في vLLM: قائمة فحص PR وكتابة أنوية Triton وغيرها.",
           "example": "جعل الوكيل يطبّق قائمة الفحص قبل PR"
         }
-      ]
+      ],
+      "scenario": "تريد تقديم نموذج لغوي مفتوح لعشرات الموظفين داخل الشركة، لكن عندما تشغّله بسكربت بسيط تصطف الطلبات في الطابور وتأتي الإجابات بطيئة جدًا.",
+      "usage": "تثبّته بالأمر `uv pip install vllm` وتشغّل `vllm download-kernels` لتسريع الإقلاع؛ وعندما تفتح النموذج بخادم API متوافق مع OpenAI، تتصل به تطبيقات الموظفين كما لو كانت تتصل بـ OpenAI، ويعالج vLLM الطلبات الواردة دفعات فيستخدم GPU بكفاءة."
     }
   }
 }

@@ -53,7 +53,9 @@
           "purpose": "Derslerde kullanılan örnek skill'ler: agent-builder, code-review, mcp-builder, pdf",
           "example": "mcp-builder skill'ini okuyup bir skill dosyasının nasıl yazıldığını görürsün"
         }
-      ]
+      ],
+      "scenario": "Her gün bir kodlama ajanı kullanıyorsun ama modelin bir aracı nasıl çağırdığını, alt ajana nasıl iş devrettiğini merak ediyorsun ve bunu okuyarak değil yazarak anlamak istiyorsun.",
+      "usage": "Kök dizindeki `s01_agent_loop/` klasöründen başlayıp `s17_goal_loop/` klasörüne kadar sırayla ilerlersin; her bölümdeki çalıştırılabilir `code.py` dosyasını çalıştırıp değiştirerek ajan döngüsünü, araç kullanımını ve skill yüklemeyi adım adım kendin kurarsın."
     },
     "en": {
       "what": "Tutorial repo that has you build a Claude Code-style coding agent's infrastructure from scratch in Python, in 17 small lessons",
@@ -95,7 +97,9 @@
           "purpose": "Example skills used in the lessons: agent-builder, code-review, mcp-builder, pdf",
           "example": "You read the mcp-builder skill to see how a skill file is written"
         }
-      ]
+      ],
+      "scenario": "You use a coding agent every day, but you wonder how the model calls a tool and hands work off to a subagent, and you want to understand it by writing rather than reading.",
+      "usage": "You start from the `s01_agent_loop/` folder in the root directory and go in order up to `s17_goal_loop/`. In each chapter you run and modify the runnable `code.py` file, building the agent loop, tool use and skill loading step by step yourself."
     },
     "de": {
       "what": "Lern-Repository, in dem du die Infrastruktur eines Coding-Agenten im Stil von Claude Code in 17 kleinen Lektionen Schritt für Schritt in Python nachbaust",
@@ -137,7 +141,9 @@
           "purpose": "In den Lektionen verwendete Beispiel-Skills: agent-builder, code-review, mcp-builder, pdf",
           "example": "Du liest den Skill mcp-builder und siehst, wie eine Skill-Datei geschrieben wird"
         }
-      ]
+      ],
+      "scenario": "Du nutzt jeden Tag einen Coding-Agenten, fragst dich aber, wie das Modell ein Werkzeug aufruft und Arbeit an einen Subagenten abgibt. Das willst du nicht durch Lesen, sondern durch Schreiben verstehen.",
+      "usage": "Du beginnst im Stammverzeichnis beim Ordner `s01_agent_loop/` und gehst der Reihe nach bis zum Ordner `s17_goal_loop/`. Du führst die lauffähige Datei `code.py` jedes Abschnitts aus, änderst sie und baust so Schritt für Schritt selbst die Agentenschleife, die Werkzeugnutzung und das Laden von Skills."
     },
     "es": {
       "what": "Repositorio de aprendizaje que enseña, en 17 lecciones breves y paso a paso, a construir desde cero con Python la infraestructura de un agente de programación al estilo de Claude Code",
@@ -179,7 +185,9 @@
           "purpose": "Skills de ejemplo usadas en las lecciones: agent-builder, code-review, mcp-builder, pdf",
           "example": "Lees la skill mcp-builder para ver cómo se escribe un archivo de skill"
         }
-      ]
+      ],
+      "scenario": "Usas un agente de programación todos los días, pero te da curiosidad cómo el modelo llama a una herramienta y cómo delega trabajo a un subagente, y quieres entenderlo escribiendo, no leyendo.",
+      "usage": "Empiezas por la carpeta `s01_agent_loop/` en la raíz y avanzas en orden hasta `s17_goal_loop/`; ejecutas y modificas el archivo `code.py` de cada sección, que se puede correr, y vas armando tú mismo paso a paso el ciclo del agente, el uso de herramientas y la carga de skills."
     },
     "fr": {
       "what": "Dépôt pédagogique qui fait construire en Python, de zéro et en 17 petites leçons, l'infrastructure d'un agent de code de type Claude Code",
@@ -221,7 +229,9 @@
           "purpose": "Skills d'exemple utilisés dans les leçons : agent-builder, code-review, mcp-builder, pdf",
           "example": "En lisant le skill mcp-builder, tu vois comment s'écrit un fichier de skill"
         }
-      ]
+      ],
+      "scenario": "Tu utilises un agent de code tous les jours, mais tu te demandes comment le modèle appelle un outil et délègue du travail à un sous-agent, et tu veux le comprendre en écrivant plutôt qu'en lisant.",
+      "usage": "Tu avances dans l'ordre, du dossier `s01_agent_loop/` à la racine jusqu'au dossier `s17_goal_loop/` ; tu exécutes et tu modifies le fichier `code.py` exécutable de chaque chapitre pour construire toi-même, pas à pas, la boucle d'agent, l'utilisation d'outils et le chargement de skills."
     },
     "ar": {
       "what": "مستودع تعليمي يبني معك بنية وكيل برمجة شبيه بـ Claude Code من الصفر بـ Python في 17 درسًا صغيرًا خطوة بخطوة",
@@ -263,7 +273,9 @@
           "purpose": "skills نموذجية مستخدمة في الدروس: agent-builder وcode-review وmcp-builder وpdf",
           "example": "تقرأ skill الـ mcp-builder لترى كيف يُكتب ملف skill"
         }
-      ]
+      ],
+      "scenario": "تستخدم وكيل برمجة كل يوم، لكنك تتساءل كيف يستدعي النموذج أداة وكيف يفوّض العمل إلى وكيل فرعي، وتريد أن تفهم ذلك بالكتابة لا بالقراءة.",
+      "usage": "تبدأ من المجلد `s01_agent_loop/` في الجذر وتتقدم بالترتيب حتى المجلد `s17_goal_loop/`؛ تشغّل ملف `code.py` القابل للتنفيذ في كل فصل وتعدّله، فتبني بنفسك خطوة بخطوة حلقة الوكيل واستخدام الأدوات وتحميل المهارات."
     }
   }
 }

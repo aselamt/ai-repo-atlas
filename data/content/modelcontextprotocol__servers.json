@@ -48,7 +48,9 @@
           "purpose": "Depoya katkı verenlerin kullandığı Claude skill'leri: test, sürüm çıkarma, PR akışı, hata ayıklama",
           "example": "release skill'i yeni paket sürümü yayınlama adımlarını sırayla yürütür"
         }
-      ]
+      ],
+      "scenario": "Claude Desktop'ın bilgisayarındaki belirli bir klasördeki dosyaları okuyup düzenleyebilmesini istiyorsun ama her yere erişmesine de izin vermek istemiyorsun.",
+      "usage": "Claude Desktop ayar dosyasında `mcpServers` altına `npx -y @modelcontextprotocol/server-filesystem /izin/verilen/klasör` komutunu eklersin; Claude yalnızca o klasördeki dosyaları okuyup yazabilen bir araç kazanır."
     },
     "en": {
       "what": "Hosts the official reference servers for the Model Context Protocol (MCP), giving models access to files, Git, the web and memory",
@@ -86,7 +88,9 @@
           "purpose": "Claude skills used by contributors to the repo: testing, releasing, the PR workflow, debugging",
           "example": "The release skill walks through the steps of publishing a new package version"
         }
-      ]
+      ],
+      "scenario": "You want Claude Desktop to be able to read and edit files in a specific folder on your computer, but you don't want to let it access everything.",
+      "usage": "In the Claude Desktop settings file you add the command `npx -y @modelcontextprotocol/server-filesystem /allowed/folder` under `mcpServers`. Claude gets a tool that can read and write only the files in that folder."
     },
     "de": {
       "what": "Enthält die offiziellen Beispielserver für das Model Context Protocol (MCP), die Modellen Zugriff auf Dateien, Git, Web und Gedächtnis geben",
@@ -124,7 +128,9 @@
           "purpose": "Claude-Skills für Mitwirkende am Repository: Tests, Releases, PR-Ablauf, Fehlersuche",
           "example": "Der Release-Skill führt die Schritte zur Veröffentlichung einer neuen Paketversion der Reihe nach aus"
         }
-      ]
+      ],
+      "scenario": "Du willst, dass Claude Desktop Dateien in einem bestimmten Ordner auf deinem Rechner lesen und bearbeiten kann. Zugriff auf alles soll es aber nicht bekommen.",
+      "usage": "In der Einstellungsdatei von Claude Desktop trägst du unter `mcpServers` den Befehl `npx -y @modelcontextprotocol/server-filesystem /erlaubter/ordner` ein. Claude erhält damit ein Werkzeug, das nur Dateien in diesem Ordner lesen und schreiben kann."
     },
     "es": {
       "what": "Reúne los servidores de ejemplo oficiales del Model Context Protocol (MCP), que dan a los modelos acceso a archivos, Git, la web y memoria",
@@ -162,7 +168,9 @@
           "purpose": "Skills de Claude que usan quienes contribuyen al repositorio: pruebas, publicación de versiones, flujo de PR, depuración",
           "example": "La skill release recorre en orden los pasos para publicar una versión nueva del paquete"
         }
-      ]
+      ],
+      "scenario": "Quieres que Claude Desktop pueda leer y editar los archivos de una carpeta concreta de tu ordenador, pero no quieres darle acceso a todo.",
+      "usage": "En el archivo de configuración de Claude Desktop añades bajo `mcpServers` el comando `npx -y @modelcontextprotocol/server-filesystem /carpeta/permitida`; Claude gana una herramienta que solo puede leer y escribir los archivos de esa carpeta."
     },
     "fr": {
       "what": "Héberge les serveurs d'exemple officiels du Model Context Protocol (MCP), qui donnent aux modèles l'accès aux fichiers, à Git, au web et à la mémoire",
@@ -200,7 +208,9 @@
           "purpose": "Skills Claude utilisés par les contributeurs du dépôt : tests, publication de versions, flux de PR, débogage",
           "example": "Le skill release déroule dans l'ordre les étapes de publication d'une nouvelle version du paquet"
         }
-      ]
+      ],
+      "scenario": "Tu veux que Claude Desktop puisse lire et modifier les fichiers d'un dossier précis de ton ordinateur, mais sans lui laisser accès à tout.",
+      "usage": "Dans le fichier de configuration de Claude Desktop, tu ajoutes sous `mcpServers` la commande `npx -y @modelcontextprotocol/server-filesystem /dossier/autorise` ; Claude gagne un outil qui ne peut lire et écrire que les fichiers de ce dossier."
     },
     "ar": {
       "what": "يضم خوادم نموذجية رسمية لبروتوكول Model Context Protocol (MCP) تمنح النماذج الوصول إلى الملفات وGit والويب والذاكرة",
@@ -238,7 +248,9 @@
           "purpose": "skills لـ Claude يستخدمها المساهمون في المستودع: الاختبار وإصدار النسخ وسير PR وتصحيح الأخطاء",
           "example": "skill الـ release ينفّذ خطوات نشر إصدار جديد من الحزمة بالترتيب"
         }
-      ]
+      ],
+      "scenario": "تريد أن يتمكن Claude Desktop من قراءة الملفات في مجلد معيّن على حاسوبك وتعديلها، لكنك لا تريد السماح له بالوصول إلى كل شيء.",
+      "usage": "تضيف الأمر `npx -y @modelcontextprotocol/server-filesystem /allowed/folder` تحت `mcpServers` في ملف إعدادات Claude Desktop؛ فيحصل Claude على أداة تتيح له القراءة والكتابة في ذلك المجلد وحده."
     }
   }
 }

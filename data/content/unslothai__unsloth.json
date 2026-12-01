@@ -48,7 +48,9 @@
           "purpose": "LoRA, QLoRA, tam ince ayar, GRPO, DPO gibi eğitim yöntemleri ve GGUF gibi biçimlere dışa aktarma",
           "example": "Eğittiğin modeli GGUF olarak dışa aktarıp yerelde çalıştırmak"
         }
-      ]
+      ],
+      "scenario": "Şirketinin destek kayıtlarıyla küçük bir Gemma modelini eğitmek istiyorsun ama tek ekran kartının belleği yetmiyor, verini de buluta göndermek istemiyorsun.",
+      "usage": "macOS'ta `brew install --cask unsloth` ile masaüstü uygulamasını kurarsın ya da Python tarafında `uv pip install unsloth --torch-backend=auto` ile kütüphaneyi eklersin; modeli daha az bellekle kendi bilgisayarında ince ayarlayıp yine yerelde çalıştırırsın."
     },
     "en": {
       "what": "Desktop app and Python library for running language and vision models on your own computer and training them with less memory",
@@ -86,7 +88,9 @@
           "purpose": "Training methods such as LoRA, QLoRA, full fine-tuning, GRPO and DPO, and exporting to formats like GGUF",
           "example": "Export your trained model as GGUF and run it locally"
         }
-      ]
+      ],
+      "scenario": "You want to train a small Gemma model on your company's support records, but your single graphics card doesn't have enough memory, and you don't want to send your data to the cloud.",
+      "usage": "On macOS you install the desktop app with `brew install --cask unsloth`, or on the Python side you add the library with `uv pip install unsloth --torch-backend=auto`. You fine-tune the model on your own computer with less memory and run it locally too."
     },
     "de": {
       "what": "Desktop-App und Python-Bibliothek, um Sprach- und Bildmodelle auf dem eigenen Rechner auszuführen und mit weniger Speicher zu trainieren",
@@ -124,7 +128,9 @@
           "purpose": "Trainingsmethoden wie LoRA, QLoRA, vollständiges Fine-Tuning, GRPO und DPO sowie Export in Formate wie GGUF",
           "example": "Das trainierte Modell als GGUF exportieren und lokal ausführen"
         }
-      ]
+      ],
+      "scenario": "Du willst ein kleines Gemma-Modell mit den Support-Tickets deiner Firma trainieren. Der Speicher deiner einzigen Grafikkarte reicht aber nicht, und deine Daten willst du auch nicht in die Cloud schicken.",
+      "usage": "Unter macOS installierst du die Desktop-App mit `brew install --cask unsloth`, oder du fügst auf der Python-Seite die Bibliothek mit `uv pip install unsloth --torch-backend=auto` hinzu. Du tunst das Modell mit weniger Speicher auf deinem eigenen Rechner fein und lässt es ebenfalls lokal laufen."
     },
     "es": {
       "what": "Aplicación de escritorio y biblioteca de Python para ejecutar modelos de lenguaje y de visión en tu equipo y entrenarlos con menos memoria",
@@ -162,7 +168,9 @@
           "purpose": "Métodos de entrenamiento como LoRA, QLoRA, ajuste fino completo, GRPO y DPO, y exportación a formatos como GGUF",
           "example": "Exportar a GGUF el modelo que entrenaste y ejecutarlo en local"
         }
-      ]
+      ],
+      "scenario": "Quieres entrenar un modelo Gemma pequeño con los registros de soporte de tu empresa, pero la memoria de tu única tarjeta gráfica no alcanza y tampoco quieres enviar tus datos a la nube.",
+      "usage": "En macOS instalas la aplicación de escritorio con `brew install --cask unsloth`, o bien añades la biblioteca desde Python con `uv pip install unsloth --torch-backend=auto`; afinas el modelo en tu propio ordenador con menos memoria y lo ejecutas también en local."
     },
     "fr": {
       "what": "Application de bureau et bibliothèque Python pour exécuter des modèles de langage et de vision sur ton ordinateur et les entraîner avec moins de mémoire",
@@ -200,7 +208,9 @@
           "purpose": "Méthodes d'entraînement comme LoRA, QLoRA, fine-tuning complet, GRPO, DPO, et export vers des formats comme GGUF",
           "example": "Exporter en GGUF le modèle que tu as entraîné et l'exécuter en local"
         }
-      ]
+      ],
+      "scenario": "Tu veux entraîner un petit modèle Gemma avec les tickets de support de ton entreprise, mais la mémoire de ta seule carte graphique ne suffit pas et tu ne veux pas envoyer tes données dans le cloud.",
+      "usage": "Sur macOS, tu installes l'application de bureau avec `brew install --cask unsloth`, ou côté Python tu ajoutes la bibliothèque avec `uv pip install unsloth --torch-backend=auto` ; tu affines le modèle avec moins de mémoire sur ton propre ordinateur et tu le fais tourner là aussi en local."
     },
     "ar": {
       "what": "تطبيق سطح مكتب ومكتبة Python لتشغيل نماذج اللغة والرؤية على حاسوبك وتدريبها بذاكرة أقل",
@@ -238,7 +248,9 @@
           "purpose": "طرق التدريب مثل LoRA وQLoRA والضبط الدقيق الكامل وGRPO وDPO والتصدير إلى صيغ مثل GGUF",
           "example": "تصدير النموذج الذي دربته بصيغة GGUF وتشغيله محليًا"
         }
-      ]
+      ],
+      "scenario": "تريد تدريب نموذج Gemma صغير على سجلات الدعم في شركتك، لكن ذاكرة بطاقة الرسوميات الوحيدة لديك لا تكفي، ولا تريد إرسال بياناتك إلى السحابة.",
+      "usage": "على macOS تثبّت تطبيق سطح المكتب بالأمر `brew install --cask unsloth`، أو تضيف المكتبة من جهة Python بالأمر `uv pip install unsloth --torch-backend=auto`؛ فتضبط النموذج بذاكرة أقل على حاسوبك ثم تشغّله محليًا أيضًا."
     }
   }
 }

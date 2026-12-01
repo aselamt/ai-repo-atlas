@@ -38,7 +38,9 @@
           "purpose": "ChatGPT hesabıyla giriş yapıp aboneliğe dahil kullanım",
           "example": "codex açıp Sign in with ChatGPT seçmek"
         }
-      ]
+      ],
+      "scenario": "Terminalde çalışırken bir hatayı düzelttirmek ya da küçük bir özellik ekletmek istiyorsun, ama kodu sürekli tarayıcıdaki ChatGPT'ye kopyalayıp geri yapıştırmaktan bıktın.",
+      "usage": "`npm install -g @openai/codex` (ya da `brew install --cask codex`) ile kurup proje klasöründe `codex` yazarsın, \"Sign in with ChatGPT\" ile aboneliğinle giriş yaparsın; ajan dosyalarını okuyup değişiklikleri doğrudan senin bilgisayarında yapar."
     },
     "en": {
       "what": "A lightweight coding agent from OpenAI that runs locally on your computer, in the terminal",
@@ -68,7 +70,9 @@
           "purpose": "Signing in with a ChatGPT account and using it as part of your subscription",
           "example": "Running codex and choosing Sign in with ChatGPT"
         }
-      ]
+      ],
+      "scenario": "While working in the terminal you want to have a bug fixed or a small feature added, but you're sick of constantly copying code to ChatGPT in the browser and pasting it back.",
+      "usage": "You install it with `npm install -g @openai/codex` (or `brew install --cask codex`), type `codex` in your project folder and sign in with your subscription through \"Sign in with ChatGPT\". The agent reads your files and makes changes directly on your computer."
     },
     "de": {
       "what": "Leichter Coding-Agent von OpenAI, der lokal auf deinem Rechner im Terminal läuft",
@@ -98,7 +102,9 @@
           "purpose": "Anmeldung mit dem ChatGPT-Konto und Nutzung im Rahmen des Abos",
           "example": "codex starten und Sign in with ChatGPT wählen"
         }
-      ]
+      ],
+      "scenario": "Du arbeitest im Terminal und willst einen Fehler beheben oder ein kleines Feature hinzufügen lassen. Du hast aber genug davon, Code ständig in ChatGPT im Browser zu kopieren und wieder zurückzukopieren.",
+      "usage": "Du installierst mit `npm install -g @openai/codex` (oder `brew install --cask codex`), gibst im Projektordner `codex` ein und meldest dich über „Sign in with ChatGPT“ mit deinem Abo an. Der Agent liest deine Dateien und nimmt die Änderungen direkt auf deinem Rechner vor."
     },
     "es": {
       "what": "Agente de programación ligero de OpenAI que se ejecuta en local, en la terminal de tu ordenador",
@@ -128,7 +134,9 @@
           "purpose": "Iniciar sesión con tu cuenta de ChatGPT y usarlo incluido en la suscripción",
           "example": "Abrir codex y elegir Sign in with ChatGPT"
         }
-      ]
+      ],
+      "scenario": "Mientras trabajas en la terminal quieres que te arreglen un error o te añadan una función pequeña, pero ya te cansaste de copiar el código a ChatGPT en el navegador y volver a pegarlo.",
+      "usage": "Lo instalas con `npm install -g @openai/codex` (o `brew install --cask codex`), escribes `codex` en la carpeta del proyecto e inicias sesión con tu suscripción mediante \"Sign in with ChatGPT\"; el agente lee tus archivos y hace los cambios directamente en tu ordenador."
     },
     "fr": {
       "what": "Agent de code léger d'OpenAI qui tourne en local dans le terminal de ton ordinateur",
@@ -158,7 +166,9 @@
           "purpose": "Connexion avec un compte ChatGPT et usage inclus dans l'abonnement",
           "example": "Ouvrir codex et choisir Sign in with ChatGPT"
         }
-      ]
+      ],
+      "scenario": "Quand tu travailles dans le terminal, tu veux faire corriger un bug ou ajouter une petite fonctionnalité, mais tu en as assez de copier ton code dans ChatGPT sur le navigateur et de le recoller ensuite.",
+      "usage": "Tu l'installes avec `npm install -g @openai/codex` (ou `brew install --cask codex`), tu tapes `codex` dans le dossier du projet et tu te connectes avec ton abonnement via « Sign in with ChatGPT » ; l'agent lit tes fichiers et fait les modifications directement sur ton ordinateur."
     },
     "ar": {
       "what": "وكيل برمجة خفيف من OpenAI يعمل محليًا في طرفية حاسوبك",
@@ -188,7 +198,9 @@
           "purpose": "تسجيل الدخول بحساب ChatGPT والاستخدام ضمن الاشتراك",
           "example": "فتح codex واختيار Sign in with ChatGPT"
         }
-      ]
+      ],
+      "scenario": "تعمل في الطرفية وتريد إصلاح خطأ أو إضافة ميزة صغيرة، لكنك مللت من نسخ الشيفرة باستمرار إلى ChatGPT في المتصفح ولصق الناتج مرة أخرى.",
+      "usage": "تثبّته بالأمر `npm install -g @openai/codex` (أو `brew install --cask codex`) وتكتب `codex` في مجلد المشروع، ثم تسجّل الدخول باشتراكك عبر \"Sign in with ChatGPT\"؛ يقرأ الوكيل ملفاتك ويجري التعديلات مباشرة على حاسوبك."
     }
   }
 }

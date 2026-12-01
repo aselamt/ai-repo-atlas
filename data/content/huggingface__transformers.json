@@ -48,7 +48,9 @@
           "purpose": "Transformers kullanan 100 projenin listesi",
           "example": "Kütüphaneyle neler yapılabildiğine örnek görmek"
         }
-      ]
+      ],
+      "scenario": "Müşteri yorumlarını olumlu ya da olumsuz diye ayırmak için bir model denemek istiyorsun ama modeli sıfırdan kurmayı bilmiyorsun.",
+      "usage": "`pip install transformers` ile kurup `pipeline(...)` ile bir görev ve model adı verirsin; model ilk çalıştırmada indirilir ve birkaç satır Python ile sonucu alırsın."
     },
     "en": {
       "what": "Hugging Face's Python library for using and training text, image, audio and multimodal AI models",
@@ -86,7 +88,9 @@
           "purpose": "A list of 100 projects that use Transformers",
           "example": "Seeing examples of what you can do with the library"
         }
-      ]
+      ],
+      "scenario": "You want to try a model to sort customer reviews into positive and negative, but you don't know how to set up a model from scratch.",
+      "usage": "Install it with `pip install transformers` and give `pipeline(...)` a task and a model name. The model is downloaded on the first run, and you get the result in a few lines of Python."
     },
     "de": {
       "what": "Python-Bibliothek von Hugging Face zum Nutzen und Trainieren von KI-Modellen für Text, Bild, Audio und mehrere Modalitäten",
@@ -124,7 +128,9 @@
           "purpose": "Liste von 100 Projekten, die Transformers nutzen",
           "example": "Beispiele sehen, was sich mit der Bibliothek machen lässt"
         }
-      ]
+      ],
+      "scenario": "Du willst ein Modell ausprobieren, das Kundenbewertungen in positiv und negativ einteilt, weißt aber nicht, wie man ein Modell von Grund auf aufsetzt.",
+      "usage": "Du installierst mit `pip install transformers` und gibst `pipeline(...)` eine Aufgabe und einen Modellnamen; das Modell wird beim ersten Start heruntergeladen, und mit ein paar Zeilen Python hast du das Ergebnis."
     },
     "es": {
       "what": "Biblioteca de Python de Hugging Face para usar y entrenar modelos de IA de texto, imagen, audio y multimodales",
@@ -162,7 +168,9 @@
           "purpose": "Lista de 100 proyectos que usan Transformers",
           "example": "Ver ejemplos de lo que se puede hacer con la biblioteca"
         }
-      ]
+      ],
+      "scenario": "Quieres probar un modelo para separar las opiniones de clientes en positivas y negativas, pero no sabes montar un modelo desde cero.",
+      "usage": "Lo instalas con `pip install transformers` y le das a `pipeline(...)` una tarea y el nombre de un modelo; el modelo se descarga la primera vez que lo ejecutas y con unas pocas líneas de Python obtienes el resultado."
     },
     "fr": {
       "what": "Bibliothèque Python de Hugging Face pour utiliser et entraîner des modèles d'IA de texte, d'image, de son et multimodaux",
@@ -200,7 +208,9 @@
           "purpose": "Liste de 100 projets qui utilisent Transformers",
           "example": "Voir des exemples de ce qu'on peut faire avec la bibliothèque"
         }
-      ]
+      ],
+      "scenario": "Tu veux essayer un modèle pour classer les avis clients en positifs ou négatifs, mais tu ne sais pas monter un modèle de zéro.",
+      "usage": "Tu l'installes avec `pip install transformers` et tu donnes une tâche et un nom de modèle à `pipeline(...)` ; le modèle est téléchargé au premier lancement, et tu obtiens le résultat en quelques lignes de Python."
     },
     "ar": {
       "what": "مكتبة Python من Hugging Face لاستخدام نماذج الذكاء الاصطناعي للنص والصورة والصوت والوسائط المتعددة وتدريبها",
@@ -238,7 +248,9 @@
           "purpose": "قائمة بـ 100 مشروع يستخدم Transformers",
           "example": "رؤية أمثلة على ما يمكن فعله بالمكتبة"
         }
-      ]
+      ],
+      "scenario": "تريد تجربة نموذج لتصنيف تعليقات العملاء إلى إيجابية وسلبية، لكنك لا تعرف كيف تبني النموذج من الصفر.",
+      "usage": "تثبّته بـ `pip install transformers` وتعطي `pipeline(...)` مهمة واسم نموذج؛ يُنزَّل النموذج عند أول تشغيل وتحصل على النتيجة ببضعة أسطر من Python."
     }
   }
 }

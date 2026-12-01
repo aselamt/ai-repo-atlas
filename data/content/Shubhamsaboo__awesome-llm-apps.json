@@ -48,7 +48,9 @@
           "purpose": "Ajan çatılarına hızlı giriş kursları",
           "example": "Ajan yazmayı adım adım öğrenmek"
         }
-      ]
+      ],
+      "scenario": "Kendi seyahat planlama ajanını yapmak istiyorsun ama boş bir dosyadan başlamak yerine önce çalışan bir örneği kurcalamak istiyorsun.",
+      "usage": "Depoyu klonlayıp `starter_ai_agents/ai_travel_agent` klasörüne geçer, `pip install -r requirements.txt` ve `streamlit run travel_agent.py` ile çalıştırırsın; gün gün plan çıkaran bu örneği kendi ihtiyacına göre değiştirirsin."
     },
     "en": {
       "what": "More than 100 examples of AI agents, agent skills and RAG apps, with working code",
@@ -86,7 +88,9 @@
           "purpose": "Quick-start courses for agent frameworks",
           "example": "Learning to write agents step by step"
         }
-      ]
+      ],
+      "scenario": "You want to build your own travel-planning agent, but instead of starting from an empty file, you'd rather tinker with a working example first.",
+      "usage": "Clone the repo and go into the `starter_ai_agents/ai_travel_agent` folder. Run it with `pip install -r requirements.txt` and `streamlit run travel_agent.py`, then adapt this day-by-day planning example to your own needs."
     },
     "de": {
       "what": "Über 100 Beispiele für KI-Agenten, Agenten-Skills und RAG-Anwendungen mit lauffähigem Code",
@@ -124,7 +128,9 @@
           "purpose": "Schnelle Einführungskurse in Agenten-Frameworks",
           "example": "Schritt für Schritt lernen, Agenten zu schreiben"
         }
-      ]
+      ],
+      "scenario": "Du willst deinen eigenen Reiseplanungs-Agenten bauen, aber statt mit einer leeren Datei anzufangen, willst du erst mit einem funktionierenden Beispiel herumprobieren.",
+      "usage": "Du klonst das Repo, wechselst in den Ordner `starter_ai_agents/ai_travel_agent` und startest mit `pip install -r requirements.txt` und `streamlit run travel_agent.py`; dieses Beispiel, das Pläne Tag für Tag erstellt, passt du an deinen Bedarf an."
     },
     "es": {
       "what": "Más de 100 ejemplos con código que funciona de agentes de IA, skills de agentes y aplicaciones RAG",
@@ -162,7 +168,9 @@
           "purpose": "Cursos de introducción rápida a los frameworks de agentes",
           "example": "Aprender a escribir agentes paso a paso"
         }
-      ]
+      ],
+      "scenario": "Quieres crear tu propio agente de planificación de viajes, pero en vez de empezar desde un archivo vacío prefieres trastear primero con un ejemplo que ya funcione.",
+      "usage": "Clonas el repositorio, entras en la carpeta `starter_ai_agents/ai_travel_agent` y lo ejecutas con `pip install -r requirements.txt` y `streamlit run travel_agent.py`; luego modificas este ejemplo, que prepara un plan día por día, según lo que necesites."
     },
     "fr": {
       "what": "Plus de 100 exemples avec code fonctionnel d'agents IA, de skills d'agents et d'applications RAG",
@@ -200,7 +208,9 @@
           "purpose": "Cours d'introduction rapide aux frameworks d'agents",
           "example": "Apprendre à écrire un agent pas à pas"
         }
-      ]
+      ],
+      "scenario": "Tu veux construire ton propre agent de planification de voyage, mais au lieu de partir d'un fichier vide, tu préfères d'abord bidouiller un exemple qui fonctionne.",
+      "usage": "Tu clones le dépôt, tu vas dans le dossier `starter_ai_agents/ai_travel_agent` et tu le lances avec `pip install -r requirements.txt` et `streamlit run travel_agent.py` ; tu modifies ensuite cet exemple, qui produit un plan jour par jour, selon tes besoins."
     },
     "ar": {
       "what": "أكثر من 100 مثال بشيفرة تعمل لوكلاء ذكاء اصطناعي وskills للوكلاء وتطبيقات RAG",
@@ -238,7 +248,9 @@
           "purpose": "دورات تمهيدية سريعة لأطر الوكلاء",
           "example": "تعلّم كتابة الوكلاء خطوة بخطوة"
         }
-      ]
+      ],
+      "scenario": "تريد بناء وكيل تخطيط سفر خاص بك، لكنك تفضّل أن تجرّب أولًا مثالًا يعمل بدلًا من البدء من ملف فارغ.",
+      "usage": "تستنسخ المستودع وتنتقل إلى المجلد `starter_ai_agents/ai_travel_agent`، وتشغّله بـ `pip install -r requirements.txt` و`streamlit run travel_agent.py`؛ ثم تعدّل هذا المثال الذي يُعدّ خطة يومًا بيوم بما يناسب حاجتك."
     }
   }
 }

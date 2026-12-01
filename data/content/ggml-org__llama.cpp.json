@@ -43,7 +43,9 @@
           "purpose": "Projeye katkı verenler için ajan skill'leri: yeni model ekleme, kod incelemesi",
           "example": "add-new-model skill'iyle yeni bir model mimarisi eklemek"
         }
-      ]
+      ],
+      "scenario": "İnternetsiz bir ortamda ya da verini dışarı göndermeden bir dil modeli kullanmak istiyorsun ama bilgisayarında güçlü bir ekran kartı yok.",
+      "usage": "Kurduktan sonra `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF` gibi bir komutla modeli Hugging Face'ten indirip çalıştırırsın; `llama-server` ile de kendi uygulamalarının bağlanabileceği OpenAI uyumlu yerel bir API açarsın."
     },
     "en": {
       "what": "An engine that runs large language models locally in C/C++, with little setup and without a powerful graphics card",
@@ -77,7 +79,9 @@
           "purpose": "Agent skills for project contributors: adding a new model, code review",
           "example": "Adding a new model architecture with the add-new-model skill"
         }
-      ]
+      ],
+      "scenario": "You want to use a language model offline or without sending your data out, but your computer doesn't have a powerful graphics card.",
+      "usage": "After installing, use a command like `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF` to download the model from Hugging Face and run it. With `llama-server`, you also open a local OpenAI-compatible API that your own apps can connect to."
     },
     "de": {
       "what": "Engine, die große Sprachmodelle in C/C++ mit wenig Einrichtung lokal ausführt, auch ohne starke Grafikkarte",
@@ -111,7 +115,9 @@
           "purpose": "Agenten-Skills für Mitwirkende am Projekt: neues Modell hinzufügen, Code-Review",
           "example": "Mit dem Skill add-new-model eine neue Modellarchitektur hinzufügen"
         }
-      ]
+      ],
+      "scenario": "Du willst ein Sprachmodell ohne Internet oder ohne deine Daten nach außen zu schicken nutzen, hast aber keine starke Grafikkarte im Rechner.",
+      "usage": "Nach der Installation lädst du mit einem Befehl wie `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF` das Modell von Hugging Face herunter und führst es aus; mit `llama-server` öffnest du außerdem eine lokale OpenAI-kompatible API, an die sich deine eigenen Anwendungen anbinden können."
     },
     "es": {
       "what": "Motor en C/C++ que ejecuta grandes modelos de lenguaje en local, con poca configuración y sin necesidad de una tarjeta gráfica potente",
@@ -145,7 +151,9 @@
           "purpose": "Skills de agentes para quienes contribuyen al proyecto: añadir un modelo nuevo, revisión de código",
           "example": "Añadir una nueva arquitectura de modelo con el skill add-new-model"
         }
-      ]
+      ],
+      "scenario": "Quieres usar un modelo de lenguaje sin internet o sin enviar tus datos fuera, pero tu ordenador no tiene una tarjeta gráfica potente.",
+      "usage": "Después de instalarlo, con un comando como `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF` descargas el modelo de Hugging Face y lo ejecutas; con `llama-server` también abres una API local compatible con OpenAI a la que pueden conectarse tus propias aplicaciones."
     },
     "fr": {
       "what": "Moteur qui exécute en local de grands modèles de langage en C/C++, avec peu d'installation et même sans carte graphique puissante",
@@ -179,7 +187,9 @@
           "purpose": "Skills d'agents pour les contributeurs du projet : ajouter un modèle, revue de code",
           "example": "Ajouter une nouvelle architecture de modèle avec le skill add-new-model"
         }
-      ]
+      ],
+      "scenario": "Tu veux utiliser un modèle de langage hors ligne ou sans envoyer tes données à l'extérieur, mais ton ordinateur n'a pas de carte graphique puissante.",
+      "usage": "Une fois installé, tu télécharges et lances un modèle depuis Hugging Face avec une commande comme `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF` ; avec `llama-server`, tu ouvres aussi une API locale compatible OpenAI à laquelle tes propres applications peuvent se connecter."
     },
     "ar": {
       "what": "محرك يشغّل النماذج اللغوية الكبيرة بـ C/C++ بإعداد قليل وحتى دون بطاقة رسوميات قوية",
@@ -213,7 +223,9 @@
           "purpose": "skills للوكلاء لمن يساهمون في المشروع: إضافة نموذج جديد ومراجعة الشيفرة",
           "example": "إضافة بنية نموذج جديدة بـ skill ‏add-new-model"
         }
-      ]
+      ],
+      "scenario": "تريد استخدام نموذج لغوي في بيئة بلا إنترنت أو دون إرسال بياناتك إلى الخارج، لكن جهازك لا يملك بطاقة رسوميات قوية.",
+      "usage": "بعد التثبيت تنزّل النموذج من Hugging Face وتشغّله بأمر مثل `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`؛ وبـ `llama-server` تفتح واجهة API محلية متوافقة مع OpenAI تستطيع تطبيقاتك الاتصال بها."
     }
   }
 }

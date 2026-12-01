@@ -48,7 +48,9 @@
           "purpose": "Paperclip'i Docker ile çalıştırma dosyaları.",
           "example": "Paperclip'i bir sunucuda konteyner olarak çalıştırmak"
         }
-      ]
+      ],
+      "scenario": "Bir yan projen için Claude Code'a kod, Codex'e test, başka bir ajana da içerik yazdırıyorsun; kim neyi bitirdi, ne kadar para harcandı, artık aklında tutamıyorsun.",
+      "usage": "README'deki Quickstart bölümünde anlatıldığı gibi kodlama ajanından Paperclip'i kurmasını istersin; ardından panelde ajanlara görev ve bütçe verir, biten işleri onaylar, her ajanın harcamasını tek ekranda görürsün."
     },
     "en": {
       "what": "An open-source app that gives a team of AI agents goals, tasks, budgets and permissions and manages them from one dashboard",
@@ -86,7 +88,9 @@
           "purpose": "Files for running Paperclip with Docker",
           "example": "Running Paperclip as a container on a server"
         }
-      ]
+      ],
+      "scenario": "For a side project you have Claude Code write code, Codex write tests and another agent write content, and you can no longer keep track of who finished what and how much money was spent.",
+      "usage": "As described in the Quickstart section of the README, you ask your coding agent to install Paperclip. Then in the dashboard you give the agents tasks and budgets, approve finished work, and see each agent's spending on a single screen."
     },
     "de": {
       "what": "Quelloffene Anwendung, die einem Team aus KI-Agenten Ziele, Aufgaben, Budget und Befugnisse gibt und es über ein einziges Dashboard verwaltet",
@@ -124,7 +128,9 @@
           "purpose": "Dateien, um Paperclip mit Docker auszuführen.",
           "example": "Paperclip als Container auf einem Server betreiben"
         }
-      ]
+      ],
+      "scenario": "Für ein Nebenprojekt lässt du Claude Code den Code, Codex die Tests und einen weiteren Agenten die Inhalte schreiben. Wer was fertig hat und wie viel Geld ausgegeben wurde, kannst du dir nicht mehr merken.",
+      "usage": "Wie im Abschnitt Quickstart der README beschrieben, bittest du deinen Coding-Agenten, Paperclip zu installieren. Danach gibst du den Agenten im Dashboard Aufgaben und Budgets, bestätigst fertige Arbeiten und siehst die Ausgaben jedes Agenten auf einem einzigen Bildschirm."
     },
     "es": {
       "what": "Aplicación de código abierto que da objetivos, tareas, presupuesto y permisos a un equipo de agentes de IA y los gestiona desde un solo panel",
@@ -162,7 +168,9 @@
           "purpose": "Archivos para ejecutar Paperclip con Docker.",
           "example": "Ejecutar Paperclip como contenedor en un servidor"
         }
-      ]
+      ],
+      "scenario": "Para un proyecto personal haces que Claude Code escriba el código, Codex las pruebas y otro agente el contenido, y ya no puedes tener en la cabeza quién terminó qué ni cuánto dinero se gastó.",
+      "usage": "Como se explica en la sección Quickstart del README, le pides a tu agente de programación que instale Paperclip; luego, en el panel, les das tareas y presupuesto a los agentes, apruebas los trabajos terminados y ves el gasto de cada agente en una sola pantalla."
     },
     "fr": {
       "what": "Application open source qui donne objectif, tâches, budget et droits à une équipe d'agents IA et la gère depuis un seul tableau de bord",
@@ -200,7 +208,9 @@
           "purpose": "Fichiers pour exécuter Paperclip avec Docker.",
           "example": "Faire tourner Paperclip comme conteneur sur un serveur"
         }
-      ]
+      ],
+      "scenario": "Pour un projet perso, tu fais écrire le code par Claude Code, les tests par Codex et le contenu par un autre agent ; tu n'arrives plus à te rappeler qui a fini quoi et combien d'argent a été dépensé.",
+      "usage": "Comme décrit dans la section Quickstart du README, tu demandes à ton agent de code d'installer Paperclip ; ensuite, dans le tableau de bord, tu donnes des tâches et un budget aux agents, tu valides le travail terminé et tu vois les dépenses de chaque agent sur un seul écran."
     },
     "ar": {
       "what": "تطبيق مفتوح المصدر يمنح فريق وكلاء ذكاء اصطناعي هدفًا ومهامًا وميزانية وصلاحيات ويديره من لوحة واحدة",
@@ -238,7 +248,9 @@
           "purpose": "ملفات تشغيل Paperclip بـ Docker",
           "example": "تشغيل Paperclip كحاوية على خادم"
         }
-      ]
+      ],
+      "scenario": "في مشروع جانبي لك تكلّف Claude Code بالشيفرة وCodex بالاختبارات ووكيلًا آخر بكتابة المحتوى، ولم تعد قادرًا على تذكّر من أنجز ماذا وكم أُنفق من المال.",
+      "usage": "كما هو موضح في قسم Quickstart في README، تطلب من وكيل البرمجة تثبيت Paperclip؛ ثم تعطي الوكلاء من اللوحة مهامَّ وميزانيات، وتوافق على الأعمال المنجزة، وترى إنفاق كل وكيل في شاشة واحدة."
     }
   }
 }

@@ -48,7 +48,9 @@
           "purpose": "Arayüzün dil dosyaları.",
           "example": "Arayüze yeni bir dil çevirisi eklemek"
         }
-      ]
+      ],
+      "scenario": "Canlı yayında kendi çizdiğin bir karakterin yüzüyle görünmek istiyorsun ama 3D modelleme ya da yüz takibi yazılımı bilmiyorsun.",
+      "usage": "Uygulamada tek bir yüz fotoğrafı seçer, kameranı seçer ve canlı başlatırsın; yüzün anında değişir, ağız hareketlerin de korunur. Gerçek bir kişinin yüzünü kullanacaksan izin al ve paylaşırken deepfake olduğunu belirt."
     },
     "en": {
       "what": "App that swaps faces in real time on a webcam or in a video using just one photo",
@@ -86,7 +88,9 @@
           "purpose": "Language files for the interface.",
           "example": "Add a new interface language translation"
         }
-      ]
+      ],
+      "scenario": "You want to appear on a live stream with the face of a character you drew yourself, but you don't know 3D modeling or face-tracking software.",
+      "usage": "In the app, pick a single face photo, pick your camera and start live. Your face changes instantly, and your mouth movements are kept. If you'll use a real person's face, get their permission and say it's a deepfake when you share it."
     },
     "de": {
       "what": "App, die mit nur einem Foto in Echtzeit per Webcam oder im Video Gesichter austauscht (Deepfake)",
@@ -124,7 +128,9 @@
           "purpose": "Sprachdateien der Oberfläche.",
           "example": "Eine neue Übersetzung für die Oberfläche hinzufügen"
         }
-      ]
+      ],
+      "scenario": "Du willst im Livestream mit dem Gesicht einer selbst gezeichneten Figur auftreten, kennst dich aber weder mit 3D-Modellierung noch mit Gesichtstracking-Software aus.",
+      "usage": "In der App wählst du ein einzelnes Gesichtsfoto und deine Kamera aus und startest live; dein Gesicht wird sofort ersetzt, auch deine Mundbewegungen bleiben erhalten. Wenn du das Gesicht einer echten Person verwendest, hol dir ihre Erlaubnis und weise beim Teilen darauf hin, dass es ein Deepfake ist."
     },
     "es": {
       "what": "Aplicación que cambia la cara en la cámara web en vivo o en un vídeo usando una sola foto (deepfake)",
@@ -162,7 +168,9 @@
           "purpose": "Archivos de idioma de la interfaz.",
           "example": "Añadir una traducción nueva a la interfaz"
         }
-      ]
+      ],
+      "scenario": "Quieres aparecer en un directo con la cara de un personaje que tú mismo dibujaste, pero no sabes de modelado 3D ni de software de seguimiento facial.",
+      "usage": "En la aplicación eliges una sola foto de rostro, eliges tu cámara y empiezas en directo; tu cara cambia al instante y los movimientos de la boca se mantienen. Si vas a usar la cara de una persona real, pide permiso y, al compartirlo, indica que es un deepfake."
     },
     "fr": {
       "what": "Application qui remplace un visage (deepfake) en direct sur la webcam ou dans une vidéo, à partir d'une seule photo",
@@ -200,7 +208,9 @@
           "purpose": "Fichiers de langue de l'interface.",
           "example": "Ajouter la traduction d'une nouvelle langue à l'interface"
         }
-      ]
+      ],
+      "scenario": "Tu veux apparaître en direct avec le visage d'un personnage que tu as dessiné toi-même, mais tu ne connais ni la modélisation 3D ni les logiciels de suivi du visage.",
+      "usage": "Dans l'application, tu choisis une seule photo de visage et ta caméra, puis tu lances le direct ; ton visage change instantanément et les mouvements de ta bouche sont conservés. Si tu veux utiliser le visage d'une personne réelle, demande-lui son accord et précise qu'il s'agit d'un deepfake quand tu partages."
     },
     "ar": {
       "what": "تطبيق يبدّل الوجه مباشرةً على كاميرا الويب أو في الفيديو (ديب فيك) بصورة واحدة فقط",
@@ -238,7 +248,9 @@
           "purpose": "ملفات اللغات الخاصة بالواجهة.",
           "example": "إضافة ترجمة للواجهة بلغة جديدة"
         }
-      ]
+      ],
+      "scenario": "تريد الظهور في بث مباشر بوجه شخصية رسمتها بنفسك، لكنك لا تعرف برامج النمذجة ثلاثية الأبعاد ولا تتبّع الوجه.",
+      "usage": "تختار في التطبيق صورة وجه واحدة وتختار الكاميرا وتبدأ البث المباشر؛ فيتغير وجهك فورًا وتبقى حركات فمك محفوظة. إن كنت ستستخدم وجه شخص حقيقي فاحصل على إذنه، وبيّن عند المشاركة أن المحتوى deepfake."
     }
   }
 }

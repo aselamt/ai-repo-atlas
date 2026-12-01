@@ -48,7 +48,9 @@
           "purpose": "Dify uygulamalarını kendi kodundan çağırmak için yazılım kitleri",
           "example": "Kurduğun botu kendi sitene bağlamak"
         }
-      ]
+      ],
+      "scenario": "Ekibin, iç yönetmeliklere sürekli aynı soruları soruyor; bunlara cevap veren bir sohbet botu kurmak istiyorsun ama arka uç kodu yazacak vaktin yok.",
+      "usage": "Dify'ın `docker` klasöründe `.env` dosyasını hazırlayıp `docker compose up -d` çalıştırır, `http://localhost/install` adresinden kurulumu bitirirsin; sonra belgelerini bilgi tabanına yükleyip kutuları bağlayarak botu kurar, API ile kendi sitene bağlarsın."
     },
     "en": {
       "what": "A team platform for visually building AI workflows, agents and apps that answer from documents (RAG)",
@@ -86,7 +88,9 @@
           "purpose": "SDKs for calling Dify apps from your own code",
           "example": "Connecting the bot you built to your own site"
         }
-      ]
+      ],
+      "scenario": "Your team keeps asking the same questions about internal regulations, and you want to set up a chatbot that answers them, but you don't have time to write backend code.",
+      "usage": "In Dify's `docker` folder you prepare the `.env` file, run `docker compose up -d` and finish the setup at `http://localhost/install`. Then you upload your documents to the knowledge base, connect boxes to build the bot, and link it to your own site through the API."
     },
     "de": {
       "what": "Team-Plattform, auf der du KI-Workflows, Agenten und Anwendungen, die aus Dokumenten antworten (RAG), visuell baust",
@@ -124,7 +128,9 @@
           "purpose": "Software-Kits, um Dify-Anwendungen aus dem eigenen Code aufzurufen",
           "example": "Den gebauten Bot in die eigene Website einbinden"
         }
-      ]
+      ],
+      "scenario": "Dein Team stellt immer wieder dieselben Fragen zu den internen Richtlinien. Du willst einen Chatbot einrichten, der sie beantwortet, hast aber keine Zeit, Backend-Code zu schreiben.",
+      "usage": "Im Ordner `docker` von Dify bereitest du die Datei `.env` vor, führst `docker compose up -d` aus und schließt die Einrichtung unter `http://localhost/install` ab. Danach lädst du deine Dokumente in die Wissensdatenbank, baust den Bot durch Verbinden von Boxen und bindest ihn per API in deine eigene Website ein."
     },
     "es": {
       "what": "Plataforma de equipo para montar visualmente flujos de trabajo de IA, agentes y aplicaciones que responden a partir de documentos (RAG)",
@@ -162,7 +168,9 @@
           "purpose": "Kits de desarrollo para llamar a las aplicaciones de Dify desde tu propio código",
           "example": "Conectar a tu sitio web el bot que montaste"
         }
-      ]
+      ],
+      "scenario": "Tu equipo hace siempre las mismas preguntas sobre los reglamentos internos y quieres montar un chatbot que las responda, pero no tienes tiempo de escribir código de backend.",
+      "usage": "En la carpeta `docker` de Dify preparas el archivo `.env` y ejecutas `docker compose up -d`, y terminas la instalación en `http://localhost/install`; luego subes tus documentos a la base de conocimiento, armas el bot conectando cajas y lo enlazas a tu propio sitio por API."
     },
     "fr": {
       "what": "Plateforme d'équipe où l'on construit visuellement des workflows IA, des agents et des applications qui répondent à partir de documents (RAG)",
@@ -200,7 +208,9 @@
           "purpose": "Kits de développement pour appeler des applications Dify depuis ton propre code",
           "example": "Connecter le bot que tu as construit à ton site"
         }
-      ]
+      ],
+      "scenario": "Ton équipe pose sans cesse les mêmes questions sur le règlement interne ; tu veux monter un chatbot qui y répond, mais tu n'as pas le temps d'écrire du code back-end.",
+      "usage": "Dans le dossier `docker` de Dify, tu prépares le fichier `.env` et tu lances `docker compose up -d`, puis tu termines l'installation sur `http://localhost/install` ; ensuite tu charges tes documents dans la base de connaissances, tu montes le bot en reliant des blocs et tu le connectes à ton propre site via l'API."
     },
     "ar": {
       "what": "منصة فرق تبني بها بصريًا سير عمل ذكاء اصطناعي ووكلاء وتطبيقات تجيب من المستندات (RAG)",
@@ -238,7 +248,9 @@
           "purpose": "حزم تطوير لاستدعاء تطبيقات Dify من شيفرتك",
           "example": "ربط الروبوت الذي بنيته بموقعك"
         }
-      ]
+      ],
+      "scenario": "فريقك يطرح الأسئلة نفسها باستمرار عن اللوائح الداخلية، وتريد إنشاء روبوت محادثة يجيب عنها، لكن ليس لديك وقت لكتابة شيفرة الواجهة الخلفية.",
+      "usage": "تجهّز ملف `.env` في مجلد `docker` الخاص بـ Dify وتشغّل `docker compose up -d`، ثم تُكمل التثبيت من العنوان `http://localhost/install`؛ بعدها ترفع وثائقك إلى قاعدة المعرفة وتبني الروبوت بربط الصناديق، وتصله بموقعك عبر API."
     }
   }
 }

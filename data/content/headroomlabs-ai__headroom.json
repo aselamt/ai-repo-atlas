@@ -53,7 +53,9 @@
           "purpose": "Ajanlara Headroom kullanmayı öğreten skill",
           "example": "Ajan uzun bir çıktıyı okumadan önce sıkıştırmayı kendisi çalıştırır"
         }
-      ]
+      ],
+      "scenario": "Kodlama ajanın uzun test logları ve kocaman JSON çıktıları okudukça token faturan beklediğinden çok yükseliyor.",
+      "usage": "`uv tool install \"headroom-ai[all]\"` ile kurup ajanını `headroom wrap claude` ile başlatırsın; araç çıktıları modele gitmeden sıkıştırılır ve aynı iş daha az tokenla yapılır."
     },
     "en": {
       "what": "Library, proxy and MCP server that compresses tool output, logs, files and RAG chunks before they reach the model, cutting token use",
@@ -95,7 +97,9 @@
           "purpose": "A skill that teaches agents to use Headroom",
           "example": "The agent runs compression itself before reading a long output"
         }
-      ]
+      ],
+      "scenario": "As your coding agent reads long test logs and huge JSON outputs, your token bill climbs higher than you expected.",
+      "usage": "Install it with `uv tool install \"headroom-ai[all]\"` and start your agent with `headroom wrap claude`. Tool outputs are compressed before they go to the model, so the same job takes fewer tokens."
     },
     "de": {
       "what": "Bibliothek, Proxy und MCP-Server, die Tool-Ausgaben, Logs, Dateien und RAG-Abschnitte komprimieren, bevor sie ans Modell gehen, und so den Token-Verbrauch senken",
@@ -137,7 +141,9 @@
           "purpose": "Skill, der Agenten den Umgang mit Headroom beibringt",
           "example": "Vor dem Lesen einer langen Ausgabe führt der Agent die Komprimierung selbst aus"
         }
-      ]
+      ],
+      "scenario": "Während dein Coding-Agent lange Testlogs und riesige JSON-Ausgaben liest, steigt deine Token-Rechnung stärker, als du erwartet hast.",
+      "usage": "Du installierst mit `uv tool install \"headroom-ai[all]\"` und startest deinen Agenten mit `headroom wrap claude`; die Tool-Ausgaben werden komprimiert, bevor sie ans Modell gehen, und dieselbe Arbeit braucht weniger Tokens."
     },
     "es": {
       "what": "Biblioteca, proxy y servidor MCP que comprimen salidas de herramientas, logs, archivos y fragmentos de RAG antes de que lleguen al modelo, para gastar menos tokens",
@@ -179,7 +185,9 @@
           "purpose": "Skill que enseña a los agentes a usar Headroom",
           "example": "El agente ejecuta la compresión por sí mismo antes de leer una salida larga"
         }
-      ]
+      ],
+      "scenario": "Tu agente de programación lee registros de pruebas larguísimos y salidas JSON enormes, y tu factura de tokens sube más de lo que esperabas.",
+      "usage": "Lo instalas con `uv tool install \"headroom-ai[all]\"` y arrancas tu agente con `headroom wrap claude`; las salidas de las herramientas se comprimen antes de llegar al modelo y el mismo trabajo se hace con menos tokens."
     },
     "fr": {
       "what": "Bibliothèque, proxy et serveur MCP qui compressent les sorties d'outils, les logs, les fichiers et les extraits RAG avant qu'ils n'arrivent au modèle, pour réduire les tokens",
@@ -221,7 +229,9 @@
           "purpose": "Skill qui apprend aux agents à utiliser Headroom",
           "example": "Avant de lire une longue sortie, l'agent lance lui-même la compression"
         }
-      ]
+      ],
+      "scenario": "Ton agent de code lit de longs logs de tests et d'énormes sorties JSON, et ta facture de tokens monte bien plus haut que prévu.",
+      "usage": "Tu l'installes avec `uv tool install \"headroom-ai[all]\"` et tu lances ton agent avec `headroom wrap claude` ; les sorties des outils sont compressées avant d'arriver au modèle, et le même travail se fait avec moins de tokens."
     },
     "ar": {
       "what": "مكتبة وبروكسي وخادم MCP يضغط مخرجات الأدوات والسجلات والملفات وأجزاء RAG قبل وصولها إلى النموذج فيقلل استهلاك الرموز (tokens)",
@@ -263,7 +273,9 @@
           "purpose": "skill تعلّم الوكلاء استخدام Headroom",
           "example": "يشغّل الوكيل الضغط بنفسه قبل قراءة مخرجات طويلة"
         }
-      ]
+      ],
+      "scenario": "كلما قرأ وكيل البرمجة لديك سجلات اختبار طويلة ومخرجات JSON ضخمة ارتفعت فاتورة الرموز (tokens) أكثر مما توقعت.",
+      "usage": "تثبّته بـ `uv tool install \"headroom-ai[all]\"` وتشغّل وكيلك بـ `headroom wrap claude`؛ فتُضغط مخرجات الأدوات قبل وصولها إلى النموذج، وينجز العمل نفسه بعدد أقل من الرموز."
     }
   }
 }

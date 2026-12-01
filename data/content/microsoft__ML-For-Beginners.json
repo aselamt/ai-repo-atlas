@@ -53,7 +53,9 @@
           "purpose": "Ders öncesi ve sonrası quizleri içeren uygulama.",
           "example": "Dersten önce ısınma quizini çözmek"
         }
-      ]
+      ],
+      "scenario": "Elinde geçmiş satış ya da fiyat verileri var ve bunlardan tahmin yapmayı öğrenmek istiyorsun, ama makine öğrenmesi kitapları sana fazla matematik ağırlıklı geliyor.",
+      "usage": "Dersleri sırayla takip edersin: her dersin başında ve sonunda bir quiz, yazılı anlatım, çözüm ve ödev var. Regresyon derslerinde scikit-learn ile kendi fiyat tahmin modelini kurar, ileride bu modeli küçük bir web uygulamasına bağlarsın."
     },
     "en": {
       "what": "Microsoft's 12-week, 26-lesson classic machine learning curriculum (with Python, R and scikit-learn)",
@@ -95,7 +97,9 @@
           "purpose": "An app with pre- and post-lesson quizzes.",
           "example": "Take the warm-up quiz before a lesson"
         }
-      ]
+      ],
+      "scenario": "You have past sales or price data and want to learn to make predictions from it, but machine learning books feel too heavy on math.",
+      "usage": "You follow the lessons in order: each one has a quiz at the start and at the end, a written walkthrough, a solution and an assignment. In the regression lessons you build your own price prediction model with scikit-learn, and later you can connect that model to a small web app."
     },
     "de": {
       "what": "Microsofts klassischer Machine-Learning-Lehrplan mit 12 Wochen und 26 Lektionen (mit Python, R und scikit-learn)",
@@ -137,7 +141,9 @@
           "purpose": "App mit Quiz vor und nach den Lektionen.",
           "example": "Vor der Lektion das Aufwärm-Quiz lösen"
         }
-      ]
+      ],
+      "scenario": "Du hast Verkaufs- oder Preisdaten aus der Vergangenheit und willst lernen, daraus Vorhersagen zu treffen. Bücher über maschinelles Lernen sind dir aber zu mathelastig.",
+      "usage": "Du arbeitest die Lektionen der Reihe nach durch: Jede hat zu Beginn und am Ende ein Quiz, dazu einen Text, eine Lösung und eine Aufgabe. In den Regressions-Lektionen baust du mit scikit-learn dein eigenes Preisvorhersagemodell und kannst es später an eine kleine Web-App anbinden."
     },
     "es": {
       "what": "Currículo de Microsoft de aprendizaje automático clásico, de 12 semanas y 26 lecciones (con Python, R y scikit-learn)",
@@ -179,7 +185,9 @@
           "purpose": "Aplicación con cuestionarios antes y después de cada lección.",
           "example": "Resolver el cuestionario de calentamiento antes de la lección"
         }
-      ]
+      ],
+      "scenario": "Tienes datos pasados de ventas o de precios y quieres aprender a hacer predicciones con ellos, pero los libros de aprendizaje automático te parecen demasiado cargados de matemáticas.",
+      "usage": "Sigues las lecciones en orden: cada una tiene un quiz al principio y otro al final, explicación escrita, solución y tarea. En las lecciones de regresión armas tu propio modelo de predicción de precios con scikit-learn y más adelante lo conectas a una pequeña aplicación web."
     },
     "fr": {
       "what": "Programme de Microsoft sur 12 semaines et 26 leçons consacré au machine learning classique (avec Python, R et scikit-learn)",
@@ -221,7 +229,9 @@
           "purpose": "Application avec des quiz avant et après chaque leçon.",
           "example": "Faire le quiz d'échauffement avant la leçon"
         }
-      ]
+      ],
+      "scenario": "Tu as des données de ventes ou de prix passées et tu veux apprendre à en tirer des prévisions, mais les livres de machine learning te semblent trop lourds en maths.",
+      "usage": "Tu suis les leçons dans l'ordre : chacune a un quiz au début et à la fin, un cours écrit, une solution et un devoir. Dans les leçons sur la régression, tu construis ton propre modèle de prévision des prix avec scikit-learn, puis tu pourras le brancher plus tard sur une petite application web."
     },
     "ar": {
       "what": "منهج Microsoft في تعلّم الآلة الكلاسيكي: 12 أسبوعًا و26 درسًا (بـ Python وR وscikit-learn)",
@@ -263,7 +273,9 @@
           "purpose": "تطبيق يضم اختبارات قبل الدرس وبعده.",
           "example": "حل اختبار التسخين قبل الدرس"
         }
-      ]
+      ],
+      "scenario": "لديك بيانات مبيعات أو أسعار سابقة وتريد أن تتعلم كيف تتنبأ منها، لكن كتب تعلّم الآلة تبدو لك ثقيلة بالرياضيات.",
+      "usage": "تتبع الدروس بالترتيب: في بداية كل درس ونهايته اختبار قصير (quiz)، ثم شرح مكتوب وحل وواجب. في دروس الانحدار تبني نموذجك الخاص للتنبؤ بالأسعار باستخدام scikit-learn، ثم تربطه لاحقًا بتطبيق ويب صغير."
     }
   }
 }

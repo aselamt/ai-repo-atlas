@@ -43,7 +43,9 @@
           "purpose": "Gemini CLI'nın bu depoda çalışırken okuduğu proje talimatları; kendi projen için örnek olur.",
           "example": "Kendi projene benzer bir GEMINI.md yazmak"
         }
-      ]
+      ],
+      "scenario": "Şirketin Gemini Code Assist lisansı almış; sen de terminalden çıkmadan kodunu bir yapay zekâya inceletmek istiyorsun.",
+      "usage": "`npm install -g @google/gemini-cli` ile kurup `gemini` yazarsın; betiklerde ise `gemini -p \"...\" --output-format json` ile tek seferlik soru sorup yanıtı JSON olarak alırsın."
     },
     "en": {
       "what": "An open-source AI agent that brings Gemini models to the terminal: it reads and writes code and runs commands",
@@ -77,7 +79,9 @@
           "purpose": "The project instructions Gemini CLI reads when working in this repo; a good example for your own project",
           "example": "Writing a GEMINI.md like it for your own project"
         }
-      ]
+      ],
+      "scenario": "Your company has a Gemini Code Assist license, and you want an AI to review your code without leaving the terminal.",
+      "usage": "Install it with `npm install -g @google/gemini-cli` and type `gemini`. In scripts, ask a one-off question with `gemini -p \"...\" --output-format json` and get the answer as JSON."
     },
     "de": {
       "what": "Quelloffener KI-Agent, der Gemini-Modelle ins Terminal bringt: liest und schreibt Code und führt Befehle aus",
@@ -111,7 +115,9 @@
           "purpose": "Projektanweisungen, die Gemini CLI liest, wenn es in diesem Repository arbeitet; dienen als Beispiel für dein eigenes Projekt.",
           "example": "Eine ähnliche GEMINI.md für dein eigenes Projekt schreiben"
         }
-      ]
+      ],
+      "scenario": "Deine Firma hat eine Gemini-Code-Assist-Lizenz; du willst deinen Code von einer KI prüfen lassen, ohne das Terminal zu verlassen.",
+      "usage": "Du installierst mit `npm install -g @google/gemini-cli` und tippst `gemini`; in Skripten stellst du mit `gemini -p \"...\" --output-format json` einmalig eine Frage und bekommst die Antwort als JSON."
     },
     "es": {
       "what": "Agente de IA de código abierto que lleva los modelos Gemini a la terminal: lee y escribe código y ejecuta comandos",
@@ -145,7 +151,9 @@
           "purpose": "Instrucciones del proyecto que Gemini CLI lee al trabajar en este repositorio; sirven de ejemplo para tu propio proyecto.",
           "example": "Escribir un GEMINI.md parecido en tu propio proyecto"
         }
-      ]
+      ],
+      "scenario": "Tu empresa ha contratado la licencia de Gemini Code Assist y tú quieres que una IA revise tu código sin salir de la terminal.",
+      "usage": "Lo instalas con `npm install -g @google/gemini-cli` y escribes `gemini`; en los scripts haces una consulta puntual con `gemini -p \"...\" --output-format json` y recibes la respuesta en JSON."
     },
     "fr": {
       "what": "Agent IA open source qui apporte les modèles Gemini dans le terminal : il lit et écrit du code et exécute des commandes",
@@ -179,7 +187,9 @@
           "purpose": "Instructions de projet que Gemini CLI lit quand il travaille dans ce dépôt ; un bon exemple pour ton propre projet.",
           "example": "Écrire un GEMINI.md semblable pour ton projet"
         }
-      ]
+      ],
+      "scenario": "Ton entreprise a pris une licence Gemini Code Assist ; toi, tu veux faire examiner ton code par une IA sans quitter le terminal.",
+      "usage": "Tu l'installes avec `npm install -g @google/gemini-cli` et tu tapes `gemini` ; dans tes scripts, tu poses une question ponctuelle avec `gemini -p \"...\" --output-format json` et tu récupères la réponse en JSON."
     },
     "ar": {
       "what": "وكيل ذكاء اصطناعي مفتوح المصدر يجلب نماذج Gemini إلى الطرفية: يقرأ الشيفرة ويكتبها وينفذ الأوامر",
@@ -213,7 +223,9 @@
           "purpose": "تعليمات المشروع التي يقرؤها Gemini CLI أثناء عمله في هذا المستودع؛ ويصلح مثالًا لمشروعك",
           "example": "كتابة ملف GEMINI.md مشابه لمشروعك"
         }
-      ]
+      ],
+      "scenario": "حصلت شركتك على ترخيص Gemini Code Assist، وتريد أن تفحص شيفرتك بالذكاء الاصطناعي دون مغادرة الطرفية.",
+      "usage": "تثبّته بـ `npm install -g @google/gemini-cli` وتكتب `gemini`؛ وفي السكربتات تطرح سؤالًا لمرة واحدة بـ `gemini -p \"...\" --output-format json` وتحصل على الجواب بصيغة JSON."
     }
   }
 }

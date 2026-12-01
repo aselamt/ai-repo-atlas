@@ -48,7 +48,9 @@
           "purpose": "Kursun başka dillere çevirileri",
           "example": "Dersleri kendi dilinde okumak"
         }
-      ]
+      ],
+      "scenario": "Bir yapay zekâ uygulaması yazmak istiyorsun ama istem yazmak, sohbet uygulaması kurmak, belgelerden cevap almak gibi konuların hangi sırayla öğrenileceğini bilmiyorsun.",
+      "usage": "Depoyu kendi GitHub hesabına çatallayıp önce `00-course-setup` dersiyle geliştirme ortamını kurarsın; ardından 21 dersi sırayla izleyip Python ya da TypeScript örneklerini çalıştırırsın ve sonunda kendi sohbet ya da RAG uygulamanı yazmış olursun."
     },
     "en": {
       "what": "Microsoft's 21-lesson beginner course on generative AI, with videos, written lessons and Python/TypeScript examples",
@@ -86,7 +88,9 @@
           "purpose": "Translations of the course into other languages",
           "example": "Reading the lessons in your own language"
         }
-      ]
+      ],
+      "scenario": "You want to build an AI app, but you don't know in what order to learn things like writing prompts, building a chat app and getting answers from documents.",
+      "usage": "You fork the repo to your own GitHub account and first set up your development environment with the `00-course-setup` lesson. Then you go through the 21 lessons in order and run the Python or TypeScript examples, and by the end you've written your own chat or RAG app."
     },
     "de": {
       "what": "Einsteigerkurs von Microsoft zu generativer KI mit 21 Lektionen aus Videos, Texten sowie Python- und TypeScript-Beispielen",
@@ -124,7 +128,9 @@
           "purpose": "Übersetzungen des Kurses in andere Sprachen",
           "example": "Die Lektionen in deiner eigenen Sprache lesen"
         }
-      ]
+      ],
+      "scenario": "Du willst eine KI-Anwendung schreiben, weißt aber nicht, in welcher Reihenfolge du Themen wie Prompts schreiben, eine Chat-App bauen oder Antworten aus Dokumenten holen lernen sollst.",
+      "usage": "Du forkst das Repository in dein eigenes GitHub-Konto und richtest zuerst mit der Lektion `00-course-setup` die Entwicklungsumgebung ein. Danach gehst du die 21 Lektionen der Reihe nach durch und führst die Python- oder TypeScript-Beispiele aus. Am Ende hast du deine eigene Chat- oder RAG-Anwendung geschrieben."
     },
     "es": {
       "what": "Curso de Microsoft para empezar con la IA generativa, con 21 lecciones en vídeo, texto y ejemplos en Python/TypeScript",
@@ -162,7 +168,9 @@
           "purpose": "Traducciones del curso a otros idiomas",
           "example": "Leer las lecciones en tu idioma"
         }
-      ]
+      ],
+      "scenario": "Quieres escribir una aplicación de inteligencia artificial, pero no sabes en qué orden aprender temas como escribir prompts, montar una app de chat o obtener respuestas a partir de documentos.",
+      "usage": "Haces un fork del repositorio en tu cuenta de GitHub y primero preparas el entorno de desarrollo con la lección `00-course-setup`; luego sigues las 21 lecciones en orden, ejecutas los ejemplos en Python o TypeScript y al final habrás escrito tu propia aplicación de chat o de RAG."
     },
     "fr": {
       "what": "Cours d'initiation à l'IA générative de Microsoft en 21 leçons, avec vidéos, cours écrits et exemples Python/TypeScript",
@@ -200,7 +208,9 @@
           "purpose": "Traductions du cours dans d'autres langues",
           "example": "Lire les leçons dans ta langue"
         }
-      ]
+      ],
+      "scenario": "Tu veux écrire une application d'IA, mais tu ne sais pas dans quel ordre apprendre des sujets comme écrire des prompts, monter une application de chat ou obtenir des réponses à partir de documents.",
+      "usage": "Tu fais un fork du dépôt sur ton compte GitHub et tu installes d'abord l'environnement de développement avec la leçon `00-course-setup` ; ensuite tu suis les 21 leçons dans l'ordre, tu exécutes les exemples Python ou TypeScript et tu finis par avoir écrit ta propre application de chat ou de RAG."
     },
     "ar": {
       "what": "دورة Microsoft للمبتدئين في الذكاء الاصطناعي التوليدي من 21 درسًا بفيديو ودروس مكتوبة وأمثلة Python/TypeScript",
@@ -238,7 +248,9 @@
           "purpose": "ترجمات الدورة إلى لغات أخرى",
           "example": "قراءة الدروس بلغتك"
         }
-      ]
+      ],
+      "scenario": "تريد كتابة تطبيق ذكاء اصطناعي، لكنك لا تعرف بأي ترتيب تتعلم موضوعات مثل كتابة التعليمات (prompts) وبناء تطبيق محادثة والحصول على إجابات من الوثائق.",
+      "usage": "تنسخ المستودع (fork) إلى حسابك على GitHub وتجهّز بيئة التطوير أولًا بالدرس `00-course-setup`؛ ثم تتابع الدروس الـ 21 بالترتيب وتشغّل أمثلة Python أو TypeScript، فتكون في النهاية قد كتبت تطبيق المحادثة أو RAG الخاص بك."
     }
   }
 }

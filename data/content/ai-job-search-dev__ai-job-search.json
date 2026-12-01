@@ -48,7 +48,9 @@
           "purpose": "Şirket araştırma notlarının tutulduğu klasör",
           "example": "Mülakattan önce şirket hakkındaki bilgileri tek yerde toplamak"
         }
-      ]
+      ],
+      "scenario": "Haftada on ilana başvuruyorsun ve her biri için CV'ni ve ön yazını yeniden düzenlemek akşamlarını yiyor.",
+      "usage": "Depoyu fork'layıp `/setup` ile profilini çıkarırsın; `/scrape` ile yeni ilanları bulur, `/rank` ile sana uyanları ayırır, `/apply` ile seçtiğin ilana göre uyarlanmış CV ve ön yazı ürettirirsin."
     },
     "en": {
       "what": "Job application framework built on Claude Code: evaluates postings, tailors your CV and cover letter to each posting, and prepares you for interviews",
@@ -86,7 +88,9 @@
           "purpose": "A folder for keeping company research notes",
           "example": "Gather what you know about a company in one place before an interview"
         }
-      ]
+      ],
+      "scenario": "You apply to ten job postings a week, and reworking your CV and cover letter for each one eats up your evenings.",
+      "usage": "Fork the repo and build your profile with `/setup`. Find new postings with `/scrape`, filter the ones that suit you with `/rank`, and have a CV and cover letter tailored to the posting you pick generated with `/apply`."
     },
     "de": {
       "what": "Bewerbungs-Framework auf Basis von Claude Code: bewertet Anzeigen, passt Lebenslauf und Anschreiben an die Stelle an und bereitet auf Vorstellungsgespräche vor",
@@ -124,7 +128,9 @@
           "purpose": "Ordner, in dem Notizen zur Firmenrecherche gespeichert werden",
           "example": "Vor dem Gespräch die Informationen über die Firma an einem Ort sammeln"
         }
-      ]
+      ],
+      "scenario": "Du bewirbst dich jede Woche auf zehn Stellen, und für jede deinen Lebenslauf und dein Anschreiben neu anzupassen frisst deine Abende.",
+      "usage": "Du forkst das Repo und erstellst mit `/setup` dein Profil; mit `/scrape` findest du neue Anzeigen, mit `/rank` sortierst du die passenden aus, und mit `/apply` lässt du für die gewählte Anzeige einen angepassten Lebenslauf und ein Anschreiben erzeugen."
     },
     "es": {
       "what": "Marco de solicitud de empleo construido sobre Claude Code: evalúa ofertas, adapta el currículum y la carta de presentación a cada una y prepara para la entrevista",
@@ -162,7 +168,9 @@
           "purpose": "Carpeta donde se guardan las notas de investigación sobre las empresas",
           "example": "Reunir en un solo lugar la información de la empresa antes de la entrevista"
         }
-      ]
+      ],
+      "scenario": "Te postulas a diez ofertas por semana y reajustar tu CV y tu carta de presentación para cada una te come las tardes.",
+      "usage": "Haces un fork del repositorio y sacas tu perfil con `/setup`; con `/scrape` encuentras las ofertas nuevas, con `/rank` separas las que te encajan y con `/apply` haces que se genere un CV y una carta adaptados a la oferta que elijas."
     },
     "fr": {
       "what": "Cadre de candidature bâti sur Claude Code : il évalue les offres, adapte le CV et la lettre de motivation à chaque offre et prépare l'entretien",
@@ -200,7 +208,9 @@
           "purpose": "Dossier où l'on conserve les notes de recherche sur les entreprises",
           "example": "Réunir au même endroit les informations sur l'entreprise avant l'entretien"
         }
-      ]
+      ],
+      "scenario": "Tu postules à dix offres par semaine, et réadapter ton CV et ta lettre de motivation pour chacune te prend toutes tes soirées.",
+      "usage": "Tu fais un fork du dépôt et tu établis ton profil avec `/setup` ; `/scrape` trouve les nouvelles offres, `/rank` met de côté celles qui te conviennent, et `/apply` génère un CV et une lettre de motivation adaptés à l'offre choisie."
     },
     "ar": {
       "what": "إطار للتقديم على الوظائف مبني على Claude Code: يقيّم الإعلانات ويكيّف السيرة الذاتية ورسالة التغطية مع كل إعلان ويحضّرك للمقابلة",
@@ -238,7 +248,9 @@
           "purpose": "مجلد يحفظ ملاحظات البحث عن الشركات",
           "example": "جمع معلومات الشركة في مكان واحد قبل المقابلة"
         }
-      ]
+      ],
+      "scenario": "تتقدم إلى عشر وظائف أسبوعيًا، وإعادة ترتيب سيرتك الذاتية وخطاب التقديم لكل واحدة تلتهم أمسياتك.",
+      "usage": "تنسخ المستودع بـ fork وتستخرج ملفك بـ `/setup`؛ تجد الإعلانات الجديدة بـ `/scrape`، وتفرز المناسب لك بـ `/rank`، وتجعله يُعدّ سيرة ذاتية وخطاب تقديم مكيّفين للإعلان الذي اخترته بـ `/apply`."
     }
   }
 }

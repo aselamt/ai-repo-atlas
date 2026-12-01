@@ -38,7 +38,9 @@
           "purpose": "Çalışma dosyaları `.impeccable/` altında durur; config.json, design.json gibi bazıları depoya eklenmeli.",
           "example": "`PRODUCT.md` ve `DESIGN.md` dosyalarını depoda tutmak"
         }
-      ]
+      ],
+      "scenario": "Ajanın yaptığı açılış sayfası yine mor degrade, ortalanmış başlık ve iç içe kartlarla çıktı; neyin yapay zekâ işi gibi durduğunu da tam söyleyemiyorsun.",
+      "usage": "`npx impeccable install` ile skill'i ajanına kurar, `npx impeccable detect src/` ile kodunu taratırsın; komut bu tür kalıpları kural kural listeler, sen de ajana neyi düzelteceğini net söylersin."
     },
     "en": {
       "what": "A skill that gives a coding agent design commands, scores interfaces and catches patterns that smell like AI",
@@ -68,7 +70,9 @@
           "purpose": "Working files live under `.impeccable/`; some, like config.json and design.json, should be committed to the repo",
           "example": "Keeping the `PRODUCT.md` and `DESIGN.md` files in the repo"
         }
-      ]
+      ],
+      "scenario": "The landing page your agent made came out with a purple gradient, a centered heading and nested cards again, and you can't quite say what makes it look like AI work.",
+      "usage": "You install the skill in your agent with `npx impeccable install` and scan your code with `npx impeccable detect src/`. The command lists such patterns rule by rule, so you can tell the agent exactly what to fix."
     },
     "de": {
       "what": "Skill, der einem Coding-Agenten Design-Befehle gibt, Oberflächen bewertet und typische KI-Muster aufspürt",
@@ -98,7 +102,9 @@
           "purpose": "Arbeitsdateien liegen unter `.impeccable/`; einige wie config.json und design.json sollten ins Repository aufgenommen werden.",
           "example": "Die Dateien `PRODUCT.md` und `DESIGN.md` im Repository behalten"
         }
-      ]
+      ],
+      "scenario": "Die vom Agenten gebaute Landingpage kam wieder mit lila Verlauf, zentrierter Überschrift und verschachtelten Karten heraus. Du kannst auch nicht genau sagen, was daran nach KI aussieht.",
+      "usage": "Du installierst den Skill mit `npx impeccable install` in deinem Agenten und lässt mit `npx impeccable detect src/` deinen Code durchsuchen. Der Befehl listet solche Muster Regel für Regel auf, und du sagst dem Agenten genau, was er korrigieren soll."
     },
     "es": {
       "what": "Skill que da comandos de diseño al agente de programación, puntúa la interfaz y detecta los patrones que huelen a IA",
@@ -128,7 +134,9 @@
           "purpose": "Los archivos de trabajo están en `.impeccable/`; algunos, como config.json y design.json, conviene añadirlos al repositorio.",
           "example": "Mantener los archivos `PRODUCT.md` y `DESIGN.md` en el repositorio"
         }
-      ]
+      ],
+      "scenario": "La página de inicio que hizo tu agente volvió a salir con degradado morado, título centrado y tarjetas anidadas, y no sabes decir exactamente qué es lo que se ve como hecho por IA.",
+      "usage": "Instalas el skill en tu agente con `npx impeccable install` y escaneas tu código con `npx impeccable detect src/`; el comando lista este tipo de patrones regla por regla, y tú le dices al agente con claridad qué corregir."
     },
     "fr": {
       "what": "Skill qui donne des commandes de design à l'agent de code, note l'interface et repère les motifs qui sentent l'IA",
@@ -158,7 +166,9 @@
           "purpose": "Les fichiers de travail sont dans `.impeccable/` ; certains, comme config.json et design.json, doivent être ajoutés au dépôt.",
           "example": "Garder les fichiers `PRODUCT.md` et `DESIGN.md` dans le dépôt"
         }
-      ]
+      ],
+      "scenario": "La page d'accueil faite par ton agent est encore sortie avec un dégradé violet, un titre centré et des cartes imbriquées ; tu n'arrives pas non plus à dire précisément ce qui fait « fait par l'IA ».",
+      "usage": "Tu installes le skill dans ton agent avec `npx impeccable install` et tu analyses ton code avec `npx impeccable detect src/` ; la commande liste ces motifs règle par règle, et tu dis clairement à l'agent ce qu'il doit corriger."
     },
     "ar": {
       "what": "skill يعطي وكيل البرمجة أوامر تصميم ويقيّم الواجهة ويلتقط الأنماط التي تفوح منها رائحة الذكاء الاصطناعي",
@@ -188,7 +198,9 @@
           "purpose": "ملفات العمل في .impeccable/؛ وينبغي إضافة بعضها مثل config.json وdesign.json إلى المستودع",
           "example": "الاحتفاظ بملفي PRODUCT.md وDESIGN.md في المستودع"
         }
-      ]
+      ],
+      "scenario": "صفحة الهبوط التي أنجزها الوكيل خرجت مرة أخرى بتدرج بنفسجي وعنوان في المنتصف وبطاقات متداخلة، ولا تستطيع أن تحدد بدقة ما الذي يبدو من صنع الذكاء الاصطناعي.",
+      "usage": "تثبّت المهارة على وكيلك بالأمر `npx impeccable install` وتفحص شيفرتك بالأمر `npx impeccable detect src/`؛ يسرد الأمر هذه الأنماط قاعدةً قاعدة، فتخبر الوكيل بوضوح بما عليه تصحيحه."
     }
   }
 }

@@ -43,7 +43,9 @@
           "purpose": "Türkçe README",
           "example": "Kurulum ve kullanımı Türkçe okumak"
         }
-      ]
+      ],
+      "scenario": "Claude Code'u gün içinde iki farklı API sağlayıcısıyla kullanıyorsun ve her geçişte ayar dosyasını elle düzenlemekten bıktın.",
+      "usage": "Masaüstü uygulamasını açıp sağlayıcılarını bir kez eklersin, sonra tek tıkla aralarında geçersin; aynı yerden bir MCP sunucusunu hem Claude Code'a hem Codex'e ekleyebilirsin."
     },
     "en": {
       "what": "A desktop app that manages the API providers and settings of coding agents like Claude Code, Codex, Gemini CLI and OpenCode from one place",
@@ -77,7 +79,9 @@
           "purpose": "A Turkish README",
           "example": "Reading the install and usage steps in Turkish"
         }
-      ]
+      ],
+      "scenario": "You use Claude Code with two different API providers during the day, and you're sick of editing the config file by hand every time you switch.",
+      "usage": "Open the desktop app and add your providers once, then switch between them with a single click. From the same place, you can also add an MCP server to both Claude Code and Codex."
     },
     "de": {
       "what": "Desktop-App, die die API-Anbieter und Einstellungen von Coding-Agenten wie Claude Code, Codex, Gemini CLI und OpenCode an einer Stelle verwaltet",
@@ -111,7 +115,9 @@
           "purpose": "Türkische README",
           "example": "Installation und Nutzung auf Türkisch lesen"
         }
-      ]
+      ],
+      "scenario": "Du nutzt Claude Code im Lauf des Tages mit zwei verschiedenen API-Anbietern und hast es satt, bei jedem Wechsel die Konfigurationsdatei von Hand zu bearbeiten.",
+      "usage": "Du öffnest die Desktop-App, fügst deine Anbieter einmal hinzu und wechselst dann mit einem Klick zwischen ihnen; vom selben Ort aus kannst du einen MCP-Server sowohl zu Claude Code als auch zu Codex hinzufügen."
     },
     "es": {
       "what": "Aplicación de escritorio que gestiona en un solo lugar los proveedores de API y los ajustes de agentes de programación como Claude Code, Codex, Gemini CLI y OpenCode",
@@ -145,7 +151,9 @@
           "purpose": "README en turco",
           "example": "Leer en turco la instalación y el uso"
         }
-      ]
+      ],
+      "scenario": "Durante el día usas Claude Code con dos proveedores de API distintos y estás harto de editar a mano el archivo de configuración cada vez que cambias.",
+      "usage": "Abres la aplicación de escritorio, añades tus proveedores una sola vez y luego cambias entre ellos con un clic; desde el mismo sitio puedes añadir un servidor MCP tanto a Claude Code como a Codex."
     },
     "fr": {
       "what": "Application de bureau qui gère au même endroit les fournisseurs d'API et les réglages d'agents de code comme Claude Code, Codex, Gemini CLI ou OpenCode",
@@ -179,7 +187,9 @@
           "purpose": "README en turc",
           "example": "Lire l'installation et l'utilisation en turc"
         }
-      ]
+      ],
+      "scenario": "Tu utilises Claude Code dans la journée avec deux fournisseurs d'API différents et tu en as assez de modifier le fichier de configuration à la main à chaque changement.",
+      "usage": "Tu ouvres l'application de bureau, tu ajoutes tes fournisseurs une seule fois, puis tu passes de l'un à l'autre en un clic ; depuis le même endroit, tu peux aussi ajouter un serveur MCP à la fois à Claude Code et à Codex."
     },
     "ar": {
       "what": "تطبيق سطح مكتب يدير مزوّدي API وإعدادات وكلاء البرمجة مثل Claude Code وCodex وGemini CLI وOpenCode من مكان واحد",
@@ -213,7 +223,9 @@
           "purpose": "README بالتركية",
           "example": "قراءة التثبيت والاستخدام بالتركية"
         }
-      ]
+      ],
+      "scenario": "تستخدم Claude Code خلال اليوم مع مزوّدَي API مختلفين، وسئمت من تعديل ملف الإعدادات يدويًا عند كل تبديل.",
+      "usage": "تفتح تطبيق سطح المكتب وتضيف مزوّديك مرة واحدة، ثم تنتقل بينهم بنقرة واحدة؛ ومن المكان نفسه يمكنك إضافة خادم MCP إلى Claude Code وإلى Codex معًا."
     }
   }
 }

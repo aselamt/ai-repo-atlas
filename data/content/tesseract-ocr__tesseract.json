@@ -43,7 +43,9 @@
           "purpose": "Motorun birim testleri",
           "example": "Kodda değişiklik yaptıktan sonra testleri çalıştırıp bir şeyin bozulmadığını görmek"
         }
-      ]
+      ],
+      "scenario": "Elinde eski bir kira sözleşmesinin taranmış görüntüsü var; içindeki bir maddeyi kopyalamak istiyorsun ama metin seçilemiyor.",
+      "usage": "Komut satırında `tesseract imagename outputbase -l tur` biçiminde görüntü dosyasını, çıktı adını ve dili verirsin; sonuçta düzenlenebilir bir metin dosyası elde edersin, diğer seçenekleri `tesseract --help` ile görürsün."
     },
     "en": {
       "what": "Open-source OCR engine and command-line program that turns text in images into text; recognizes more than 100 languages",
@@ -77,7 +79,9 @@
           "purpose": "Unit tests for the engine",
           "example": "After changing the code, run the tests to see that nothing broke"
         }
-      ]
+      ],
+      "scenario": "You have a scanned image of an old rental contract and want to copy one clause from it, but the text can't be selected.",
+      "usage": "On the command line you give the image file, the output name and the language in the form `tesseract imagename outputbase -l tur`. You end up with an editable text file, and you can see the other options with `tesseract --help`."
     },
     "de": {
       "what": "Open-Source-OCR-Engine und Kommandozeilenprogramm, das Text in Bildern in Text umwandelt; erkennt über 100 Sprachen",
@@ -111,7 +115,9 @@
           "purpose": "Unit-Tests der Engine",
           "example": "Nach einer Änderung im Code die Tests ausführen und prüfen, dass nichts kaputtgegangen ist"
         }
-      ]
+      ],
+      "scenario": "Du hast das gescannte Bild eines alten Mietvertrags und willst einen Absatz daraus kopieren, aber der Text lässt sich nicht markieren.",
+      "usage": "In der Kommandozeile gibst du die Bilddatei, den Ausgabenamen und die Sprache in der Form `tesseract imagename outputbase -l tur` an. Als Ergebnis erhältst du eine bearbeitbare Textdatei. Weitere Optionen siehst du mit `tesseract --help`."
     },
     "es": {
       "what": "Motor de OCR de código abierto y programa de línea de comandos que convierte en texto lo escrito en las imágenes; reconoce más de 100 idiomas",
@@ -145,7 +151,9 @@
           "purpose": "Pruebas unitarias del motor",
           "example": "Ejecutar las pruebas tras cambiar el código para ver que no se haya roto nada"
         }
-      ]
+      ],
+      "scenario": "Tienes la imagen escaneada de un contrato de alquiler antiguo y quieres copiar una cláusula, pero el texto no se puede seleccionar.",
+      "usage": "En la línea de comandos le das el archivo de imagen, el nombre de la salida y el idioma con el formato `tesseract imagename outputbase -l tur`; obtienes un archivo de texto editable, y las demás opciones las ves con `tesseract --help`."
     },
     "fr": {
       "what": "Moteur d'OCR open source et programme en ligne de commande qui convertit le texte des images en texte ; reconnaît plus de 100 langues",
@@ -179,7 +187,9 @@
           "purpose": "Tests unitaires du moteur",
           "example": "Après une modification du code, lancer les tests pour vérifier que rien n'est cassé"
         }
-      ]
+      ],
+      "scenario": "Tu as l'image scannée d'un ancien contrat de location ; tu veux copier une clause, mais le texte n'est pas sélectionnable.",
+      "usage": "En ligne de commande, tu donnes le fichier image, le nom de sortie et la langue sous la forme `tesseract imagename outputbase -l tur` ; tu obtiens un fichier texte modifiable, et tu vois les autres options avec `tesseract --help`."
     },
     "ar": {
       "what": "محرك OCR مفتوح المصدر وبرنامج سطر أوامر يحوّل الكتابة في الصور إلى نص؛ يتعرف على أكثر من 100 لغة",
@@ -213,7 +223,9 @@
           "purpose": "اختبارات الوحدة للمحرك",
           "example": "تشغيل الاختبارات بعد تعديل الكود للتأكد من أن شيئًا لم يتعطل"
         }
-      ]
+      ],
+      "scenario": "لديك صورة ممسوحة ضوئيًا لعقد إيجار قديم وتريد نسخ بند منه، لكن النص غير قابل للتحديد.",
+      "usage": "في سطر الأوامر تعطي ملف الصورة واسم الإخراج واللغة بالصيغة `tesseract imagename outputbase -l tur`؛ فتحصل في النهاية على ملف نصي قابل للتحرير، وتطّلع على الخيارات الأخرى بالأمر `tesseract --help`."
     }
   }
 }

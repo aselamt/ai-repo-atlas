@@ -43,7 +43,9 @@
           "purpose": "Skill'i kopyalamak yerine bağlantıyla kuran betik; git pull ile güncellenir",
           "example": "./install.sh --all-agents ile Claude Code ve Codex'e kurmak"
         }
-      ]
+      ],
+      "scenario": "Ajana bir kafe için tanıtım sitesi yaptırdın, ama çıkan sayfa her yapay zekâ sitesine benzeyen, sahte görselli kalıp bir şablon oldu.",
+      "usage": "`npx skills add https://github.com/Leonxlnx/taste-skill --skill \"design-taste-frontend\"` ile kurarsın; ajan işin türüne göre renk paleti, yazı tipi ve düzen seçer, gerçek görseller kullanır ve sayfayı tarayıcıda açıp kontrol eder."
     },
     "en": {
       "what": "A design skill that gets coding agents to build polished company sites with real photos instead of cookie-cutter pages",
@@ -77,7 +79,9 @@
           "purpose": "A script that installs the skill by link instead of copying it; updated with git pull",
           "example": "Installing it into Claude Code and Codex with ./install.sh --all-agents"
         }
-      ]
+      ],
+      "scenario": "You had the agent build a promo site for a cafe, but the page came out as a cookie-cutter template with fake images, looking like every other AI-made site.",
+      "usage": "Install it with `npx skills add https://github.com/Leonxlnx/taste-skill --skill \"design-taste-frontend\"`. The agent picks a color palette, font and layout to suit the job, uses real images, and opens the page in the browser to check it."
     },
     "de": {
       "what": "Design-Skill, mit dem Coding-Agenten sorgfältige Firmenwebsites mit echten Fotos statt Schablonenseiten bauen",
@@ -111,7 +115,9 @@
           "purpose": "Skript, das den Skill per Verknüpfung statt per Kopie installiert; Aktualisierung mit git pull",
           "example": "Mit ./install.sh --all-agents in Claude Code und Codex installieren"
         }
-      ]
+      ],
+      "scenario": "Du hast den Agenten eine Website für ein Café bauen lassen, aber die Seite ist eine Schablone mit Fake-Bildern geworden, die wie jede KI-Website aussieht.",
+      "usage": "Du installierst mit `npx skills add https://github.com/Leonxlnx/taste-skill --skill \"design-taste-frontend\"`; der Agent wählt je nach Aufgabe Farbpalette, Schrift und Layout, nutzt echte Bilder und öffnet die Seite zur Kontrolle im Browser."
     },
     "es": {
       "what": "Skill de diseño que hace que los agentes de programación creen sitios de empresa cuidados y con fotos reales, en lugar de páginas hechas con plantilla",
@@ -145,7 +151,9 @@
           "purpose": "Script que instala el skill mediante un enlace en lugar de copiarlo; se actualiza con git pull",
           "example": "Instalarlo en Claude Code y Codex con ./install.sh --all-agents"
         }
-      ]
+      ],
+      "scenario": "Hiciste que el agente creara un sitio de presentación para una cafetería, pero la página salió como una plantilla de moldes con imágenes falsas, igual que todos los sitios hechos con IA.",
+      "usage": "Lo instalas con `npx skills add https://github.com/Leonxlnx/taste-skill --skill \"design-taste-frontend\"`; el agente elige paleta de colores, tipografía y diseño según el tipo de trabajo, usa imágenes reales y abre la página en el navegador para comprobarla."
     },
     "fr": {
       "what": "Skill de design qui amène les agents de code à produire des sites d'entreprise soignés, avec de vraies photos, plutôt que des pages toutes faites",
@@ -179,7 +187,9 @@
           "purpose": "Script qui installe le skill par lien au lieu de le copier ; mise à jour avec git pull",
           "example": "Installer sur Claude Code et Codex avec ./install.sh --all-agents"
         }
-      ]
+      ],
+      "scenario": "Tu as fait créer par l'agent un site de présentation pour un café, mais la page obtenue est un modèle banal, avec de fausses images, qui ressemble à tous les sites faits par IA.",
+      "usage": "Tu l'installes avec `npx skills add https://github.com/Leonxlnx/taste-skill --skill \"design-taste-frontend\"` ; selon le type de projet, l'agent choisit la palette de couleurs, la police et la mise en page, utilise de vraies images et ouvre la page dans le navigateur pour la vérifier."
     },
     "ar": {
       "what": "skill تصميم يجعل وكلاء البرمجة يصنعون مواقع شركات مدروسة بصور حقيقية بدل الصفحات القالبية الجاهزة",
@@ -213,7 +223,9 @@
           "purpose": "سكربت يثبّت الـ skill بالربط بدل النسخ، ويُحدَّث بـ git pull",
           "example": "التثبيت لـ Claude Code وCodex بـ ./install.sh --all-agents"
         }
-      ]
+      ],
+      "scenario": "جعلت الوكيل يبني موقع تعريف لمقهى، لكن الصفحة جاءت قالبًا مكررًا بصور مزيفة يشبه كل مواقع الذكاء الاصطناعي.",
+      "usage": "تثبّته بـ `npx skills add https://github.com/Leonxlnx/taste-skill --skill \"design-taste-frontend\"`؛ فيختار الوكيل لوحة الألوان والخط والتخطيط بحسب نوع العمل، ويستخدم صورًا حقيقية، ويفتح الصفحة في المتصفح ليتحقق منها."
     }
   }
 }

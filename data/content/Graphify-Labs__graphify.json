@@ -43,7 +43,9 @@
           "purpose": "Aracın iç yapısının açıklaması",
           "example": "Aracı kendi ihtiyacına uyarlamadan önce nasıl çalıştığını anlamak"
         }
-      ]
+      ],
+      "scenario": "Ajana \"bu yönlendirici sınıfı nerelerde kullanılıyor\" diye soruyorsun, o da dakikalarca dosya arayıp token harcıyor ve yine de bir şeyleri atlıyor.",
+      "usage": "`uv tool install graphifyy` ve `graphify install` ile kurup asistanda `/graphify .` yazarsın; proje bir bilgi grafiğine dönüşür, sonra `graphify explain \"APIRouter\"` gibi sorgularla ya da tıklanabilir `graph.html` dosyasıyla bağlantıları görürsün."
     },
     "en": {
       "what": "A tool and /graphify skill that turn a codebase, documents, SQL schemas and PDFs into a knowledge graph agents can query",
@@ -77,7 +79,9 @@
           "purpose": "An explanation of the tool's internals",
           "example": "Understanding how it works before adapting it to your needs"
         }
-      ]
+      ],
+      "scenario": "You ask the agent \"where is this router class used?\", and it spends minutes searching files and burning tokens, and it still misses things.",
+      "usage": "Install it with `uv tool install graphifyy` and `graphify install`, then type `/graphify .` in your assistant. Your project turns into a knowledge graph, and you can see the connections with queries like `graphify explain \"APIRouter\"` or in the clickable `graph.html` file."
     },
     "de": {
       "what": "Tool und /graphify-Skill, die eine Codebasis, Dokumente, SQL-Schemas und PDFs in einen Wissensgraphen verwandeln, den Agenten abfragen können",
@@ -111,7 +115,9 @@
           "purpose": "Erklärung des inneren Aufbaus des Tools",
           "example": "Verstehen, wie es funktioniert, bevor du es an deine Bedürfnisse anpasst"
         }
-      ]
+      ],
+      "scenario": "Du fragst den Agenten „Wo wird diese Router-Klasse überall benutzt?“, und er sucht minutenlang Dateien durch, verbraucht Tokens und übersieht trotzdem etwas.",
+      "usage": "Du installierst mit `uv tool install graphifyy` und `graphify install` und tippst im Assistenten `/graphify .`; das Projekt wird zu einem Wissensgraphen, dann siehst du die Zusammenhänge mit Abfragen wie `graphify explain \"APIRouter\"` oder in der anklickbaren Datei `graph.html`."
     },
     "es": {
       "what": "Herramienta y skill /graphify que convierte una base de código, documentos, esquemas SQL y PDF en un grafo de conocimiento que los agentes pueden consultar",
@@ -145,7 +151,9 @@
           "purpose": "Explicación de la estructura interna de la herramienta",
           "example": "Entender cómo funciona antes de adaptarla a tus necesidades"
         }
-      ]
+      ],
+      "scenario": "Le preguntas al agente \"dónde se usa esta clase router\" y se pasa minutos buscando archivos, gastando tokens, y aun así se deja cosas sin ver.",
+      "usage": "Lo instalas con `uv tool install graphifyy` y `graphify install`, y en el asistente escribes `/graphify .`; el proyecto se convierte en un grafo de conocimiento y después ves las conexiones con consultas como `graphify explain \"APIRouter\"` o con el archivo `graph.html`, en el que se puede hacer clic."
     },
     "fr": {
       "what": "Outil et skill /graphify qui transforme une base de code, des documents, des schémas SQL et des PDF en graphe de connaissances que les agents peuvent interroger",
@@ -179,7 +187,9 @@
           "purpose": "Explication de la structure interne de l'outil",
           "example": "Comprendre comment il fonctionne avant de l'adapter à tes besoins"
         }
-      ]
+      ],
+      "scenario": "Tu demandes à l'agent « où cette classe de routeur est-elle utilisée ? » ; il cherche dans les fichiers pendant des minutes, dépense des tokens et passe quand même à côté de certaines choses.",
+      "usage": "Tu l'installes avec `uv tool install graphifyy` et `graphify install`, puis tu écris `/graphify .` dans l'assistant ; le projet devient un graphe de connaissances, et tu vois ensuite les liens avec des requêtes comme `graphify explain \"APIRouter\"` ou avec le fichier `graph.html` cliquable."
     },
     "ar": {
       "what": "أداة وskill باسم /graphify تحوّل قاعدة الشيفرة والمستندات ومخططات SQL وملفات PDF إلى رسم معرفة يستطيع الوكلاء الاستعلام عنه",
@@ -213,7 +223,9 @@
           "purpose": "شرح البنية الداخلية للأداة",
           "example": "فهم طريقة عملها قبل تكييفها مع حاجتك"
         }
-      ]
+      ],
+      "scenario": "تسأل الوكيل \"أين يُستخدم صنف الموجّه هذا\"، فيبحث في الملفات دقائق طويلة ويستهلك الرموز (tokens) ومع ذلك يفوته بعض المواضع.",
+      "usage": "تثبّته بـ `uv tool install graphifyy` و`graphify install` ثم تكتب `/graphify .` في المساعد؛ فيتحول المشروع إلى رسم معرفي، وبعدها ترى الروابط باستعلامات مثل `graphify explain \"APIRouter\"` أو عبر الملف القابل للنقر `graph.html`."
     }
   }
 }

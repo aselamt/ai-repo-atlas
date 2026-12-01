@@ -23,7 +23,9 @@
           "purpose": "Listeye yeni sunucu ekleme kuralları.",
           "example": "Kendi MCP sunucunu eklemek için PR açmak"
         }
-      ]
+      ],
+      "scenario": "Claude'un şirketteki PostgreSQL veritabanını ya da kullandığın bir servisi okuyabilmesini istiyorsun ama bunun için kendi MCP sunucunu (ajanı dış araca bağlayan küçük program) yazmak istemiyorsun.",
+      "usage": "`README.md` içindeki ana listede ilgili bölüme bakıp kullandığın servise ait hazır bir sunucu bulursun, bağlantısından kurulum adımlarına geçersin; kendi sunucunu eklemek istersen `CONTRIBUTING.md` kurallarına göre PR açarsın."
     },
     "en": {
       "what": "Community-curated list of MCP servers",
@@ -41,7 +43,9 @@
           "purpose": "Rules for adding a new server to the list.",
           "example": "Open a PR to add your own MCP server"
         }
-      ]
+      ],
+      "scenario": "You want Claude to be able to read the company's PostgreSQL database or a service you use, but you don't want to write your own MCP server (a small program that connects an agent to an outside tool) for it.",
+      "usage": "In the main list in `README.md` you look at the relevant section, find a ready-made server for the service you use, and follow its link to the setup steps. If you want to add your own server, you open a PR following the rules in `CONTRIBUTING.md`."
     },
     "de": {
       "what": "Von der Community zusammengestellte Liste von MCP-Servern",
@@ -59,7 +63,9 @@
           "purpose": "Regeln, um der Liste einen neuen Server hinzuzufügen.",
           "example": "Einen Pull Request öffnen, um den eigenen MCP-Server einzutragen"
         }
-      ]
+      ],
+      "scenario": "Du willst, dass Claude die PostgreSQL-Datenbank deiner Firma oder einen Dienst, den du nutzt, lesen kann. Dafür willst du aber keinen eigenen MCP-Server schreiben (ein kleines Programm, das den Agenten mit einem externen Werkzeug verbindet).",
+      "usage": "Du suchst in der Hauptliste in `README.md` im passenden Abschnitt nach einem fertigen Server für deinen Dienst und folgst über den Link den Installationsschritten. Willst du deinen eigenen Server aufnehmen lassen, öffnest du nach den Regeln in `CONTRIBUTING.md` einen PR."
     },
     "es": {
       "what": "Lista de servidores MCP recopilada por la comunidad",
@@ -77,7 +83,9 @@
           "purpose": "Reglas para añadir un servidor nuevo a la lista.",
           "example": "Abrir un PR para añadir tu propio servidor MCP"
         }
-      ]
+      ],
+      "scenario": "Quieres que Claude pueda leer la base de datos PostgreSQL de tu empresa o un servicio que usas, pero no quieres escribir tu propio servidor MCP (el programita que conecta al agente con una herramienta externa).",
+      "usage": "Buscas en la lista principal de `README.md`, en la sección que corresponda, un servidor ya hecho para el servicio que usas y pasas desde su enlace a los pasos de instalación; si quieres añadir tu propio servidor, abres un PR siguiendo las reglas de `CONTRIBUTING.md`."
     },
     "fr": {
       "what": "Liste de serveurs MCP réunis par la communauté",
@@ -95,7 +103,9 @@
           "purpose": "Règles pour ajouter un nouveau serveur à la liste.",
           "example": "Ouvrir une PR pour ajouter ton propre serveur MCP"
         }
-      ]
+      ],
+      "scenario": "Tu veux que Claude puisse lire la base PostgreSQL de l'entreprise ou un service que tu utilises, mais tu ne veux pas écrire ton propre serveur MCP (le petit programme qui relie l'agent à un outil externe).",
+      "usage": "Dans la liste principale du `README.md`, tu regardes la section concernée, tu trouves un serveur prêt à l'emploi pour le service que tu utilises et tu passes aux étapes d'installation depuis son lien ; si tu veux ajouter ton propre serveur, tu ouvres une PR en suivant les règles de `CONTRIBUTING.md`."
     },
     "ar": {
       "what": "قائمة بخوادم MCP يجمعها المجتمع",
@@ -113,7 +123,9 @@
           "purpose": "قواعد إضافة خادم جديد إلى القائمة.",
           "example": "فتح PR لإضافة خادم MCP الخاص بك"
         }
-      ]
+      ],
+      "scenario": "تريد أن يستطيع Claude قراءة قاعدة بيانات PostgreSQL في شركتك أو خدمة تستخدمها، لكنك لا تريد كتابة خادم MCP خاص بك (برنامج صغير يربط الوكيل بأداة خارجية) لذلك.",
+      "usage": "تنظر في القسم المناسب من القائمة الرئيسية داخل `README.md` فتجد خادمًا جاهزًا للخدمة التي تستخدمها، وتنتقل من رابطه إلى خطوات التثبيت؛ وإن أردت إضافة خادمك فافتح PR وفق قواعد `CONTRIBUTING.md`."
     }
   }
 }

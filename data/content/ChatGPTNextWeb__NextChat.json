@@ -53,7 +53,9 @@
           "purpose": "SSS, çeviri ekleme ve dağıtım rehberleri",
           "example": "Yeni bir arayüz dili eklemek için çeviri rehberini izlersin"
         }
-      ]
+      ],
+      "scenario": "Küçük ekibine ChatGPT benzeri bir sohbet ekranı vermek istiyorsun ama herkese ayrı abonelik almak yerine tek API anahtarını şifreyle paylaştırmak istiyorsun.",
+      "usage": "Vercel'e tek tıkla kurarken `OPENAI_API_KEY` alanına anahtarını, `CODE` alanına erişim şifresini yazarsın; ekip bu şifreyle girdiği kendi sohbet sitesini kullanır."
     },
     "en": {
       "what": "Lightweight web and desktop chat app that lets you talk to many models such as GPT, Claude, Gemini and DeepSeek",
@@ -95,7 +97,9 @@
           "purpose": "FAQ, adding translations and deployment guides",
           "example": "You follow the translation guide to add a new interface language"
         }
-      ]
+      ],
+      "scenario": "You want to give your small team a ChatGPT-like chat screen, but instead of buying everyone a separate subscription, you want to share a single API key behind a password.",
+      "usage": "When you deploy it to Vercel with one click, you enter your key in the `OPENAI_API_KEY` field and the access password in the `CODE` field. Your team then uses their own chat site by logging in with that password."
     },
     "de": {
       "what": "Leichte Web- und Desktop-Chat-App, mit der du mit vielen Modellen wie GPT, Claude, Gemini und DeepSeek chatten kannst",
@@ -137,7 +141,9 @@
           "purpose": "FAQ sowie Anleitungen zum Übersetzen und zur Bereitstellung",
           "example": "Um der Oberfläche eine neue Sprache hinzuzufügen, folgst du der Übersetzungsanleitung"
         }
-      ]
+      ],
+      "scenario": "Du willst deinem kleinen Team einen ChatGPT-ähnlichen Chat geben, aber nicht für jeden ein eigenes Abo kaufen, sondern einen einzigen API-Schlüssel per Passwort teilen.",
+      "usage": "Bei der Ein-Klick-Installation auf Vercel trägst du in `OPENAI_API_KEY` deinen Schlüssel und in `CODE` das Zugangspasswort ein; das Team nutzt dann seine eigene Chat-Seite und meldet sich mit diesem Passwort an."
     },
     "es": {
       "what": "Aplicación de chat ligera, web y de escritorio, para conversar con muchos modelos como GPT, Claude, Gemini y DeepSeek",
@@ -179,7 +185,9 @@
           "purpose": "Preguntas frecuentes y guías para añadir traducciones y para desplegar",
           "example": "Para añadir un idioma nuevo a la interfaz, sigues la guía de traducción"
         }
-      ]
+      ],
+      "scenario": "Quieres darle a tu equipo pequeño una pantalla de chat parecida a ChatGPT, pero en vez de comprar una suscripción para cada persona prefieres compartir una sola clave de API protegida con contraseña.",
+      "usage": "Al desplegarlo en Vercel con un clic, escribes tu clave en el campo `OPENAI_API_KEY` y la contraseña de acceso en el campo `CODE`; el equipo usa su propio sitio de chat entrando con esa contraseña."
     },
     "fr": {
       "what": "Application de chat web et de bureau légère pour discuter avec de nombreux modèles comme GPT, Claude, Gemini ou DeepSeek",
@@ -221,7 +229,9 @@
           "purpose": "FAQ, guides d'ajout de traductions et de déploiement",
           "example": "Tu suis le guide de traduction pour ajouter une nouvelle langue d'interface"
         }
-      ]
+      ],
+      "scenario": "Tu veux donner à ta petite équipe un écran de discussion à la ChatGPT, mais au lieu de payer un abonnement à chacun, tu préfères partager une seule clé API protégée par un mot de passe.",
+      "usage": "Lors du déploiement en un clic sur Vercel, tu mets ta clé dans le champ `OPENAI_API_KEY` et le mot de passe d'accès dans le champ `CODE` ; l'équipe utilise ensuite son propre site de discussion, auquel elle accède avec ce mot de passe."
     },
     "ar": {
       "what": "تطبيق دردشة خفيف للويب وسطح المكتب يتيح لك المحادثة مع نماذج كثيرة مثل GPT وClaude وGemini وDeepSeek",
@@ -263,7 +273,9 @@
           "purpose": "أدلة الأسئلة الشائعة وإضافة الترجمات والنشر",
           "example": "تتبع دليل الترجمة لإضافة لغة جديدة للواجهة"
         }
-      ]
+      ],
+      "scenario": "تريد أن تمنح فريقك الصغير واجهة محادثة شبيهة بـ ChatGPT، لكنك تفضّل مشاركة مفتاح API واحد بكلمة مرور بدلًا من شراء اشتراك منفصل لكل شخص.",
+      "usage": "أثناء النشر على Vercel بنقرة واحدة تكتب مفتاحك في حقل `OPENAI_API_KEY` وكلمة مرور الدخول في حقل `CODE`؛ فيستخدم الفريق موقع المحادثة الخاص به بهذه الكلمة."
     }
   }
 }
