@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-01",
+  "repos": {
+    "anthropics/skills": {
+      "owner": "anthropics",
+      "name": "skills",
+      "url": "https://github.com/anthropics/skills",
+      "stars": 203005,
+      "language": "Python",
+      "archived": false
+    },
+    "nextlevelbuilder/ui-ux-pro-max-skill": {
+      "owner": "nextlevelbuilder",
+      "name": "ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "stars": 156675,
+      "language": "Python",
+      "archived": false
+    },
+    "VoltAgent/awesome-design-md": {
+      "owner": "VoltAgent",
+      "name": "awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "stars": 130137,
+      "language": null,
+      "archived": false
+    },
+    "bergside/typeui": {
+      "owner": "bergside",
+      "name": "typeui",
+      "url": "https://github.com/bergside/typeui",
+      "stars": 2290,
+      "language": "TypeScript",
+      "archived": false
+    },
+    "dembrandt/dembrandt": {
+      "owner": "dembrandt",
+      "name": "dembrandt",
+      "url": "https://github.com/dembrandt/dembrandt",
+      "stars": 4112,
+      "language": "TypeScript",
+      "archived": false
+    },
+    "CopilotKit/OpenIntelligentUI": {
+      "owner": "CopilotKit",
+      "name": "OpenIntelligentUI",
+      "url": "https://github.com/CopilotKit/OpenIntelligentUI",
+      "stars": 4332,
+      "language": "TypeScript",
+      "archived": false
+    },
+    "a2ui-project/a2ui": {
+      "owner": "a2ui-project",
+      "name": "a2ui",
+      "url": "https://github.com/a2ui-project/a2ui",
+      "stars": 19135,
+      "language": "TypeScript",
+      "archived": false
+    },
+    "thesysdev/openui": {
+      "owner": "thesysdev",
+      "name": "openui",
+      "url": "https://github.com/thesysdev/openui",
+      "stars": 15681,
+      "language": "TypeScript",
+      "archived": false
+    },
+    "assistant-ui/assistant-ui": {
+      "owner": "assistant-ui",
+      "name": "assistant-ui",
+      "url": "https://github.com/assistant-ui/assistant-ui",
+      "stars": 13498,
+      "language": "TypeScript",
+      "archived": false
+    },
+    "huggingface/chat-ui": {
+      "owner": "huggingface",
+      "name": "chat-ui",
+      "url": "https://github.com/huggingface/chat-ui",
+      "stars": 11070,
+      "language": "TypeScript",
+      "archived": false
+    },
+    "preetsuthar17/hextaui": {
+      "owner": "preetsuthar17",
+      "name": "hextaui",
+      "url": "https://github.com/preetsuthar17/hextaui",
+      "stars": 172,
+      "language": "TypeScript",
+      "archived": false
+    }
+  }
+}

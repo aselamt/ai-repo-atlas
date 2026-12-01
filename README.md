@@ -18,6 +18,8 @@ Otomatik güncelleme ve GitHub Actions yok. Güncellemeyi depo sahibi Claude Cod
 1. `scripts/fetch.py` yerel `gh` oturumuyla GitHub Search API'de 17 yapay zekâ konusunu tarar. Fork'ları, arşivlenmiş depoları ve 1 yıldan uzun süredir güncellenmeyenleri eler, ardından ilk 100 depoyu seçer. Fark raporu yazar ve yıldız sayılarını `data/history/` altına kaydeder.
 2. Yalnızca yeni ve değişen depoların metinleri yazılır. Listeden çıkan depoların metinleri silinir.
 3. `scripts/validate.py` metinleri doğrular, `scripts/build.py` siteyi üretir.
+
+**Tasarım ve arayüz seçkisi:** `/design/` sayfası (6 dilde), ana listeden bağımsız, elle seçilmiş 11 depoyu "senaryo + nasıl kullanılır" biçiminde anlatır. Metinleri `data/collections/design-ui.json` içindedir; yıldız sayıları `python3 scripts/fetch_collections.py` ile yenilenir.
 4. Değişiklikler commit edilip push edilir. GitHub Pages `main` dalının kökünden yayın yapar.
 
 ### Yerelde çalıştırma
@@ -52,6 +54,8 @@ There is no automatic update and no GitHub Actions. The owner runs the update by
 1. `scripts/fetch.py` queries the GitHub Search API for 17 AI topics through the local `gh` session. It drops forks, archived repos and repos with no push in the last year, then keeps the top 100. It writes a diff report and saves star counts under `data/history/`.
 2. Only new and changed repositories get new text. Text for repos that left the list is deleted.
 3. `scripts/validate.py` checks the content and `scripts/build.py` generates the site.
+
+**Design and interface picks:** the `/design/` page (in 6 languages) presents 11 hand-picked repositories, independent of the main list, as "scenario + how to use it". Its text lives in `data/collections/design-ui.json`; refresh the star counts with `python3 scripts/fetch_collections.py`.
 4. Changes are committed and pushed. GitHub Pages serves the root of the `main` branch.
 
 ### Run locally
